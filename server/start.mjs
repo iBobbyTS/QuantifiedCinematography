@@ -103,13 +103,27 @@ const server = createServer(async (req, res) => {
       !statSync(file).isFile()
     )
       return send(404, { error: 'not found' })
+    // Keep uncompressed assets available for static hosting and clients that decline gzip.
+    const precompressed = /\.(js|css)$/.test(file) && existsSync(file + '.gz')
+    if (precompressed) res.setHeader('Vary', 'Accept-Encoding')
+    const gzip =
+      precompressed &&
+      (req.headers['accept-encoding'] ?? '').split(',').some((entry) => {
+        const [coding, quality] = entry
+          .trim()
+          .toLowerCase()
+          .split(/\s*;\s*q\s*=\s*/)
+        return coding === 'gzip' && (quality === undefined || Number(quality) > 0)
+      })
+    if (gzip) res.setHeader('Content-Encoding', 'gzip')
+    const asset = gzip ? file + '.gz' : file
     res.writeHead(200, {
       'Content-Type': types[extname(file)],
-      'Content-Length': statSync(file).size,
+      'Content-Length': statSync(asset).size,
       'Cache-Control': name.startsWith('assets/') ? 'public, max-age=31536000, immutable' : 'no-cache',
     })
     if (req.method === 'HEAD') return res.end()
-    createReadStream(file)
+    createReadStream(asset)
       .on('error', () => res.destroy())
       .pipe(res)
   } catch {

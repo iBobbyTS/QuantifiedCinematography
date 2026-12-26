@@ -1,6 +1,7 @@
 import { useEffect, useRef, type ReactNode } from 'react'
 import {
   ArrowUpRight,
+  Layers,
   Camera,
   Aperture,
   Lightbulb,
@@ -66,7 +67,7 @@ export function Source({
 export function valuesLabel(id: string) {
   return id === 'snr2' ? '动态范围 · SNR 2' : id === 'snr1' ? '动态范围 · SNR 1' : metrics[id].short
 }
-export function MetaValue({ id, test }: { id: string; test: Test }) {
+export function MetaValue({ id, test, latest }: { id: string; test: Test; latest?: string }) {
   const what = valuesLabel(id)
   return (
     <Source
@@ -83,6 +84,11 @@ export function MetaValue({ id, test }: { id: string; test: Test }) {
         {formatValue(test.values[id])}
         <small>{metrics[id].unit}</small>
       </strong>
+      {latest && latest !== test.runKey && (
+        <time className="earlier" dateTime={test.date}>
+          取自 {test.date}
+        </time>
+      )}
     </Source>
   )
 }
@@ -141,8 +147,9 @@ export function Photo({ item, lazy = true }: { item: Run; lazy?: boolean }) {
   return url ? (
     <img loading={lazy ? 'lazy' : 'eager'} className="photo" src={url} alt={title(item)} />
   ) : (
-    <div className="empty-photo">
-      <Icon size={52} />
+    <div className={'empty-photo empty-' + item.category} role="img" aria-label={title(item)}>
+      <Icon size={40} strokeWidth={1.25} />
+      <span>{item.brand}</span>
     </div>
   )
 }
@@ -180,6 +187,12 @@ export function Card({ item, selection, index }: { item: Item; selection: Select
         <a href={'#/device/' + item.id} tabIndex={-1}>
           <Photo item={item} lazy={index > 7} />
         </a>
+        {item.runs.length > 1 && (
+          <span className="history-tag">
+            <Layers size={12} />
+            {item.runs.length} 次测试
+          </span>
+        )}
         <CompareButton compact item={item} selection={selection} />
       </div>
       <div className="card-body">
@@ -195,7 +208,7 @@ export function Card({ item, selection, index }: { item: Item; selection: Select
         </h3>
         <div className="metrics">
           {highlights(item).map((x) => (
-            <MetaValue key={x.id} {...x} />
+            <MetaValue key={x.id} latest={item.key} {...x} />
           ))}
         </div>
       </div>

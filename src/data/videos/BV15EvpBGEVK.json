@@ -1,0 +1,2669 @@
+{
+  "bvid": "BV15EvpBGEVK",
+  "title": "爱图仕 NOVA 系列评测：当 LED 灯具进入光谱时代......",
+  "date": "2025-12-29",
+  "duration": 1280.98,
+  "category": "light",
+  "devices": [
+    {
+      "id": "aputure-nova-ii-2x1",
+      "brand": "Aputure",
+      "model": "NOVA II 2×1",
+      "type": "全彩 LED 平板灯",
+      "cover": 42,
+      "summary": "5600 K、3 米，黑体模式下裸灯为 27,800 lx。加柔光附件后为 5260 lx，搭配 9° 附件时为 54,800 lx。",
+      "measurements": [
+        {
+          "at": 134,
+          "label": "LOW",
+          "values": {
+            "lux": 2540
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 134,
+          "label": "2500 K",
+          "values": {
+            "lux": 4570
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 134,
+          "label": "3200 K",
+          "values": {
+            "lux": 5180
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 134,
+          "label": "4300 K",
+          "values": {
+            "lux": 5350
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 134,
+          "label": "5600 K",
+          "values": {
+            "lux": 5260
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 134,
+          "label": "6500 K",
+          "values": {
+            "lux": 5160
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 134,
+          "label": "7500 K",
+          "values": {
+            "lux": 4980
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 134,
+          "label": "10000 K",
+          "values": {
+            "lux": 4660
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 134,
+          "label": "20000 K",
+          "values": {
+            "lux": 4020
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 170,
+          "label": "LOW",
+          "values": {
+            "bare": 12400
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 170,
+          "label": "2500 K",
+          "values": {
+            "bare": 23000
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 170,
+          "label": "3200 K",
+          "values": {
+            "bare": 26700
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 170,
+          "label": "4300 K",
+          "values": {
+            "bare": 28100
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 170,
+          "label": "5600 K",
+          "values": {
+            "bare": 27800
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 170,
+          "label": "6500 K",
+          "values": {
+            "bare": 27600
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 170,
+          "label": "7500 K",
+          "values": {
+            "bare": 27100
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 170,
+          "label": "10000 K",
+          "values": {
+            "bare": 25600
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 170,
+          "label": "20000 K",
+          "values": {
+            "bare": 22900
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 846,
+          "label": "LOW",
+          "values": {
+            "lux": 28900
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "9°",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 846,
+          "label": "2500 K",
+          "values": {
+            "lux": 39600
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "9°",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 846,
+          "label": "3200 K",
+          "values": {
+            "lux": 50300
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "9°",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 846,
+          "label": "4300 K",
+          "values": {
+            "lux": 54400
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "9°",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 846,
+          "label": "5600 K",
+          "values": {
+            "lux": 54800
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "9°",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 846,
+          "label": "6500 K",
+          "values": {
+            "lux": 54000
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "9°",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 846,
+          "label": "7500 K",
+          "values": {
+            "lux": 52600
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "9°",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 846,
+          "label": "10000 K",
+          "values": {
+            "lux": 52100
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "9°",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 846,
+          "label": "20000 K",
+          "values": {
+            "lux": 49000
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "9°",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 222,
+          "label": "2500 K",
+          "values": {
+            "cct": 2509
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 222,
+          "label": "3200 K",
+          "values": {
+            "cct": 3209
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 222,
+          "label": "4300 K",
+          "values": {
+            "cct": 4313
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 222,
+          "label": "5600 K",
+          "values": {
+            "cct": 5540
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 222,
+          "label": "6500 K",
+          "values": {
+            "cct": 6586
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 222,
+          "label": "7500 K",
+          "values": {
+            "cct": 7654
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 222,
+          "label": "10000 K",
+          "values": {
+            "cct": 10351
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 226,
+          "label": "2500 K",
+          "values": {
+            "cctoffset": 9
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 226,
+          "label": "3200 K",
+          "values": {
+            "cctoffset": 9
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 226,
+          "label": "4300 K",
+          "values": {
+            "cctoffset": 13
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 226,
+          "label": "5600 K",
+          "values": {
+            "cctoffset": -60
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 226,
+          "label": "6500 K",
+          "values": {
+            "cctoffset": 86
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 226,
+          "label": "7500 K",
+          "values": {
+            "cctoffset": 154
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 226,
+          "label": "10000 K",
+          "values": {
+            "cctoffset": 351
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 230,
+          "label": "2500 K",
+          "values": {
+            "duv": -0.0007
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 230,
+          "label": "3200 K",
+          "values": {
+            "duv": -0.0009
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 230,
+          "label": "4300 K",
+          "values": {
+            "duv": -0.0015
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 230,
+          "label": "5600 K",
+          "values": {
+            "duv": -0.0011
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 230,
+          "label": "6500 K",
+          "values": {
+            "duv": -0.001
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 230,
+          "label": "7500 K",
+          "values": {
+            "duv": -0.001
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 230,
+          "label": "10000 K",
+          "values": {
+            "duv": -0.0008
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 230,
+          "label": "5600 K",
+          "values": {
+            "duv": 0.0021
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "CIE Daylight"
+          }
+        },
+        {
+          "at": 230,
+          "label": "6500 K",
+          "values": {
+            "duv": 0.0021
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "CIE Daylight"
+          }
+        },
+        {
+          "at": 230,
+          "label": "7500 K",
+          "values": {
+            "duv": 0.0021
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "CIE Daylight"
+          }
+        },
+        {
+          "at": 230,
+          "label": "10000 K",
+          "values": {
+            "duv": 0.0022
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "CIE Daylight"
+          }
+        },
+        {
+          "at": 235,
+          "label": "SSI T",
+          "values": {
+            "ssi": 90
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 235,
+          "label": "SSI D",
+          "values": {
+            "ssi": 85
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "BlackBody"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 664,
+          "text": "原片说明 UV-A 测距约为 3 米。"
+        },
+        {
+          "at": 678,
+          "text": "光谱图仅标注 NOVA II，未区分 1×1 与 2×1。图示相关色温 5649 K、峰值波长 451 nm、UV-A 辐照度 128.44 mW/m²，未归入具体尺寸的数值对比。"
+        }
+      ],
+      "aliases": [
+        "爱图仕",
+        "2x1"
+      ],
+      "summaryAt": [
+        134,
+        170,
+        846
+      ],
+      "batchName": "NOVA II 横评",
+      "category": "light"
+    },
+    {
+      "id": "aputure-nova-p600c",
+      "brand": "Aputure",
+      "model": "NOVA P600c",
+      "type": "全彩 LED 平板灯",
+      "summary": "同场的柔光照度对照。3 米、5600 K 时读数为 2150 lx。",
+      "measurements": [
+        {
+          "at": 134,
+          "label": "LOW",
+          "values": {
+            "lux": 1820
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion"
+          }
+        },
+        {
+          "at": 134,
+          "label": "2500 K",
+          "values": {
+            "lux": 1750
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion"
+          }
+        },
+        {
+          "at": 134,
+          "label": "3200 K",
+          "values": {
+            "lux": 1960
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion"
+          }
+        },
+        {
+          "at": 134,
+          "label": "4300 K",
+          "values": {
+            "lux": 2020
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion"
+          }
+        },
+        {
+          "at": 134,
+          "label": "5600 K",
+          "values": {
+            "lux": 2150
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion"
+          }
+        },
+        {
+          "at": 134,
+          "label": "6500 K",
+          "values": {
+            "lux": 2220
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion"
+          }
+        },
+        {
+          "at": 134,
+          "label": "7500 K",
+          "values": {
+            "lux": 2190
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion"
+          }
+        },
+        {
+          "at": 134,
+          "label": "10000 K",
+          "values": {
+            "lux": 2030
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion"
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "爱图仕"
+      ],
+      "summaryAt": [
+        134
+      ],
+      "batchName": "NOVA II 同图对照",
+      "category": "light"
+    },
+    {
+      "id": "laysion-l8",
+      "brand": "Laysion",
+      "model": "L8",
+      "type": "全彩 LED 平板灯",
+      "cover": 146,
+      "summary": "3 米处，5600 K 的裸灯照度为 31,100 lx。两张图对 20,000 K 的裸灯照度标注不同，均保留供核对。",
+      "measurements": [
+        {
+          "at": 134,
+          "label": "LOW",
+          "values": {
+            "lux": 718
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion"
+          }
+        },
+        {
+          "at": 134,
+          "label": "2500 K",
+          "values": {
+            "lux": 1440
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion"
+          }
+        },
+        {
+          "at": 134,
+          "label": "3200 K",
+          "values": {
+            "lux": 1690
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion"
+          }
+        },
+        {
+          "at": 134,
+          "label": "4300 K",
+          "values": {
+            "lux": 1960
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion"
+          }
+        },
+        {
+          "at": 134,
+          "label": "5600 K",
+          "values": {
+            "lux": 1910
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion"
+          }
+        },
+        {
+          "at": 134,
+          "label": "6500 K",
+          "values": {
+            "lux": 2010
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion"
+          }
+        },
+        {
+          "at": 134,
+          "label": "7500 K",
+          "values": {
+            "lux": 2140
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion"
+          }
+        },
+        {
+          "at": 134,
+          "label": "10000 K",
+          "values": {
+            "lux": 2190
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion"
+          }
+        },
+        {
+          "at": 134,
+          "label": "20000 K",
+          "values": {
+            "lux": 2300
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion"
+          }
+        },
+        {
+          "at": 170,
+          "label": "LOW",
+          "values": {
+            "bare": 10400
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯"
+          }
+        },
+        {
+          "at": 170,
+          "label": "2500 K",
+          "values": {
+            "bare": 21900
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯"
+          }
+        },
+        {
+          "at": 170,
+          "label": "3200 K",
+          "values": {
+            "bare": 26800
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯"
+          }
+        },
+        {
+          "at": 170,
+          "label": "4300 K",
+          "values": {
+            "bare": 31500
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯"
+          }
+        },
+        {
+          "at": 170,
+          "label": "5600 K",
+          "values": {
+            "bare": 31100
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯"
+          }
+        },
+        {
+          "at": 170,
+          "label": "6500 K",
+          "values": {
+            "bare": 32300
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯"
+          }
+        },
+        {
+          "at": 170,
+          "label": "7500 K",
+          "values": {
+            "bare": 34100
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯"
+          }
+        },
+        {
+          "at": 170,
+          "label": "10000 K",
+          "values": {
+            "bare": 34100
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯"
+          }
+        },
+        {
+          "at": 170,
+          "label": "20000 K",
+          "values": {
+            "bare": 2300
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯"
+          }
+        },
+        {
+          "at": 846,
+          "label": "20000 K",
+          "values": {
+            "bare": 34700
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "图表": "硬光附件对照图"
+          },
+          "note": "硬光附件对比图中再次列出该灯裸灯照度，和前一张裸灯图的标注有差异。"
+        },
+        {
+          "at": 222,
+          "label": "2500 K",
+          "values": {
+            "cct": 2521
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 222,
+          "label": "3200 K",
+          "values": {
+            "cct": 3231
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 222,
+          "label": "4300 K",
+          "values": {
+            "cct": 4515
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 222,
+          "label": "5600 K",
+          "values": {
+            "cct": 5910
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 222,
+          "label": "6500 K",
+          "values": {
+            "cct": 6967
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 222,
+          "label": "7500 K",
+          "values": {
+            "cct": 8058
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 222,
+          "label": "10000 K",
+          "values": {
+            "cct": 11023
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 226,
+          "label": "2500 K",
+          "values": {
+            "cctoffset": 21
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 226,
+          "label": "3200 K",
+          "values": {
+            "cctoffset": 31
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 226,
+          "label": "4300 K",
+          "values": {
+            "cctoffset": 215
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 226,
+          "label": "5600 K",
+          "values": {
+            "cctoffset": 310
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 226,
+          "label": "6500 K",
+          "values": {
+            "cctoffset": 467
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 226,
+          "label": "7500 K",
+          "values": {
+            "cctoffset": 558
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 226,
+          "label": "10000 K",
+          "values": {
+            "cctoffset": 1023
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 230,
+          "label": "2500 K",
+          "values": {
+            "duv": 0.0002
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 230,
+          "label": "3200 K",
+          "values": {
+            "duv": -0.0037
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 230,
+          "label": "4300 K",
+          "values": {
+            "duv": -0.0033
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 230,
+          "label": "5600 K",
+          "values": {
+            "duv": -0.0033
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 230,
+          "label": "6500 K",
+          "values": {
+            "duv": -0.0004
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 230,
+          "label": "7500 K",
+          "values": {
+            "duv": 0.0029
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 230,
+          "label": "10000 K",
+          "values": {
+            "duv": 0.0101
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 235,
+          "label": "SSI T",
+          "values": {
+            "ssi": 85
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 235,
+          "label": "SSI D",
+          "values": {
+            "ssi": 74
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        }
+      ],
+      "notes": [],
+      "summaryAt": [
+        170,
+        846
+      ],
+      "batchName": "NOVA II 同图对照",
+      "category": "light"
+    },
+    {
+      "id": "arri-skypanel-x",
+      "brand": "ARRI",
+      "model": "SkyPanel X",
+      "type": "全彩 LED 平板灯",
+      "cover": 142,
+      "summary": "5600 K 高输出模式下，3 米裸灯照度为 2080 lx，使用 HyPer Optics 后为 32,200 lx。光色测试采用高显色模式。",
+      "measurements": [
+        {
+          "at": 134,
+          "label": "LOW",
+          "values": {
+            "lux": 842
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "High Output"
+          }
+        },
+        {
+          "at": 134,
+          "label": "2500 K",
+          "values": {
+            "lux": 1490
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "High Output"
+          }
+        },
+        {
+          "at": 134,
+          "label": "3200 K",
+          "values": {
+            "lux": 1690
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "High Output"
+          }
+        },
+        {
+          "at": 134,
+          "label": "4300 K",
+          "values": {
+            "lux": 1780
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "High Output"
+          }
+        },
+        {
+          "at": 134,
+          "label": "5600 K",
+          "values": {
+            "lux": 1820
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "High Output"
+          }
+        },
+        {
+          "at": 134,
+          "label": "6500 K",
+          "values": {
+            "lux": 1810
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "High Output"
+          }
+        },
+        {
+          "at": 134,
+          "label": "7500 K",
+          "values": {
+            "lux": 1800
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "High Output"
+          }
+        },
+        {
+          "at": 134,
+          "label": "10000 K",
+          "values": {
+            "lux": 1760
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "High Output"
+          }
+        },
+        {
+          "at": 134,
+          "label": "20000 K",
+          "values": {
+            "lux": 1560
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "High Output"
+          }
+        },
+        {
+          "at": 170,
+          "label": "LOW",
+          "values": {
+            "bare": 965
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "模式": "High Output"
+          }
+        },
+        {
+          "at": 170,
+          "label": "2500 K",
+          "values": {
+            "bare": 1710
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "模式": "High Output"
+          }
+        },
+        {
+          "at": 170,
+          "label": "3200 K",
+          "values": {
+            "bare": 1930
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "模式": "High Output"
+          }
+        },
+        {
+          "at": 170,
+          "label": "4300 K",
+          "values": {
+            "bare": 2030
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "模式": "High Output"
+          }
+        },
+        {
+          "at": 170,
+          "label": "5600 K",
+          "values": {
+            "bare": 2080
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "模式": "High Output"
+          }
+        },
+        {
+          "at": 170,
+          "label": "6500 K",
+          "values": {
+            "bare": 2060
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "模式": "High Output"
+          }
+        },
+        {
+          "at": 170,
+          "label": "7500 K",
+          "values": {
+            "bare": 2040
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "模式": "High Output"
+          }
+        },
+        {
+          "at": 170,
+          "label": "10000 K",
+          "values": {
+            "bare": 2000
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "模式": "High Output"
+          }
+        },
+        {
+          "at": 170,
+          "label": "20000 K",
+          "values": {
+            "bare": 1760
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "模式": "High Output"
+          }
+        },
+        {
+          "at": 846,
+          "label": "LOW",
+          "values": {
+            "lux": 15400
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "HyPer Optics",
+            "模式": "High Output"
+          }
+        },
+        {
+          "at": 846,
+          "label": "2500 K",
+          "values": {
+            "lux": 26600
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "HyPer Optics",
+            "模式": "High Output"
+          }
+        },
+        {
+          "at": 846,
+          "label": "3200 K",
+          "values": {
+            "lux": 30000
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "HyPer Optics",
+            "模式": "High Output"
+          }
+        },
+        {
+          "at": 846,
+          "label": "4300 K",
+          "values": {
+            "lux": 31600
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "HyPer Optics",
+            "模式": "High Output"
+          }
+        },
+        {
+          "at": 846,
+          "label": "5600 K",
+          "values": {
+            "lux": 32200
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "HyPer Optics",
+            "模式": "High Output"
+          }
+        },
+        {
+          "at": 846,
+          "label": "6500 K",
+          "values": {
+            "lux": 32000
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "HyPer Optics",
+            "模式": "High Output"
+          }
+        },
+        {
+          "at": 846,
+          "label": "7500 K",
+          "values": {
+            "lux": 31700
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "HyPer Optics",
+            "模式": "High Output"
+          }
+        },
+        {
+          "at": 846,
+          "label": "10000 K",
+          "values": {
+            "lux": 31100
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "HyPer Optics",
+            "模式": "High Output"
+          }
+        },
+        {
+          "at": 846,
+          "label": "20000 K",
+          "values": {
+            "lux": 27800
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "HyPer Optics",
+            "模式": "High Output"
+          }
+        },
+        {
+          "at": 222,
+          "label": "2500 K",
+          "values": {
+            "cct": 2499
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "High CRI"
+          }
+        },
+        {
+          "at": 222,
+          "label": "3200 K",
+          "values": {
+            "cct": 3192
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "High CRI"
+          }
+        },
+        {
+          "at": 222,
+          "label": "4300 K",
+          "values": {
+            "cct": 4292
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "High CRI"
+          }
+        },
+        {
+          "at": 222,
+          "label": "5600 K",
+          "values": {
+            "cct": 5523
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "High CRI"
+          }
+        },
+        {
+          "at": 222,
+          "label": "6500 K",
+          "values": {
+            "cct": 6558
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "High CRI"
+          }
+        },
+        {
+          "at": 222,
+          "label": "7500 K",
+          "values": {
+            "cct": 7575
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "High CRI"
+          }
+        },
+        {
+          "at": 222,
+          "label": "10000 K",
+          "values": {
+            "cct": 10098
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "High CRI"
+          }
+        },
+        {
+          "at": 226,
+          "label": "2500 K",
+          "values": {
+            "cctoffset": -1
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "High CRI"
+          }
+        },
+        {
+          "at": 226,
+          "label": "3200 K",
+          "values": {
+            "cctoffset": -8
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "High CRI"
+          }
+        },
+        {
+          "at": 226,
+          "label": "4300 K",
+          "values": {
+            "cctoffset": -8
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "High CRI"
+          }
+        },
+        {
+          "at": 226,
+          "label": "5600 K",
+          "values": {
+            "cctoffset": -77
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "High CRI"
+          }
+        },
+        {
+          "at": 226,
+          "label": "6500 K",
+          "values": {
+            "cctoffset": -42
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "High CRI"
+          }
+        },
+        {
+          "at": 226,
+          "label": "7500 K",
+          "values": {
+            "cctoffset": 75
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "High CRI"
+          }
+        },
+        {
+          "at": 226,
+          "label": "10000 K",
+          "values": {
+            "cctoffset": 98
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "High CRI"
+          }
+        },
+        {
+          "at": 230,
+          "label": "2500 K",
+          "values": {
+            "duv": 0.0002
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "High CRI"
+          }
+        },
+        {
+          "at": 230,
+          "label": "3200 K",
+          "values": {
+            "duv": 0.0001
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "High CRI"
+          }
+        },
+        {
+          "at": 230,
+          "label": "4300 K",
+          "values": {
+            "duv": 0.001
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "High CRI"
+          }
+        },
+        {
+          "at": 230,
+          "label": "5600 K",
+          "values": {
+            "duv": 0.0041
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "High CRI"
+          }
+        },
+        {
+          "at": 230,
+          "label": "6500 K",
+          "values": {
+            "duv": 0.0044
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "High CRI"
+          }
+        },
+        {
+          "at": 230,
+          "label": "7500 K",
+          "values": {
+            "duv": 0.0047
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "High CRI"
+          }
+        },
+        {
+          "at": 230,
+          "label": "10000 K",
+          "values": {
+            "duv": 0.0054
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "High CRI"
+          }
+        },
+        {
+          "at": 235,
+          "label": "SSI T",
+          "values": {
+            "ssi": 74
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "High CRI"
+          }
+        },
+        {
+          "at": 235,
+          "label": "SSI D",
+          "values": {
+            "ssi": 69
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "模式": "High CRI"
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "阿莱"
+      ],
+      "summaryAt": [
+        170,
+        846,
+        222
+      ],
+      "batchName": "NOVA II 同图对照",
+      "category": "light"
+    },
+    {
+      "id": "creamsource-v8",
+      "brand": "Creamsource",
+      "model": "Vortex8",
+      "type": "全彩 LED 平板灯",
+      "cover": 144,
+      "summary": "在 3 米、5600 K 的柔光测试里读到 1230 lx。原片两张照度图在 6500 K、7500 K 的裸灯记录有差异。",
+      "measurements": [
+        {
+          "at": 134,
+          "label": "LOW",
+          "values": {
+            "lux": 1140
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion"
+          }
+        },
+        {
+          "at": 134,
+          "label": "2500 K",
+          "values": {
+            "lux": 1210
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion"
+          }
+        },
+        {
+          "at": 134,
+          "label": "3200 K",
+          "values": {
+            "lux": 1170
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion"
+          }
+        },
+        {
+          "at": 134,
+          "label": "4300 K",
+          "values": {
+            "lux": 1190
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion"
+          }
+        },
+        {
+          "at": 134,
+          "label": "5600 K",
+          "values": {
+            "lux": 1230
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion"
+          }
+        },
+        {
+          "at": 134,
+          "label": "6500 K",
+          "values": {
+            "lux": 1220
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion"
+          }
+        },
+        {
+          "at": 134,
+          "label": "7500 K",
+          "values": {
+            "lux": 1200
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion"
+          }
+        },
+        {
+          "at": 134,
+          "label": "10000 K",
+          "values": {
+            "lux": 1180
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion"
+          }
+        },
+        {
+          "at": 170,
+          "label": "LOW",
+          "values": {
+            "bare": 10300
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯"
+          }
+        },
+        {
+          "at": 170,
+          "label": "2500 K",
+          "values": {
+            "bare": 11300
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯"
+          }
+        },
+        {
+          "at": 170,
+          "label": "3200 K",
+          "values": {
+            "bare": 11100
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯"
+          }
+        },
+        {
+          "at": 170,
+          "label": "4300 K",
+          "values": {
+            "bare": 11200
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯"
+          }
+        },
+        {
+          "at": 170,
+          "label": "5600 K",
+          "values": {
+            "bare": 11500
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯"
+          }
+        },
+        {
+          "at": 170,
+          "label": "6500 K",
+          "values": {
+            "bare": 11200
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯"
+          }
+        },
+        {
+          "at": 170,
+          "label": "7500 K",
+          "values": {
+            "bare": 11000
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯"
+          }
+        },
+        {
+          "at": 170,
+          "label": "10000 K",
+          "values": {
+            "bare": 10900
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯"
+          }
+        },
+        {
+          "at": 846,
+          "label": "6500 K",
+          "values": {
+            "bare": 11300
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "图表": "硬光附件对照图"
+          },
+          "note": "硬光附件对比图中再次列出该灯裸灯照度，和前一张裸灯图的标注有差异。"
+        },
+        {
+          "at": 846,
+          "label": "7500 K",
+          "values": {
+            "bare": 11200
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "图表": "硬光附件对照图"
+          },
+          "note": "硬光附件对比图中再次列出该灯裸灯照度，和前一张裸灯图的标注有差异。"
+        },
+        {
+          "at": 222,
+          "label": "2500 K",
+          "values": {
+            "cct": 2554
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 222,
+          "label": "3200 K",
+          "values": {
+            "cct": 3243
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 222,
+          "label": "4300 K",
+          "values": {
+            "cct": 4281
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 222,
+          "label": "5600 K",
+          "values": {
+            "cct": 5437
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 222,
+          "label": "6500 K",
+          "values": {
+            "cct": 6375
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 222,
+          "label": "7500 K",
+          "values": {
+            "cct": 7306
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 222,
+          "label": "10000 K",
+          "values": {
+            "cct": 9650
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 226,
+          "label": "2500 K",
+          "values": {
+            "cctoffset": 54
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 226,
+          "label": "3200 K",
+          "values": {
+            "cctoffset": 43
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 226,
+          "label": "4300 K",
+          "values": {
+            "cctoffset": 81
+          },
+          "conditions": {
+            "距离": "3 m"
+          },
+          "note": "原片偏移图与实测色温图的数值无法相互换算，两图按原值分列。"
+        },
+        {
+          "at": 226,
+          "label": "5600 K",
+          "values": {
+            "cctoffset": -173
+          },
+          "conditions": {
+            "距离": "3 m"
+          },
+          "note": "原片偏移图与实测色温图的数值无法相互换算，两图按原值分列。"
+        },
+        {
+          "at": 226,
+          "label": "6500 K",
+          "values": {
+            "cctoffset": -125
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 226,
+          "label": "7500 K",
+          "values": {
+            "cctoffset": -194
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 226,
+          "label": "10000 K",
+          "values": {
+            "cctoffset": -350
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 230,
+          "label": "2500 K",
+          "values": {
+            "duv": 0.0007
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 230,
+          "label": "3200 K",
+          "values": {
+            "duv": 0.0009
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 230,
+          "label": "4300 K",
+          "values": {
+            "duv": 0.0014
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 230,
+          "label": "5600 K",
+          "values": {
+            "duv": 0.0015
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 230,
+          "label": "6500 K",
+          "values": {
+            "duv": 0.0016
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 230,
+          "label": "7500 K",
+          "values": {
+            "duv": 0.0017
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 230,
+          "label": "10000 K",
+          "values": {
+            "duv": 0.0017
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 235,
+          "label": "SSI T",
+          "values": {
+            "ssi": 84
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 235,
+          "label": "SSI D",
+          "values": {
+            "ssi": 73
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "Cream Source",
+        "V8"
+      ],
+      "summaryAt": [
+        134,
+        170,
+        846
+      ],
+      "batchName": "NOVA II 同图对照",
+      "category": "light"
+    },
+    {
+      "id": "godox-p1200r-hard",
+      "brand": "Godox",
+      "model": "P1200R Hard",
+      "type": "全彩 LED 平板灯",
+      "cover": 148,
+      "summary": "3 米、5600 K 下裸灯为 14,100 lx。色温实测图标 5456 K，偏移图标 −44 K，两图不一致。",
+      "measurements": [
+        {
+          "at": 170,
+          "label": "LOW",
+          "values": {
+            "bare": 7410
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯"
+          }
+        },
+        {
+          "at": 170,
+          "label": "2500 K",
+          "values": {
+            "bare": 12500
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯"
+          }
+        },
+        {
+          "at": 170,
+          "label": "3200 K",
+          "values": {
+            "bare": 12800
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯"
+          }
+        },
+        {
+          "at": 170,
+          "label": "4300 K",
+          "values": {
+            "bare": 13200
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯"
+          }
+        },
+        {
+          "at": 170,
+          "label": "5600 K",
+          "values": {
+            "bare": 14100
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯"
+          }
+        },
+        {
+          "at": 170,
+          "label": "6500 K",
+          "values": {
+            "bare": 15200
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯"
+          }
+        },
+        {
+          "at": 170,
+          "label": "7500 K",
+          "values": {
+            "bare": 15200
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯"
+          }
+        },
+        {
+          "at": 170,
+          "label": "10000 K",
+          "values": {
+            "bare": 12800
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯"
+          }
+        },
+        {
+          "at": 222,
+          "label": "2500 K",
+          "values": {
+            "cct": 2528
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 222,
+          "label": "3200 K",
+          "values": {
+            "cct": 3191
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 222,
+          "label": "4300 K",
+          "values": {
+            "cct": 4257
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 222,
+          "label": "5600 K",
+          "values": {
+            "cct": 5456
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 222,
+          "label": "6500 K",
+          "values": {
+            "cct": 6506
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 222,
+          "label": "7500 K",
+          "values": {
+            "cct": 7570
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 222,
+          "label": "10000 K",
+          "values": {
+            "cct": 10321
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 226,
+          "label": "2500 K",
+          "values": {
+            "cctoffset": 28
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 226,
+          "label": "3200 K",
+          "values": {
+            "cctoffset": -9
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 226,
+          "label": "4300 K",
+          "values": {
+            "cctoffset": -43
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 226,
+          "label": "5600 K",
+          "values": {
+            "cctoffset": -44
+          },
+          "conditions": {
+            "距离": "3 m"
+          },
+          "note": "原片偏移图与实测色温图的数值无法相互换算，两图按原值分列。"
+        },
+        {
+          "at": 226,
+          "label": "6500 K",
+          "values": {
+            "cctoffset": 6
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 226,
+          "label": "7500 K",
+          "values": {
+            "cctoffset": 70
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 226,
+          "label": "10000 K",
+          "values": {
+            "cctoffset": 321
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 230,
+          "label": "2500 K",
+          "values": {
+            "duv": -0.0026
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 230,
+          "label": "3200 K",
+          "values": {
+            "duv": -0.0019
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 230,
+          "label": "4300 K",
+          "values": {
+            "duv": -0.002
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 230,
+          "label": "5600 K",
+          "values": {
+            "duv": -0.0022
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 230,
+          "label": "6500 K",
+          "values": {
+            "duv": -0.0002
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 230,
+          "label": "7500 K",
+          "values": {
+            "duv": -0.0003
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 230,
+          "label": "10000 K",
+          "values": {
+            "duv": 0.0017
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 235,
+          "label": "SSI T",
+          "values": {
+            "ssi": 84
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 235,
+          "label": "SSI D",
+          "values": {
+            "ssi": 74
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "神牛"
+      ],
+      "summaryAt": [
+        170,
+        222,
+        226
+      ],
+      "batchName": "NOVA II 同图对照",
+      "category": "light"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "bvid": "BV1CNKD6YEJu",
+  "title": "RED RAPTOR XE 评测：RED 究竟带给了 Nikon 什么？",
+  "date": "2026-06-29",
+  "duration": 1173.248,
+  "category": "camera",
+  "devices": [
+    {
+      "id": "red-v-raptor-xe",
+      "brand": "RED",
+      "model": "V-RAPTOR XE",
+      "type": "数字电影机",
+      "cover": 842,
+      "summary": "这一组自动对焦标板实测中，视频给出的 XE 响应约为 0.4 秒。原片也展示了从基准曝光到欠曝 8 档的实拍画面，见测试备注。",
+      "measurements": [
+        {
+          "at": 1032,
+          "label": "Imatest 标板切焦",
+          "values": {
+            "afresponse": 0.4
+          },
+          "note": "原片字幕给出的约数。两处游标的精确横坐标单列。",
+          "kind": "subtitle"
+        },
+        {
+          "at": 1034,
+          "label": "Imatest 标板切焦",
+          "values": {
+            "afstart": 3.02,
+            "afend": 3.48
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 99,
+          "text": "此处的 8K R3D HQ 动态范围引用 V-RAPTOR-X 旧测，并非 XE。开启拓展高光时，SNR=1 为 18.1 档，SNR=2 为 16.7 档。"
+        },
+        {
+          "at": 598,
+          "text": "8K 17:9、ISO 800，T2.8、1/50 s，0 EV 参照。"
+        },
+        {
+          "at": 602,
+          "text": "8K 17:9、ISO 800，T4、1/50 s，欠曝 1 档的样片。"
+        },
+        {
+          "at": 606,
+          "text": "8K 17:9、ISO 800，T5.6、1/50 s，欠曝 2 档的样片。"
+        },
+        {
+          "at": 610,
+          "text": "8K 17:9、ISO 800，T8、1/50 s，欠曝 3 档的样片。"
+        },
+        {
+          "at": 614,
+          "text": "8K 17:9、ISO 800，T11、1/50 s，欠曝 4 档的样片。"
+        },
+        {
+          "at": 618,
+          "text": "8K 17:9、ISO 800，T16、1/50 s，欠曝 5 档的样片。"
+        },
+        {
+          "at": 622,
+          "text": "8K 17:9、ISO 800，T16、1/100 s，欠曝 6 档的样片。"
+        },
+        {
+          "at": 626,
+          "text": "8K 17:9、ISO 800，T16、1/200 s，欠曝 7 档的样片。"
+        },
+        {
+          "at": 630,
+          "text": "8K 17:9、ISO 800，T16、1/400 s，欠曝 8 档的样片。"
+        }
+      ],
+      "aliases": [
+        "猛禽",
+        "RAPTOR XE",
+        "V RAPTOR XE"
+      ],
+      "summaryAt": [
+        1032,
+        598,
+        630
+      ],
+      "category": "camera"
+    },
+    {
+      "id": "nikon-zr",
+      "brand": "Nikon",
+      "model": "ZR",
+      "type": "全画幅电影机",
+      "summary": "在与 RED V-RAPTOR XE 的同场切焦对比中，视频给出的 ZR 响应约为 0.2 秒。",
+      "measurements": [
+        {
+          "at": 1022,
+          "label": "Imatest 标板切焦",
+          "values": {
+            "afresponse": 0.2
+          },
+          "note": "原片字幕给出的约数。两处游标的精确横坐标单列。",
+          "kind": "subtitle"
+        },
+        {
+          "at": 1018,
+          "label": "Imatest 标板切焦",
+          "values": {
+            "afstart": 1.66,
+            "afend": 1.92
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 592,
+          "text": "同片还有一组 ISO 800、R3D NE 的高光过曝实拍。"
+        }
+      ],
+      "aliases": [
+        "尼康"
+      ],
+      "batchName": "自动对焦对照",
+      "category": "camera"
+    }
+  ]
+}

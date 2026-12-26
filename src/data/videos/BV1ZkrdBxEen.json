@@ -1,0 +1,149 @@
+{
+  "bvid": "BV1ZkrdBxEen",
+  "title": "小米 17 Ultra & by Leica 评测：让摄影，回归于摄影本身",
+  "date": "2026-01-15",
+  "duration": 1349.61,
+  "category": "phone",
+  "devices": [
+    {
+      "id": "xiaomi-17-ultra",
+      "brand": "Xiaomi",
+      "model": "17 Ultra",
+      "type": "影像手机",
+      "cover": 34,
+      "summary": "1× 主摄在 ISO 50 的 UltraRAW 照片测试中，SNR=2 为 14.2 档。Mi-Log 视频分别测试了手动曝光与自动曝光，两组的 EI 也不同。",
+      "measurements": [
+        {
+          "at": 282,
+          "label": "1× · UltraRAW",
+          "values": {
+            "snr2": 14.2,
+            "snr1": 15.1
+          },
+          "conditions": {
+            "ISO": "50",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 294,
+          "label": "0.6× · UltraRAW",
+          "values": {
+            "snr2": 12.7,
+            "snr1": 13.5
+          },
+          "conditions": {
+            "ISO": "50",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 298,
+          "label": "3.2× · UltraRAW",
+          "values": {
+            "snr2": 11.7,
+            "snr1": 13
+          },
+          "conditions": {
+            "ISO": "50",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 402,
+          "label": "1× · Mi-Log",
+          "values": {
+            "snr2": 12.7,
+            "snr1": 13.7
+          },
+          "conditions": {
+            "曝光": "手动",
+            "ISO": "800",
+            "EI": "800",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 413,
+          "label": "1× · Mi-Log",
+          "values": {
+            "snr2": 14.3,
+            "snr1": 14.6
+          },
+          "conditions": {
+            "曝光": "自动",
+            "EI": "手动 1250",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 582,
+          "label": "1× · 默认模式",
+          "values": {
+            "local50": 4644,
+            "local50p": 4193,
+            "sharp": 8.5,
+            "rise": 0.74,
+            "over": 0.3,
+            "under": 8.4,
+            "nyquist": 0.691
+          },
+          "conditions": {
+            "照度": "1000 lx",
+            "位置": "距中心向左 5.6%",
+            "尺寸": "4096 × 3072"
+          },
+          "note": "原图圈出锐化痕迹。局部读数受图像处理影响，不能视为镜头的光学分辨率。"
+        },
+        {
+          "at": 582,
+          "label": "1× · 默认模式",
+          "values": {
+            "local50": 5725,
+            "local50p": 5288,
+            "sharp": 8.4,
+            "rise": 0.65,
+            "over": 0.5,
+            "under": 7.3,
+            "nyquist": 0.759
+          },
+          "conditions": {
+            "照度": "10 lx",
+            "位置": "距中心向左 5.6%",
+            "尺寸": "4096 × 3072"
+          },
+          "note": "原图圈出锐化痕迹。局部读数受图像处理影响，不能视为镜头的光学分辨率。"
+        }
+      ],
+      "notes": [
+        {
+          "at": 82,
+          "text": "10 lx 下对比 100 mm 光学变焦和数字变焦的实拍标板。"
+        },
+        {
+          "at": 287,
+          "text": "同图引用小米 14 Ultra 主摄数据，SNR=1 为 11.3 档，SNR=2 为 10.3 档。"
+        },
+        {
+          "at": 506,
+          "text": "此组 Log 图表只标注为「友商产品」，没有明确型号，未归入小米。"
+        },
+        {
+          "at": 610,
+          "text": "本片还介绍了徕卡版，图表中只写 17 Ultra 的读数不重复归给另一版本。"
+        }
+      ],
+      "aliases": [
+        "小米",
+        "小米17Ultra",
+        "徕卡版"
+      ],
+      "summaryAt": [
+        282,
+        402,
+        413
+      ],
+      "category": "phone"
+    }
+  ]
+}

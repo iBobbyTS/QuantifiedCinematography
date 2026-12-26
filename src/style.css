@@ -2462,3 +2462,94 @@ footer > div:first-child a {
 .backup li {
   margin: 6px 0;
 }
+
+.history-tag {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 8px;
+  font-size: 11px;
+  font-weight: 550;
+  color: white;
+  border-radius: 6px;
+  background: #0a0b0eb5;
+  backdrop-filter: blur(8px);
+}
+.readout .earlier {
+  font: 10px/1.45 var(--mono);
+  color: var(--muted);
+}
+.empty-photo {
+  --tone: 190 203 228;
+  container-type: inline-size;
+  width: 100%;
+  height: 100%;
+  align-content: center;
+  gap: 8px;
+  color: rgb(var(--tone));
+  background:
+    radial-gradient(ellipse at 48% 155%, rgb(var(--tone) / 28%), transparent 69%),
+    linear-gradient(135deg, rgb(var(--tone) / 9%), transparent 56%), #15171b;
+}
+.empty-photo:before {
+  content: '';
+  inset: 0;
+  position: absolute;
+  background:
+    linear-gradient(to bottom, #ffffff10 1px, transparent 1px) center / 24px 24px,
+    linear-gradient(to right, #ffffff10 1px, transparent 1px) center / 24px 24px;
+  mask-image: radial-gradient(ellipse 65% 80%, transparent 28%, black 90%);
+}
+.empty-photo:after {
+  content: '';
+  position: absolute;
+  inset: 20% 14%;
+  background: repeating-linear-gradient(90deg, rgb(var(--tone) / 0.35) 0 1px, transparent 1px 8%);
+  mask-image: linear-gradient(90deg, black 0%, transparent 23% 77%, black);
+  height: 6px;
+  top: calc(50% - 3px);
+}
+.empty-light {
+  --tone: 255 209 155;
+}
+.empty-phone {
+  --tone: 147 225 204;
+}
+.empty-lens {
+  --tone: 180 175 248;
+}
+.empty-photo span {
+  font-weight: 620;
+  letter-spacing: -0.03em;
+  font-size: clamp(14px, 8cqw, 30px);
+  max-width: 90%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.empty-photo > svg {
+  width: min(18cqw, 54px);
+  height: auto;
+}
+@container (width < 110px) {
+  .empty-photo > span {
+    display: none;
+  }
+  .empty-photo > svg {
+    width: 35cqw;
+  }
+}
+@media (max-width: 700px) {
+  .history-tag {
+    font-size: 10px;
+    top: 8px;
+    left: 8px;
+    padding: 4px 6px;
+  }
+  .rows .history-tag {
+    display: none;
+  }
+}

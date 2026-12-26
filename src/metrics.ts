@@ -24,6 +24,41 @@ const resolution = (name: string, detail: string) =>
 const lux = (name: string, detail: string) => spec(name, 'lx', '照度', detail, name, [0, 1e9])
 const color = (name: string, detail: string) => spec(name, '', '光色表现', detail, name, [-200, 100])
 export const metrics: Record<string, Metric> = {
+  mtf20res: resolution(
+    '加权 MTF20',
+    '对比度下降至 20% 时的空间频率。按图中中心、过渡区和边角的权重汇总。',
+  ),
+  caarea: spec('角落加权色差', '%', '色差', '原图 CA (area %) 指标，采用标板图上的角落加权口径。'),
+  afresponse: spec(
+    '自动对焦响应时间',
+    's',
+    '自动对焦',
+    '原片给出的对焦响应约数。机身、镜头和设定都会改变结果。',
+    '对焦响应',
+    [0, 600],
+  ),
+  afstart: spec(
+    '起点时刻',
+    's',
+    '自动对焦',
+    'Imatest 时间曲线上标出的第一个横坐标。它是图中的时刻，不是响应时长。',
+  ),
+  afend: spec('终点时刻', 's', '自动对焦', 'Imatest 时间曲线上标出的第二个横坐标，和起点配合阅读。'),
+  local50: resolution(
+    '局部 MTF50',
+    '标示测试区域内，在 50% 对比度下的空间频率。会受机内锐化、降噪和采样方式影响。',
+  ),
+  local50p: resolution('局部 MTF50P', '相对于峰值的 50% 位置，和 MTF50 分列。'),
+  sharp: spec(
+    '过度锐化',
+    '%',
+    '分辨率',
+    '原图 Imatest Oversharpening 读数，数值越大可能表示锐化越明显。',
+  ),
+  rise: spec('10%–90% 上升距离', 'px', '边缘响应', '斜边响应从 10% 升至 90% 的像素距离。'),
+  over: spec('边缘过冲', '%', '边缘响应', '斜边响应过冲，保留原图百分比。'),
+  under: spec('边缘下冲', '%', '边缘响应', '斜边响应下冲，保留原图百分比。'),
+  nyquist: mtf('MTF @ Nyquist', '原图在奈奎斯特频率处的对比度传递比。'),
   snr2: dr('SNR = 2', '以信噪比 2 为阈值测得的动态范围。对噪声的要求比 SNR = 1 更严格。'),
   snr1: dr('SNR = 1', '信号与噪声相等时划定的动态范围。受降噪、压缩与测试链路影响。'),
   slope: dr('Slope-based DR', '根据响应曲线斜率判定的动态范围，和信噪比阈值法分开列出。'),
@@ -47,7 +82,7 @@ export const metrics: Record<string, Metric> = {
   mtf30: mtf('加权 MTF 30', '原图加权摘要中 30 cycles/mm 的对比度传递比。'),
   ...Object.fromEntries(
     ['v', 'h'].flatMap((d) =>
-      [10, 20, 30, 40, 50, 60].map((f) => [
+      [10, 20, 30, 40, 50, 60, 80].map((f) => [
         d + f,
         mtf(
           'MTF ' + f + ' · ' + d.toUpperCase(),

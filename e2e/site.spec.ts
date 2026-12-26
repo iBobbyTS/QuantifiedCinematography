@@ -112,3 +112,23 @@ test('restores a validated local backup and rejects its duplicate', async ({ pag
   await page.reload()
   await expect(page.locator('.plot-value')).toHaveAttribute('href', /BV1234567876\/\?t=7$/)
 })
+
+test('ZR keeps the autofocus reference and firmware 2.0 report independently traceable', async ({
+  page,
+}) => {
+  await page.goto('/#/device/nikon-zr')
+  const chooser = page.getByLabel('Nikon ZR 测试批次')
+  const focus = page.getByRole('button', { name: '自动对焦', exact: true })
+  const value = page.locator('.plot-value').first()
+  await expect(chooser).toHaveValue('')
+  await expect(value).toHaveAttribute('href', /BV1D9ySzsEUg\/\?t=158$/)
+  await focus.click()
+  await expect(value).toHaveAttribute('href', /BV1CNKD6YEJu\/\?t=1022$/)
+  await expect(page.locator('.plots .origin').first()).toContainText('2026-06-29')
+  await chooser.selectOption('BV1D9ySzsEUg-1')
+  await expect(focus).toHaveCount(0)
+  await chooser.selectOption('BV1CNKD6YEJu-1')
+  await expect(value).toContainText('0.2')
+  await expect(value).toHaveAttribute('href', /BV1CNKD6YEJu\/\?t=1022$/)
+  await expect(page.getByRole('button', { name: '动态范围', exact: true })).toHaveCount(0)
+})

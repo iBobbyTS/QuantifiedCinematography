@@ -1,0 +1,501 @@
+{
+  "bvid": "BV17GJg6CE6N",
+  "title": "大疆 Pocket 4P 动态影像评测：D-Log2 强势登场，17 档是真是假？",
+  "date": "2026-06-15",
+  "duration": 1337.28,
+  "category": "camera",
+  "devices": [
+    {
+      "id": "dji-pocket-4p",
+      "brand": "DJI",
+      "model": "Pocket 4P",
+      "type": "云台相机",
+      "cover": 382,
+      "summary": "1× 主摄、D-Log 2、降噪 −2 时，ISO 1600 测得 SNR = 1 为 17.4 档、SNR = 2 为 16.5 档。1× 和 3× 模组的读出时间分别为 10.98 ms 和 9.44 ms。",
+      "measurements": [
+        {
+          "at": 246,
+          "label": "ISO 100",
+          "values": {
+            "snr2": 13.2,
+            "snr1": 14.2,
+            "slope": 15.3
+          },
+          "conditions": {
+            "镜头": "1×",
+            "模式": "D-Log 2",
+            "降噪": "-2"
+          }
+        },
+        {
+          "at": 246,
+          "label": "ISO 200",
+          "values": {
+            "snr2": 13.9,
+            "snr1": 15,
+            "slope": 16.5
+          },
+          "conditions": {
+            "镜头": "1×",
+            "模式": "D-Log 2",
+            "降噪": "-2"
+          }
+        },
+        {
+          "at": 246,
+          "label": "ISO 400",
+          "values": {
+            "snr2": 15.1,
+            "snr1": 16.2,
+            "slope": 17.7
+          },
+          "conditions": {
+            "镜头": "1×",
+            "模式": "D-Log 2",
+            "降噪": "-2"
+          }
+        },
+        {
+          "at": 246,
+          "label": "ISO 800",
+          "values": {
+            "snr2": 16.2,
+            "snr1": 17.1,
+            "slope": 18.1
+          },
+          "conditions": {
+            "镜头": "1×",
+            "模式": "D-Log 2",
+            "降噪": "-2"
+          }
+        },
+        {
+          "at": 246,
+          "label": "ISO 1600",
+          "values": {
+            "snr2": 16.5,
+            "snr1": 17.4,
+            "slope": 18.1
+          },
+          "conditions": {
+            "镜头": "1×",
+            "模式": "D-Log 2",
+            "降噪": "-2"
+          }
+        },
+        {
+          "at": 246,
+          "label": "ISO 3200",
+          "values": {
+            "snr2": 16,
+            "snr1": 17.1,
+            "slope": 17.9
+          },
+          "conditions": {
+            "镜头": "1×",
+            "模式": "D-Log 2",
+            "降噪": "-2"
+          }
+        },
+        {
+          "at": 498,
+          "label": "ISO 800",
+          "values": {
+            "snr2": 16.1,
+            "snr1": 17.1,
+            "slope": 18.1
+          },
+          "conditions": {
+            "镜头": "1×",
+            "模式": "D-Log 2",
+            "降噪": "0"
+          }
+        },
+        {
+          "at": 202,
+          "label": "ISO 400",
+          "values": {
+            "snr2": 14.2,
+            "snr1": 15.2,
+            "slope": 15.9
+          },
+          "conditions": {
+            "镜头": "1×",
+            "模式": "D-Log",
+            "降噪": "-2"
+          }
+        },
+        {
+          "at": 202,
+          "label": "ISO 800",
+          "values": {
+            "snr2": 14.3,
+            "snr1": 15.2,
+            "slope": 16.1
+          },
+          "conditions": {
+            "镜头": "1×",
+            "模式": "D-Log",
+            "降噪": "-2"
+          }
+        },
+        {
+          "at": 202,
+          "label": "ISO 1600",
+          "values": {
+            "snr2": 13.8,
+            "snr1": 15,
+            "slope": 15.5
+          },
+          "conditions": {
+            "镜头": "1×",
+            "模式": "D-Log",
+            "降噪": "-2"
+          }
+        },
+        {
+          "at": 202,
+          "label": "ISO 3200",
+          "values": {
+            "snr2": 13.9,
+            "snr1": 14.9,
+            "slope": 15.7
+          },
+          "conditions": {
+            "镜头": "1×",
+            "模式": "D-Log",
+            "降噪": "-2"
+          }
+        },
+        {
+          "at": 202,
+          "label": "ISO 6400",
+          "values": {
+            "snr2": 13.4,
+            "snr1": 14.4,
+            "slope": 15.5
+          },
+          "conditions": {
+            "镜头": "1×",
+            "模式": "D-Log",
+            "降噪": "-2"
+          }
+        },
+        {
+          "at": 218,
+          "label": "ISO 400",
+          "values": {
+            "snr2": 14.3,
+            "snr1": 15.3,
+            "slope": 16.3
+          },
+          "conditions": {
+            "镜头": "1×",
+            "模式": "D-Log",
+            "降噪": "0"
+          }
+        },
+        {
+          "at": 218,
+          "label": "ISO 800",
+          "values": {
+            "snr2": 14.2,
+            "snr1": 15.4,
+            "slope": 16.5
+          },
+          "conditions": {
+            "镜头": "1×",
+            "模式": "D-Log",
+            "降噪": "0"
+          }
+        },
+        {
+          "at": 218,
+          "label": "ISO 1600",
+          "values": {
+            "snr2": 14.1,
+            "snr1": 15.1,
+            "slope": 15.3
+          },
+          "conditions": {
+            "镜头": "1×",
+            "模式": "D-Log",
+            "降噪": "0"
+          }
+        },
+        {
+          "at": 218,
+          "label": "ISO 3200",
+          "values": {
+            "snr2": 14.4,
+            "snr1": 15.4,
+            "slope": 15.9
+          },
+          "conditions": {
+            "镜头": "1×",
+            "模式": "D-Log",
+            "降噪": "0"
+          }
+        },
+        {
+          "at": 218,
+          "label": "ISO 6400",
+          "values": {
+            "snr2": 14.3,
+            "snr1": 15.2,
+            "slope": 16.1
+          },
+          "conditions": {
+            "镜头": "1×",
+            "模式": "D-Log",
+            "降噪": "0"
+          }
+        },
+        {
+          "at": 492,
+          "label": "ISO 400",
+          "values": {
+            "snr2": 11.3,
+            "snr1": 13,
+            "slope": 15.3
+          },
+          "conditions": {
+            "镜头": "3×",
+            "模式": "D-Log",
+            "降噪": "-2"
+          }
+        },
+        {
+          "at": 492,
+          "label": "ISO 800",
+          "values": {
+            "snr2": 11.1,
+            "snr1": 13,
+            "slope": 15.1
+          },
+          "conditions": {
+            "镜头": "3×",
+            "模式": "D-Log",
+            "降噪": "-2"
+          }
+        },
+        {
+          "at": 492,
+          "label": "ISO 1600",
+          "values": {
+            "snr2": 10.2,
+            "snr1": 12.2,
+            "slope": 14.7
+          },
+          "conditions": {
+            "镜头": "3×",
+            "模式": "D-Log",
+            "降噪": "-2"
+          }
+        },
+        {
+          "at": 492,
+          "label": "ISO 3200",
+          "values": {
+            "snr2": 9.64,
+            "snr1": 11.7,
+            "slope": 14.7
+          },
+          "conditions": {
+            "镜头": "3×",
+            "模式": "D-Log",
+            "降噪": "-2"
+          }
+        },
+        {
+          "at": 492,
+          "label": "ISO 6400",
+          "values": {
+            "snr2": 9.03,
+            "snr1": 10.7,
+            "slope": 15.3
+          },
+          "conditions": {
+            "镜头": "3×",
+            "模式": "D-Log",
+            "降噪": "-2"
+          }
+        },
+        {
+          "at": 496,
+          "label": "ISO 400",
+          "values": {
+            "snr2": 13.1,
+            "snr1": 14.1,
+            "slope": 15.5
+          },
+          "conditions": {
+            "镜头": "3×",
+            "模式": "D-Log",
+            "降噪": "0"
+          }
+        },
+        {
+          "at": 496,
+          "label": "ISO 800",
+          "values": {
+            "snr2": 13,
+            "snr1": 14,
+            "slope": 15.5
+          },
+          "conditions": {
+            "镜头": "3×",
+            "模式": "D-Log",
+            "降噪": "0"
+          }
+        },
+        {
+          "at": 496,
+          "label": "ISO 1600",
+          "values": {
+            "snr2": 12.9,
+            "snr1": 13.9,
+            "slope": 14.9
+          },
+          "conditions": {
+            "镜头": "3×",
+            "模式": "D-Log",
+            "降噪": "0"
+          }
+        },
+        {
+          "at": 496,
+          "label": "ISO 3200",
+          "values": {
+            "snr2": 12.4,
+            "snr1": 13.6,
+            "slope": 15.5
+          },
+          "conditions": {
+            "镜头": "3×",
+            "模式": "D-Log",
+            "降噪": "0"
+          }
+        },
+        {
+          "at": 496,
+          "label": "ISO 6400",
+          "values": {
+            "snr2": 11,
+            "snr1": 12.6,
+            "slope": 14.9
+          },
+          "conditions": {
+            "镜头": "3×",
+            "模式": "D-Log",
+            "降噪": "0"
+          }
+        },
+        {
+          "at": 602,
+          "label": "30p",
+          "values": {
+            "readout": 10.98
+          },
+          "conditions": {
+            "镜头": "1×"
+          }
+        },
+        {
+          "at": 602,
+          "label": "60p",
+          "values": {
+            "readout": 10.98
+          },
+          "conditions": {
+            "镜头": "1×"
+          }
+        },
+        {
+          "at": 602,
+          "label": "30p",
+          "values": {
+            "readout": 9.44
+          },
+          "conditions": {
+            "镜头": "3×"
+          }
+        },
+        {
+          "at": 602,
+          "label": "60p",
+          "values": {
+            "readout": 9.44
+          },
+          "conditions": {
+            "镜头": "3×"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 262,
+          "text": "主摄 D-Log 2 在 ISO 800 与 ISO 1600 的放大对照图。"
+        },
+        {
+          "at": 286,
+          "text": "这里展示编码曲线的设计范围，器材实测值见各 ISO 下的动态范围。"
+        },
+        {
+          "at": 498,
+          "text": "右侧 3× 图下方写 ISO 400，文件名显示 ISO 800。该图读数也与后面的 ISO 800 一致，不作为另一条 ISO 400 记录。"
+        },
+        {
+          "at": 502,
+          "text": "右侧相同图表在此处明确标注了 ISO 800。"
+        },
+        {
+          "at": 794,
+          "text": "锐化与降噪设置对标板细节的影响。"
+        }
+      ],
+      "aliases": [
+        "大疆",
+        "Osmo Pocket 4P",
+        "Pocket4P"
+      ],
+      "summaryAt": [
+        246,
+        602
+      ],
+      "category": "camera"
+    },
+    {
+      "id": "dji-pocket-3",
+      "brand": "DJI",
+      "model": "Pocket 3",
+      "type": "云台相机",
+      "cover": 2,
+      "summary": "在与 Pocket 4P 的同图对照中，30p 读出用时 21.01 ms，60p 读出用时 8.12 ms。",
+      "measurements": [
+        {
+          "at": 602,
+          "label": "30p",
+          "values": {
+            "readout": 21.01
+          }
+        },
+        {
+          "at": 602,
+          "label": "60p",
+          "values": {
+            "readout": 8.12
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "大疆",
+        "Osmo Pocket 3",
+        "Pocket3"
+      ],
+      "batchName": "Pocket 4P 同图对照",
+      "category": "camera"
+    }
+  ]
+}

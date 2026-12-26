@@ -51,7 +51,7 @@ function Featured({ items }: { items: Item[] }) {
         <h1>{title(item)}</h1>
         <div className="hero-numbers">
           {highlights(item).map((x) => (
-            <MetaValue key={x.id} {...x} />
+            <MetaValue key={x.id} latest={item.key} {...x} />
           ))}
         </div>
         <div className="actions">
@@ -297,7 +297,7 @@ export function Library({
               <Card item={item} selection={selection} index={i} />
               {metric && (
                 <div className="filtered-value">
-                  <MetaValue id={metric} test={byMetric(item, metric)[0]} />
+                  <MetaValue id={metric} latest={item.key} test={byMetric(item, metric)[0]} />
                   <small>{byMetric(item, metric)[0].label}</small>
                 </div>
               )}
