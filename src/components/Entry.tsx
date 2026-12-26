@@ -4,7 +4,7 @@ import { ArrowLeft, Plus, Save, Trash2, Download, Copy, Check } from 'lucide-rea
 import { categories, type Category, type Item, type Video } from '../schema'
 import { metrics } from '../metrics'
 import { title, validate, combine, catalog, condition } from '../library'
-import { Source, download } from './shared'
+import { Collaboration, Source, download } from './shared'
 
 type Line = {
   label: string
@@ -76,6 +76,8 @@ export function Entry({
   const [shared, publish] = useState(false)
   const current = items.find((r) => r.id === device)
   const src = videos.find((v) => v.bvid === bvid)
+  const minSec = src?.collaboration?.start ?? 0
+  const maxSec = src ? Math.ceil(src.collaboration?.end ?? src.duration) - 1 : undefined
   const batch =
     Math.max(0, ...(src?.devices.filter((d) => d.id === device).map((d) => d.batch) ?? [])) + 1
   function patch(i: number, p: Partial<Line>) {
@@ -118,6 +120,7 @@ export function Entry({
         date: src?.date ?? text('published'),
         duration: src?.duration ?? Number(text('duration')),
         category: src?.category ?? category,
+        collaboration: src?.collaboration,
         devices: [
           {
             id: current?.id ?? text('id'),
@@ -283,6 +286,7 @@ export function Entry({
         </section>
         <section className="panel">
           <h2>原片</h2>
+          {src && <Collaboration v={src} />}
           <div className="form-grid">
             <label>
               BV 号
@@ -446,9 +450,9 @@ export function Entry({
                     备注对应秒数（可选）
                     <input
                       type="number"
-                      min="0"
+                      min={minSec}
                       step="1"
-                      max={src ? Math.ceil(src.duration) - 1 : undefined}
+                      max={maxSec}
                       value={l.noteAt ?? ''}
                       onChange={(e) => patch(i, { noteAt: e.target.value })}
                       placeholder="与读数出处不同时填写"
@@ -460,8 +464,8 @@ export function Entry({
                   <input
                     type="number"
                     step="1"
-                    min="0"
-                    max={src ? Math.ceil(src.duration) - 1 : undefined}
+                    min={minSec}
+                    max={maxSec}
                     value={l.at}
                     onChange={(e) => patch(i, { at: e.target.value })}
                     required
@@ -485,7 +489,7 @@ export function Entry({
                   className="link"
                   onClick={() => {
                     preview(null)
-                    update([...lines, { ...l, raw: '', note: '' }])
+                    update([...lines, { ...l, raw: '', note: '', noteAt: '' }])
                   }}
                 >
                   <Copy size={14} />

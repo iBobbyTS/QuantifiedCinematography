@@ -202,3 +202,20 @@ test('a second chart can be opened from the affected measurement in both views',
     section.locator('tr').filter({ hasText: '15.5' }).locator('.attention a'),
   ).toHaveAttribute('href', /BV1As421N7U1\/\?t=82$/)
 })
+
+test('export filtered Bilibili source list with its earliest data time', async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 740 })
+  await page.goto('/#/videos')
+  await page.locator('.source-filters input').fill('BV1UcUCz3EMc')
+  await expect(page.locator('.video-list article')).toHaveCount(1)
+  const pending = page.waitForEvent('download')
+  await page.getByRole('button', { name: '导出片单' }).click()
+  const result = await pending
+  const file = await result.createReadStream()
+  const chunks: Buffer[] = []
+  for await (const part of file) chunks.push(part)
+  const data = Buffer.concat(chunks).toString('utf8')
+  expect(data.split('\r\n')).toHaveLength(2)
+  expect(data).toMatch(/www\.bilibili\.com\/video\/BV1UcUCz3EMc\/\?t=254/)
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(360)
+})

@@ -326,13 +326,28 @@ export function NoResults({
     </div>
   )
 }
+export function Collaboration({ v }: { v: Video }) {
+  const p = v.collaboration
+  if (!p) return null
+  return (
+    <p className="credit">
+      联合投稿 · {p.uploader} 发布　
+      <Source source={v} at={p.start}>
+        家硕技术测试 {timestamp(p.start)}–{timestamp(p.end)}
+      </Source>
+    </p>
+  )
+}
 export function VideoLine({ v, at }: { v: Video; at: number }) {
   return (
-    <Source className="video-line" source={v} at={at}>
-      <span>{v.title}</span>
-      <small>
-        {v.date}　{timestamp(at)} <ExternalLink size={14} />
-      </small>
-    </Source>
+    <>
+      <Source className="video-line" source={v} at={at}>
+        <span>{v.title}</span>
+        <small>
+          {v.date}　{timestamp(at)} <ExternalLink size={14} />
+        </small>
+      </Source>
+      <Collaboration v={v} />
+    </>
   )
 }

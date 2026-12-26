@@ -48,6 +48,7 @@ export const videoSchema = z
     duration: z.number().positive(),
     category: z.enum(['camera', 'lens', 'light', 'phone']),
     devices: z.array(equipment),
+    collaboration: z.strictObject({ uploader: text, start: time, end: time }).optional(),
     excluded: text.optional(),
     excludedAt: time.optional(),
   })
@@ -57,6 +58,15 @@ export const videoSchema = z
       error('Only videos without data need an exclusion reason')
     if (v.excludedAt !== undefined && (!v.excluded || v.excludedAt >= v.duration))
       error('Invalid exclusion timestamp')
+    const part = v.collaboration
+    if (part && (part.start >= part.end || part.end > v.duration))
+      error('联合投稿的测试段落超出原片范围')
+    function checkTime(t?: number) {
+      if (t === undefined) return
+      if (t >= v.duration) error('Time outside video: ' + t)
+      if (part && (t < part.start || t >= part.end)) error('时间码超出家硕负责的测试段落')
+    }
+    checkTime(v.excludedAt)
     const ids = new Set<string>()
     for (const d of v.devices) {
       if (ids.has(d.id + ':' + d.batch)) error('Duplicate device in video: ' + d.id)
@@ -67,7 +77,7 @@ export const videoSchema = z
         ...d.measurements.flatMap((x) => [x.at, x.noteAt]),
         ...d.notes.map((x) => x.at),
       ]) {
-        if (t !== undefined && t >= v.duration) error('Time outside video: ' + t)
+        checkTime(t)
       }
     }
   })

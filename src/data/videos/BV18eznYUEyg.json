@@ -1,0 +1,2865 @@
+{
+  "bvid": "BV18eznYUEyg",
+  "title": "爱图仕1000C&80C评测：BLAIR-CG七色混光，噱头还是突破？",
+  "date": "2024-11-30",
+  "duration": 1381.503,
+  "category": "light",
+  "devices": [
+    {
+      "id": "aputure-storm-1000c",
+      "brand": "Aputure",
+      "model": "STORM 1000c",
+      "type": "全彩 LED 影视灯",
+      "cover": 814,
+      "summary": "6500 K 下 Ra 为 96.6，R9 为 96.8。标准罩最高照度为 15,400 lx。原片另给出 3200 K 下三段调光曲线。",
+      "measurements": [
+        {
+          "at": 650,
+          "label": "最高照度",
+          "values": {
+            "reflector": 15400
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "附件": "标准罩",
+            "距离": "3 m"
+          },
+          "noteAt": 670,
+          "note": "四灯对照图重复列出该数值。"
+        },
+        {
+          "at": 706,
+          "label": "最高照度",
+          "values": {
+            "bare": 6930
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "附件": "裸灯"
+          },
+          "note": "裸灯图未单独标出测距。"
+        },
+        {
+          "at": 192,
+          "label": "6500 K",
+          "values": {
+            "ra": 96.6,
+            "r9": 96.8
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000"
+          }
+        },
+        {
+          "at": 197,
+          "label": "6500 K",
+          "values": {
+            "tlci": 98
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000"
+          }
+        },
+        {
+          "at": 204,
+          "label": "6500 K",
+          "values": {
+            "tm30rf": 96,
+            "tm30rg": 102
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000"
+          },
+          "note": "原片采用 TM-30-16。"
+        },
+        {
+          "at": 118,
+          "label": "5600 K",
+          "values": {
+            "cct": 5574,
+            "wave": 453
+          },
+          "conditions": {
+            "图表": "光谱图"
+          }
+        },
+        {
+          "at": 410,
+          "label": "红色光谱",
+          "values": {
+            "wave": 636
+          },
+          "conditions": {
+            "图表": "光谱图"
+          }
+        },
+        {
+          "at": 426,
+          "label": "黄色光谱",
+          "values": {
+            "wave": 630,
+            "cct": 3038
+          },
+          "conditions": {
+            "图表": "光谱图"
+          }
+        },
+        {
+          "at": 442,
+          "label": "青色光谱",
+          "values": {
+            "wave": 487
+          },
+          "conditions": {
+            "图表": "光谱图"
+          }
+        },
+        {
+          "at": 473,
+          "label": "蓝色光谱",
+          "values": {
+            "wave": 406
+          },
+          "conditions": {
+            "图表": "光谱图"
+          }
+        },
+        {
+          "at": 542,
+          "label": "1800 K",
+          "values": {
+            "duv": -0.001
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "模式": "CIE Daylight"
+          }
+        },
+        {
+          "at": 542,
+          "label": "2500 K",
+          "values": {
+            "duv": -0.0008
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "模式": "CIE Daylight"
+          }
+        },
+        {
+          "at": 542,
+          "label": "3200 K",
+          "values": {
+            "duv": -0.0006
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "模式": "CIE Daylight"
+          }
+        },
+        {
+          "at": 542,
+          "label": "3800 K",
+          "values": {
+            "duv": -0.0002
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "模式": "CIE Daylight"
+          }
+        },
+        {
+          "at": 542,
+          "label": "4300 K",
+          "values": {
+            "duv": 0.0008
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "模式": "CIE Daylight"
+          }
+        },
+        {
+          "at": 542,
+          "label": "4800 K",
+          "values": {
+            "duv": 0.0022
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "模式": "CIE Daylight"
+          }
+        },
+        {
+          "at": 542,
+          "label": "5600 K",
+          "values": {
+            "duv": 0.003
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "模式": "CIE Daylight"
+          }
+        },
+        {
+          "at": 542,
+          "label": "6500 K",
+          "values": {
+            "duv": 0.0029
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "模式": "CIE Daylight"
+          }
+        },
+        {
+          "at": 542,
+          "label": "7500 K",
+          "values": {
+            "duv": 0.0026
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "模式": "CIE Daylight"
+          }
+        },
+        {
+          "at": 542,
+          "label": "9500 K",
+          "values": {
+            "duv": 0.0029
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "模式": "CIE Daylight"
+          }
+        },
+        {
+          "at": 542,
+          "label": "10000 K",
+          "values": {
+            "duv": 0.0029
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "模式": "CIE Daylight"
+          }
+        },
+        {
+          "at": 542,
+          "label": "15000 K",
+          "values": {
+            "duv": 0.0027
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "模式": "CIE Daylight"
+          }
+        },
+        {
+          "at": 542,
+          "label": "20000 K",
+          "values": {
+            "duv": 0.0028
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "模式": "CIE Daylight"
+          }
+        },
+        {
+          "at": 726,
+          "label": "0.1%",
+          "values": {
+            "dimlux": 64.2
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 726,
+          "label": "0.2%",
+          "values": {
+            "dimlux": 73.2
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 726,
+          "label": "0.3%",
+          "values": {
+            "dimlux": 82.8
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 726,
+          "label": "0.4%",
+          "values": {
+            "dimlux": 98.5
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 726,
+          "label": "0.5%",
+          "values": {
+            "dimlux": 114
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 726,
+          "label": "0.6%",
+          "values": {
+            "dimlux": 131
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 726,
+          "label": "0.7%",
+          "values": {
+            "dimlux": 149
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 726,
+          "label": "0.8%",
+          "values": {
+            "dimlux": 166
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 726,
+          "label": "0.9%",
+          "values": {
+            "dimlux": 181
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 726,
+          "label": "1%",
+          "values": {
+            "dimlux": 199
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "1%",
+          "values": {
+            "dimlux": 199
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "2%",
+          "values": {
+            "dimlux": 361
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "3%",
+          "values": {
+            "dimlux": 523
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "4%",
+          "values": {
+            "dimlux": 695
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "5%",
+          "values": {
+            "dimlux": 859
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "6%",
+          "values": {
+            "dimlux": 1020
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "7%",
+          "values": {
+            "dimlux": 1180
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "8%",
+          "values": {
+            "dimlux": 1340
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "9%",
+          "values": {
+            "dimlux": 1500
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "10%",
+          "values": {
+            "dimlux": 1670
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 734,
+          "label": "10%",
+          "values": {
+            "dimlux": 1670
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 734,
+          "label": "20%",
+          "values": {
+            "dimlux": 3270
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 734,
+          "label": "30%",
+          "values": {
+            "dimlux": 4870
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 734,
+          "label": "40%",
+          "values": {
+            "dimlux": 6440
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 734,
+          "label": "50%",
+          "values": {
+            "dimlux": 8010
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 734,
+          "label": "60%",
+          "values": {
+            "dimlux": 9550
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 734,
+          "label": "70%",
+          "values": {
+            "dimlux": 11100
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 734,
+          "label": "80%",
+          "values": {
+            "dimlux": 12500
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 734,
+          "label": "90%",
+          "values": {
+            "dimlux": 13900
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 734,
+          "label": "100%",
+          "values": {
+            "dimlux": 15400
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "爱图仕"
+      ],
+      "batchName": "STORM 1000c 横评",
+      "summaryAt": [
+        192,
+        650,
+        726,
+        730,
+        734
+      ],
+      "category": "light"
+    },
+    {
+      "id": "godox-mg1200r",
+      "brand": "Godox",
+      "model": "MG1200R",
+      "type": "全彩 LED 影视灯",
+      "summary": "6500 K 下 Ra 为 94.3，R9 为 94.3。标准罩最高照度为 23,400 lx。原片另给出 3200 K 下三段调光曲线。",
+      "measurements": [
+        {
+          "at": 678,
+          "label": "最高照度",
+          "values": {
+            "reflector": 23400
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "附件": "标准罩",
+            "距离": "3 m"
+          },
+          "noteAt": 670,
+          "note": "四灯对照图重复列出该数值。"
+        },
+        {
+          "at": 706,
+          "label": "最高照度",
+          "values": {
+            "bare": 5760
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "附件": "裸灯"
+          },
+          "note": "裸灯图未单独标出测距。"
+        },
+        {
+          "at": 192,
+          "label": "6500 K",
+          "values": {
+            "ra": 94.3,
+            "r9": 94.3
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000"
+          }
+        },
+        {
+          "at": 197,
+          "label": "6500 K",
+          "values": {
+            "tlci": 96
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000"
+          }
+        },
+        {
+          "at": 204,
+          "label": "6500 K",
+          "values": {
+            "tm30rf": 91,
+            "tm30rg": 100
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000"
+          },
+          "note": "原片采用 TM-30-16。"
+        },
+        {
+          "at": 726,
+          "label": "0.1%",
+          "values": {
+            "dimlux": 204
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 726,
+          "label": "0.2%",
+          "values": {
+            "dimlux": 230
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 726,
+          "label": "0.3%",
+          "values": {
+            "dimlux": 254
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 726,
+          "label": "0.4%",
+          "values": {
+            "dimlux": 279
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 726,
+          "label": "0.5%",
+          "values": {
+            "dimlux": 301
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 726,
+          "label": "0.6%",
+          "values": {
+            "dimlux": 325
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 726,
+          "label": "0.7%",
+          "values": {
+            "dimlux": 349
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 726,
+          "label": "0.8%",
+          "values": {
+            "dimlux": 372
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 726,
+          "label": "0.9%",
+          "values": {
+            "dimlux": 396
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 726,
+          "label": "1%",
+          "values": {
+            "dimlux": 421
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "1%",
+          "values": {
+            "dimlux": 421
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "2%",
+          "values": {
+            "dimlux": 653
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "3%",
+          "values": {
+            "dimlux": 889
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "4%",
+          "values": {
+            "dimlux": 1120
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "5%",
+          "values": {
+            "dimlux": 1360
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "6%",
+          "values": {
+            "dimlux": 1590
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "7%",
+          "values": {
+            "dimlux": 1820
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "8%",
+          "values": {
+            "dimlux": 2050
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "9%",
+          "values": {
+            "dimlux": 2290
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "10%",
+          "values": {
+            "dimlux": 2560
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 734,
+          "label": "10%",
+          "values": {
+            "dimlux": 2560
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 734,
+          "label": "20%",
+          "values": {
+            "dimlux": 4870
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 734,
+          "label": "30%",
+          "values": {
+            "dimlux": 7210
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 734,
+          "label": "40%",
+          "values": {
+            "dimlux": 9480
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 734,
+          "label": "50%",
+          "values": {
+            "dimlux": 11900
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 734,
+          "label": "60%",
+          "values": {
+            "dimlux": 14200
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 734,
+          "label": "70%",
+          "values": {
+            "dimlux": 16600
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 734,
+          "label": "80%",
+          "values": {
+            "dimlux": 19000
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 734,
+          "label": "90%",
+          "values": {
+            "dimlux": 21300
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 734,
+          "label": "100%",
+          "values": {
+            "dimlux": 23600
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "神牛"
+      ],
+      "batchName": "STORM 1000c 横评",
+      "summaryAt": [
+        192,
+        678,
+        726,
+        730,
+        734
+      ],
+      "category": "light"
+    },
+    {
+      "id": "nanlux-evoke-900c",
+      "brand": "NANLUX",
+      "model": "EVOKE 900C",
+      "type": "全彩 LED 影视灯",
+      "summary": "6500 K 下 Ra 为 94.3，R9 为 79.1。标准罩最高照度为 14,500 lx。原片另给出 3200 K 下三段调光曲线。",
+      "measurements": [
+        {
+          "at": 670,
+          "label": "最高照度",
+          "values": {
+            "reflector": 14500
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "附件": "标准罩"
+          },
+          "note": "本图标注标准罩，未单独标出测距。"
+        },
+        {
+          "at": 706,
+          "label": "最高照度",
+          "values": {
+            "bare": 4320
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "附件": "裸灯"
+          },
+          "note": "裸灯图未单独标出测距。"
+        },
+        {
+          "at": 192,
+          "label": "6500 K",
+          "values": {
+            "ra": 94.3,
+            "r9": 79.1
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000"
+          }
+        },
+        {
+          "at": 197,
+          "label": "6500 K",
+          "values": {
+            "tlci": 98
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000"
+          }
+        },
+        {
+          "at": 204,
+          "label": "6500 K",
+          "values": {
+            "tm30rf": 93,
+            "tm30rg": 102
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000"
+          },
+          "note": "原片采用 TM-30-16。"
+        },
+        {
+          "at": 410,
+          "label": "红色光谱",
+          "values": {
+            "wave": 640
+          },
+          "conditions": {
+            "图表": "光谱图"
+          }
+        },
+        {
+          "at": 426,
+          "label": "黄色光谱",
+          "values": {
+            "wave": 640,
+            "cct": 2534
+          },
+          "conditions": {
+            "图表": "光谱图"
+          }
+        },
+        {
+          "at": 442,
+          "label": "青色光谱",
+          "values": {
+            "wave": 447
+          },
+          "conditions": {
+            "图表": "光谱图"
+          }
+        },
+        {
+          "at": 473,
+          "label": "蓝色光谱",
+          "values": {
+            "wave": 447
+          },
+          "conditions": {
+            "图表": "光谱图"
+          }
+        },
+        {
+          "at": 726,
+          "label": "0.1%",
+          "values": {
+            "dimlux": 365
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 726,
+          "label": "0.2%",
+          "values": {
+            "dimlux": 373
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 726,
+          "label": "0.3%",
+          "values": {
+            "dimlux": 383
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 726,
+          "label": "0.4%",
+          "values": {
+            "dimlux": 390
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 726,
+          "label": "0.5%",
+          "values": {
+            "dimlux": 399
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 726,
+          "label": "0.6%",
+          "values": {
+            "dimlux": 408
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 726,
+          "label": "0.7%",
+          "values": {
+            "dimlux": 422
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 726,
+          "label": "0.8%",
+          "values": {
+            "dimlux": 431
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 726,
+          "label": "0.9%",
+          "values": {
+            "dimlux": 439
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 726,
+          "label": "1%",
+          "values": {
+            "dimlux": 451
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "1%",
+          "values": {
+            "dimlux": 449
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "2%",
+          "values": {
+            "dimlux": 581
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "3%",
+          "values": {
+            "dimlux": 678
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "4%",
+          "values": {
+            "dimlux": 808
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "5%",
+          "values": {
+            "dimlux": 924
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "6%",
+          "values": {
+            "dimlux": 1050
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "7%",
+          "values": {
+            "dimlux": 1170
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "8%",
+          "values": {
+            "dimlux": 1300
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "9%",
+          "values": {
+            "dimlux": 1430
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "10%",
+          "values": {
+            "dimlux": 1550
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 734,
+          "label": "10%",
+          "values": {
+            "dimlux": 1550
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 734,
+          "label": "20%",
+          "values": {
+            "dimlux": 3300
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 734,
+          "label": "30%",
+          "values": {
+            "dimlux": 4780
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 734,
+          "label": "40%",
+          "values": {
+            "dimlux": 6210
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 734,
+          "label": "50%",
+          "values": {
+            "dimlux": 7600
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 734,
+          "label": "60%",
+          "values": {
+            "dimlux": 9010
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 734,
+          "label": "70%",
+          "values": {
+            "dimlux": 10400
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 734,
+          "label": "80%",
+          "values": {
+            "dimlux": 11700
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 734,
+          "label": "90%",
+          "values": {
+            "dimlux": 12900
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 734,
+          "label": "100%",
+          "values": {
+            "dimlux": 14100
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "南光",
+        "南冠"
+      ],
+      "batchName": "STORM 1000c 横评",
+      "summaryAt": [
+        192,
+        670,
+        726,
+        730,
+        734
+      ],
+      "category": "light"
+    },
+    {
+      "id": "arri-orbiter",
+      "brand": "ARRI",
+      "model": "Orbiter",
+      "type": "全彩 LED 影视灯",
+      "cover": 106,
+      "summary": "6500 K 下 Ra 为 98.6，R9 为 93.9。标准罩最高照度为 7,040 lx。原片另给出 3200 K 下三段调光曲线。",
+      "measurements": [
+        {
+          "at": 670,
+          "label": "最高照度",
+          "values": {
+            "reflector": 7040
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "附件": "标准罩"
+          },
+          "note": "本图标注标准罩，未单独标出测距。"
+        },
+        {
+          "at": 192,
+          "label": "6500 K",
+          "values": {
+            "ra": 98.6,
+            "r9": 93.9
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000"
+          }
+        },
+        {
+          "at": 197,
+          "label": "6500 K",
+          "values": {
+            "tlci": 99
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000"
+          }
+        },
+        {
+          "at": 204,
+          "label": "6500 K",
+          "values": {
+            "tm30rf": 97,
+            "tm30rg": 100
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000"
+          },
+          "note": "原片采用 TM-30-16。"
+        },
+        {
+          "at": 118,
+          "label": "5600 K",
+          "values": {
+            "cct": 5569,
+            "wave": 446
+          },
+          "conditions": {
+            "图表": "光谱图"
+          }
+        },
+        {
+          "at": 410,
+          "label": "红色光谱",
+          "values": {
+            "wave": 634
+          },
+          "conditions": {
+            "图表": "光谱图"
+          }
+        },
+        {
+          "at": 426,
+          "label": "黄色光谱",
+          "values": {
+            "wave": 523,
+            "cct": 3828
+          },
+          "conditions": {
+            "图表": "光谱图"
+          }
+        },
+        {
+          "at": 442,
+          "label": "青色光谱",
+          "values": {
+            "wave": 488
+          },
+          "conditions": {
+            "图表": "光谱图"
+          }
+        },
+        {
+          "at": 473,
+          "label": "蓝色光谱",
+          "values": {
+            "wave": 444
+          },
+          "conditions": {
+            "图表": "光谱图"
+          }
+        },
+        {
+          "at": 726,
+          "label": "0.1%",
+          "values": {
+            "dimlux": 4.4
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 726,
+          "label": "0.2%",
+          "values": {
+            "dimlux": 8.9
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 726,
+          "label": "0.3%",
+          "values": {
+            "dimlux": 13.5
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 726,
+          "label": "0.4%",
+          "values": {
+            "dimlux": 18
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 726,
+          "label": "0.5%",
+          "values": {
+            "dimlux": 22.5
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 726,
+          "label": "0.6%",
+          "values": {
+            "dimlux": 27
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 726,
+          "label": "0.7%",
+          "values": {
+            "dimlux": 31.6
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 726,
+          "label": "0.8%",
+          "values": {
+            "dimlux": 36.1
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 726,
+          "label": "0.9%",
+          "values": {
+            "dimlux": 40.5
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 726,
+          "label": "1%",
+          "values": {
+            "dimlux": 45.1
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "1%",
+          "values": {
+            "dimlux": 45
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "2%",
+          "values": {
+            "dimlux": 89.6
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "3%",
+          "values": {
+            "dimlux": 179
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "4%",
+          "values": {
+            "dimlux": 223
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "5%",
+          "values": {
+            "dimlux": 268
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "6%",
+          "values": {
+            "dimlux": 312
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "7%",
+          "values": {
+            "dimlux": 356
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "8%",
+          "values": {
+            "dimlux": 400
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "9%",
+          "values": {
+            "dimlux": 446
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 730,
+          "label": "10%",
+          "values": {
+            "dimlux": 489
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 734,
+          "label": "10%",
+          "values": {
+            "dimlux": 445
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          },
+          "noteAt": 730,
+          "note": "两段曲线的 10% 端点不一致，分别按各自标注保留。"
+        },
+        {
+          "at": 734,
+          "label": "20%",
+          "values": {
+            "dimlux": 898
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 734,
+          "label": "30%",
+          "values": {
+            "dimlux": 1340
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 734,
+          "label": "40%",
+          "values": {
+            "dimlux": 1780
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 734,
+          "label": "50%",
+          "values": {
+            "dimlux": 2220
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 734,
+          "label": "60%",
+          "values": {
+            "dimlux": 2660
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 734,
+          "label": "70%",
+          "values": {
+            "dimlux": 3110
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 734,
+          "label": "80%",
+          "values": {
+            "dimlux": 3560
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 734,
+          "label": "90%",
+          "values": {
+            "dimlux": 4020
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 734,
+          "label": "100%",
+          "values": {
+            "dimlux": 4490
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "色温": "3200 K",
+            "区间": "10%–100%"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 706,
+          "text": "裸灯照度不适用。图例说明 Orbiter 须搭配附件使用，表中的 0 是占位符。"
+        }
+      ],
+      "aliases": [
+        "阿莱"
+      ],
+      "batchName": "STORM 1000c 横评",
+      "summaryAt": [
+        192,
+        670,
+        726,
+        730,
+        734
+      ],
+      "category": "light"
+    },
+    {
+      "id": "arri-skypanel-x",
+      "brand": "ARRI",
+      "model": "SkyPanel X",
+      "type": "全彩 LED 平板灯",
+      "summary": "原片引用 SkyPanel X 横评的 3 米柔光测试图。6500 K 的 D’uv 为 0.0044。",
+      "measurements": [
+        {
+          "at": 530,
+          "label": "2500 K",
+          "values": {
+            "duv": 0.0002
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 530,
+          "label": "3200 K",
+          "values": {
+            "duv": 0.0001
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 530,
+          "label": "4300 K",
+          "values": {
+            "duv": 0.001
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 530,
+          "label": "5500 K",
+          "values": {
+            "duv": 0.0041
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 530,
+          "label": "6500 K",
+          "values": {
+            "duv": 0.0044
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 530,
+          "label": "10000 K",
+          "values": {
+            "duv": 0.0054
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "阿莱"
+      ],
+      "batchName": "SkyPanel X 横评引用",
+      "summaryAt": [
+        530
+      ],
+      "category": "light"
+    },
+    {
+      "id": "arri-skypanel-s60-c",
+      "brand": "ARRI",
+      "model": "SkyPanel S60-C",
+      "type": "全彩 LED 平板灯",
+      "summary": "原片引用 SkyPanel X 横评的 3 米柔光测试图。6500 K 的 D’uv 为 0.0034。",
+      "measurements": [
+        {
+          "at": 530,
+          "label": "3200 K",
+          "values": {
+            "duv": 0.0017
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 530,
+          "label": "4300 K",
+          "values": {
+            "duv": 0.0026
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 530,
+          "label": "5500 K",
+          "values": {
+            "duv": 0.0031
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 530,
+          "label": "6500 K",
+          "values": {
+            "duv": 0.0034
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 530,
+          "label": "10000 K",
+          "values": {
+            "duv": 0.0039
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "阿莱"
+      ],
+      "batchName": "SkyPanel X 横评引用",
+      "summaryAt": [
+        530
+      ],
+      "category": "light"
+    },
+    {
+      "id": "creamsource-v8",
+      "brand": "Creamsource",
+      "model": "Vortex8",
+      "type": "全彩 LED 平板灯",
+      "summary": "原片引用 SkyPanel X 横评的 3 米柔光测试图。6500 K 的 D’uv 为 0.003。",
+      "measurements": [
+        {
+          "at": 530,
+          "label": "2500 K",
+          "values": {
+            "duv": 0.0016
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 530,
+          "label": "3200 K",
+          "values": {
+            "duv": 0.002
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 530,
+          "label": "4300 K",
+          "values": {
+            "duv": 0.0025
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 530,
+          "label": "5500 K",
+          "values": {
+            "duv": 0.0028
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 530,
+          "label": "6500 K",
+          "values": {
+            "duv": 0.003
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 530,
+          "label": "10000 K",
+          "values": {
+            "duv": 0.0033
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "Cream Source",
+        "V8"
+      ],
+      "batchName": "SkyPanel X 横评引用",
+      "summaryAt": [
+        530
+      ],
+      "category": "light"
+    },
+    {
+      "id": "aputure-nova-p600c",
+      "brand": "Aputure",
+      "model": "NOVA P600c",
+      "type": "全彩 LED 平板灯",
+      "summary": "原片引用 SkyPanel X 横评的 3 米柔光测试图。6500 K 的 D’uv 为 0。",
+      "measurements": [
+        {
+          "at": 530,
+          "label": "2500 K",
+          "values": {
+            "duv": 0.0008
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 530,
+          "label": "3200 K",
+          "values": {
+            "duv": 0.0013
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 530,
+          "label": "4300 K",
+          "values": {
+            "duv": 0.0004
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 530,
+          "label": "5500 K",
+          "values": {
+            "duv": 0.0005
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 530,
+          "label": "6500 K",
+          "values": {
+            "duv": 0.0
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 530,
+          "label": "10000 K",
+          "values": {
+            "duv": 0.0001
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "爱图仕"
+      ],
+      "batchName": "SkyPanel X 横评引用",
+      "summaryAt": [
+        530
+      ],
+      "category": "light"
+    },
+    {
+      "id": "aputure-storm-1200x",
+      "brand": "Aputure",
+      "model": "STORM 1200x",
+      "type": "双色温 LED 影视灯",
+      "summary": "3 米处使用标准罩，最高照度为 19,100 lx。",
+      "measurements": [
+        {
+          "at": 650,
+          "label": "最高照度",
+          "values": {
+            "reflector": 19100
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "附件": "标准罩",
+            "距离": "3 m"
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "爱图仕"
+      ],
+      "batchName": "STORM 1000c 亮度对照",
+      "summaryAt": [
+        650
+      ],
+      "category": "light"
+    },
+    {
+      "id": "aputure-ls-1200d-pro",
+      "brand": "Aputure",
+      "model": "LS 1200d Pro",
+      "type": "日光 LED 影视灯",
+      "summary": "3 米处使用标准罩，最高照度为 13,100 lx。",
+      "measurements": [
+        {
+          "at": 650,
+          "label": "最高照度",
+          "values": {
+            "reflector": 13100
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "附件": "标准罩",
+            "距离": "3 m"
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "爱图仕"
+      ],
+      "batchName": "STORM 1000c 亮度对照",
+      "summaryAt": [
+        650
+      ],
+      "category": "light"
+    },
+    {
+      "id": "aputure-electro-storm-cs15",
+      "brand": "Aputure",
+      "model": "Electro Storm CS15",
+      "type": "全彩 LED 影视灯",
+      "summary": "3 米处使用标准罩，最高照度为 16,740 lx。",
+      "measurements": [
+        {
+          "at": 650,
+          "label": "最高照度",
+          "values": {
+            "reflector": 16740
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "附件": "标准罩",
+            "距离": "3 m"
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "爱图仕"
+      ],
+      "batchName": "STORM 1000c 亮度对照",
+      "summaryAt": [
+        650
+      ],
+      "category": "light"
+    },
+    {
+      "id": "aputure-electro-storm-xt26",
+      "brand": "Aputure",
+      "model": "Electro Storm XT26",
+      "type": "双色温 LED 影视灯",
+      "summary": "3 米处使用标准罩，最高照度为 33,600 lx。",
+      "measurements": [
+        {
+          "at": 650,
+          "label": "最高照度",
+          "values": {
+            "reflector": 33600
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "附件": "标准罩",
+            "距离": "3 m"
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "爱图仕"
+      ],
+      "batchName": "STORM 1000c 亮度对照",
+      "summaryAt": [
+        650
+      ],
+      "category": "light"
+    },
+    {
+      "id": "aputure-600c-pro-ii",
+      "brand": "Aputure",
+      "model": "600c Pro II",
+      "type": "全彩 LED 影视灯",
+      "summary": "3 米处使用标准罩，最高照度为 10,200 lx。",
+      "measurements": [
+        {
+          "at": 650,
+          "label": "最高照度",
+          "values": {
+            "reflector": 10200
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "附件": "标准罩",
+            "距离": "3 m"
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "爱图仕",
+        "LS 600c Pro II"
+      ],
+      "batchName": "STORM 1000c 亮度对照",
+      "summaryAt": [
+        650
+      ],
+      "category": "light"
+    },
+    {
+      "id": "aputure-ls-600x-pro",
+      "brand": "Aputure",
+      "model": "LS 600x Pro",
+      "type": "双色温 LED 影视灯",
+      "summary": "3 米处使用标准罩，最高照度为 5,610 lx。",
+      "measurements": [
+        {
+          "at": 650,
+          "label": "最高照度",
+          "values": {
+            "reflector": 5610
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "附件": "标准罩",
+            "距离": "3 m"
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "爱图仕"
+      ],
+      "batchName": "STORM 1000c 亮度对照",
+      "summaryAt": [
+        650
+      ],
+      "category": "light"
+    },
+    {
+      "id": "godox-mg1200bi",
+      "brand": "Godox",
+      "model": "MG1200Bi",
+      "type": "双色温 LED 影视灯",
+      "summary": "3 米处使用标准罩，最高照度为 27,500 lx。",
+      "measurements": [
+        {
+          "at": 678,
+          "label": "最高照度",
+          "values": {
+            "reflector": 27500
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "附件": "标准罩",
+            "距离": "3 m"
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "神牛"
+      ],
+      "batchName": "STORM 1000c 亮度对照",
+      "summaryAt": [
+        678
+      ],
+      "category": "light"
+    },
+    {
+      "id": "aputure-storm-80c",
+      "brand": "Aputure",
+      "model": "STORM 80c",
+      "type": "全彩 LED 影视灯",
+      "cover": 897,
+      "summary": "1 米标准罩下最高照度为 23,700 lx。蓝光照度 1160 lx，蓝光光谱的峰值波长为 449 nm。",
+      "measurements": [
+        {
+          "at": 1150,
+          "label": "最高照度",
+          "values": {
+            "reflector": 23700
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "附件": "标准罩",
+            "距离": "1 m"
+          }
+        },
+        {
+          "at": 1190,
+          "label": "蓝色光谱",
+          "values": {
+            "wave": 449
+          },
+          "conditions": {
+            "图表": "光谱图"
+          }
+        },
+        {
+          "at": 1170,
+          "label": "R",
+          "values": {
+            "reflector": 3520
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "附件": "标准罩",
+            "距离": "1 m"
+          }
+        },
+        {
+          "at": 1170,
+          "label": "G",
+          "values": {
+            "reflector": 9300
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "附件": "标准罩",
+            "距离": "1 m"
+          }
+        },
+        {
+          "at": 1170,
+          "label": "B",
+          "values": {
+            "reflector": 1160
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "附件": "标准罩",
+            "距离": "1 m"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 1010,
+          "text": "作者介绍装配方式时提到灯体约重 1 公斤，画面未展示称重。"
+        }
+      ],
+      "aliases": [
+        "爱图仕"
+      ],
+      "batchName": "STORM 80c 横评",
+      "summaryAt": [
+        1150,
+        1170,
+        1190
+      ],
+      "category": "light"
+    },
+    {
+      "id": "nanlite-forza-60c",
+      "brand": "Nanlite",
+      "model": "Forza 60C",
+      "type": "全彩 LED 影视灯",
+      "summary": "1 米标准罩下最高照度为 12,500 lx。蓝光照度 1920 lx，蓝光光谱的峰值波长为 449 nm。",
+      "measurements": [
+        {
+          "at": 1150,
+          "label": "最高照度",
+          "values": {
+            "reflector": 12500
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "附件": "标准罩",
+            "距离": "1 m"
+          }
+        },
+        {
+          "at": 1190,
+          "label": "蓝色光谱",
+          "values": {
+            "wave": 449
+          },
+          "conditions": {
+            "图表": "光谱图"
+          }
+        },
+        {
+          "at": 1170,
+          "label": "R",
+          "values": {
+            "reflector": 1900
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "附件": "标准罩",
+            "距离": "1 m"
+          }
+        },
+        {
+          "at": 1170,
+          "label": "G",
+          "values": {
+            "reflector": 3900
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "附件": "标准罩",
+            "距离": "1 m"
+          }
+        },
+        {
+          "at": 1170,
+          "label": "B",
+          "values": {
+            "reflector": 1920
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "附件": "标准罩",
+            "距离": "1 m"
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "南光"
+      ],
+      "batchName": "STORM 80c 横评",
+      "summaryAt": [
+        1150,
+        1170,
+        1190
+      ],
+      "category": "light"
+    },
+    {
+      "id": "aputure-ls-60d",
+      "brand": "Aputure",
+      "model": "LS 60d",
+      "type": "日光 LED 影视灯",
+      "summary": "1 米照度图中，45° 为 9,014 lx，15° 为 54,300 lx。",
+      "measurements": [
+        {
+          "at": 1150,
+          "label": "最高照度",
+          "values": {
+            "reflector": 9014
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "附件": "标准罩",
+            "距离": "1 m",
+            "光束角": "45°"
+          }
+        },
+        {
+          "at": 1150,
+          "label": "最高照度",
+          "values": {
+            "reflector": 54300
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "附件": "标准罩",
+            "距离": "1 m",
+            "光束角": "15°"
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "爱图仕"
+      ],
+      "batchName": "STORM 80c 横评",
+      "summaryAt": [
+        1150
+      ],
+      "category": "light"
+    },
+    {
+      "id": "aputure-ls-60x",
+      "brand": "Aputure",
+      "model": "LS 60x",
+      "type": "双色温 LED 影视灯",
+      "summary": "1 米照度图中，45° 为 5,803 lx，15° 为 33,480 lx。",
+      "measurements": [
+        {
+          "at": 1150,
+          "label": "最高照度",
+          "values": {
+            "reflector": 5803
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "附件": "标准罩",
+            "距离": "1 m",
+            "光束角": "45°"
+          }
+        },
+        {
+          "at": 1150,
+          "label": "最高照度",
+          "values": {
+            "reflector": 33480
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "附件": "标准罩",
+            "距离": "1 m",
+            "光束角": "15°"
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "爱图仕"
+      ],
+      "batchName": "STORM 80c 横评",
+      "summaryAt": [
+        1150
+      ],
+      "category": "light"
+    }
+  ]
+}

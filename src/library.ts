@@ -78,6 +78,7 @@ export function searchVideo(v: Video, q: string) {
   return matchIndex(v, q, () => [
     v.bvid,
     v.title,
+    v.collaboration ? '联合投稿 ' + v.collaboration.uploader : '',
     ...v.devices.flatMap((d) => keywords(d, d.measurements)),
   ])
 }
@@ -158,10 +159,17 @@ export function combine(input: unknown[]): Video[] {
     }
     if (same.date !== v.date || same.title !== v.title || same.duration !== v.duration)
       throw Error('同一 BV 号的视频信息应保持一致')
+    if (
+      same.collaboration &&
+      v.collaboration &&
+      JSON.stringify(same.collaboration) !== JSON.stringify(v.collaboration)
+    )
+      throw Error('同一 BV 号的联合投稿信息不一致')
     videos.set(
       v.bvid,
       validate({
         ...same,
+        collaboration: same.collaboration ?? v.collaboration,
         excluded: undefined,
         excludedAt: undefined,
         devices: [...same.devices, ...v.devices],
@@ -313,6 +321,7 @@ export function csv(data: Run[]) {
       '原片链接',
       '注释',
       '补充出处',
+      'B 站发布者',
     ],
   ]
   for (const r of data)
@@ -340,6 +349,7 @@ export function csv(data: Run[]) {
           sourceURL(t.source, t.at),
           t.note ?? '',
           t.noteAt === undefined ? '' : sourceURL(t.source, t.noteAt),
+          t.source.collaboration?.uploader ?? '家硕_JiashuoMedia',
         ])
       }
       for (const [id, n] of Object.entries(t.values)) add(metrics[id].name, n, metrics[id].unit)
@@ -358,6 +368,44 @@ export function csv(data: Run[]) {
           ),
       )
     }
+  return toCSV(lines)
+}
+export function sourceTimes(v: Video) {
+  return [...new Set(v.devices.flatMap((d) => d.measurements.map((t) => t.at)))].sort((a, b) => a - b)
+}
+export function indexCSV(videos: Video[]) {
+  return toCSV([
+    [
+      '类别',
+      '发布日期',
+      '标题',
+      'BV',
+      'B 站发布者',
+      '器材',
+      '首个片段',
+      '实测秒数',
+      '未录入原因',
+      '联合投稿测试段落',
+    ],
+    ...videos.map((v) => {
+      const times = sourceTimes(v)
+      const p = v.collaboration
+      return [
+        categories[v.category],
+        v.date,
+        v.title,
+        v.bvid,
+        p?.uploader ?? '家硕_JiashuoMedia',
+        [...new Set(v.devices.map((d) => title(d)))].join('、'),
+        sourceURL(v, times[0] ?? v.excludedAt ?? p?.start ?? 0),
+        times.join(' '),
+        v.excluded ?? '',
+        p ? timestamp(p.start) + '–' + timestamp(p.end) : '',
+      ]
+    }),
+  ])
+}
+function toCSV(lines: (number | string)[][]) {
   return (
     '\ufeff' +
     lines

@@ -1431,6 +1431,22 @@ td:hover {
   color: var(--muted);
   font-size: 13px;
 }
+.index-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  column-gap: 16px;
+}
+.credit {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 8px 0;
+}
+.credit .source {
+  color: var(--fg);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 .source-filters {
   margin: 32px 0 22px;
 }

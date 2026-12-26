@@ -24,6 +24,37 @@ const resolution = (name: string, detail: string) =>
 const lux = (name: string, detail: string) => spec(name, 'lx', '照度', detail, name, [0, 1e9])
 const color = (name: string, detail: string) => spec(name, '', '光色表现', detail, name, [-200, 100])
 export const metrics: Record<string, Metric> = {
+  waitmin: spec(
+    '拍摄等待下限',
+    's',
+    '拍摄响应',
+    '原片估计的快门触发、倒计时到处理完成的合计等待区间下限。',
+  ),
+  waitmax: spec(
+    '拍摄等待上限',
+    's',
+    '拍摄响应',
+    '原片估计的快门触发、倒计时到处理完成的合计等待区间上限。',
+  ),
+  tlci: color('TLCI', '电视照明一致性指数，用于评价光源在电视摄像系统中的显色表现。'),
+  lensct: spec(
+    '镜头色温差',
+    'K',
+    '色偏',
+    '来自视频实景测试卡画面的色温差异。按标注保留正负号，需结合光源、机身与白平衡理解。',
+  ),
+  lensgm: spec(
+    '镜头绿品偏移',
+    'G/M',
+    '色偏',
+    '视频在色温差旁标注的 Green/Magenta 方向读数。不同相机和软件间不宜直接换算。',
+  ),
+  centerlp: spec(
+    '中心分辨率（线对）',
+    'LP/mm',
+    '分辨率',
+    '原图给出的中心区域分辨率，每毫米线对数。与 LW/PH 分开记录，不推算 MTF 阈值。',
+  ),
   recovercolor: spec(
     '欠曝后辨色',
     'EV',

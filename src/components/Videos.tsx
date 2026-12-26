@@ -1,8 +1,8 @@
 import { useState } from 'react'
-import { ArrowUpRight, ChevronRight, Play } from 'lucide-react'
+import { ArrowUpRight, ChevronRight, Download, Play } from 'lucide-react'
 import { type Video, type Category, categories } from '../schema'
-import { searchVideo, timestamp } from '../library'
-import { CategoryTabs, NoResults, SearchField, Source } from './shared'
+import { indexCSV, searchVideo, sourceTimes, timestamp } from '../library'
+import { Collaboration, download, CategoryTabs, NoResults, SearchField, Source } from './shared'
 
 export function Videos({ videos }: { videos: Video[] }) {
   const [q, set] = useState('')
@@ -18,16 +18,24 @@ export function Videos({ videos }: { videos: Video[] }) {
     <>
       <div className="page-head">
         <h1>原片索引</h1>
-        <p className="subtitle">
-          家硕_JiashuoMedia 的 B 站投稿。标题直达首个收录片段，右侧时间码可逐段核对。
-        </p>
+        <p className="subtitle">只收录家硕在 B 站的实测。点击标题直达首个收录片段，用时间码逐段核对。</p>
       </div>
       <div className="toolbar source-filters">
         <CategoryTabs category={category} setCategory={cat} />
         <SearchField value={q} set={set} placeholder="标题、型号、条件或 BV 号" />
       </div>
       <div className="between">
-        <span className="muted">{results.length} 期</span>
+        <div className="index-actions">
+          <span className="muted">{results.length} 期</span>
+          <button
+            className="link"
+            disabled={!results.length}
+            onClick={() => download('bilibilivideos.csv', indexCSV(results))}
+          >
+            <Download size={14} />
+            导出片单
+          </button>
+        </div>
         <label className="check">
           <input type="checkbox" checked={only} onChange={(e) => toggle(e.target.checked)} />
           仅有实测数据
@@ -35,9 +43,7 @@ export function Videos({ videos }: { videos: Video[] }) {
       </div>
       <div className="video-list">
         {results.map((v) => {
-          const times = [...new Set(v.devices.flatMap((d) => d.measurements.map((t) => t.at)))].sort(
-            (a, b) => a - b,
-          )
+          const times = sourceTimes(v)
           return (
             <article key={v.bvid}>
               <div>
@@ -45,11 +51,12 @@ export function Videos({ videos }: { videos: Video[] }) {
                 <small>{categories[v.category]}</small>
               </div>
               <div>
-                <Source source={v} at={times[0] ?? v.excludedAt ?? 0}>
+                <Source source={v} at={times[0] ?? v.excludedAt ?? v.collaboration?.start ?? 0}>
                   <h3>
                     {v.title} <ArrowUpRight size={16} />
                   </h3>
                 </Source>
+                <Collaboration v={v} />
                 {v.excluded ? (
                   <p>未录入 · {v.excluded}</p>
                 ) : (
@@ -84,8 +91,8 @@ export function Videos({ videos }: { videos: Video[] }) {
                   </details>
                 )}
                 {times.length === 0 && (
-                  <Source source={v} at={v.excludedAt ?? 0}>
-                    <Play size={12} /> {timestamp(v.excludedAt ?? 0)}
+                  <Source source={v} at={v.excludedAt ?? v.collaboration?.start ?? 0}>
+                    <Play size={12} /> {timestamp(v.excludedAt ?? v.collaboration?.start ?? 0)}
                   </Source>
                 )}
               </div>

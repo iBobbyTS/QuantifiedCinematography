@@ -249,3 +249,23 @@ test('a discrepancy retains both its primary chart and the separate correction t
   delete source.note
   assert.throws(() => validate(invalid))
 })
+
+import { indexCSV, sourceTimes } from '../src/library.ts'
+test('co-authored tests keep credits and exclude other chapters', () => {
+  const one = fixture('part', '2026-02-01', { snr1: 12 }, 22)
+  const collaboration = { uploader: '联合作者', start: 22, end: 61 }
+  const input = validate({ ...one, collaboration })
+  const two = fixture('part', '2026-02-01', { readout: 12 }, 45, 2)
+  for (const v of [combine([input, two])[0], combine([two, input])[0]]) {
+    assert.deepEqual(sourceTimes(v), [22, 45])
+    assert.ok(searchVideo(v, '联合作者'))
+    assert.match(csv(catalog([v])), /联合作者/)
+    assert.match(indexCSV([v]), /part111111.*\?t=22.*22 45.*00:22–01:01/)
+  }
+  for (const sec of [0, 21, 61, 62]) {
+    assert.throws(() => combine([input, fixture('part', '2026-02-01', { snr1: 7 }, sec, 3)]))
+    assert.throws(() => validate({ ...input, devices: [{ ...input.devices[0], summaryAt: [sec] }] }))
+  }
+  assert.throws(() => validate({ ...input, collaboration: { ...collaboration, end: 120 } }))
+  assert.throws(() => combine([input, { ...two, collaboration: { ...collaboration, start: 23 } }]))
+})
