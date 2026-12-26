@@ -4,6 +4,8 @@
   import { conditionId, byMetric, metricIds, title, condition, timestamp } from '../library'
   import { durationLabel, metrics, formatValue } from '../metrics'
   import type { Run, Test } from '../schema'
+  import { mapComparisons } from '../regions'
+  import CompareMaps from './CompareMaps.svelte'
   import ColourSamples from './ColourSamples.svelte'
   import ReadingNote from './ReadingNote.svelte'
   import Track from './Track.svelte'
@@ -13,7 +15,11 @@
   let group = $state('')
   let ids = $derived([...new Set(runs.flatMap(metricIds))])
   let available = $derived(all ? ids : ids.filter((k) => runs.every((r) => byMetric(r, k).length)))
-  let groups = $derived([...new Set(available.map((k) => metrics[k].group))])
+  let maps = $derived(mapComparisons(runs, all))
+  let groups = $derived([
+    ...new Set(available.map((k) => metrics[k].group)),
+    ...(maps.length ? ['画面分布'] : []),
+  ])
   let active = $derived(groups.includes(group) ? group : '')
   let keys = $derived(available.filter((k) => !active || metrics[k].group === active))
   function compare(id: string) {
@@ -37,11 +43,15 @@
   }
 </script>
 
-{#if !keys.length}
+{#if !keys.length && !maps.length}
   <div class="empty">
     <Info />
-    <h3>当前批次没有共同指标</h3>
-    <p>选择「全部指标」查看各自的实测，或更换器材与批次。</p>
+    <h3>{all ? '当前批次没有可并排展示的读数' : '当前批次没有共同指标'}</h3>
+    <p>
+      {all
+        ? '可在器材详情查看未标单位的原图测点。'
+        : '选择「全部指标」查看各自的实测，或更换器材与批次。'}
+    </p>
   </div>
 {:else}
   <div class="compare-rows">
@@ -55,6 +65,11 @@
             {g || '全部分类'}
           </button>{/each}
       </div>
+    {/if}
+    {#if !active || active === '画面分布'}
+      {#each maps as config (config.unit)}
+        <CompareMaps {runs} {config} />
+      {/each}
     {/if}
     {#if keys.some((k) => k === 'hue' || k === 'sat')}<ColourSamples {runs} {all} />{/if}
     {#each keys as id (id)}

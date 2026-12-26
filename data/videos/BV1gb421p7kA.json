@@ -413,8 +413,8 @@
             "标板": "DSC Labs Xyla 21"
           },
           "original": {
-            "bvid": "BV1kX4y117Ac",
-            "at": 1376
+            "bvid": "BV1EA41127xY",
+            "at": 276
           }
         },
         {
@@ -433,7 +433,11 @@
             "标板": "DSC Labs Xyla 21"
           },
           "note": "左侧文案沿用了 ISO 800，文件名、切换画面与汇总图均为 ISO 12800。",
-          "noteAt": 300
+          "noteAt": 300,
+          "original": {
+            "bvid": "BV1EA41127xY",
+            "at": 284
+          }
         }
       ],
       "notes": [

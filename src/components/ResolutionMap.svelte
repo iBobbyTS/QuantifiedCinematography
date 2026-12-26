@@ -2,12 +2,24 @@
   import Grid3X3 from '@lucide/svelte/icons/grid-3x3'
   import type { ReportView } from '../reportView'
   import type { Run } from '../schema'
-  import { condition, regionId, regionUnit, timestamp } from '../library'
-  import { cellMean, resolutionMaps, mapLabels } from '../regions'
+  import { condition, conditionId, regionMetric, regionId, regionUnit, timestamp } from '../library'
+  import RegionGrid from './RegionGrid.svelte'
+  import { resolutionMaps, mapLabels } from '../regions'
   import Source from './Source.svelte'
   import ReadingNote from './ReadingNote.svelte'
   let { run, view }: { run: Run; view: ReportView } = $props()
-  let rows = $derived(resolutionMaps(run.tests))
+  let maps = $derived(resolutionMaps(run.tests))
+  let quantities = $derived([...new Set(maps.map((r) => regionMetric(r.main)))])
+  let metric = $derived(
+    regionMetric((maps.find((r) => regionId(r.main) === view.params.get('map')) ?? maps[0]).main),
+  )
+  let ca = $derived(metric === '色差面积')
+  let rows = $derived(maps.filter((r) => regionMetric(r.main) === metric))
+  function switchMetric(label: string) {
+    const next = maps.filter((r) => regionMetric(r.main) === label)
+    const target = next.find((r) => conditionId(r.main) === conditionId(current.main)) ?? next[0]
+    if (target) view.update({ map: regionId(target.main), cell: undefined })
+  }
   let index = $derived(
     Math.max(
       0,
@@ -16,7 +28,7 @@
   )
   let cellNumber = $derived(Number(view.params.get('cell')))
   let position = $derived(
-    Number.isInteger(cellNumber) && cellNumber >= 1 && cellNumber <= 15 ? cellNumber - 1 : 7,
+    Number.isInteger(cellNumber) && cellNumber >= 1 && cellNumber <= 15 ? cellNumber - 1 : ca ? 0 : 7,
   )
   const pick = (n: number) => view.update({ map: regionId(rows[n].main) })
   const change = (n: number) => view.update({ map: regionId(rows[index].main), cell: String(n + 1) })
@@ -45,12 +57,26 @@
       </Source>
     {:else}<span class="muted">按测点分别标注来源</span>{/if}
   </div>
-  <p>
-    每格显示上、左、右、下四个 MTF50 读数的均值（{unit}，取整）。点选格子查看原始读数。缺少测点时不计算均值。{unit ===
-    '图示值'
-      ? '原图未标单位，只供同图对照。'
-      : '同单位各档共用色阶。'}
-  </p>
+  {#if quantities.length > 1}<div class="group-tabs" role="group" aria-label="画面分布指标">
+      {#each quantities as label}
+        <button type="button" aria-pressed={metric === label} onclick={() => switchMetric(label)}>
+          {label}
+        </button>
+      {/each}
+    </div>{/if}
+  {#if ca}
+    <p>
+      色差面积按画面中心至角落距离的百分比表示。每格显示四边的平均值，单位为
+      %，最多保留五位小数。缺测格不求均值，点选可看原始读数。颜色越亮代表色差面积越大。
+    </p>
+  {:else}
+    <p>
+      每格显示上、左、右、下四个 MTF50 读数的均值（{unit}，取整）。点选格子查看原始读数。缺少测点时不计算均值。{unit ===
+      '图示值'
+        ? '原图未标单位，只供同图对照。'
+        : '同单位各档共用色阶。'}
+    </p>
+  {/if}
   <div class="tabs">
     {#each rows as r, i (regionId(r.main))}
       <button type="button" onclick={() => pick(i)} aria-pressed={i === index}>
@@ -63,30 +89,8 @@
       {condition(current.main)}
     </p>
   {/if}
-  <div class="map-body">
-    <div class="map-grid">
-      {#each Array(15) as _, j}
-        {const points = $derived(cell(j))}
-        {const mean = $derived(cellMean(points))}
-        {const v = $derived(mean ?? (points.some(Boolean) ? '部分' : '—'))}
-        {const mixed = $derived(new Set(points.flatMap((p) => (p ? [p.test.runKey] : []))).size > 1)}
-        <button
-          type="button"
-          style:--intensity={mean === undefined ? 0 : (mean - min) / (max - min || 1)}
-          onclick={() => change(j)}
-          aria-label={'第' +
-            (Math.floor(j / 5) + 1) +
-            '行第' +
-            ((j % 5) + 1) +
-            '列 ' +
-            v +
-            (mixed ? ' 多批次' : '')}
-          aria-pressed={j === position}
-        >
-          {v}{#if mixed}<sup>*</sup>{/if}
-        </button>
-      {/each}
-    </div>
+  <div class={['map-body', { ca }]}>
+    <RegionGrid {current} {position} {min} {max} {change} />
     <div class="region">
       <h3>{current.main.label} · 第 {Math.floor(position / 5) + 1} 行，第 {(position % 5) + 1} 列</h3>
       <div class={single ? 'region-cross' : 'region-details'}>
@@ -100,7 +104,7 @@
           {:else}<span class="muted">{side[j]} —</span>{/if}
         {/each}
       </div>
-      <small>MTF50 · {unit}</small>
+      <small>{metric} · {unit}</small>
     </div>
   </div>
   {#each current.sources.filter((t) => t.note) as test}<p><ReadingNote {test} /></p>{/each}

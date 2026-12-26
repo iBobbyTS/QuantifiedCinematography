@@ -14,7 +14,7 @@ const measurement = z
     label: text,
     conditions: z.record(text, text).optional(),
     values: z.record(slug, z.number().finite()),
-    roiUnit: z.enum(['LW/PH', '图示值']).optional(),
+    roiUnit: z.enum(['LW/PH', '图示值', '%Ctr-Cor']).optional(),
     roi: z
       .array(z.number().min(0).max(50000).nullable())
       .length(60)
@@ -25,6 +25,10 @@ const measurement = z
     original: z.strictObject({ bvid, at: time }).optional(),
     kind: z.enum(['chart', 'voice', 'subtitle']).default('chart'),
   })
+  .refine(
+    (m) => m.roiUnit !== '%Ctr-Cor' || m.roi?.every((n) => n === null || n <= 100),
+    '色差面积读数应在 0 到 100 之间',
+  )
   .refine((m) => m.roi || !m.roiUnit, '分布图单位需要对应测点')
   .refine((m) => m.noteAt === undefined || Boolean(m.note), '备注时间应当附有说明')
   .refine((m) => m.roi || Object.keys(m.values).length > 0, '测量至少需要一个有效读数')

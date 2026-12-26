@@ -6,7 +6,7 @@
   import Check from '@lucide/svelte/icons/check'
   import { categories, type Category, type Item, type Video } from '../schema'
   import { metrics } from '../metrics'
-  import { title, validate, combine, catalog, condition, regionUnit } from '../library'
+  import { title, validate, combine, catalog, condition, regionMetric, regionUnit } from '../library'
   import { download } from './shared'
   import { blank, measurement, extractVideo, type Line } from './entryHelpers'
   import Source from './Source.svelte'
@@ -255,7 +255,7 @@
           <Source at={t.at} source={checked} />
           <span>
             {t.measuredOn ? t.measuredOn + ' 实测 · ' : ''}{t.label} · {condition(t)} · {t.roi
-              ? '画面分布测点'
+              ? regionMetric(t) + ' 画面分布测点'
               : metrics[lines[i].metric].name}　
             {lines[i].raw}
             {t.roi ? regionUnit(t) : metrics[lines[i].metric].unit}

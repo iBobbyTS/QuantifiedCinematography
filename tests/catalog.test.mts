@@ -189,7 +189,7 @@ test('find items and videos by aliases, conditions and measurement name', () => 
   assert.ok(searchItem(oppo, 'o-log2 3x SNR2'))
 })
 
-import { resolutionMaps, parseRegion, cellMean, mapLabels } from '../src/regions.ts'
+import { mapComparisons, resolutionMaps, parseRegion, cellMean, mapLabels } from '../src/regions.ts'
 test('each sparse resolution reading inherits independently and exports its own source', () => {
   const old = fixture('oldMap', '2025-03-02', { mtf50: 1500 }, 10)
   old.devices[0].measurements[0].roi = Array(60).fill(1083)
@@ -704,7 +704,9 @@ test('a later review citing the same chart does not create an extra measurement'
   for (const [id, quote, at, original, sec, day] of [
     ['sony-fx3', 'BV1Pj411Q7Q4', 201, 'BV1kX4y117Ac', 1374, '2023-05-08'],
     ['sony-fx3', 'BV1Lb4y1N7Lt', 420, 'BV1Az4y1773t', 292, '2023-07-01'],
-    ['sony-fx6', 'BV1gb421p7kA', 282, 'BV1kX4y117Ac', 1376, '2023-02-02'],
+    ['sony-fx6', 'BV1gb421p7kA', 282, 'BV1EA41127xY', 276, '2023-02-02'],
+    ['sony-fx6', 'BV1gb421p7kA', 290, 'BV1EA41127xY', 284, '2023-02-02'],
+    ['sony-fx6', 'BV1kX4y117Ac', 1376, 'BV1EA41127xY', 276, '2023-02-02'],
     ['arri-alexa-mini', 'BV1Bp4y1m7wy', 395, 'BV17u4y1Z75L', 340, '2023-05-29'],
     ['nikon-z8', 'BV19KWkzQEq1', 74, 'BV1Pj411Q7Q4', 193, '2023-06-16'],
   ] as const) {
@@ -715,4 +717,73 @@ test('a later review citing the same chart does not create an extra measurement'
     assert.equal(found.measuredOn, day)
     assert.ok(!d.tests.some((t) => t.source.bvid === quote && t.at === at))
   }
+})
+test('spatial chromatic aberration and MTF50 retain their own units, precision and point sources', () => {
+  const lens = items.find((i) => i.id === 'sony-fe-20-70-f4-g')!
+  const source = selectRun(lens, 'BV12h411G7o5-1')
+  const rows = resolutionMaps(source.tests)
+  assert.equal(rows.length, 9)
+  const ca = rows.filter((r) => r.main.roiUnit === '%Ctr-Cor')
+  assert.deepEqual(
+    ca.map((r) => r.main.at),
+    [705, 711, 717, 723, 729],
+  )
+  assert.equal(cellMean(ca[0].points.slice(0, 4)), 0.01621)
+  assert.equal(ca[0].points[28], null)
+  assert.equal(rows.find((r) => r.main.at === 194)?.points[28]?.value, 2860)
+  assert.match(csv([source]), /色差面积 第1行1列 上.*0.00774.*%Ctr-Cor.*t=705/)
+  assert.equal(searchItem(lens, 'CA 色差'), true)
+  assert.equal(byMetric(source, 'center').length, 20)
+  assert.equal(byMetric(source, 'edge').length, 20)
+})
+test('new local colour points can replace one field without affecting resolution at the same position', () => {
+  const a = fixture('A', '2025-01-01', { mtf50: 1768 }),
+    b = fixture('B', '2025-03-01', { mtf50: 1600 }),
+    c = fixture('C', '2026-04-03', { mtf50: 1650 })
+  b.devices[0].measurements[0].values = {}
+  c.devices[0].measurements[0].values = {}
+  const p = a.devices[0].measurements[0]
+  p.roi = Array(60).fill(1768)
+  const q = b.devices[0].measurements[0]
+  q.roi = Array(60).fill(0.025)
+  q.roiUnit = '%Ctr-Cor'
+  const r = c.devices[0].measurements[0]
+  r.roi = parseRegion('1=0')
+  r.roiUnit = '%Ctr-Cor'
+  const d = catalog(combine([c, b, a]))[0]
+  const rows = resolutionMaps(d.tests)
+  assert.equal(rows.length, 2)
+  assert.equal(rows[0].points[0]?.value, 0)
+  assert.equal(rows[0].points[1]?.value, 0.025)
+  assert.equal(rows[1].points[0]?.value, 1768)
+  assert.equal(rows[0].points[1]?.test.source.bvid, b.bvid)
+  r.roi[0] = 1000
+  assert.throws(() => validate(c))
+})
+
+test('map comparison finds the common mode and separates optical units', () => {
+  const older = items.find((i) => i.id === 'sony-a6300')!
+  const newer = items.find((i) => i.id === 'sony-a6700')!
+  const [comp] = mapComparisons([older, newer], false)
+  assert.equal(comp.unit, 'LW/PH')
+  assert.deepEqual(
+    comp.choices.map((choices, i) => choices[comp.defaults[i]].main.at),
+    [578, 586],
+  )
+  const lens = items.find((i) => i.id === 'sony-fe-20-70-f4-g')!
+  assert.deepEqual(
+    mapComparisons([lens, older], false).map((c) => c.unit),
+    ['LW/PH'],
+  )
+  assert.deepEqual(
+    mapComparisons([lens, older], true).map((c) => c.unit),
+    ['LW/PH', '%Ctr-Cor'],
+  )
+  assert.equal(
+    mapComparisons(
+      [{ ...older, tests: older.tests.map((t) => ({ ...t, roiUnit: '图示值' })) }, newer],
+      false,
+    ).length,
+    0,
+  )
 })

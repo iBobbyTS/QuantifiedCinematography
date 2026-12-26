@@ -23,7 +23,12 @@ export const blank = (category: Category): Line => ({
   at: '',
   kind: 'chart',
 })
-export const isMap = (metric: string) => metric === 'roi' || metric === 'roi-unscaled'
+export const mapTypes = {
+  roi: 'LW/PH',
+  'roi-unscaled': '图示值',
+  'roi-ca': '%Ctr-Cor',
+} as const
+export const isMap = (metric: string): metric is keyof typeof mapTypes => Object.hasOwn(mapTypes, metric)
 export function measurement(l: Line): Measurement {
   const pairs = l.conditions
     .split(/[;；]/)
@@ -41,7 +46,7 @@ export function measurement(l: Line): Measurement {
     measuredOn: l.measuredOn || undefined,
     label: l.label.trim(),
     values: isMap(l.metric) ? {} : { [l.metric]: Number(l.raw) },
-    roiUnit: l.metric === 'roi-unscaled' ? '图示值' : undefined,
+    roiUnit: isMap(l.metric) && l.metric !== 'roi' ? mapTypes[l.metric] : undefined,
     roi: isMap(l.metric) ? parseRegion(l.raw) : undefined,
     note: l.note.trim() || undefined,
     noteAt: l.note.trim() && l.noteAt.trim() ? Number(l.noteAt) : undefined,

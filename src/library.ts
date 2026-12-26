@@ -51,7 +51,13 @@ function keywords(d: Run | Device, tests: Measurement[]) {
   const fields = new Set<string>()
   for (const t of tests) {
     labels.add(t.label)
-    if (t.roi) labels.add('MTF50 画面分布 ' + regionUnit(t))
+    if (t.roi)
+      labels.add(
+        regionMetric(t) +
+          ' 画面分布 ' +
+          regionUnit(t) +
+          (t.roiUnit === '%Ctr-Cor' ? ' CA 色散 色差' : ' 分辨率'),
+      )
     for (const [key, value] of Object.entries(t.conditions ?? {})) {
       labels.add(key + value)
       labels.add(value)
@@ -94,6 +100,9 @@ export function conditionId(t: Measurement) {
 }
 export function regionUnit(t: Measurement) {
   return t.roiUnit ?? 'LW/PH'
+}
+export function regionMetric(t: Measurement) {
+  return t.roiUnit === '%Ctr-Cor' ? '色差面积' : 'MTF50'
 }
 export function regionId(t: Measurement) {
   // Older shared links used just the condition for LW/PH.
@@ -303,15 +312,20 @@ export function catalog(videos: Video[]): Item[] {
 // Each pair is considered by recency. Prefer two runs with at least one
 // measurement in exactly the same conditions, then a common metric.
 export function historyPair(item: Item): Run[] {
-  const candidates = item.runs.map((r) => ({
-    run: r,
-    metrics: new Set(metricIds(r)),
-    fields: new Set(
-      r.tests
-        .filter((t) => !t.original)
-        .flatMap((t) => Object.keys(t.values).map((id) => conditionId(t) + '|' + id)),
-    ),
-  }))
+  const candidates = item.runs.map((run) => {
+    const metrics = new Set<string>()
+    const fields = new Set<string>()
+    for (const t of run.tests) {
+      if (t.original) continue
+      const ids = Object.keys(t.values)
+      if (t.roi && regionUnit(t) !== '图示值') ids.push('map/' + regionUnit(t))
+      for (const id of ids) {
+        metrics.add(id)
+        fields.add(conditionId(t) + '|' + id)
+      }
+    }
+    return { run, metrics, fields }
+  })
   let fallback: Run[] | undefined
   for (let i = 0; i < candidates.length; i++) {
     const a = candidates[i]
@@ -436,7 +450,8 @@ export function csv(data: Run[]) {
         (n, j) =>
           n !== null &&
           add(
-            'MTF50 第' +
+            regionMetric(t) +
+              ' 第' +
               (Math.floor(j / 20) + 1) +
               '行' +
               ((Math.floor(j / 4) % 5) + 1) +

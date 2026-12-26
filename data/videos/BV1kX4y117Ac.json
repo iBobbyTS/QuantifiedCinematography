@@ -436,7 +436,11 @@
             "标板": "DSC Labs Xyla 21",
             "基准 ISO": "800"
           },
-          "note": "分析文件名写 XAVC-I，片中左侧写 XAVC S-I。"
+          "note": "分析文件名写 XAVC-I，片中左侧写 XAVC S-I。",
+          "original": {
+            "bvid": "BV1EA41127xY",
+            "at": 276
+          }
         }
       ],
       "notes": [],
@@ -444,6 +448,7 @@
         "索尼",
         "ILME-FX6"
       ],
+      "reprint": true,
       "summaryAt": [
         1376
       ],

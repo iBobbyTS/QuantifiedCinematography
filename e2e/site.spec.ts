@@ -487,3 +487,54 @@ test('a map-only comparison opens without requiring synthetic chart averages', a
   await expect(points.nth(1)).toContainText('709')
   await expect(page.locator('.report-data')).toHaveCount(0)
 })
+test('switch between resolution and colour maps and retain the selected readings on mobile', async ({
+  page,
+}, testInfo) => {
+  await page.setViewportSize({ width: 320, height: 844 })
+  await page.goto('/#/device/sony-fe-20-70-f4-g')
+  const map = page.locator('.map')
+  await expect(map.locator('.region-cross a').first()).toHaveAttribute('href', /BV12h411G7o5\/\?t=194$/)
+  await map.getByRole('button', { name: '色差面积', exact: true }).click()
+  await expect(map.locator('.region-cross a').first()).toHaveAttribute('href', /BV12h411G7o5\/\?t=705$/)
+  await expect(map.locator('.region-cross a').first()).toContainText('0.00774')
+  await map.getByRole('button', { name: 'F4 · 70 mm', exact: true }).click()
+  await map.locator('.map-grid button').nth(11).click()
+  await page.reload()
+  await expect(map.locator('.region-cross a').first()).toContainText('0.0801')
+  await expect(map.locator('.region-cross a').first()).toHaveAttribute('href', /BV12h411G7o5\/\?t=729$/)
+  await expect(map.locator('.region')).toContainText('色差面积 · %Ctr-Cor')
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy()
+  if (process.env.CAPTURE) await map.screenshot({ path: testInfo.outputPath('chromatic-320.png') })
+  await map.getByRole('button', { name: 'MTF50', exact: true }).click()
+  await expect(map.locator('.region-cross a').first()).toContainText('2860')
+})
+
+test('compare matching positions in two MTF50 charts and open each original second', async ({
+  page,
+}, testInfo) => {
+  await page.addInitScript(() =>
+    localStorage.setItem('qc-compare', JSON.stringify(['sony-a6300', 'sony-a6700'])),
+  )
+  await page.goto('/#/compare')
+  const maps = page.locator('.map-compare')
+  const cols = maps.locator('.cell')
+  await expect(cols).toHaveCount(2)
+  await expect(cols.first().locator('.region-details a').first()).toHaveAttribute(
+    'href',
+    /BV1Az4y1773t\/\?t=578$/,
+  )
+  await expect(cols.last().locator('.region-details a').first()).toHaveAttribute(
+    'href',
+    /BV1Az4y1773t\/\?t=586$/,
+  )
+  await expect(cols.first().locator('.region-details a').nth(1)).toContainText('709')
+  await cols.last().locator('.map-grid button').first().click()
+  await expect(cols.first().locator('.region-details a').first()).toContainText('403')
+  await expect(cols.last().locator('.region-details a').first()).toContainText('775')
+  await expect(maps.locator('button[aria-pressed=true]')).toHaveCount(2)
+  await expect(page.getByText('当前批次没有共同指标')).toHaveCount(0)
+  if (process.env.CAPTURE) await maps.screenshot({ path: testInfo.outputPath('map-compare.png') })
+  await page.setViewportSize({ width: 320, height: 780 })
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy()
+  if (process.env.CAPTURE) await maps.screenshot({ path: testInfo.outputPath('map-compare-320.png') })
+})

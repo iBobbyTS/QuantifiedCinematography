@@ -1,0 +1,512 @@
+{
+  "bvid": "BV1EA41127xY",
+  "title": "从0到1的第一步！如影4D全剖析",
+  "date": "2023-02-17",
+  "duration": 1641.428,
+  "category": "camera",
+  "devices": [
+    {
+      "id": "dji-ronin-4d-6k",
+      "brand": "DJI",
+      "model": "Ronin 4D 6K",
+      "type": "云台电影机",
+      "cover": 20,
+      "summary": "全画幅 6K、全画幅 4K 和裁切 4K 各测三组感光度。全画幅 4K 调到 4000 时，SNR=2 达到 13.1 档。人像过曝 7 档时右脸测光点仍能还原，额头和鼻梁已损失细节。",
+      "measurements": [
+        {
+          "at": 130,
+          "label": "全画幅 6K ProRes 4444 XQ",
+          "values": {
+            "snr2": 12.6,
+            "snr1": 14,
+            "slope": 16.3,
+            "drhigh": 8.64,
+            "drmedhigh": 11.3
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "measuredOn": "2023-02-02"
+        },
+        {
+          "at": 140,
+          "label": "全画幅 6K ProRes 4444 XQ",
+          "values": {
+            "snr2": 12.2,
+            "snr1": 13.6,
+            "slope": 16.3,
+            "drhigh": 7.89,
+            "drmedhigh": 10.6
+          },
+          "conditions": {
+            "基准 ISO": "5000",
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "measuredOn": "2023-02-02"
+        },
+        {
+          "at": 152,
+          "label": "全画幅 6K ProRes 4444 XQ",
+          "values": {
+            "snr2": 12.5,
+            "snr1": 14,
+            "slope": 16.5,
+            "drhigh": 8.03,
+            "drmedhigh": 11
+          },
+          "conditions": {
+            "基准 ISO": "4000",
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "measuredOn": "2023-02-02",
+          "note": "按片中工况表命名。这里将第二档的起点调整为 EI 4000，原生第二档标定为 5000。",
+          "noteAt": 216
+        },
+        {
+          "at": 195,
+          "label": "全画幅 4K ProRes 422 HQ",
+          "values": {
+            "snr2": 13,
+            "snr1": 14.2,
+            "slope": 16.5,
+            "drhigh": 9.16,
+            "drmedhigh": 11.5
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "measuredOn": "2023-02-02"
+        },
+        {
+          "at": 205,
+          "label": "全画幅 4K ProRes 422 HQ",
+          "values": {
+            "snr2": 12.8,
+            "snr1": 14.2,
+            "slope": 16.5,
+            "drhigh": 8.6,
+            "drmedhigh": 11.2
+          },
+          "conditions": {
+            "基准 ISO": "5000",
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "measuredOn": "2023-02-02"
+        },
+        {
+          "at": 219,
+          "label": "全画幅 4K ProRes 422 HQ",
+          "values": {
+            "snr2": 13.1,
+            "snr1": 14.4,
+            "slope": 16.3,
+            "drhigh": 8.7,
+            "drmedhigh": 11.4
+          },
+          "conditions": {
+            "基准 ISO": "4000",
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "measuredOn": "2023-02-02",
+          "note": "按片中工况表命名。这里将第二档的起点调整为 EI 4000，原生第二档标定为 5000。",
+          "noteAt": 216
+        },
+        {
+          "at": 235,
+          "label": "S35 裁切 4K ProRes 422 HQ",
+          "values": {
+            "snr2": 12.6,
+            "snr1": 13.9,
+            "slope": 15.5,
+            "drhigh": 9.05,
+            "drmedhigh": 11.3
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "measuredOn": "2023-02-02"
+        },
+        {
+          "at": 243,
+          "label": "S35 裁切 4K ProRes 422 HQ",
+          "values": {
+            "snr2": 12.3,
+            "snr1": 13.8,
+            "slope": 16.7,
+            "drhigh": 8.17,
+            "drmedhigh": 10.8
+          },
+          "conditions": {
+            "基准 ISO": "5000",
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "measuredOn": "2023-02-02"
+        },
+        {
+          "at": 247,
+          "label": "S35 裁切 4K ProRes 422 HQ",
+          "values": {
+            "snr2": 12.6,
+            "snr1": 14,
+            "slope": 16.1,
+            "drhigh": 8.38,
+            "drmedhigh": 11
+          },
+          "conditions": {
+            "基准 ISO": "4000",
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "measuredOn": "2023-02-02",
+          "note": "按片中工况表命名。这里将第二档的起点调整为 EI 4000，原生第二档标定为 5000。",
+          "noteAt": 216
+        },
+        {
+          "at": 522,
+          "label": "人像高光拉回",
+          "values": {
+            "pullplus": 7
+          },
+          "conditions": {
+            "基准": "右侧脸颊反射式测光"
+          },
+          "note": "仅测光点仍能还原。+6 EV 时损失很小，+7 EV 时额头和鼻梁已明显裁切。",
+          "kind": "voice",
+          "noteAt": 424
+        },
+        {
+          "at": 550,
+          "label": "人像欠曝拉回",
+          "values": {
+            "pullminus": -2
+          },
+          "note": "可以还原亮度，但色卡上的色彩损失明显，反差也有变化。",
+          "kind": "subtitle",
+          "noteAt": 560
+        },
+        {
+          "at": 745,
+          "label": "低照度人像",
+          "values": {
+            "eilift": 1
+          },
+          "note": "对照 EI 1600 和 3200 的彩色噪声后，作者建议优先保持基准 EI。",
+          "kind": "subtitle",
+          "noteAt": 742
+        }
+      ],
+      "notes": [
+        {
+          "at": 108,
+          "text": "用 DSC Labs Xyla 21 标板拍摄动态范围。"
+        },
+        {
+          "at": 120,
+          "text": "九种工况，6K 为 ProRes 4444 XQ，4K 为 ProRes 422 HQ。"
+        },
+        {
+          "at": 183,
+          "text": "全画幅 4K 由 6K 超采样。"
+        },
+        {
+          "at": 251,
+          "text": "全画幅 6K 与裁切 S35 4K 的六组汇总对照。"
+        },
+        {
+          "at": 316,
+          "text": "作者比较如影 4D 与 FX6 的底噪对 Imatest 判定的影响。"
+        },
+        {
+          "at": 389,
+          "text": "三台机器共同比较动态范围。"
+        },
+        {
+          "at": 406,
+          "text": "以人物右脸颊反射测光，T22 为起点。"
+        },
+        {
+          "at": 418,
+          "text": "过曝 6 档时还原损失很小。"
+        },
+        {
+          "at": 565,
+          "text": "欠曝 3 档时反差进一步降低，色彩损失增大。"
+        },
+        {
+          "at": 653,
+          "text": "第二档 ISO 5000 下相较 ISO 800，噪声增加、饱和度略降。"
+        },
+        {
+          "at": 668,
+          "text": "第二档调低至 4000 后，噪声与 800 更接近。"
+        },
+        {
+          "at": 695,
+          "text": "作者借 EI 分布示意图解释第二档的标定。此图与前面标板实测分开。"
+        },
+        {
+          "at": 1374,
+          "text": "并排展示 24 mm 镜头在人像跟焦时的表现。"
+        }
+      ],
+      "aliases": [
+        "大疆",
+        "如影 4D 6K",
+        "X9-6K",
+        "R4D"
+      ],
+      "summaryAt": [
+        120,
+        219,
+        424,
+        433,
+        522
+      ],
+      "category": "camera"
+    },
+    {
+      "id": "sony-fx6",
+      "brand": "Sony",
+      "model": "FX6",
+      "type": "全画幅电影机",
+      "cover": 100,
+      "summary": "4K XAVC-I 两档基准 ISO 800 和 12800 的 SNR=2 分别为 13.1 和 12.4 档。人像过曝 6 档仍能恢复。",
+      "measurements": [
+        {
+          "at": 276,
+          "label": "4K XAVC-I",
+          "values": {
+            "snr2": 13.1,
+            "snr1": 14.1,
+            "slope": 15.7,
+            "drhigh": 10,
+            "drmedhigh": 11.8
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "measuredOn": "2023-02-02"
+        },
+        {
+          "at": 284,
+          "label": "4K XAVC-I",
+          "values": {
+            "snr2": 12.4,
+            "snr1": 13.7,
+            "slope": 16.5,
+            "drhigh": 7.86,
+            "drmedhigh": 10.4
+          },
+          "conditions": {
+            "基准 ISO": "12800",
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "measuredOn": "2023-02-02"
+        },
+        {
+          "at": 467,
+          "label": "人像高光拉回",
+          "values": {
+            "pullplus": 6
+          },
+          "conditions": {
+            "基准": "右侧脸颊反射式测光"
+          },
+          "note": "+7 EV 时有较多信息丢失。",
+          "kind": "subtitle",
+          "noteAt": 479
+        },
+        {
+          "at": 539,
+          "label": "人像欠曝拉回",
+          "values": {
+            "pullminus": -2
+          },
+          "note": "色彩有损失，饱和度和反差仍较好。",
+          "kind": "voice",
+          "noteAt": 545
+        },
+        {
+          "at": 571,
+          "label": "人像欠曝拉回",
+          "values": {
+            "recovercolor": -3
+          },
+          "note": "作者认为相较如影 4D，FX6 仍能保持一定色彩还原能力。",
+          "kind": "voice"
+        }
+      ],
+      "notes": [
+        {
+          "at": 265,
+          "text": "两档基准的测试设置。"
+        },
+        {
+          "at": 290,
+          "text": "两档基准 ISO 汇总。"
+        },
+        {
+          "at": 634,
+          "text": "低照度对照第二档的噪声表现。"
+        }
+      ],
+      "aliases": [
+        "索尼",
+        "ILME-FX6"
+      ],
+      "summaryAt": [
+        276,
+        284,
+        467
+      ],
+      "batchName": "如影 4D 片中对照",
+      "category": "camera"
+    },
+    {
+      "id": "red-komodo",
+      "brand": "RED",
+      "model": "KOMODO",
+      "type": "数字电影机",
+      "cover": 269,
+      "summary": "基准 ISO 800 时，6K 和 4K R3D 均测得 SNR=2 为 12.7 档。切换到 4K ProRes 422 HQ 后为 12.1 档。",
+      "measurements": [
+        {
+          "at": 345,
+          "label": "S35 17:9 6K R3D",
+          "values": {
+            "snr2": 12.7,
+            "snr1": 13.8,
+            "slope": 15.1,
+            "drhigh": 8.55,
+            "drmedhigh": 11.2
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "measuredOn": "2023-02-02"
+        },
+        {
+          "at": 353,
+          "label": "裁切 17:9 4K R3D",
+          "values": {
+            "snr2": 12.7,
+            "snr1": 13.7,
+            "slope": 14.7,
+            "drhigh": 8.87,
+            "drmedhigh": 11.4
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "measuredOn": "2023-02-02"
+        },
+        {
+          "at": 369,
+          "label": "S35 17:9 4K ProRes 422 HQ",
+          "values": {
+            "snr2": 12.1,
+            "snr1": 13.2,
+            "slope": 14.9,
+            "drhigh": 7.54,
+            "drmedhigh": 10.5
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "measuredOn": "2023-02-02"
+        },
+        {
+          "at": 495,
+          "label": "人像高光拉回",
+          "values": {
+            "pullplus": 6
+          },
+          "conditions": {
+            "基准": "右侧脸颊反射式测光"
+          },
+          "note": "+7 EV 时大面积细节损失。",
+          "kind": "subtitle",
+          "noteAt": 511
+        },
+        {
+          "at": 585,
+          "label": "人像欠曝拉回",
+          "values": {
+            "pullminus": -1
+          },
+          "kind": "subtitle"
+        },
+        {
+          "at": 587,
+          "label": "人像欠曝拉回",
+          "values": {
+            "shadowchroma": -2,
+            "shadowgreen": -2
+          },
+          "note": "Camera RAW 色度降噪可减弱部分噪声，画面仍整体偏绿。",
+          "kind": "voice",
+          "noteAt": 595
+        },
+        {
+          "at": 771,
+          "label": "人像感光度上限",
+          "values": {
+            "usableisomin": 1600,
+            "usableisomax": 2000
+          },
+          "note": "作者认为 ISO 3200 的主要问题是整体偏绿。",
+          "kind": "subtitle",
+          "noteAt": 773
+        }
+      ],
+      "notes": [
+        {
+          "at": 269,
+          "text": "本片比较 6K、4K 两种 R3D 与 4K ProRes 422 HQ。"
+        },
+        {
+          "at": 375,
+          "text": "与如影 4D 的多档数据汇总。"
+        },
+        {
+          "at": 499,
+          "text": "通过 Camera RAW 调整 ISO 还原曝光。"
+        },
+        {
+          "at": 785,
+          "text": "作者对 ISO 6400 和 12800 的画面评价较低。"
+        }
+      ],
+      "aliases": [
+        "科莫多"
+      ],
+      "summaryAt": [
+        345,
+        353,
+        369
+      ],
+      "batchName": "如影 4D 片中对照",
+      "category": "camera"
+    }
+  ]
+}

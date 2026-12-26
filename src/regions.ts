@@ -1,9 +1,9 @@
-import type { Test } from './schema.ts'
-import { regionId, regionUnit } from './library.ts'
+import type { Test, Run } from './schema.ts'
+import { regionId, regionUnit, conditionId } from './library.ts'
 
 // Measurements keep their original timestamp. Each grid point can reference a different row.
 export type RegionPoint = { value: number; test: Test }
-type MapRow = { main: Test; points: (RegionPoint | null)[]; sources: Test[] }
+export type MapRow = { main: Test; points: (RegionPoint | null)[]; sources: Test[] }
 
 export function resolutionMaps(tests: Test[]) {
   const rows = new Map<string, MapRow>()
@@ -21,7 +21,8 @@ export function resolutionMaps(tests: Test[]) {
 }
 export function cellMean(points: (RegionPoint | null)[]) {
   if (points.length !== 4 || points.some((p) => !p)) return undefined
-  return Math.round(points.reduce((s, p) => s + p!.value, 0) / 4)
+  const mean = points.reduce((s, p) => s + p!.value, 0) / 4
+  return points[0]?.test.roiUnit === '%Ctr-Cor' ? Number(mean.toFixed(5)) : Math.round(mean)
 }
 
 export function parseRegion(input: string) {
@@ -62,3 +63,27 @@ export function mapLabels(rows: MapRow[]) {
     return [test.label, ...varying].join(' · ')
   })
 }
+
+// Unscaled charts are for illustration within one frame. They have no
+// common scale, even if two sources use the same descriptive label.
+export function mapComparisons(runs: Run[], all: boolean) {
+  const maps = runs.map((r) => resolutionMaps(r.tests))
+  const units = new Set(maps.flatMap((rows) => rows.map((r) => regionUnit(r.main))))
+  return [...units].flatMap((unit) => {
+    if (unit === '图示值') return []
+    const choices = maps.map((rows) => rows.filter((r) => regionUnit(r.main) === unit))
+    const populated = choices.filter((l) => l.length)
+    if (!all && populated.length !== maps.length) return []
+    const common = populated[0]
+      .map((r) => conditionId(r.main))
+      .find((id) => populated.every((l) => l.some((r) => conditionId(r.main) === id)))
+    const defaults = choices.map((l) =>
+      Math.max(
+        0,
+        l.findIndex((r) => conditionId(r.main) === common),
+      ),
+    )
+    return [{ unit, choices, defaults }]
+  })
+}
+export type MapComparison = ReturnType<typeof mapComparisons>[number]

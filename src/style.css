@@ -2701,3 +2701,30 @@ footer > div:first-child a {
   white-space: nowrap;
   color: var(--muted);
 }
+
+.ca .map-grid button {
+  font-size: clamp(11px, 1.17vw, 16px);
+  padding-inline: 0;
+}
+.ca .region-cross a {
+  font-size: 13px;
+  flex-wrap: wrap;
+  gap: 2px;
+}
+.ca .region-cross {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+@media (max-width: 560px) {
+  .ca .map-grid button {
+    font-size: clamp(9px, 2.6vw, 12px);
+  }
+  .ca .region-cross a {
+    flex-direction: column;
+    font-size: 12px;
+  }
+}
+@media (min-width: 769px) and (max-width: 1023px) {
+  .ca .map-grid button {
+    font-size: 10px;
+  }
+}

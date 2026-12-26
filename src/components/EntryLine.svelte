@@ -2,9 +2,9 @@
   import Copy from '@lucide/svelte/icons/copy'
   import Trash2 from '@lucide/svelte/icons/trash'
   import { metrics } from '../metrics'
-  import { condition, regionUnit } from '../library'
+  import { condition, regionUnit, regionMetric } from '../library'
   import type { Item } from '../schema'
-  import { type Line, isMap } from './entryHelpers'
+  import { type Line, isMap, mapTypes } from './entryHelpers'
   let {
     l,
     index,
@@ -32,9 +32,9 @@
       conditions: Object.entries(t.conditions ?? {})
         .map(([k, v]) => k + '=' + v)
         .join('；'),
-      metric:
-        Object.keys(t.values)[0] ??
-        (t.roi ? (regionUnit(t) === '图示值' ? 'roi-unscaled' : 'roi') : l.metric),
+      metric: t.roi
+        ? (Object.entries(mapTypes).find(([, unit]) => unit === regionUnit(t))?.[0] ?? 'roi')
+        : (Object.keys(t.values)[0] ?? l.metric),
       raw: '',
     })
     menu.value = ''
@@ -49,7 +49,10 @@
         沿用历史工况
         <select value="" onchange={(e) => useHistory(e.currentTarget)}>
           <option value="" disabled>选择历史工况</option>
-          {#each current.tests as t, j}<option value={j}>{t.label} {condition(t)}</option>{/each}
+          {#each current.tests as t, j}<option value={j}>
+              {t.label}
+              {condition(t)}{t.roi ? ' · ' + regionMetric(t) : ''}
+            </option>{/each}
         </select>
       </label>
     {/if}
@@ -72,21 +75,24 @@
       指标
       <select value={l.metric} onchange={(e) => patch({ metric: e.currentTarget.value, raw: '' })}>
         <option value="roi">分辨率 · 画面分布测点（LW/PH）</option>
+        <option value="roi-ca">色差 · 画面分布测点（%Ctr-Cor）</option>
         <option value="roi-unscaled">分辨率 · 画面分布测点（图示值）</option>
         {#each Object.entries(metrics) as [k, m]}<option value={k}>{m.group} · {m.name}</option>{/each}
       </select>
     </label>
     {#if isMap(l.metric)}
       <label class="full">
-        画面分布测点 · {l.metric === 'roi-unscaled' ? '图示值' : 'LW/PH'}
+        画面分布测点 · {mapTypes[l.metric]}
         <textarea
           value={l.raw}
           required
           oninput={(e) => patch({ raw: e.currentTarget.value })}
-          placeholder="29=1420 30=1566"></textarea>
+          placeholder={l.metric === 'roi-ca' ? '1=0.0202 2=0.0152' : '29=1420 30=1566'}></textarea>
         <small>
           按 3 行 5 列逐行填写，每格依次为上、左、右、下。整图用空格分隔 60 个值，缺测写
-          -。也可以只填部分点，序号从 1 开始，例如 29=1420 为中心格上方。
+          -。也可以只填部分点，序号从 1 开始，例如 {l.metric === 'roi-ca'
+            ? '1=0.0202 为左上格上方，填图上的原始百分数。'
+            : '29=1420 为中心格上方。'}
         </small>
       </label>
     {:else}
