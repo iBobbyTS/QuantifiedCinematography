@@ -1,0 +1,227 @@
+{
+  "bvid": "BV1fZ39zaE2H",
+  "title": "DJI Mavic4 PRO影像系统补充测试：关于Dlog-M和自动ISO对动态范围的影响",
+  "date": "2025-07-05",
+  "duration": 685.311,
+  "category": "camera",
+  "devices": [
+    {
+      "id": "dji-mavic-4-pro",
+      "brand": "DJI",
+      "model": "Mavic 4 Pro",
+      "type": "航拍相机",
+      "summary": "D-Log M 从手动改为自动 ISO 和快门时，SNR=2 从 12.3 档升至 13.1 档，分辨率由 1058 变为 979 LP/PH。光圈标注有出入，见工况备注。",
+      "measurements": [
+        {
+          "at": 86,
+          "label": "D-Log M",
+          "values": {
+            "snr2": 12.3,
+            "snr1": 13.5,
+            "slope": 17.1,
+            "drhigh": 9.35,
+            "drmedhigh": 11.3
+          },
+          "conditions": {
+            "曝光": "手动",
+            "ISO": "100",
+            "快门": "1/200 s",
+            "分析尺寸": "6016 × 3384"
+          },
+          "note": "原片图下注明 F2.8，文件名为 f2，遥控器画面显示 F2.0。光圈存在出入，未作为确定工况。",
+          "noteAt": 98,
+          "measuredOn": "2025-07-05"
+        },
+        {
+          "at": 110,
+          "label": "D-Log M",
+          "values": {
+            "snr2": 13,
+            "snr1": 14.1,
+            "slope": 18.7,
+            "drhigh": 8.69,
+            "drmedhigh": 11.3
+          },
+          "conditions": {
+            "曝光": "自动 ISO",
+            "ISO": "250",
+            "快门": "1/200 s",
+            "分析尺寸": "6016 × 3384"
+          },
+          "note": "原片图下注明 F2.8，文件名为 f2，遥控器画面显示 F2.0。光圈存在出入，未作为确定工况。",
+          "noteAt": 134,
+          "measuredOn": "2025-07-05"
+        },
+        {
+          "at": 146,
+          "label": "D-Log M",
+          "values": {
+            "snr2": 13.1,
+            "snr1": 14.4,
+            "slope": 19.3,
+            "drhigh": 8.92,
+            "drmedhigh": 11.6
+          },
+          "conditions": {
+            "曝光": "自动 ISO 与快门",
+            "ISO": "400",
+            "快门": "1/320 s",
+            "分析尺寸": "6016 × 3384"
+          },
+          "note": "原片图下注明 F2.8，文件名为 f2，遥控器画面显示 F2.0。光圈存在出入，未作为确定工况。",
+          "noteAt": 137,
+          "measuredOn": "2025-07-05"
+        },
+        {
+          "at": 414,
+          "label": "Rec.709",
+          "values": {
+            "snr2": 12.1,
+            "snr1": 13.4,
+            "slope": 17.3,
+            "drhigh": 9.35,
+            "drmedhigh": 11.3
+          },
+          "conditions": {
+            "曝光": "手动",
+            "ISO": "100",
+            "快门": "1/120 s",
+            "分析尺寸": "6016 × 3384",
+            "光圈": "F2.8"
+          },
+          "measuredOn": "2025-07-05"
+        },
+        {
+          "at": 418,
+          "label": "Rec.709",
+          "values": {
+            "snr2": 14.3,
+            "snr1": 15.4,
+            "slope": 18.7,
+            "drhigh": 10.1,
+            "drmedhigh": 12.8
+          },
+          "conditions": {
+            "曝光": "自动 ISO",
+            "ISO": "1000",
+            "快门": "1/120 s",
+            "分析尺寸": "6016 × 3384",
+            "光圈": "F2.8"
+          },
+          "measuredOn": "2025-07-05"
+        },
+        {
+          "at": 422,
+          "label": "Rec.709",
+          "values": {
+            "snr2": 14.3,
+            "snr1": 15.5,
+            "slope": 19.1,
+            "drhigh": 9.96,
+            "drmedhigh": 12.9
+          },
+          "conditions": {
+            "曝光": "自动 ISO 与快门",
+            "ISO": "1000",
+            "快门": "1/160 s",
+            "分析尺寸": "6016 × 3384",
+            "光圈": "F2.8"
+          },
+          "measuredOn": "2025-07-05"
+        },
+        {
+          "at": 482,
+          "label": "D-Log M",
+          "values": {
+            "reslpph": 1058
+          },
+          "conditions": {
+            "曝光": "手动"
+          }
+        },
+        {
+          "at": 482,
+          "label": "D-Log M",
+          "values": {
+            "reslpph": 985
+          },
+          "conditions": {
+            "曝光": "自动 ISO"
+          }
+        },
+        {
+          "at": 482,
+          "label": "D-Log M",
+          "values": {
+            "reslpph": 979
+          },
+          "conditions": {
+            "曝光": "自动 ISO 与快门"
+          }
+        },
+        {
+          "at": 158,
+          "label": "D-Log",
+          "values": {
+            "snr2": 13.7,
+            "snr1": 14.9,
+            "slope": 15.9,
+            "drhigh": 9.15,
+            "drmedhigh": 11.9
+          },
+          "conditions": {
+            "镜头": "1×",
+            "分辨率": "6K",
+            "帧率": "25p",
+            "ISO": "400",
+            "降噪": "0"
+          },
+          "note": "右图为此前测试的对照，文件名为 1x_6K 25P_DeNoise 0_ISO 400.tif。",
+          "measuredOn": "2025-05-09"
+        }
+      ],
+      "notes": [
+        {
+          "at": 98,
+          "text": "遥控器显示手动 ISO 100、1/200 s、F2.0。"
+        },
+        {
+          "at": 122,
+          "text": "双画面对照同一图卡及波形，可观察启用自动 ISO 后暗部的变化。"
+        },
+        {
+          "at": 137,
+          "text": "自动 ISO 和快门都开启后，遥控器显示 ISO 400、1/320 s、F2.0。"
+        },
+        {
+          "at": 326,
+          "text": "右侧为 5 月 9 日测得的 6K D-Log 对照图，与本次 D-Log M 分列。"
+        },
+        {
+          "at": 427,
+          "text": "自动 ISO 和快门下并排对照 D-Log M 和 Rec.709，两者快门和感光度均不同。"
+        },
+        {
+          "at": 470,
+          "text": "实拍分辨率对照还提供枯叶图观察细节保留。"
+        },
+        {
+          "at": 525,
+          "text": "此处放大枯叶图，供比较手动曝光和自动 ISO 与快门。"
+        }
+      ],
+      "aliases": [
+        "大疆",
+        "御4 Pro",
+        "Mavic4 Pro"
+      ],
+      "batchName": "自动曝光补测",
+      "summaryAt": [
+        86,
+        146,
+        482
+      ],
+      "category": "camera"
+    }
+  ]
+}

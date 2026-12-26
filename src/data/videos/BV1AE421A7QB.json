@@ -1,0 +1,912 @@
+{
+  "bvid": "BV1AE421A7QB",
+  "title": "七工匠HOPE Prime：1000多块的“电影镜头”？",
+  "date": "2024-07-27",
+  "duration": 1229.098,
+  "category": "lens",
+  "devices": [
+    {
+      "id": "7artisans-hope-10",
+      "brand": "7Artisans",
+      "model": "HOPE Prime 10mm T2.1",
+      "type": "APS-C 电影定焦镜头",
+      "cover": 2,
+      "summary": "全开中心和边缘 MTF50 分别为 1773、1095 LW/PH。中心在 T5.6 达到 1848 LW/PH。FX3 全画幅安全倍率标为 1.2 倍。",
+      "measurements": [
+        {
+          "at": 254,
+          "label": "T2.1",
+          "values": {
+            "center": 1773,
+            "edge": 1095
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 254,
+          "label": "T2.8",
+          "values": {
+            "center": 1790,
+            "edge": 1169
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 254,
+          "label": "T4",
+          "values": {
+            "center": 1791,
+            "edge": 1476
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 254,
+          "label": "T5.6",
+          "values": {
+            "center": 1848,
+            "edge": 1517
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 254,
+          "label": "T8",
+          "values": {
+            "center": 1837,
+            "edge": 1406
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 254,
+          "label": "T11",
+          "values": {
+            "center": 1711,
+            "edge": 1244
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 254,
+          "label": "T16",
+          "values": {
+            "center": 1438,
+            "edge": 1004
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 438,
+          "label": "棋盘格",
+          "values": {
+            "smia": -1.98,
+            "dist3": 0.02095,
+            "dist51": -0.04676,
+            "dist52": 0.0641,
+            "atan": 0.0253
+          },
+          "conditions": {
+            "画面": "6144 × 4016",
+            "算法": "五阶 SMIA TV"
+          }
+        },
+        {
+          "at": 204,
+          "label": "全程对焦",
+          "values": {
+            "safezoom": 1.2
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "画幅": "全画幅"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 142,
+          "text": "投影测试中可覆盖 ALEXA 35 画幅。"
+        },
+        {
+          "at": 512,
+          "text": "作者认为 10 mm 需要收至 T5.6，暗角才与其余镜头全开水平相近。"
+        },
+        {
+          "at": 592,
+          "text": "从 T2.1 收到 T2.8，作者依据波形估计通光量变化不到三分之一档。"
+        },
+        {
+          "at": 622,
+          "text": "六支镜头 T2.1 同场景实拍，10 mm 画面更暗。"
+        },
+        {
+          "at": 762,
+          "text": "六支镜头 T2.1 色卡实拍，可对照色温差异。"
+        }
+      ],
+      "aliases": [
+        "七工匠",
+        "HOPE PRIME"
+      ],
+      "summaryAt": [
+        254,
+        204
+      ],
+      "category": "lens"
+    },
+    {
+      "id": "7artisans-hope-16",
+      "brand": "7Artisans",
+      "model": "HOPE Prime 16mm T2.1",
+      "type": "APS-C 电影定焦镜头",
+      "cover": 2,
+      "summary": "全开中心和边缘 MTF50 分别为 1433、880 LW/PH。中心在 T5.6 达到 1722 LW/PH。FX3 全画幅安全倍率标为 1.3 倍。",
+      "measurements": [
+        {
+          "at": 262,
+          "label": "T2.1",
+          "values": {
+            "center": 1433,
+            "edge": 880
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 262,
+          "label": "T2.8",
+          "values": {
+            "center": 1712,
+            "edge": 988
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 262,
+          "label": "T4",
+          "values": {
+            "center": 1710,
+            "edge": 1133
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 262,
+          "label": "T5.6",
+          "values": {
+            "center": 1722,
+            "edge": 1278
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 262,
+          "label": "T8",
+          "values": {
+            "center": 1710,
+            "edge": 1324
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 262,
+          "label": "T11",
+          "values": {
+            "center": 1599,
+            "edge": 1297
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 262,
+          "label": "T16",
+          "values": {
+            "center": 1374,
+            "edge": 1130
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 442,
+          "label": "棋盘格",
+          "values": {
+            "smia": 0.135,
+            "dist3": 0.005599,
+            "dist51": 0.07129,
+            "dist52": -0.0583,
+            "atan": 0.0126
+          },
+          "conditions": {
+            "画面": "6144 × 4016",
+            "算法": "五阶 SMIA TV"
+          },
+          "note": "软件显示 Mustache，单一正负号不足以描述波浪形畸变。"
+        },
+        {
+          "at": 208,
+          "label": "全程对焦",
+          "values": {
+            "safezoom": 1.3
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "画幅": "全画幅"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 153,
+          "text": "投影测试中不能完全覆盖 ALEXA 35，焦点变化时像场还会缩小。"
+        },
+        {
+          "at": 424,
+          "text": "拉焦对照中，作者指出 16 mm 可观察到呼吸效应。"
+        },
+        {
+          "at": 451,
+          "text": "投影与软件的畸变方向不同。软件标为 Mustache，反映了复杂畸变。"
+        },
+        {
+          "at": 622,
+          "text": "六支镜头 T2.1 同场景实拍，10 mm 画面更暗。"
+        },
+        {
+          "at": 762,
+          "text": "六支镜头 T2.1 色卡实拍，可对照色温差异。"
+        }
+      ],
+      "aliases": [
+        "七工匠",
+        "HOPE PRIME"
+      ],
+      "summaryAt": [
+        262,
+        208
+      ],
+      "category": "lens"
+    },
+    {
+      "id": "7artisans-hope-25",
+      "brand": "7Artisans",
+      "model": "HOPE Prime 25mm T2.1",
+      "type": "APS-C 电影定焦镜头",
+      "cover": 250,
+      "summary": "全开中心和边缘 MTF50 分别为 1895、882 LW/PH。中心在 T4 达到 2030 LW/PH。FX3 全画幅安全倍率标为 1.1 倍。",
+      "measurements": [
+        {
+          "at": 266,
+          "label": "T2.1",
+          "values": {
+            "center": 1895,
+            "edge": 882
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 266,
+          "label": "T2.8",
+          "values": {
+            "center": 1991,
+            "edge": 974
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 266,
+          "label": "T4",
+          "values": {
+            "center": 2030,
+            "edge": 1205
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 266,
+          "label": "T5.6",
+          "values": {
+            "center": 1990,
+            "edge": 1328
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 266,
+          "label": "T8",
+          "values": {
+            "center": 1864,
+            "edge": 1400
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 266,
+          "label": "T11",
+          "values": {
+            "center": 1685,
+            "edge": 1370
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 266,
+          "label": "T16",
+          "values": {
+            "center": 1338,
+            "edge": 1154
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 458,
+          "label": "棋盘格",
+          "values": {
+            "smia": -0.579,
+            "dist3": 0.01105,
+            "dist51": 0.02194,
+            "dist52": -0.0106,
+            "atan": 0.018
+          },
+          "conditions": {
+            "画面": "6144 × 4016",
+            "算法": "五阶 SMIA TV"
+          }
+        },
+        {
+          "at": 212,
+          "label": "全程对焦",
+          "values": {
+            "safezoom": 1.1
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "画幅": "全画幅"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 166,
+          "text": "此焦距的投影重新覆盖 ALEXA 35。"
+        },
+        {
+          "at": 610,
+          "text": "用 T2.1 和 T2.8 的实拍画面与理论曝光变化对照。"
+        },
+        {
+          "at": 880,
+          "text": "作者说明这支镜头比其他焦段多一片光圈叶片。"
+        },
+        {
+          "at": 622,
+          "text": "六支镜头 T2.1 同场景实拍，10 mm 画面更暗。"
+        },
+        {
+          "at": 762,
+          "text": "六支镜头 T2.1 色卡实拍，可对照色温差异。"
+        }
+      ],
+      "aliases": [
+        "七工匠",
+        "HOPE PRIME"
+      ],
+      "summaryAt": [
+        266,
+        212
+      ],
+      "category": "lens"
+    },
+    {
+      "id": "7artisans-hope-35",
+      "brand": "7Artisans",
+      "model": "HOPE Prime 35mm T2.1",
+      "type": "APS-C 电影定焦镜头",
+      "cover": 102,
+      "summary": "全开中心和边缘 MTF50 分别为 1488、1081 LW/PH。中心在 T11 达到 1647 LW/PH。FX3 全画幅安全倍率标为 1.1 倍。",
+      "measurements": [
+        {
+          "at": 270,
+          "label": "T2.1",
+          "values": {
+            "center": 1488,
+            "edge": 1081
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 270,
+          "label": "T2.8",
+          "values": {
+            "center": 1581,
+            "edge": 1247
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 270,
+          "label": "T4",
+          "values": {
+            "center": 1427,
+            "edge": 1457
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 270,
+          "label": "T5.6",
+          "values": {
+            "center": 1436,
+            "edge": 1555
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 270,
+          "label": "T8",
+          "values": {
+            "center": 1573,
+            "edge": 1556
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 270,
+          "label": "T11",
+          "values": {
+            "center": 1647,
+            "edge": 1462
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 270,
+          "label": "T16",
+          "values": {
+            "center": 1525,
+            "edge": 1324
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 462,
+          "label": "棋盘格",
+          "values": {
+            "smia": -0.869,
+            "dist3": 0.01401,
+            "dist51": 0.018,
+            "dist52": -0.00381,
+            "atan": 0.0203
+          },
+          "conditions": {
+            "画面": "6144 × 4016",
+            "算法": "五阶 SMIA TV"
+          }
+        },
+        {
+          "at": 220,
+          "label": "全程对焦",
+          "values": {
+            "safezoom": 1.1
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "画幅": "全画幅"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 178,
+          "text": "投影像场比 25 mm 大，依然难以完整覆盖全画幅。"
+        },
+        {
+          "at": 502,
+          "text": "T2.1、T2.8、T4 的暗角画面及波形并排展示。"
+        },
+        {
+          "at": 787,
+          "text": "实拍边缘点光源呈猫眼状。"
+        },
+        {
+          "at": 622,
+          "text": "六支镜头 T2.1 同场景实拍，10 mm 画面更暗。"
+        },
+        {
+          "at": 762,
+          "text": "六支镜头 T2.1 色卡实拍，可对照色温差异。"
+        }
+      ],
+      "aliases": [
+        "七工匠",
+        "HOPE PRIME"
+      ],
+      "summaryAt": [
+        270,
+        220
+      ],
+      "category": "lens"
+    },
+    {
+      "id": "7artisans-hope-50",
+      "brand": "7Artisans",
+      "model": "HOPE Prime 50mm T2.1",
+      "type": "APS-C 电影定焦镜头",
+      "cover": 22,
+      "summary": "全开中心和边缘 MTF50 分别为 1504、1180 LW/PH。中心在 T5.6 达到 1801 LW/PH。FX3 全画幅安全倍率标为 1.1 倍。",
+      "measurements": [
+        {
+          "at": 278,
+          "label": "T2.1",
+          "values": {
+            "center": 1504,
+            "edge": 1180
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 278,
+          "label": "T2.8",
+          "values": {
+            "center": 1647,
+            "edge": 1338
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 278,
+          "label": "T4",
+          "values": {
+            "center": 1751,
+            "edge": 1669
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 278,
+          "label": "T5.6",
+          "values": {
+            "center": 1801,
+            "edge": 1766
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 278,
+          "label": "T8",
+          "values": {
+            "center": 1768,
+            "edge": 1692
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 278,
+          "label": "T11",
+          "values": {
+            "center": 1649,
+            "edge": 1535
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 278,
+          "label": "T16",
+          "values": {
+            "center": 1432,
+            "edge": 1333
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 466,
+          "label": "棋盘格",
+          "values": {
+            "smia": -0.964,
+            "dist3": 0.01395,
+            "dist51": 0.009863,
+            "dist52": 0.00396,
+            "atan": 0.0203
+          },
+          "conditions": {
+            "画面": "6144 × 4016",
+            "算法": "五阶 SMIA TV"
+          }
+        },
+        {
+          "at": 226,
+          "label": "全程对焦",
+          "values": {
+            "safezoom": 1.1
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "画幅": "全画幅"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 184,
+          "text": "投影覆盖范围与 35 mm 相近。"
+        },
+        {
+          "at": 814,
+          "text": "作者在近摄样片中观察到色散，较 35 mm 轻。"
+        },
+        {
+          "at": 622,
+          "text": "六支镜头 T2.1 同场景实拍，10 mm 画面更暗。"
+        },
+        {
+          "at": 762,
+          "text": "六支镜头 T2.1 色卡实拍，可对照色温差异。"
+        }
+      ],
+      "aliases": [
+        "七工匠",
+        "HOPE PRIME"
+      ],
+      "summaryAt": [
+        278,
+        226
+      ],
+      "category": "lens"
+    },
+    {
+      "id": "7artisans-hope-85",
+      "brand": "7Artisans",
+      "model": "HOPE Prime 85mm T2.1",
+      "type": "APS-C 电影定焦镜头",
+      "cover": 50,
+      "summary": "全开中心和边缘 MTF50 分别为 1873、1141 LW/PH。中心在 T2.8 达到 1987 LW/PH。FX3 全画幅安全倍率标为 1.2 倍。",
+      "measurements": [
+        {
+          "at": 282,
+          "label": "T2.1",
+          "values": {
+            "center": 1873,
+            "edge": 1141
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 282,
+          "label": "T2.8",
+          "values": {
+            "center": 1987,
+            "edge": 1281
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 282,
+          "label": "T4",
+          "values": {
+            "center": 1972,
+            "edge": 1628
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 282,
+          "label": "T5.6",
+          "values": {
+            "center": 1892,
+            "edge": 1853
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 282,
+          "label": "T8",
+          "values": {
+            "center": 1893,
+            "edge": 1851
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 282,
+          "label": "T11",
+          "values": {
+            "center": 1812,
+            "edge": 1753
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 282,
+          "label": "T16",
+          "values": {
+            "center": 1513,
+            "edge": 1469
+          },
+          "conditions": {
+            "机身": "Kinefinity MAVO S35 II",
+            "标板": "TE42-LL 2AR sSFR"
+          }
+        },
+        {
+          "at": 470,
+          "label": "棋盘格",
+          "values": {
+            "smia": 0.251,
+            "dist3": -0.003483,
+            "dist51": 0.001005,
+            "dist52": -0.00378,
+            "atan": -0.0102
+          },
+          "conditions": {
+            "画面": "6144 × 4016",
+            "算法": "五阶 SMIA TV"
+          }
+        },
+        {
+          "at": 238,
+          "label": "全程对焦",
+          "values": {
+            "safezoom": 1.2
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "画幅": "全画幅"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 192,
+          "text": "投影的最大像场可达到全画幅，但随焦点变化，不能保证全程覆盖。"
+        },
+        {
+          "at": 510,
+          "text": "T2.1、T2.8、T4 的暗角画面及波形并排展示。"
+        },
+        {
+          "at": 882,
+          "text": "从 T2.1 至 T8 并排展示直射光源下的眩光。"
+        },
+        {
+          "at": 622,
+          "text": "六支镜头 T2.1 同场景实拍，10 mm 画面更暗。"
+        },
+        {
+          "at": 762,
+          "text": "六支镜头 T2.1 色卡实拍，可对照色温差异。"
+        }
+      ],
+      "aliases": [
+        "七工匠",
+        "HOPE PRIME"
+      ],
+      "summaryAt": [
+        282,
+        238
+      ],
+      "category": "lens"
+    }
+  ]
+}

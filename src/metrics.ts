@@ -24,6 +24,48 @@ const resolution = (name: string, detail: string) =>
 const lux = (name: string, detail: string) => spec(name, 'lx', '照度', detail, name, [0, 1e9])
 const color = (name: string, detail: string) => spec(name, '', '光色表现', detail, name, [-200, 100])
 export const metrics: Record<string, Metric> = {
+  safezoom: spec(
+    '全程焦点安全倍率',
+    '倍',
+    '像场覆盖',
+    '镜头在指定机身全画幅模式下，为避开对焦过程中的像场边界而使用的画面放大倍率，按原片标记记录。',
+  ),
+  reslpph: spec(
+    '分辨率（画高线对）',
+    'LP/PH',
+    '分辨率',
+    '按画面高度记录的线对数。保留原图图注，不换算为 LW/PH 或推断未标的 MTF 阈值。',
+  ),
+  ccindex: spec(
+    'CC 指数',
+    '',
+    '光色表现',
+    'Sekonic 色温表的 CC 色偏指数。本图以正值表示红、负值表示绿，与 D’uv 分列。',
+  ),
+  localred: resolution(
+    '红通道 MTF50',
+    'Imatest 斜边图局部 ROI 的红通道 MTF50，按 RGB 三元组第一项记录。',
+  ),
+  localgreen: resolution('绿通道 MTF50', 'Imatest 斜边图局部 ROI 的绿通道 MTF50。'),
+  localblue: resolution('蓝通道 MTF50', 'Imatest 斜边图局部 ROI 的蓝通道 MTF50。'),
+  localcpp: spec(
+    '局部 MTF50 频率',
+    'cycles/px',
+    '边缘响应',
+    'Imatest 标注的 C/P，以每像素周期数为单位，与按画高归一的 LW/PH 分列。',
+  ),
+  undersharp: spec(
+    '锐化不足',
+    '%',
+    '边缘响应',
+    'Imatest 标出的 Undersharpening，与过冲、下冲幅度分开记录。',
+  ),
+  riseph: spec(
+    '按画高归一的上升距离倒数',
+    'PH⁻¹',
+    '边缘响应',
+    '原图 10% 到 90% 上升距离一栏标注的 per PH。直接记录图例读数。',
+  ),
   closefocus: spec(
     '近摄距离标注',
     'm',

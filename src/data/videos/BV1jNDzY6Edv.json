@@ -1,0 +1,510 @@
+{
+  "bvid": "BV1jNDzY6Edv",
+  "title": "唯卓仕135 F1.8 LAB测评：国货还需国人抬，国产光学镜头壁垒的突破",
+  "date": "2024-11-09",
+  "duration": 1524.309,
+  "category": "lens",
+  "devices": [
+    {
+      "id": "viltrox-lab-135",
+      "brand": "Viltrox",
+      "model": "AF 135mm F1.8 LAB FE",
+      "type": "定焦镜头",
+      "cover": 18,
+      "summary": "全开中心 MTF50 为 3116 LW/PH，F2.8 达到 3329 LW/PH。F1.8 边角的两张图相差 90 LW/PH，详情保留对应时间。",
+      "measurements": [
+        {
+          "at": 161,
+          "label": "F1.8",
+          "values": {
+            "center": 3116
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 161,
+          "label": "F2",
+          "values": {
+            "center": 3216
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 161,
+          "label": "F2.8",
+          "values": {
+            "center": 3329
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 161,
+          "label": "F4",
+          "values": {
+            "center": 3277
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 161,
+          "label": "F5.6",
+          "values": {
+            "center": 3139
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 161,
+          "label": "F8",
+          "values": {
+            "center": 2683
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 161,
+          "label": "F11",
+          "values": {
+            "center": 2383
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 161,
+          "label": "F16",
+          "values": {
+            "center": 1822
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 179,
+          "label": "F1.8",
+          "values": {
+            "edge": 2107
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          },
+          "note": "边角折线图标为 2107 LW/PH，后面的汇总柱形图写成 2017 LW/PH。此处采用双镜头折线图。",
+          "noteAt": 188
+        },
+        {
+          "at": 179,
+          "label": "F2",
+          "values": {
+            "edge": 2188
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 179,
+          "label": "F2.8",
+          "values": {
+            "edge": 2101
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 179,
+          "label": "F4",
+          "values": {
+            "edge": 2082
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 179,
+          "label": "F5.6",
+          "values": {
+            "edge": 2080
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 179,
+          "label": "F8",
+          "values": {
+            "edge": 2010
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 179,
+          "label": "F11",
+          "values": {
+            "edge": 1901
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 179,
+          "label": "F16",
+          "values": {
+            "edge": 1574
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 292,
+          "label": "F1.8",
+          "values": {
+            "local50": 3116,
+            "local50p": 3116,
+            "localred": 3313,
+            "localgreen": 3187,
+            "localblue": 2076,
+            "localcpp": 0.2459,
+            "rise": 2.1,
+            "riseph": 3016,
+            "undersharp": 25.1,
+            "nyquist": 0.059
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "区域": "ROI 4 · 584 × 375 px",
+            "方向": "Vertical (H-edge)",
+            "图像": "9504 × 6336"
+          },
+          "note": "图右，中心下方 9.2% 处的斜边。"
+        }
+      ],
+      "notes": [
+        {
+          "at": 188,
+          "text": "汇总图中开到 F1.8 时边角为 2017，其他七档均与折线图相同。"
+        },
+        {
+          "at": 198,
+          "text": "可对照主观测试卡的角落裁切。"
+        },
+        {
+          "at": 674,
+          "text": "原片提到 0.72 m 的最近对焦距离。"
+        },
+        {
+          "at": 676,
+          "text": "作者给出的放大倍率为 0.25 倍。"
+        },
+        {
+          "at": 808,
+          "text": "作者观察到多数情况下镜头可以快速重新找到主体。"
+        },
+        {
+          "at": 815,
+          "text": "实拍可见偶发的对焦抽动。"
+        },
+        {
+          "at": 967,
+          "text": "F1.8 同图对照包含两支镜头的暗角波形，未按波形图估算 EV 数。"
+        },
+        {
+          "at": 1014,
+          "text": "F1.8 对焦人像时的边角光斑对照。"
+        },
+        {
+          "at": 1118,
+          "text": "F5.6 拉焦时通过棋盘格观察呼吸效应。"
+        }
+      ],
+      "aliases": [
+        "唯卓仕",
+        "135 LAB"
+      ],
+      "summaryAt": [
+        161,
+        179,
+        188
+      ],
+      "category": "lens"
+    },
+    {
+      "id": "sony-fe-135-gm",
+      "brand": "Sony",
+      "model": "FE 135mm F1.8 GM",
+      "type": "定焦镜头",
+      "cover": 34,
+      "summary": "全开中心 MTF50 为 3528 LW/PH，边角为 1582 LW/PH。中心在 F2.8 达到 3621 LW/PH。",
+      "measurements": [
+        {
+          "at": 171,
+          "label": "F1.8",
+          "values": {
+            "center": 3528
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 171,
+          "label": "F2",
+          "values": {
+            "center": 3618
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 171,
+          "label": "F2.8",
+          "values": {
+            "center": 3621
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 171,
+          "label": "F4",
+          "values": {
+            "center": 3501
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 171,
+          "label": "F5.6",
+          "values": {
+            "center": 3232
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 171,
+          "label": "F8",
+          "values": {
+            "center": 2642
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 171,
+          "label": "F11",
+          "values": {
+            "center": 2333
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 171,
+          "label": "F16",
+          "values": {
+            "center": 1709
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 179,
+          "label": "F1.8",
+          "values": {
+            "edge": 1582
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 179,
+          "label": "F2",
+          "values": {
+            "edge": 1545
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 179,
+          "label": "F2.8",
+          "values": {
+            "edge": 1779
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 179,
+          "label": "F4",
+          "values": {
+            "edge": 2040
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 179,
+          "label": "F5.6",
+          "values": {
+            "edge": 2103
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 179,
+          "label": "F8",
+          "values": {
+            "edge": 2090
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 179,
+          "label": "F11",
+          "values": {
+            "edge": 1903
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 179,
+          "label": "F16",
+          "values": {
+            "edge": 1544
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 292,
+          "label": "F1.8",
+          "values": {
+            "local50": 3510,
+            "local50p": 3506,
+            "localred": 3329,
+            "localgreen": 3635,
+            "localblue": 3054,
+            "localcpp": 0.277,
+            "rise": 2,
+            "riseph": 3175,
+            "undersharp": 23,
+            "nyquist": 0.117
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "区域": "ROI 3 · 585 × 375 px",
+            "方向": "Vertical (H-edge)",
+            "图像": "9504 × 6336"
+          },
+          "note": "图左，中心上方 7.9% 处的斜边。此处局部值与光圈曲线中的中心值分开显示。",
+          "noteAt": 171
+        }
+      ],
+      "notes": [
+        {
+          "at": 34,
+          "text": "两支 135 mm 同框，左侧为 135 GM。"
+        },
+        {
+          "at": 292,
+          "text": "Sony 局部区域给出的 MTF50 为 3510 LW/PH。"
+        },
+        {
+          "at": 967,
+          "text": "F1.8 同图对照包含两支镜头的暗角波形，未按波形图估算 EV 数。"
+        },
+        {
+          "at": 1014,
+          "text": "F1.8 对焦人像时的边角光斑对照。"
+        },
+        {
+          "at": 1118,
+          "text": "F5.6 拉焦时通过棋盘格观察呼吸效应。"
+        }
+      ],
+      "aliases": [
+        "索尼",
+        "135 GM",
+        "G Master"
+      ],
+      "summaryAt": [
+        171,
+        179
+      ],
+      "category": "lens"
+    }
+  ]
+}
