@@ -1,0 +1,1562 @@
+{
+  "bvid": "BV1dC4y197iH",
+  "title": "改版三次！历经争议！全网首套量产版DZOFILM PAVO变形宽银幕镜头评测",
+  "date": "2023-12-07",
+  "duration": 951.209,
+  "category": "lens",
+  "devices": [
+    {
+      "id": "dzofilm-pavo-28",
+      "brand": "DZOFILM",
+      "model": "PAVO 2× 28mm T2.1",
+      "type": "变形宽银幕电影镜头",
+      "cover": 139,
+      "summary": "中心分辨率在 T2.1 为 671 LW/PH，七个光圈中最高 1026 LW/PH。近摄示例标注 0.4 m。",
+      "measurements": [
+        {
+          "at": 332,
+          "label": "T2.1",
+          "values": {
+            "mtf50": 330.7,
+            "mtf20res": 678.7,
+            "caarea": 0.1826,
+            "asymx": -6.8,
+            "asymy": -7.7
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          },
+          "note": "原图显示 7760 × 3240，中心、过渡区与角落权重 1、0.75、0.5。角落被裁切或遮挡的数字不录入。",
+          "roi": [
+            null,
+            null,
+            null,
+            250,
+            null,
+            167,
+            189,
+            301,
+            null,
+            null,
+            null,
+            null,
+            null,
+            159,
+            143,
+            316,
+            null,
+            null,
+            null,
+            247,
+            373,
+            190,
+            192,
+            393,
+            557,
+            232,
+            205,
+            617,
+            639,
+            152,
+            161,
+            671,
+            551,
+            261,
+            257,
+            458,
+            364,
+            210,
+            214,
+            275,
+            225,
+            null,
+            null,
+            null,
+            281,
+            149,
+            171,
+            null,
+            null,
+            null,
+            null,
+            null,
+            236,
+            169,
+            155,
+            null,
+            212,
+            null,
+            null,
+            null
+          ],
+          "measuredOn": "2023-11-18"
+        },
+        {
+          "at": 362,
+          "label": "T2.8",
+          "values": {
+            "mtf50": 419.5,
+            "mtf20res": 753.1,
+            "caarea": 0.1992,
+            "asymx": -6.8,
+            "asymy": -8.7
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          },
+          "note": "原图显示 7760 × 3240，中心、过渡区与角落权重 1、0.75、0.5。角落被裁切或遮挡的数字不录入。",
+          "roi": [
+            null,
+            null,
+            null,
+            264,
+            null,
+            159,
+            190,
+            318,
+            null,
+            null,
+            null,
+            null,
+            null,
+            162,
+            143,
+            315,
+            null,
+            null,
+            null,
+            246,
+            439,
+            205,
+            213,
+            457,
+            730,
+            280,
+            291,
+            752,
+            825,
+            244,
+            262,
+            882,
+            714,
+            332,
+            326,
+            583,
+            436,
+            236,
+            244,
+            361,
+            240,
+            null,
+            null,
+            null,
+            293,
+            144,
+            170,
+            null,
+            null,
+            null,
+            null,
+            null,
+            246,
+            169,
+            149,
+            null,
+            223,
+            null,
+            null,
+            null
+          ],
+          "measuredOn": "2023-11-18"
+        },
+        {
+          "at": 363,
+          "label": "T4",
+          "values": {
+            "mtf50": 528.8,
+            "mtf20res": 860,
+            "caarea": 0.1725,
+            "asymx": -1.1,
+            "asymy": -13.1
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          },
+          "note": "原图显示 7760 × 3240，中心、过渡区与角落权重 1、0.75、0.5。角落被裁切或遮挡的数字不录入。",
+          "roi": [
+            null,
+            null,
+            null,
+            289,
+            null,
+            177,
+            217,
+            427,
+            null,
+            null,
+            null,
+            null,
+            null,
+            193,
+            159,
+            398,
+            null,
+            null,
+            null,
+            271,
+            706,
+            254,
+            280,
+            727,
+            896,
+            371,
+            383,
+            882,
+            887,
+            425,
+            458,
+            969,
+            886,
+            435,
+            443,
+            866,
+            698,
+            371,
+            332,
+            576,
+            255,
+            null,
+            null,
+            null,
+            355,
+            150,
+            183,
+            null,
+            null,
+            null,
+            null,
+            null,
+            327,
+            188,
+            159,
+            null,
+            236,
+            null,
+            null,
+            null
+          ],
+          "measuredOn": "2023-11-18"
+        },
+        {
+          "at": 364,
+          "label": "T5.6",
+          "values": {
+            "mtf50": 603.1,
+            "mtf20res": 926.1,
+            "caarea": 0.1669,
+            "asymx": 0.5,
+            "asymy": -12.4
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          },
+          "note": "原图显示 7760 × 3240，中心、过渡区与角落权重 1、0.75、0.5。角落被裁切或遮挡的数字不录入。",
+          "roi": [
+            null,
+            null,
+            null,
+            383,
+            null,
+            233,
+            272,
+            578,
+            null,
+            null,
+            null,
+            null,
+            null,
+            241,
+            210,
+            523,
+            null,
+            null,
+            null,
+            359,
+            867,
+            316,
+            334,
+            899,
+            964,
+            405,
+            419,
+            989,
+            961,
+            492,
+            520,
+            1026,
+            925,
+            512,
+            510,
+            970,
+            895,
+            458,
+            427,
+            794,
+            337,
+            null,
+            null,
+            null,
+            467,
+            196,
+            236,
+            null,
+            null,
+            null,
+            null,
+            null,
+            420,
+            239,
+            199,
+            null,
+            297,
+            null,
+            null,
+            null
+          ],
+          "measuredOn": "2023-11-18"
+        },
+        {
+          "at": 365,
+          "label": "T8",
+          "values": {
+            "mtf50": 636,
+            "mtf20res": 960,
+            "caarea": 0.1592,
+            "asymx": 0.8,
+            "asymy": -8.1
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          },
+          "note": "原图显示 7760 × 3240，中心、过渡区与角落权重 1、0.75、0.5。角落被裁切或遮挡的数字不录入。",
+          "roi": [
+            null,
+            null,
+            null,
+            490,
+            null,
+            297,
+            332,
+            724,
+            null,
+            null,
+            null,
+            null,
+            null,
+            306,
+            269,
+            635,
+            null,
+            null,
+            null,
+            478,
+            902,
+            345,
+            359,
+            981,
+            961,
+            418,
+            430,
+            974,
+            981,
+            503,
+            550,
+            977,
+            933,
+            518,
+            518,
+            979,
+            950,
+            471,
+            462,
+            861,
+            440,
+            null,
+            null,
+            null,
+            590,
+            258,
+            302,
+            null,
+            null,
+            null,
+            null,
+            null,
+            571,
+            302,
+            265,
+            null,
+            407,
+            null,
+            null,
+            null
+          ],
+          "measuredOn": "2023-11-18"
+        },
+        {
+          "at": 366,
+          "label": "T11",
+          "values": {
+            "mtf50": 628,
+            "mtf20res": 991.9,
+            "caarea": 0.1566,
+            "asymx": 0.8,
+            "asymy": -4.9
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          },
+          "note": "原图显示 7760 × 3240，中心、过渡区与角落权重 1、0.75、0.5。角落被裁切或遮挡的数字不录入。",
+          "roi": [
+            null,
+            null,
+            null,
+            604,
+            null,
+            338,
+            383,
+            786,
+            null,
+            null,
+            null,
+            null,
+            null,
+            357,
+            334,
+            716,
+            null,
+            null,
+            null,
+            603,
+            894,
+            359,
+            357,
+            943,
+            939,
+            412,
+            420,
+            923,
+            884,
+            486,
+            528,
+            891,
+            900,
+            493,
+            491,
+            926,
+            926,
+            453,
+            445,
+            872,
+            556,
+            null,
+            null,
+            null,
+            702,
+            312,
+            352,
+            null,
+            null,
+            null,
+            null,
+            null,
+            685,
+            366,
+            320,
+            null,
+            513,
+            null,
+            null,
+            null
+          ],
+          "measuredOn": "2023-11-18"
+        },
+        {
+          "at": 367,
+          "label": "T16",
+          "values": {
+            "mtf50": 590.8,
+            "mtf20res": 971.5,
+            "caarea": 0.1497,
+            "asymx": 0.9,
+            "asymy": -2.1
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          },
+          "note": "原图显示 7760 × 3240，中心、过渡区与角落权重 1、0.75、0.5。角落被裁切或遮挡的数字不录入。",
+          "roi": [
+            null,
+            null,
+            null,
+            675,
+            null,
+            351,
+            389,
+            731,
+            null,
+            null,
+            null,
+            null,
+            null,
+            367,
+            367,
+            741,
+            null,
+            null,
+            null,
+            675,
+            798,
+            345,
+            346,
+            874,
+            838,
+            380,
+            382,
+            817,
+            817,
+            432,
+            445,
+            853,
+            782,
+            441,
+            435,
+            820,
+            809,
+            399,
+            402,
+            816,
+            632,
+            null,
+            null,
+            null,
+            709,
+            338,
+            371,
+            null,
+            null,
+            null,
+            null,
+            null,
+            696,
+            369,
+            364,
+            null,
+            611,
+            null,
+            null,
+            null
+          ],
+          "measuredOn": "2023-11-18"
+        },
+        {
+          "at": 370,
+          "label": "T2.1",
+          "values": {
+            "rescenter": 671
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 370,
+          "label": "T2.8",
+          "values": {
+            "rescenter": 882
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 370,
+          "label": "T4",
+          "values": {
+            "rescenter": 969
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 370,
+          "label": "T5.6",
+          "values": {
+            "rescenter": 1026
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 370,
+          "label": "T8",
+          "values": {
+            "rescenter": 977
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 370,
+          "label": "T11",
+          "values": {
+            "rescenter": 981
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          },
+          "note": "柱状图列 981 LW/PH。同光圈分布图中心下方测点为 891，两处数字不同，按原图分开记录。",
+          "noteAt": 366
+        },
+        {
+          "at": 370,
+          "label": "T16",
+          "values": {
+            "rescenter": 853
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 540,
+          "label": "T2.1",
+          "values": {
+            "closefocus": 0.4
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ"
+          },
+          "note": "最近对焦展示按画面 CFD 标签记录。",
+          "kind": "subtitle"
+        }
+      ],
+      "notes": [
+        {
+          "at": 225,
+          "text": "量产版 28mm 可见明显桶形畸变。"
+        },
+        {
+          "at": 337,
+          "text": "作者指出横向分辨率低，拖影影响算法。"
+        },
+        {
+          "at": 397,
+          "text": "在 ALEXA 35 Open Gate 上可能有少量暗角。"
+        }
+      ],
+      "aliases": [
+        "东正光学",
+        "DZO",
+        "PAVO",
+        "2X"
+      ],
+      "summaryAt": [
+        370,
+        540
+      ],
+      "category": "lens"
+    },
+    {
+      "id": "dzofilm-pavo-32",
+      "brand": "DZOFILM",
+      "model": "PAVO 2× 32mm T2.1",
+      "type": "变形宽银幕电影镜头",
+      "cover": 373,
+      "summary": "中心分辨率在 T2.1 为 733 LW/PH，七个光圈中最高 958 LW/PH。近摄示例标注 0.4 m。",
+      "measurements": [
+        {
+          "at": 230,
+          "label": "T8",
+          "values": {
+            "smia": -4.65,
+            "dist3": 0.06173,
+            "dist51": 0.04465,
+            "dist52": 0.0161,
+            "atan": 0.0416
+          },
+          "conditions": {
+            "分析文件": "7760 × 3240",
+            "标板": "棋盘格"
+          },
+          "note": "Imatest 五阶计算，图示桶形畸变。"
+        },
+        {
+          "at": 429,
+          "label": "T2.1",
+          "values": {
+            "mtf50": 331.3,
+            "mtf20res": 683,
+            "caarea": 0.0878,
+            "asymx": 23.8,
+            "asymy": 4.7
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          },
+          "note": "原图显示 7760 × 3240，中心、过渡区与角落权重 1、0.75、0.5。角落被裁切或遮挡的数字不录入。",
+          "roi": [
+            null,
+            null,
+            null,
+            176,
+            null,
+            132,
+            147,
+            217,
+            null,
+            null,
+            null,
+            346,
+            null,
+            159,
+            141,
+            308,
+            null,
+            null,
+            null,
+            256,
+            235,
+            183,
+            170,
+            339,
+            388,
+            198,
+            202,
+            552,
+            613,
+            186,
+            187,
+            733,
+            582,
+            216,
+            231,
+            519,
+            365,
+            245,
+            265,
+            338,
+            192,
+            null,
+            null,
+            null,
+            232,
+            138,
+            145,
+            null,
+            362,
+            null,
+            null,
+            null,
+            239,
+            176,
+            153,
+            null,
+            209,
+            null,
+            null,
+            null
+          ],
+          "measuredOn": "2023-11-18"
+        },
+        {
+          "at": 432,
+          "label": "T2.1",
+          "values": {
+            "rescenter": 733
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 432,
+          "label": "T2.8",
+          "values": {
+            "rescenter": 868
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 432,
+          "label": "T4",
+          "values": {
+            "rescenter": 944
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 432,
+          "label": "T5.6",
+          "values": {
+            "rescenter": 958
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 432,
+          "label": "T8",
+          "values": {
+            "rescenter": 958
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 432,
+          "label": "T11",
+          "values": {
+            "rescenter": 934
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 432,
+          "label": "T16",
+          "values": {
+            "rescenter": 874
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 542,
+          "label": "T2.1",
+          "values": {
+            "closefocus": 0.4
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ"
+          },
+          "note": "最近对焦展示按画面 CFD 标签记录。",
+          "kind": "subtitle"
+        }
+      ],
+      "notes": [
+        {
+          "at": 228,
+          "text": "实拍网格对比 28mm 的桶形畸变有所减轻。"
+        }
+      ],
+      "aliases": [
+        "东正光学",
+        "DZO",
+        "PAVO",
+        "2X"
+      ],
+      "summaryAt": [
+        432,
+        542
+      ],
+      "category": "lens"
+    },
+    {
+      "id": "dzofilm-pavo-40",
+      "brand": "DZOFILM",
+      "model": "PAVO 2× 40mm T2.1",
+      "type": "变形宽银幕电影镜头",
+      "cover": 128,
+      "summary": "中心分辨率在 T2.1 为 911 LW/PH，七个光圈中最高 1098 LW/PH。近摄示例标注 0.45 m。",
+      "measurements": [
+        {
+          "at": 436,
+          "label": "T2.1",
+          "values": {
+            "mtf50": 395.2,
+            "mtf20res": 695.2,
+            "caarea": 0.0878,
+            "asymx": -15.9,
+            "asymy": 0.8
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          },
+          "note": "原图显示 7760 × 3240，中心、过渡区与角落权重 1、0.75、0.5。",
+          "roi": [
+            null,
+            null,
+            null,
+            274,
+            null,
+            204,
+            233,
+            390,
+            null,
+            null,
+            null,
+            581,
+            null,
+            198,
+            184,
+            396,
+            null,
+            165,
+            160,
+            332,
+            362,
+            280,
+            259,
+            418,
+            495,
+            251,
+            228,
+            534,
+            763,
+            203,
+            182,
+            911,
+            489,
+            170,
+            169,
+            474,
+            361,
+            172,
+            183,
+            347,
+            287,
+            165,
+            185,
+            null,
+            394,
+            208,
+            231,
+            null,
+            727,
+            null,
+            null,
+            null,
+            336,
+            199,
+            177,
+            null,
+            227,
+            null,
+            null,
+            null
+          ],
+          "measuredOn": "2023-11-18"
+        },
+        {
+          "at": 439,
+          "label": "T2.1",
+          "values": {
+            "rescenter": 911
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 439,
+          "label": "T2.8",
+          "values": {
+            "rescenter": 1022
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 439,
+          "label": "T4",
+          "values": {
+            "rescenter": 1076
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 439,
+          "label": "T5.6",
+          "values": {
+            "rescenter": 1098
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 439,
+          "label": "T8",
+          "values": {
+            "rescenter": 993
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 439,
+          "label": "T11",
+          "values": {
+            "rescenter": 995
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 439,
+          "label": "T16",
+          "values": {
+            "rescenter": 896
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 551,
+          "label": "T2.1",
+          "values": {
+            "closefocus": 0.45
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ"
+          },
+          "note": "最近对焦展示按画面 CFD 标签记录。",
+          "kind": "subtitle"
+        }
+      ],
+      "notes": [
+        {
+          "at": 233,
+          "text": "量产版 40mm 的畸变实拍。"
+        }
+      ],
+      "aliases": [
+        "东正光学",
+        "DZO",
+        "PAVO",
+        "2X"
+      ],
+      "summaryAt": [
+        439,
+        551
+      ],
+      "category": "lens"
+    },
+    {
+      "id": "dzofilm-pavo-55",
+      "brand": "DZOFILM",
+      "model": "PAVO 2× 55mm T2.1",
+      "type": "变形宽银幕电影镜头",
+      "cover": 174,
+      "summary": "中心分辨率在 T2.1 为 661 LW/PH，七个光圈中最高 1071 LW/PH。近摄示例标注 0.6 m。",
+      "measurements": [
+        {
+          "at": 443,
+          "label": "T2.1",
+          "values": {
+            "mtf50": 332.1,
+            "mtf20res": 677.2,
+            "caarea": 0.0482,
+            "asymx": -11.2,
+            "asymy": 1.7
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          },
+          "note": "原图显示 7760 × 3240，中心、过渡区与角落权重 1、0.75、0.5。",
+          "roi": [
+            null,
+            null,
+            null,
+            305,
+            null,
+            177,
+            194,
+            313,
+            null,
+            null,
+            null,
+            314,
+            null,
+            153,
+            137,
+            337,
+            null,
+            120,
+            117,
+            336,
+            469,
+            180,
+            191,
+            484,
+            496,
+            208,
+            222,
+            604,
+            584,
+            195,
+            188,
+            661,
+            562,
+            155,
+            144,
+            516,
+            446,
+            122,
+            115,
+            416,
+            339,
+            140,
+            144,
+            null,
+            357,
+            154,
+            163,
+            null,
+            317,
+            null,
+            null,
+            null,
+            311,
+            163,
+            144,
+            null,
+            267,
+            null,
+            null,
+            null
+          ],
+          "measuredOn": "2023-11-18"
+        },
+        {
+          "at": 446,
+          "label": "T2.1",
+          "values": {
+            "rescenter": 661
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 446,
+          "label": "T2.8",
+          "values": {
+            "rescenter": 660
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 446,
+          "label": "T4",
+          "values": {
+            "rescenter": 890
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 446,
+          "label": "T5.6",
+          "values": {
+            "rescenter": 1055
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 446,
+          "label": "T8",
+          "values": {
+            "rescenter": 1071
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 446,
+          "label": "T11",
+          "values": {
+            "rescenter": 970
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 446,
+          "label": "T16",
+          "values": {
+            "rescenter": 895
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 555,
+          "label": "T2.1",
+          "values": {
+            "closefocus": 0.6
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ"
+          },
+          "note": "最近对焦展示按画面 CFD 标签记录。",
+          "kind": "subtitle"
+        }
+      ],
+      "notes": [
+        {
+          "at": 236,
+          "text": "作者认为不借助标板很难看出桶形畸变。"
+        },
+        {
+          "at": 415,
+          "text": "投影像场演示。"
+        }
+      ],
+      "aliases": [
+        "东正光学",
+        "DZO",
+        "PAVO",
+        "2X"
+      ],
+      "summaryAt": [
+        446,
+        555
+      ],
+      "category": "lens"
+    },
+    {
+      "id": "dzofilm-pavo-75",
+      "brand": "DZOFILM",
+      "model": "PAVO 2× 75mm T2.1",
+      "type": "变形宽银幕电影镜头",
+      "cover": 78,
+      "summary": "中心分辨率在 T2.1 为 562 LW/PH，七个光圈中最高 1018 LW/PH。近摄示例标注 0.84 m。",
+      "measurements": [
+        {
+          "at": 246,
+          "label": "T8",
+          "values": {
+            "smia": 0.0489,
+            "dist3": -0.0002945,
+            "dist51": -0.009105,
+            "dist52": 0.00772
+          },
+          "conditions": {
+            "分析文件": "7760 × 3240",
+            "标板": "棋盘格"
+          },
+          "note": "图示 Mustache，畸变量很小。atan/tan 项末位被画面边缘裁切。"
+        },
+        {
+          "at": 449,
+          "label": "T2.1",
+          "values": {
+            "mtf50": 291.9,
+            "mtf20res": 580.1,
+            "caarea": 0.1904,
+            "asymx": -4.2,
+            "asymy": 8.2
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          },
+          "note": "原图显示 7760 × 3240，中心、过渡区与角落权重 1、0.75、0.5。",
+          "roi": [
+            null,
+            null,
+            null,
+            221,
+            null,
+            186,
+            208,
+            235,
+            null,
+            null,
+            null,
+            218,
+            null,
+            146,
+            129,
+            221,
+            null,
+            114,
+            111,
+            212,
+            407,
+            121,
+            125,
+            475,
+            460,
+            142,
+            152,
+            530,
+            534,
+            165,
+            170,
+            562,
+            514,
+            149,
+            141,
+            489,
+            491,
+            119,
+            116,
+            446,
+            262,
+            138,
+            138,
+            null,
+            269,
+            150,
+            168,
+            null,
+            265,
+            null,
+            null,
+            null,
+            230,
+            199,
+            169,
+            null,
+            213,
+            null,
+            null,
+            null
+          ],
+          "measuredOn": "2023-11-18"
+        },
+        {
+          "at": 453,
+          "label": "T2.1",
+          "values": {
+            "rescenter": 562
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 453,
+          "label": "T2.8",
+          "values": {
+            "rescenter": 673
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 453,
+          "label": "T4",
+          "values": {
+            "rescenter": 908
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 453,
+          "label": "T5.6",
+          "values": {
+            "rescenter": 1018
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 453,
+          "label": "T8",
+          "values": {
+            "rescenter": 1012
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 453,
+          "label": "T11",
+          "values": {
+            "rescenter": 961
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 453,
+          "label": "T16",
+          "values": {
+            "rescenter": 905
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 559,
+          "label": "T2.1",
+          "values": {
+            "closefocus": 0.84
+          },
+          "conditions": {
+            "机身": "RED KOMODO-X",
+            "录制": "6K 6:5 R3D HQ"
+          },
+          "note": "最近对焦展示按画面 CFD 标签记录。",
+          "kind": "subtitle"
+        }
+      ],
+      "notes": [
+        {
+          "at": 416,
+          "text": "展示镜头像场，随后提示关注 S35 以外的边缘质量。"
+        },
+        {
+          "at": 623,
+          "text": "全开光圈时焦外形状对照。"
+        },
+        {
+          "at": 708,
+          "text": "拉焦时可见横向拉伸观感。"
+        }
+      ],
+      "aliases": [
+        "东正光学",
+        "DZO",
+        "PAVO",
+        "2X"
+      ],
+      "summaryAt": [
+        453,
+        559
+      ],
+      "category": "lens"
+    }
+  ]
+}

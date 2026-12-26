@@ -1,0 +1,1620 @@
+{
+  "bvid": "BV1kg4y1Q7LZ",
+  "title": "全画幅电影级标变新选择！佳能20-50/45-135 T2.4变焦电影镜头评测",
+  "date": "2023-11-16",
+  "duration": 986.324,
+  "category": "lens",
+  "devices": [
+    {
+      "id": "canon-flex-zoom-20-50",
+      "brand": "Canon",
+      "model": "CN-E FLEX ZOOM 20–50mm T2.4",
+      "type": "变焦电影镜头",
+      "cover": 61,
+      "summary": "20mm 端 T2.4 时中心为 1744 LW/PH，T4 提升至 1882。24mm 端的峰值在 T2.8，为 1903 LW/PH。",
+      "measurements": [
+        {
+          "at": 307,
+          "label": "T2.4",
+          "values": {
+            "rescenter": 1744
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "20 mm"
+          }
+        },
+        {
+          "at": 307,
+          "label": "T2.8",
+          "values": {
+            "rescenter": 1816
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "20 mm"
+          }
+        },
+        {
+          "at": 307,
+          "label": "T4",
+          "values": {
+            "rescenter": 1882
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "20 mm"
+          }
+        },
+        {
+          "at": 307,
+          "label": "T5.6",
+          "values": {
+            "rescenter": 1797
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "20 mm"
+          }
+        },
+        {
+          "at": 307,
+          "label": "T8",
+          "values": {
+            "rescenter": 1696
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "20 mm"
+          }
+        },
+        {
+          "at": 307,
+          "label": "T11",
+          "values": {
+            "rescenter": 1547
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "20 mm"
+          }
+        },
+        {
+          "at": 307,
+          "label": "T16",
+          "values": {
+            "rescenter": 1349
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "20 mm"
+          }
+        },
+        {
+          "at": 313,
+          "label": "T2.4",
+          "values": {
+            "rescenter": 1812
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 313,
+          "label": "T2.8",
+          "values": {
+            "rescenter": 1903
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 313,
+          "label": "T4",
+          "values": {
+            "rescenter": 1889
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 313,
+          "label": "T5.6",
+          "values": {
+            "rescenter": 1826
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 313,
+          "label": "T8",
+          "values": {
+            "rescenter": 1712
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 313,
+          "label": "T11",
+          "values": {
+            "rescenter": 1570
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 313,
+          "label": "T16",
+          "values": {
+            "rescenter": 1366
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 315,
+          "label": "T2.4",
+          "values": {
+            "rescenter": 1558
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 315,
+          "label": "T2.8",
+          "values": {
+            "rescenter": 1708
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 315,
+          "label": "T4",
+          "values": {
+            "rescenter": 1893
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 315,
+          "label": "T5.6",
+          "values": {
+            "rescenter": 1846
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 315,
+          "label": "T8",
+          "values": {
+            "rescenter": 1729
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 315,
+          "label": "T11",
+          "values": {
+            "rescenter": 1521
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 315,
+          "label": "T16",
+          "values": {
+            "rescenter": 1380
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 318,
+          "label": "T2.4",
+          "values": {
+            "rescenter": 1574
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 318,
+          "label": "T2.8",
+          "values": {
+            "rescenter": 1687
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 318,
+          "label": "T4",
+          "values": {
+            "rescenter": 1812
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 318,
+          "label": "T5.6",
+          "values": {
+            "rescenter": 1793
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 318,
+          "label": "T8",
+          "values": {
+            "rescenter": 1736
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 318,
+          "label": "T11",
+          "values": {
+            "rescenter": 1535
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 318,
+          "label": "T16",
+          "values": {
+            "rescenter": 1350
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 297,
+          "label": "T2.4",
+          "values": {
+            "mtf50": 1366,
+            "mtf20res": 2212,
+            "caarea": 0.0691,
+            "asymx": -0.5,
+            "asymy": 2.7
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "20 mm"
+          },
+          "note": "原图为 5952 × 3140，中心、过渡与角落权重 1、0.75、0.5。焦距按图题识别。分布图仅录未被遮挡的清晰数字。",
+          "roi": [
+            null,
+            505,
+            611,
+            625,
+            1000,
+            998,
+            1248,
+            1233,
+            null,
+            1526,
+            1488,
+            1445,
+            1081,
+            1126,
+            935,
+            1297,
+            null,
+            672,
+            621,
+            731,
+            1059,
+            805,
+            925,
+            1207,
+            1550,
+            1414,
+            1357,
+            1585,
+            1697,
+            1697,
+            1726,
+            1744,
+            1557,
+            1402,
+            1275,
+            1576,
+            1181,
+            903,
+            873,
+            1163,
+            760,
+            686,
+            783,
+            660,
+            1339,
+            1105,
+            1317,
+            1252,
+            1387,
+            1546,
+            1531,
+            null,
+            1300,
+            1244,
+            1055,
+            1146,
+            694,
+            758,
+            719,
+            599
+          ],
+          "measuredOn": "2023-11-07"
+        },
+        {
+          "at": 303,
+          "label": "T4",
+          "values": {
+            "mtf50": 1454,
+            "mtf20res": 2270,
+            "caarea": 0.0711,
+            "asymx": 2.2,
+            "asymy": 9
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "20 mm"
+          },
+          "note": "原图为 5952 × 3140，中心、过渡与角落权重 1、0.75、0.5。焦距按图题识别。分布图仅录未被遮挡的清晰数字。",
+          "roi": [
+            null,
+            601,
+            731,
+            974,
+            949,
+            955,
+            1189,
+            1148,
+            null,
+            1419,
+            1407,
+            1584,
+            1031,
+            1117,
+            894,
+            1208,
+            null,
+            748,
+            726,
+            1299,
+            1210,
+            775,
+            887,
+            1361,
+            1473,
+            1397,
+            1522,
+            1531,
+            1823,
+            1791,
+            1780,
+            1882,
+            1487,
+            1529,
+            1319,
+            1528,
+            1338,
+            854,
+            822,
+            1363,
+            1421,
+            732,
+            null,
+            1157,
+            1288,
+            1025,
+            1262,
+            1170,
+            1540,
+            1501,
+            1488,
+            null,
+            1272,
+            1224,
+            1004,
+            1158,
+            1326,
+            922,
+            902,
+            null
+          ],
+          "measuredOn": "2023-11-07"
+        },
+        {
+          "at": 346,
+          "label": "T2.4",
+          "values": {
+            "mtf50": 1194,
+            "mtf20res": 2156,
+            "caarea": 0.0339,
+            "asymx": -1.7,
+            "asymy": 0
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          },
+          "note": "原图为 5952 × 3140，中心、过渡与角落权重 1、0.75、0.5。焦距按图题识别。分布图仅录未被遮挡的清晰数字。",
+          "roi": [
+            null,
+            833,
+            960,
+            927,
+            1084,
+            1140,
+            1105,
+            1131,
+            970,
+            null,
+            1259,
+            1144,
+            1080,
+            1028,
+            1081,
+            1109,
+            null,
+            1033,
+            1018,
+            1007,
+            1050,
+            1206,
+            1056,
+            1127,
+            1309,
+            969,
+            1160,
+            1397,
+            1496,
+            1558,
+            1494,
+            1529,
+            1288,
+            1125,
+            969,
+            1331,
+            1083,
+            1036,
+            1182,
+            1138,
+            1039,
+            null,
+            1050,
+            1022,
+            1126,
+            1111,
+            1003,
+            1152,
+            1063,
+            1280,
+            1352,
+            923,
+            1124,
+            1102,
+            1106,
+            1121,
+            898,
+            995,
+            962,
+            852
+          ],
+          "measuredOn": "2023-11-07"
+        },
+        {
+          "at": 364,
+          "label": "T2.4",
+          "values": {
+            "mtf50": 1159,
+            "mtf20res": 2051,
+            "caarea": 0.0592,
+            "asymx": 3.4,
+            "asymy": -0.7
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          },
+          "note": "原图为 5952 × 3140，中心、过渡与角落权重 1、0.75、0.5。焦距按图题识别。分布图仅录未被遮挡的清晰数字。",
+          "roi": [
+            null,
+            1004,
+            1052,
+            973,
+            1173,
+            1300,
+            1140,
+            1101,
+            null,
+            1026,
+            1033,
+            966,
+            1156,
+            1098,
+            1253,
+            1112,
+            null,
+            1062,
+            1039,
+            1119,
+            997,
+            1236,
+            1236,
+            1029,
+            1110,
+            1104,
+            1017,
+            1182,
+            1246,
+            1396,
+            1387,
+            1574,
+            1102,
+            975,
+            1023,
+            1180,
+            1133,
+            1167,
+            1233,
+            1224,
+            953,
+            971,
+            956,
+            1037,
+            1061,
+            1169,
+            1062,
+            1113,
+            987,
+            1100,
+            1175,
+            1024,
+            1159,
+            1131,
+            1269,
+            1343,
+            1064,
+            1043,
+            986,
+            1095
+          ],
+          "measuredOn": "2023-11-07"
+        },
+        {
+          "at": 391,
+          "label": "F8",
+          "values": {
+            "smia": -2.67,
+            "dist3": 0.0454,
+            "dist51": 0.1279,
+            "dist52": -0.0777,
+            "atan": 0.035
+          },
+          "conditions": {
+            "焦距": "20 mm",
+            "分析文件": "5952 × 3140",
+            "标板": "棋盘格"
+          },
+          "note": "图题标注 F8，保留原图的 F 值。Imatest 五阶模型给出 Mustache。"
+        },
+        {
+          "at": 394,
+          "label": "F8",
+          "values": {
+            "smia": 3.58,
+            "dist3": -0.04442,
+            "dist51": -0.03853,
+            "dist52": -0.00543,
+            "atan": -0.038
+          },
+          "conditions": {
+            "焦距": "50 mm",
+            "分析文件": "5952 × 3140",
+            "标板": "棋盘格"
+          },
+          "note": "图题标注 F8。Imatest 五阶模型给出枕形畸变。像面实拍角标和图表文件名不一致，焦距以分析文件名为准。"
+        }
+      ],
+      "notes": [
+        {
+          "at": 290,
+          "text": "两支镜头共测试九个焦段，每段七个 T 值。"
+        },
+        {
+          "at": 325,
+          "text": "汇总柱状图对照四个焦距在 T4 下的分辨率。各焦距的峰值未必都在 T4。"
+        },
+        {
+          "at": 346,
+          "text": "35mm 端 T2.4 的画面分布。"
+        },
+        {
+          "at": 355,
+          "text": "边角示例画面标注 20mm T2.4，所述 601 LW/PH 可在此前 T4 图左上角找到。"
+        },
+        {
+          "at": 374,
+          "text": "广角端的棋盘格实拍。"
+        },
+        {
+          "at": 381,
+          "text": "焦距超过 35mm 后可见枕形畸变。"
+        },
+        {
+          "at": 394,
+          "text": "50mm 端的棋盘格测得 SMIA TV 畸变 +3.58%，与 20mm 端方向相反。"
+        },
+        {
+          "at": 406,
+          "text": "投影像场在 20mm 附近的边缘展示。"
+        }
+      ],
+      "aliases": [
+        "佳能",
+        "FLEX ZOOM",
+        "CN-E",
+        "CN-E20-50"
+      ],
+      "summaryAt": [
+        307,
+        313
+      ],
+      "category": "lens"
+    },
+    {
+      "id": "canon-flex-zoom-45-135",
+      "brand": "Canon",
+      "model": "CN-E FLEX ZOOM 45–135mm T2.4",
+      "type": "变焦电影镜头",
+      "cover": 80,
+      "summary": "五个焦距的中心分辨率峰值不在同一光圈。50mm 端在 T4 为 1852 LW/PH，85mm 端全开时为 1775 LW/PH。",
+      "measurements": [
+        {
+          "at": 439,
+          "label": "T2.4",
+          "values": {
+            "rescenter": 1607
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "45 mm"
+          }
+        },
+        {
+          "at": 439,
+          "label": "T2.8",
+          "values": {
+            "rescenter": 1656
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "45 mm"
+          }
+        },
+        {
+          "at": 439,
+          "label": "T4",
+          "values": {
+            "rescenter": 1749
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "45 mm"
+          }
+        },
+        {
+          "at": 439,
+          "label": "T5.6",
+          "values": {
+            "rescenter": 1752
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "45 mm"
+          }
+        },
+        {
+          "at": 439,
+          "label": "T8",
+          "values": {
+            "rescenter": 1684
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "45 mm"
+          }
+        },
+        {
+          "at": 439,
+          "label": "T11",
+          "values": {
+            "rescenter": 1524
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "45 mm"
+          }
+        },
+        {
+          "at": 439,
+          "label": "T16",
+          "values": {
+            "rescenter": 1342
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "45 mm"
+          }
+        },
+        {
+          "at": 445,
+          "label": "T2.4",
+          "values": {
+            "rescenter": 1786
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 445,
+          "label": "T2.8",
+          "values": {
+            "rescenter": 1829
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 445,
+          "label": "T4",
+          "values": {
+            "rescenter": 1852
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 445,
+          "label": "T5.6",
+          "values": {
+            "rescenter": 1819
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 445,
+          "label": "T8",
+          "values": {
+            "rescenter": 1708
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 445,
+          "label": "T11",
+          "values": {
+            "rescenter": 1511
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 445,
+          "label": "T16",
+          "values": {
+            "rescenter": 1342
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 449,
+          "label": "T2.4",
+          "values": {
+            "rescenter": 1775
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "85 mm"
+          }
+        },
+        {
+          "at": 449,
+          "label": "T2.8",
+          "values": {
+            "rescenter": 1678
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "85 mm"
+          }
+        },
+        {
+          "at": 449,
+          "label": "T4",
+          "values": {
+            "rescenter": 1600
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "85 mm"
+          }
+        },
+        {
+          "at": 449,
+          "label": "T5.6",
+          "values": {
+            "rescenter": 1712
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "85 mm"
+          }
+        },
+        {
+          "at": 449,
+          "label": "T8",
+          "values": {
+            "rescenter": 1655
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "85 mm"
+          }
+        },
+        {
+          "at": 449,
+          "label": "T11",
+          "values": {
+            "rescenter": 1515
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "85 mm"
+          }
+        },
+        {
+          "at": 449,
+          "label": "T16",
+          "values": {
+            "rescenter": 1361
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "85 mm"
+          }
+        },
+        {
+          "at": 455,
+          "label": "T2.4",
+          "values": {
+            "rescenter": 1596
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "100 mm"
+          }
+        },
+        {
+          "at": 455,
+          "label": "T2.8",
+          "values": {
+            "rescenter": 1833
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "100 mm"
+          }
+        },
+        {
+          "at": 455,
+          "label": "T4",
+          "values": {
+            "rescenter": 1604
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "100 mm"
+          }
+        },
+        {
+          "at": 455,
+          "label": "T5.6",
+          "values": {
+            "rescenter": 1679
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "100 mm"
+          }
+        },
+        {
+          "at": 455,
+          "label": "T8",
+          "values": {
+            "rescenter": 1597
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "100 mm"
+          }
+        },
+        {
+          "at": 455,
+          "label": "T11",
+          "values": {
+            "rescenter": 1498
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "100 mm"
+          }
+        },
+        {
+          "at": 455,
+          "label": "T16",
+          "values": {
+            "rescenter": 1345
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "100 mm"
+          }
+        },
+        {
+          "at": 459,
+          "label": "T2.4",
+          "values": {
+            "rescenter": 1614
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "135 mm"
+          }
+        },
+        {
+          "at": 459,
+          "label": "T2.8",
+          "values": {
+            "rescenter": 1755
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "135 mm"
+          }
+        },
+        {
+          "at": 459,
+          "label": "T4",
+          "values": {
+            "rescenter": 1662
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "135 mm"
+          }
+        },
+        {
+          "at": 459,
+          "label": "T5.6",
+          "values": {
+            "rescenter": 1670
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "135 mm"
+          }
+        },
+        {
+          "at": 459,
+          "label": "T8",
+          "values": {
+            "rescenter": 1636
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "135 mm"
+          }
+        },
+        {
+          "at": 459,
+          "label": "T11",
+          "values": {
+            "rescenter": 1505
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "135 mm"
+          }
+        },
+        {
+          "at": 459,
+          "label": "T16",
+          "values": {
+            "rescenter": 1336
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "135 mm"
+          }
+        },
+        {
+          "at": 467,
+          "label": "T2.4",
+          "values": {
+            "mtf50": 1243,
+            "mtf20res": 1979,
+            "caarea": 0.04,
+            "asymx": -7.8,
+            "asymy": 0
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "45 mm"
+          },
+          "note": "原图为 5952 × 3140，中心、过渡与角落权重 1、0.75、0.5。焦距按图题识别。分布图仅录未被遮挡的清晰数字。",
+          "roi": [
+            1304,
+            null,
+            null,
+            1183,
+            816,
+            868,
+            770,
+            836,
+            null,
+            1018,
+            981,
+            987,
+            732,
+            696,
+            772,
+            738,
+            1160,
+            null,
+            1149,
+            951,
+            923,
+            1433,
+            977,
+            955,
+            1087,
+            803,
+            1000,
+            1159,
+            1581,
+            1565,
+            1529,
+            1607,
+            955,
+            918,
+            717,
+            964,
+            748,
+            832,
+            1242,
+            779,
+            1233,
+            1011,
+            1231,
+            null,
+            897,
+            944,
+            806,
+            969,
+            1010,
+            1064,
+            1048,
+            null,
+            777,
+            766,
+            825,
+            859,
+            1073,
+            1063,
+            1121,
+            null
+          ],
+          "measuredOn": "2023-11-08"
+        },
+        {
+          "at": 471,
+          "label": "T2.4",
+          "values": {
+            "mtf50": 1297,
+            "mtf20res": 2071,
+            "caarea": 0.0301,
+            "asymx": -5.7,
+            "asymy": 0.7
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "100 mm"
+          },
+          "note": "原图为 5952 × 3140，中心、过渡与角落权重 1、0.75、0.5。焦距按图题识别。分布图仅录未被遮挡的清晰数字。",
+          "roi": [
+            null,
+            898,
+            1116,
+            1083,
+            1310,
+            1345,
+            1281,
+            1297,
+            1218,
+            null,
+            null,
+            1278,
+            1197,
+            1166,
+            1224,
+            1221,
+            null,
+            968,
+            797,
+            1147,
+            1264,
+            1276,
+            1239,
+            1312,
+            1391,
+            1234,
+            1291,
+            1443,
+            1536,
+            1570,
+            1510,
+            1596,
+            1326,
+            1246,
+            1196,
+            1389,
+            1136,
+            1192,
+            1098,
+            1195,
+            1127,
+            991,
+            null,
+            1037,
+            1294,
+            1314,
+            1184,
+            1351,
+            1294,
+            1402,
+            1406,
+            1240,
+            1243,
+            1224,
+            1257,
+            1310,
+            1105,
+            null,
+            816,
+            1066
+          ],
+          "measuredOn": "2023-11-08"
+        },
+        {
+          "at": 468,
+          "label": "T2.4",
+          "values": {
+            "mtf50": 1343,
+            "mtf20res": 2140,
+            "caarea": 0.0413,
+            "asymx": -14.7,
+            "asymy": 6
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          },
+          "note": "原图为 5952 × 3140，中心、过渡与角落权重 1、0.75、0.5。焦距按图题识别。分布图仅录未被遮挡的清晰数字。",
+          "roi": [
+            null,
+            1178,
+            1319,
+            1364,
+            998,
+            1011,
+            946,
+            1020,
+            null,
+            1177,
+            1149,
+            1212,
+            891,
+            877,
+            895,
+            917,
+            null,
+            1034,
+            892,
+            1172,
+            1157,
+            1362,
+            1072,
+            1205,
+            1287,
+            988,
+            1215,
+            1362,
+            1729,
+            1709,
+            1699,
+            1786,
+            1175,
+            1176,
+            913,
+            1182,
+            932,
+            895,
+            1106,
+            956,
+            1441,
+            null,
+            1303,
+            1476,
+            1090,
+            1045,
+            977,
+            1138,
+            1250,
+            null,
+            null,
+            1042,
+            933,
+            930,
+            935,
+            967,
+            1221,
+            null,
+            982,
+            1333
+          ],
+          "measuredOn": "2023-11-08"
+        },
+        {
+          "at": 470,
+          "label": "T2.4",
+          "values": {
+            "mtf50": 1488,
+            "mtf20res": 2329,
+            "caarea": 0.0272,
+            "asymx": -9.2,
+            "asymy": 0.4
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "85 mm"
+          },
+          "note": "原图为 5952 × 3140，中心、过渡与角落权重 1、0.75、0.5。焦距按图题识别。分布图仅录未被遮挡的清晰数字。",
+          "roi": [
+            null,
+            885,
+            1216,
+            1102,
+            1515,
+            1564,
+            1451,
+            1481,
+            null,
+            1412,
+            1371,
+            1640,
+            1303,
+            1312,
+            1376,
+            1261,
+            null,
+            1016,
+            790,
+            1218,
+            1495,
+            1490,
+            1463,
+            1570,
+            1591,
+            1574,
+            1677,
+            1637,
+            1688,
+            1726,
+            1668,
+            1775,
+            1383,
+            1571,
+            1507,
+            1446,
+            1283,
+            1375,
+            1216,
+            1316,
+            1189,
+            1021,
+            1281,
+            1007,
+            1433,
+            1505,
+            1418,
+            1505,
+            1635,
+            1525,
+            1475,
+            1609,
+            1296,
+            1354,
+            1373,
+            1412,
+            1214,
+            1064,
+            824,
+            1103
+          ],
+          "measuredOn": "2023-11-08"
+        },
+        {
+          "at": 473,
+          "label": "T2.4",
+          "values": {
+            "mtf50": 1286,
+            "mtf20res": 2144,
+            "caarea": 0.0446,
+            "asymx": 0.7,
+            "asymy": -0.5
+          },
+          "conditions": {
+            "机身": "Canon EOS C500 Mark II",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "135 mm"
+          },
+          "note": "原图为 5952 × 3140，中心、过渡与角落权重 1、0.75、0.5。焦距按图题识别。分布图仅录未被遮挡的清晰数字。",
+          "roi": [
+            null,
+            910,
+            1048,
+            1219,
+            1326,
+            1320,
+            1260,
+            1315,
+            1313,
+            null,
+            1171,
+            1246,
+            1206,
+            1147,
+            1215,
+            1186,
+            null,
+            1027,
+            952,
+            1293,
+            1431,
+            1074,
+            1129,
+            1477,
+            1305,
+            1308,
+            1220,
+            1319,
+            1487,
+            1529,
+            1501,
+            1614,
+            1253,
+            1246,
+            1292,
+            1364,
+            1347,
+            1141,
+            1157,
+            1402,
+            1213,
+            869,
+            null,
+            1117,
+            1215,
+            1207,
+            1187,
+            1285,
+            1226,
+            1253,
+            1251,
+            1307,
+            1125,
+            1219,
+            1272,
+            1305,
+            1221,
+            null,
+            1014,
+            1245
+          ],
+          "measuredOn": "2023-11-08"
+        }
+      ],
+      "notes": [
+        {
+          "at": 290,
+          "text": "与 20–50mm 使用同一套流程和光圈序列。"
+        },
+        {
+          "at": 467,
+          "text": "45mm 端 T2.4 的画面分布。"
+        },
+        {
+          "at": 471,
+          "text": "100mm 端 T2.4 的画面分布。"
+        },
+        {
+          "at": 477,
+          "text": "长焦端棋盘格展示枕形畸变。"
+        },
+        {
+          "at": 733,
+          "text": "45mm 端全开时观察画面边缘点光源的光斑形态。"
+        }
+      ],
+      "aliases": [
+        "佳能",
+        "FLEX ZOOM",
+        "CN-E",
+        "CN-E45-135"
+      ],
+      "summaryAt": [
+        439,
+        445,
+        449,
+        455,
+        459
+      ],
+      "category": "lens"
+    }
+  ]
+}

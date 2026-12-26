@@ -3,7 +3,7 @@
   import type { ReportView } from '../reportView'
   import type { Run } from '../schema'
   import { condition, regionId, regionUnit, timestamp } from '../library'
-  import { cellMean, resolutionMaps } from '../regions'
+  import { cellMean, resolutionMaps, mapLabels } from '../regions'
   import Source from './Source.svelte'
   import ReadingNote from './ReadingNote.svelte'
   let { run, view }: { run: Run; view: ReportView } = $props()
@@ -31,7 +31,7 @@
     max = $derived(Math.max(...pixels))
   const cell = (j: number) => current.points.slice(j * 4, j * 4 + 4)
   let single = $derived(current.sources.length === 1 ? current.main : undefined)
-  let sameLabel = $derived(rows.filter((r) => r.main.label === current.main.label).length > 1)
+  let labels = $derived(mapLabels(rows))
   let cross = $derived(cell(position))
   const side = ['上', '左', '右', '下']
 </script>
@@ -52,17 +52,15 @@
       : '同单位各档共用色阶。'}
   </p>
   <div class="tabs">
-    {#each rows as r, i}
+    {#each rows as r, i (regionId(r.main))}
       <button type="button" onclick={() => pick(i)} aria-pressed={i === index}>
-        {r.main.label}{rows.some((other) => other !== r && other.main.label === r.main.label)
-          ? ' · ' + (i + 1)
-          : ''}
+        {labels[i]}
       </button>
     {/each}
   </div>
   {#if condition(current.main)}
     <p class="map-condition">
-      {sameLabel ? current.main.label + ' · ' + (index + 1) + '　' : ''}{condition(current.main)}
+      {condition(current.main)}
     </p>
   {/if}
   <div class="map-body">

@@ -408,3 +408,40 @@ test('new equipment keeps pasted Bilibili seconds, rejects duplicate fields and 
   await page.getByRole('button', { name: 'SNR = 1', exact: true }).click()
   await expect(page.locator('.plot-value').first()).toHaveAttribute('href', /BV1UcUCz3EMc\/\?t=326$/)
 })
+
+test('negative and positive distortion share the same zero on the comparison chart', async ({
+  page,
+}) => {
+  await page.addInitScript(() =>
+    localStorage.setItem('qc-compare', JSON.stringify(['dzofilm-pavo-32', 'dzofilm-pavo-75'])),
+  )
+  await page.goto('/#/compare')
+  const chart = page.locator('.compare-row').filter({ hasText: 'SMIA TV 畸变' })
+  const marks = chart.locator('.track span')
+  await expect(marks).toHaveCount(2)
+  const bars = await marks.evaluateAll((marks) =>
+    marks.map((mark) => {
+      const box = (mark as HTMLElement).style
+      return [Number.parseFloat(box.left), Number.parseFloat(box.width)]
+    }),
+  )
+  expect(bars[0][0]).toBe(0)
+  expect(bars[0][1]).toBeCloseTo(bars[1][0], 2)
+  expect(bars[1][0] + bars[1][1]).toBeCloseTo(100, 2)
+  await expect(chart.locator('.track i')).toHaveCount(2)
+  await expect(chart.locator('.source.value').first()).toHaveAttribute('href', /BV1dC4y197iH\/\?t=230$/)
+  await expect(chart.locator('.source.value').last()).toHaveAttribute('href', /BV1dC4y197iH\/\?t=246$/)
+})
+
+test('zoom focal length persists in a shared resolution map link', async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 780 })
+  await page.goto('/#/device/canon-flex-zoom-20-50')
+  const tab = page.locator('.map').getByRole('button', { name: 'T2.4 · 35 mm', exact: true })
+  await tab.click()
+  await page.reload()
+  await expect(tab).toHaveAttribute('aria-pressed', 'true')
+  const left = page.locator('.region-cross a').nth(1)
+  await expect(left).toHaveAttribute('href', /\?t=346$/)
+  await expect(left).toContainText('1558')
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy()
+})

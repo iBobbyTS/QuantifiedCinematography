@@ -2687,3 +2687,8 @@ footer > div:first-child a {
     font-size: 12px;
   }
 }
+
+.compare-row h3 small.attention {
+  margin-inline-start: 0.6rem;
+  color: var(--warning);
+}

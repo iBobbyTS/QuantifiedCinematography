@@ -1,5 +1,5 @@
 import type { Test } from './schema.ts'
-import { regionId } from './library.ts'
+import { regionId, regionUnit } from './library.ts'
 
 // Measurements keep their original timestamp. Each grid point can reference a different row.
 export type RegionPoint = { value: number; test: Test }
@@ -43,4 +43,22 @@ export function parseRegion(input: string) {
   }
   if (result.every((n) => n === null)) throw Error('请至少填一个有效测点。')
   return result
+}
+
+// A zoom lens can have several charts at T2.4. Name the tabs with the conditions
+// that distinguish them while leaving unique aperture or mode labels alone.
+export function mapLabels(rows: MapRow[]) {
+  return rows.map(({ main: test }) => {
+    const peers = rows.filter(({ main }) => main.label === test.label)
+    if (peers.length === 1) return test.label
+    const fields = new Set(peers.flatMap(({ main }) => Object.keys(main.conditions ?? {})))
+    const varying: string[] = []
+    for (const key of fields) {
+      if (new Set(peers.map(({ main }) => main.conditions?.[key])).size < 2) continue
+      const value = test.conditions?.[key]
+      varying.push(key === '焦距' && value ? value : key + ' ' + (value ?? '未注明'))
+    }
+    if (peers.some(({ main }) => regionUnit(main) !== regionUnit(test))) varying.push(regionUnit(test))
+    return [test.label, ...varying].join(' · ')
+  })
 }

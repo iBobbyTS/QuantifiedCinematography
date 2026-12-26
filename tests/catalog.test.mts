@@ -182,7 +182,7 @@ test('find items and videos by aliases, conditions and measurement name', () => 
   assert.ok(searchItem(oppo, 'o-log2 3x SNR2'))
 })
 
-import { resolutionMaps, parseRegion, cellMean } from '../src/regions.ts'
+import { resolutionMaps, parseRegion, cellMean, mapLabels } from '../src/regions.ts'
 test('each sparse resolution reading inherits independently and exports its own source', () => {
   const old = fixture('oldMap', '2025-03-02', { mtf50: 1500 }, 10)
   old.devices[0].measurements[0].roi = Array(60).fill(1083)
@@ -546,4 +546,53 @@ test('unscaled chart points have independent histories, labels, units and source
       devices: [{ ...next.devices[0], measurements: [{ ...t, roi: undefined, values: { asymx: 2 } }] }],
     }),
   )
+})
+
+test('PAVO active T stop, partial maps and conflicting original charts remain independently traceable', () => {
+  const lens = items.find((d) => d.id === 'dzofilm-pavo-28')!
+  const bar = byMetric(lens, 'rescenter').find((t) => t.label === 'T11')!
+  const map = resolutionMaps(lens.tests).find((r) => r.main.label === 'T11')!
+  assert.equal(bar.values.rescenter, 981)
+  assert.equal(bar.at, 370)
+  assert.equal(bar.noteAt, 366)
+  assert.equal(map.points[31]?.value, 891)
+  assert.equal(map.points[31]?.test.at, 366)
+  assert.equal(map.points[8], null)
+  assert.equal(cellMean(map.points.slice(0, 4)), undefined)
+  assert.equal(byMetric(lens, 'rescenter').length, 7)
+})
+
+test('zoom maps identify the focal length instead of assigning an ordinal', () => {
+  const x = items.find((d) => d.id === 'canon-flex-zoom-20-50')!
+  const y = items.find((d) => d.id === 'canon-flex-zoom-45-135')!
+  const labels = mapLabels(resolutionMaps(x.tests))
+  assert.equal(new Set(labels).size, labels.length)
+  assert.ok(labels.includes('T2.4 · 20 mm'))
+  assert.ok(labels.includes('T2.4 · 35 mm'))
+  assert.ok(labels.includes('T4'))
+  assert.equal(byMetric(x, 'rescenter').length, 28)
+  assert.equal(byMetric(y, 'rescenter').length, 35)
+  const shot = byMetric(x, 'rescenter').find(
+    (t) => t.conditions?.['焦距'] === '24 mm' && t.label === 'T2.8',
+  )!
+  assert.equal(shot.values.rescenter, 1903)
+  assert.equal(shot.at, 313)
+})
+
+test('Ronin 4D readout retains expansion setting and frame rate', () => {
+  const r = items.find((d) => d.id === 'dji-ronin-4d-8k')!
+  const set = byMetric(r, 'readout').filter((t) => t.source.bvid === 'BV1L64y1V7sE')
+  for (const [res, fps, mode, n, t] of [
+    ['8K', '25p', '开', 33.55, 613],
+    ['8K', '25p', '关', 17.53, 655],
+    ['4K', '25p', '开', 33.51, 635],
+    ['4K', '120p', '关', 8.53, 673],
+  ] as const) {
+    const x = set.find(
+      (x) =>
+        x.label === res && x.conditions?.['拓展动态范围'] === mode && x.conditions?.['帧率'] === fps,
+    )!
+    assert.equal(x.values.readout, n)
+    assert.equal(x.at, t)
+  }
 })

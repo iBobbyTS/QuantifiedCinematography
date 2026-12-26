@@ -1,0 +1,305 @@
+{
+  "bvid": "BV1L64y1V7sE",
+  "title": "大疆如影4D-8K评测｜历时两年终于发布！如影4D是否终于完美？",
+  "date": "2023-12-14",
+  "duration": 1533.353,
+  "category": "camera",
+  "devices": [
+    {
+      "id": "dji-ronin-4d-8k",
+      "brand": "DJI",
+      "model": "Ronin 4D 8K",
+      "type": "云台电影机",
+      "cover": 52,
+      "summary": "8K 25p 开启、关闭动态范围拓展时，读出时间分别为 33.55 和 17.53 ms。基准 ISO 800 开启拓展的 8K ProRes RAW 测得 SNR=2 为 13.6 档。",
+      "measurements": [
+        {
+          "at": 135,
+          "label": "8K ProRes RAW",
+          "values": {
+            "snr2": 13.6,
+            "snr1": 14.8,
+            "slope": 16.9,
+            "drhigh": 5.62,
+            "drmedhigh": 11.6
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "标板": "DSC Labs Xyla 21",
+            "拓展动态范围": "开",
+            "分析文件": "8192 × 4320"
+          },
+          "measuredOn": "2023-09-13"
+        },
+        {
+          "at": 245,
+          "label": "8K ProRes RAW",
+          "values": {
+            "snr2": 13.1,
+            "snr1": 14,
+            "slope": 15.1,
+            "drhigh": 8.51,
+            "drmedhigh": 11.6
+          },
+          "conditions": {
+            "基准 ISO": "320",
+            "标板": "DSC Labs Xyla 21",
+            "拓展动态范围": "关",
+            "分析文件": "8192 × 4320"
+          },
+          "measuredOn": "2023-09-13"
+        },
+        {
+          "at": 249,
+          "label": "8K ProRes RAW",
+          "values": {
+            "snr2": 12.5,
+            "snr1": 13.6
+          },
+          "conditions": {
+            "EI": "800",
+            "标板": "DSC Labs Xyla 21",
+            "拓展动态范围": "关"
+          }
+        },
+        {
+          "at": 274,
+          "label": "4K ProRes RAW",
+          "values": {
+            "snr2": 13.5,
+            "snr1": 14.3,
+            "slope": 15.1,
+            "drhigh": 9.97,
+            "drmedhigh": 12.8
+          },
+          "conditions": {
+            "基准 ISO": "320",
+            "标板": "DSC Labs Xyla 21",
+            "拓展动态范围": "关",
+            "分析文件": "4096 × 2160"
+          },
+          "measuredOn": "2023-09-13"
+        },
+        {
+          "at": 282,
+          "label": "4K ProRes RAW",
+          "values": {
+            "snr2": 14.3,
+            "snr1": 15.4
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "标板": "DSC Labs Xyla 21",
+            "拓展动态范围": "开"
+          }
+        },
+        {
+          "at": 425,
+          "label": "8K ProRes RAW",
+          "values": {
+            "snr2": 14.1,
+            "snr1": 15.2,
+            "slope": 16.7,
+            "drhigh": 9.17,
+            "drmedhigh": 12.1
+          },
+          "conditions": {
+            "基准 ISO": "4000",
+            "标板": "DSC Labs Xyla 21",
+            "拓展动态范围": "开",
+            "分析文件": "4096 × 2160"
+          },
+          "note": "片中标注 8K，Imatest 的分析文件为 4096 × 2160。不能确定是否经过下采样。",
+          "measuredOn": "2023-09-13"
+        },
+        {
+          "at": 313,
+          "label": "人像高光拉回",
+          "values": {
+            "pullplus": 6
+          },
+          "conditions": {
+            "EI": "800",
+            "帧率": "25p",
+            "拓展动态范围": "开",
+            "编码": "ProRes RAW"
+          },
+          "note": "作者判断 +6 EV 可还原皮肤细节，+7 EV 有明显损失。",
+          "kind": "subtitle",
+          "noteAt": 316
+        },
+        {
+          "at": 362,
+          "label": "人像高光拉回",
+          "values": {
+            "pullplus": 5
+          },
+          "conditions": {
+            "EI": "320",
+            "帧率": "50p",
+            "拓展动态范围": "关",
+            "编码": "ProRes RAW"
+          },
+          "note": "作者判断 +5 EV 可还原皮肤细节，+6 EV 有明显损失。",
+          "kind": "subtitle",
+          "noteAt": 366
+        },
+        {
+          "at": 613,
+          "label": "8K",
+          "values": {
+            "readout": 33.55
+          },
+          "conditions": {
+            "帧率": "25p",
+            "拓展动态范围": "开"
+          }
+        },
+        {
+          "at": 635,
+          "label": "4K",
+          "values": {
+            "readout": 33.51
+          },
+          "conditions": {
+            "帧率": "25p",
+            "拓展动态范围": "开"
+          }
+        },
+        {
+          "at": 655,
+          "label": "8K",
+          "values": {
+            "readout": 17.53
+          },
+          "conditions": {
+            "帧率": "25p",
+            "拓展动态范围": "关"
+          }
+        },
+        {
+          "at": 673,
+          "label": "4K",
+          "values": {
+            "readout": 8.53
+          },
+          "conditions": {
+            "帧率": "120p",
+            "拓展动态范围": "关"
+          }
+        },
+        {
+          "at": 455,
+          "label": "夜景实拍",
+          "values": {
+            "usableiso": 1600
+          },
+          "conditions": {
+            "拓展动态范围": "关"
+          },
+          "note": "原片认为基准 ISO 1600 可满足大多数夜景拍摄需求。",
+          "kind": "subtitle"
+        }
+      ],
+      "notes": [
+        {
+          "at": 130,
+          "text": "测试组合含基准 ISO 和 EI、动态范围拓展开关以及 8K 和 4K 输出。只列片中能核实具体数值的组合。"
+        },
+        {
+          "at": 146,
+          "text": "两台如影 4D 均取基准 ISO 800，对照 SNR=1 和 SNR=2。"
+        },
+        {
+          "at": 150,
+          "text": "基准 ISO 800 时对照两个版本的斜率法读数。"
+        },
+        {
+          "at": 249,
+          "text": "关闭拓展后，对照基准 ISO 320 和 EI 800 的动态范围。"
+        },
+        {
+          "at": 282,
+          "text": "四组动态范围对照图中同时列出 8K 与 4K。"
+        },
+        {
+          "at": 298,
+          "text": "人像测试以右侧脸颊反射式测光值为 0 EV。"
+        },
+        {
+          "at": 419,
+          "text": "作者对照两组原生 ISO 的人像，认为画面纯净度很接近。"
+        },
+        {
+          "at": 428,
+          "text": "夜景局部对照中，基准 ISO 4000 有轻微的噪声增加。"
+        },
+        {
+          "at": 447,
+          "text": "关闭拓展后对照基准 ISO 320 与 1600 的夜景。"
+        },
+        {
+          "at": 478,
+          "text": "关闭拓展后，展示基准 ISO 1600 与 EI 4000 的暗部差异。"
+        },
+        {
+          "at": 514,
+          "text": "作者提示 EI 3200 仍落在以 ISO 800 为基准的范围。"
+        }
+      ],
+      "aliases": [
+        "大疆",
+        "如影4D-8K"
+      ],
+      "summaryAt": [
+        613,
+        655,
+        135
+      ],
+      "category": "camera"
+    },
+    {
+      "id": "dji-ronin-4d-6k",
+      "brand": "DJI",
+      "model": "Ronin 4D 6K",
+      "type": "云台电影机",
+      "summary": "如影 4D 8K 评测中的 6K 机型对照图，基准 ISO 800 的 SNR=2 为 13.8 档，斜率法为 16.5 档。",
+      "measurements": [
+        {
+          "at": 142,
+          "label": "6K ProRes RAW",
+          "values": {
+            "snr2": 13.8,
+            "snr1": 15,
+            "slope": 16.5,
+            "drhigh": 5.56,
+            "drmedhigh": 11.6
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "标板": "DSC Labs Xyla 21",
+            "分析文件": "6008 × 3168"
+          },
+          "measuredOn": "2023-09-13"
+        }
+      ],
+      "notes": [
+        {
+          "at": 146,
+          "text": "同一图表对照 8K 和 6K 机型的基准 ISO 动态范围。"
+        }
+      ],
+      "aliases": [
+        "大疆",
+        "如影 4D 6K"
+      ],
+      "summaryAt": [
+        142,
+        150
+      ],
+      "batchName": "如影 4D 8K 片中对照",
+      "measuredOn": "2023-09-13",
+      "category": "camera"
+    }
+  ]
+}
