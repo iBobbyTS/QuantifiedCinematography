@@ -1717,5 +1717,49 @@
       0,
       100000
     ]
+  },
+  "ciex": {
+    "name": "CIE 1931 x",
+    "unit": "",
+    "group": "色光还原",
+    "detail": "CIE 1931 xy 色度坐标中的 x。与同一颜色的 y 配对查看。",
+    "short": "色度 x",
+    "range": [
+      0,
+      1
+    ]
+  },
+  "ciey": {
+    "name": "CIE 1931 y",
+    "unit": "",
+    "group": "色光还原",
+    "detail": "CIE 1931 xy 色度坐标中的 y。描述色度，不能用作亮度。",
+    "short": "色度 y",
+    "range": [
+      0,
+      1
+    ]
+  },
+  "fixturecharge": {
+    "name": "充满用时",
+    "unit": "s",
+    "group": "灯光续航",
+    "detail": "由电量耗尽充至满电的用时。",
+    "short": "充电时长",
+    "range": [
+      1,
+      1000000
+    ]
+  },
+  "fixtureruntime": {
+    "name": "连续点亮时长",
+    "unit": "s",
+    "group": "灯光续航",
+    "detail": "电池供电下持续点亮至熄灭的时间，按片中设定分别记录。",
+    "short": "续航",
+    "range": [
+      1,
+      1000000
+    ]
   }
 }
