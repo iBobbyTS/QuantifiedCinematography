@@ -360,7 +360,43 @@ test('review-only notes stay out of the catalog and exports, and author notes re
   assert.throws(() => validate(invalid))
 })
 
-import { indexCSV, sourceTimes } from '../src/library.ts'
+import { indexCSV, sourceTimes, sourceClips, filterClips } from '../src/library.ts'
+
+test('clip index retains all Bilibili timecodes and rows, including multiple devices on one frame', () => {
+  for (const video of all) {
+    const clips = sourceClips(video)
+    assert.deepEqual(
+      clips.map((c) => c.at),
+      sourceTimes(video),
+    )
+    assert.equal(
+      clips.flatMap((c) => c.entries).length,
+      video.devices.reduce((sum, d) => sum + d.measurements.length, 0),
+    )
+    for (const { at, entries } of clips) {
+      assert.ok(entries.every((e) => e.row.at === at))
+    }
+  }
+})
+test('clip search matches the author-corrected value, source time and conditions on the same row', () => {
+  const index = sourceClips(all.find((v) => v.bvid === 'BV1cj411x7hK')!)
+  for (const query of [
+    '5.4k Premista 28.25',
+    'GFX100 08:33',
+    '传感器读出 513秒',
+    '28.25ms',
+    '２８．２５ ms',
+  ]) {
+    assert.deepEqual(
+      filterClips(index, query).map((c) => c.at),
+      [513],
+      query,
+    )
+  }
+  for (const query of ['08:33 28.28', '08:33 38.83', 'Premista 26.05 5.4K']) {
+    assert.deepEqual(filterClips(index, query), [], query)
+  }
+})
 test('co-authored tests keep credits and exclude other chapters', () => {
   const one = fixture('part', '2026-02-01', { snr1: 12 }, 22)
   const collaboration = { uploader: '联合作者', start: 22, end: 61 }

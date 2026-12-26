@@ -1,0 +1,63 @@
+import { test, expect } from '@playwright/test'
+
+test('find author-corrected clips by field, keep the exact filter and return to the source list', async ({
+  page,
+}, info) => {
+  await page.setViewportSize({ width: 320, height: 700 })
+  await page.goto('/#/videos')
+  await page.getByRole('button', { name: '相机与电影机', exact: true }).click()
+  const query = page.locator('.source-filters input')
+  await query.fill('BV1cj411x7hK')
+  const open = page.getByRole('button', { name: /片段目录 · / })
+  await expect(open).toHaveCount(1)
+  await open.click()
+  const dialog = page.getByRole('dialog', { name: '实测片段目录' })
+  await expect(dialog).toBeVisible()
+  const input = dialog.getByRole('textbox')
+  await input.fill('Premista 28.25')
+  const hit = dialog.locator('.clip-item')
+  await expect(hit).toHaveCount(1)
+  await expect(hit).toContainText('5.4K 17:9')
+  await expect(hit).toContainText('28.25')
+  await expect(hit).toContainText('画面字幕')
+  await expect(hit).toHaveAttribute('href', 'https://www.bilibili.com/video/BV1cj411x7hK/?t=513')
+  await expect(dialog.locator('.clip-time')).toContainText('08:33')
+  await page.reload()
+  await expect(input).toHaveValue('Premista 28.25')
+  await expect(hit).toHaveAttribute('href', /\?t=513$/)
+  await expect(dialog.locator('.clip-list')).toBeVisible()
+  expect(await dialog.evaluate((el) => el.scrollWidth <= el.clientWidth)).toBe(true)
+  if (process.env.CAPTURE) await dialog.screenshot({ path: info.outputPath('clips-mobile.png') })
+  await input.fill('28.28 08:33')
+  await expect(hit).toHaveCount(0)
+  await dialog.getByRole('button', { name: '清除搜索', exact: true }).last().click()
+  await expect(input).toHaveValue('')
+  await page.keyboard.press('Escape')
+  await expect(dialog).not.toBeVisible()
+  expect(page.url()).not.toContain('clips=')
+  await expect(query).toHaveValue('BV1cj411x7hK')
+  await expect(page.locator('.video-list article')).toHaveCount(1)
+  await page.reload()
+  await expect(query).toHaveValue('BV1cj411x7hK')
+  await expect(page.getByRole('button', { name: '相机与电影机', exact: true })).toHaveAttribute(
+    'aria-pressed',
+    'true',
+  )
+})
+
+test('clip directory exposes every specimen shown at the same second', async ({ page }, info) => {
+  await page.goto('/#/videos?clips=BV1D9ySzsEUg&find=00%3A18')
+  const dialog = page.getByRole('dialog', { name: '实测片段目录' })
+  await expect(dialog.locator('.clip')).toHaveCount(1)
+  await dialog.locator('summary').click()
+  await expect(dialog.locator('.clip-item')).toHaveCount(22)
+  const links = await dialog
+    .locator('.clip-item')
+    .evaluateAll((as) => as.map((a) => a.getAttribute('href')))
+  expect(links.every((url) => url === 'https://www.bilibili.com/video/BV1D9ySzsEUg/?t=18')).toBe(true)
+  if (process.env.CAPTURE) await dialog.screenshot({ path: info.outputPath('clips-desktop.png') })
+  await dialog.getByRole('textbox').fill('ALEXA 35 00:18')
+  await expect(dialog.locator('.clip-item').first()).toContainText('ALEXA 35')
+  await dialog.getByRole('button', { name: '关闭' }).click()
+  await expect(page).toHaveURL(/#\/videos$/)
+})

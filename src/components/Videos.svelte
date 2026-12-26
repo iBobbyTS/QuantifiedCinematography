@@ -2,7 +2,10 @@
   import ArrowUpRight from '@lucide/svelte/icons/arrow-up-right'
   import ChevronRight from '@lucide/svelte/icons/chevron-right'
   import Download from '@lucide/svelte/icons/download'
+  import ListVideo from '@lucide/svelte/icons/list-video'
   import { type Video, type Category, categories } from '../schema'
+  import type { ReportView } from '../reportView'
+  import ClipIndex from './ClipIndex.svelte'
   import { indexCSV, searchVideo, sourceTimes, timestamp } from '../library'
   import { download } from './shared'
   import Collaboration from './Collaboration.svelte'
@@ -10,9 +13,13 @@
   import NoResults from './NoResults.svelte'
   import SearchField from './SearchField.svelte'
   import Source from './Source.svelte'
-  let { videos }: { videos: Video[] } = $props()
-  let q = $state('')
-  let category = $state<Category | ''>('')
+  let { videos, view }: { videos: Video[]; view: ReportView } = $props()
+  let q = $derived(view.params.get('q') ?? '')
+  let selected = $derived(view.params.get('category') ?? '')
+  let category: Category | '' = $derived(
+    Object.hasOwn(categories, selected) ? (selected as Category) : '',
+  )
+  let episode = $derived(videos.find((v) => v.bvid === view.params.get('clips') && v.devices.length))
   let results = $derived(
     videos.filter(
       (v) =>
@@ -40,8 +47,8 @@
   <p class="subtitle">只收录家硕在 B 站的实测。点击标题直达首个收录片段，用时间码逐段核对。</p>
 </div>
 <div class="toolbar source-filters">
-  <CategoryTabs {category} setCategory={(c) => (category = c)} />
-  <SearchField value={q} set={(v) => (q = v)} placeholder="标题、型号、条件或 BV 号" />
+  <CategoryTabs {category} setCategory={(c) => view.update({ category: c })} />
+  <SearchField value={q} set={(v) => view.update({ q: v })} placeholder="标题、型号、条件或 BV 号" />
 </div>
 <div class="between">
   <div class="index-actions">
@@ -75,22 +82,24 @@
       </div>
       <div class="times">
         {#each times.slice(0, 4) as t}<Source at={t} source={v} />{/each}
-        {#if times.length > 4}
-          <details>
-            <summary>其余 {times.length - 4} 段</summary>{#each times.slice(4) as t}<Source
-                at={t}
-                source={v}
-              />{/each}
-          </details>
-        {/if}
+        <button
+          class="link open-clips"
+          aria-haspopup="dialog"
+          aria-label={'片段目录 · ' + v.title}
+          onclick={() => view.update({ clips: v.bvid, find: undefined })}
+        >
+          <ListVideo size={16} />片段目录 · {times.length}
+        </button>
       </div>
     </article>
   {/each}
 </div>
+{#if episode}
+  {#key episode.bvid}
+    <ClipIndex video={episode} {view} />
+  {/key}
+{/if}
 {#if !results.length}<NoResults
     caption="未找到匹配的原片"
-    reset={() => {
-      q = ''
-      category = ''
-    }}
+    reset={() => view.update({ q: undefined, category: undefined })}
   />{/if}

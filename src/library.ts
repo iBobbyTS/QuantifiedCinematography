@@ -1,4 +1,4 @@
-import { metrics } from './metrics.ts'
+import { formatValue, metrics } from './metrics.ts'
 import {
   videoSchema,
   categories,
@@ -496,6 +496,50 @@ export function csv(data: Run[]) {
 }
 export function sourceTimes(v: Video) {
   return [...new Set(v.devices.flatMap((d) => d.measurements.map((t) => t.at)))].sort((a, b) => a - b)
+}
+// Keep episode order within a frame. A compilation, for example, can show many
+// cameras at one second. Filter individual rows so terms cannot cross devices.
+export function sourceClips(video: Video) {
+  const index = new Map<number, { device: Device; row: Measurement; words: string }[]>()
+  for (const device of video.devices) {
+    for (const row of device.measurements) {
+      const labels = [
+        ...keywords(device, [row]),
+        timestamp(row.at),
+        row.at + 's',
+        row.at + '秒',
+        ...Object.entries(row.values).flatMap(([id, n]) => [
+          metrics[id].short,
+          n + metrics[id].unit,
+          formatValue(n) + metrics[id].unit,
+        ]),
+      ]
+      const words = labels.map(clipTerm).join(' ')
+      if (!index.has(row.at)) index.set(row.at, [])
+      index.get(row.at)!.push({ device, row, words })
+    }
+  }
+  return [...index].sort(([a], [b]) => a - b).map(([at, entries]) => ({ at, entries }))
+}
+function clipTerm(text: string) {
+  // Preserve decimal points, times and exposure signs. Model names still
+  // accept full-width forms, mixed case, spacing and the multiplication sign.
+  return text
+    .normalize('NFKC')
+    .toLowerCase()
+    .replace(/[×]/g, 'x')
+    .replace(/[–—−]/g, '-')
+    .replace(/[\s·_]/g, '')
+}
+export function filterClips(clips: ReturnType<typeof sourceClips>, query: string) {
+  const terms = query.trim().split(/\s+/).map(clipTerm).filter(Boolean)
+  if (!terms.length) return clips
+  return clips
+    .map(({ at, entries }) => ({
+      at,
+      entries: entries.filter(({ words }) => terms.every((t) => words.includes(t))),
+    }))
+    .filter((group) => group.entries.length)
 }
 export function indexCSV(videos: Video[]) {
   return toCSV([

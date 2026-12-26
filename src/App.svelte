@@ -236,7 +236,7 @@
     {:else if page === 'compare'}
       <Compare {chosen} selection={actions} {items} clear={() => change([])} />
     {:else if page === 'videos'}
-      <Videos {videos} />
+      <Videos {videos} {view} />
     {:else if page === 'entry'}
       {#await entry()}
         <p>载入录入表单…</p>

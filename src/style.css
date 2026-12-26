@@ -1510,8 +1510,7 @@ td:hover {
   flex-wrap: wrap;
   margin: 8px 0;
 }
-.device-links a,
-.times summary {
+.device-links a {
   font-size: 13px;
   color: var(--muted);
 }
@@ -1521,11 +1520,92 @@ td:hover {
   justify-content: end;
   align-items: center;
 }
-.times details {
-  text-align: right;
+.open-clips {
+  font-size: 13px;
+  color: var(--accent);
+  padding-block: 5px;
 }
-.times details a {
-  margin: 4px 0 0 5px;
+.clip-index .search-field {
+  width: 100%;
+}
+.clip-index p .source {
+  color: var(--fg);
+  overflow-wrap: anywhere;
+}
+.clip-count {
+  margin-block: 14px 8px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.clip-list {
+  max-height: min(42dvh, 510px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+}
+.clip {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 16px;
+  border-top: 1px solid var(--line);
+  padding: 14px 6px 14px 0;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.clip-time {
+  display: flex;
+  align-self: start;
+  align-items: center;
+  gap: 4px;
+  color: var(--accent);
+  font: 500 13px/1.65 var(--mono);
+}
+.clip-item {
+  display: grid;
+  gap: 4px;
+  line-height: 1.6;
+}
+.clip-label,
+.clip summary {
+  color: var(--muted);
+  font-size: 12px;
+}
+.clip summary {
+  margin-top: 6px;
+  cursor: pointer;
+}
+.clip details .clip-item {
+  margin-top: 12px;
+}
+.clip-values {
+  display: flex;
+  gap: 0 14px;
+  flex-wrap: wrap;
+  color: var(--muted);
+}
+.clip-values b {
+  font-family: var(--mono);
+  font-weight: 500;
+  color: var(--fg);
+  margin-left: 4px;
+  white-space: nowrap;
+}
+.clip-item:hover strong,
+.clip summary:hover,
+.clip-index p .source:hover {
+  color: var(--accent);
+}
+@media (max-width: 420px) {
+  .clip {
+    gap: 9px;
+  }
+  .clip-time {
+    gap: 1px;
+    font-size: 12px;
+  }
+  .clip-list {
+    max-height: 37dvh;
+  }
 }
 .compare-top,
 .compare-grid {
