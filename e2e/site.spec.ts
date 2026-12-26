@@ -460,3 +460,30 @@ test('noise reduction curves keep the original timestamp when changing the proce
   await expect(value).toContainText('14.9')
   await expect(value).toHaveAttribute('href', /t=856$/)
 })
+test('thermal test shows the clock value beside seconds and leaves alarm bounds separate', async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 360, height: 780 })
+  await page.goto('/#/device/sony-zv-e1?metric=thermalstop')
+  const plot = page.locator('.plot-value').filter({ hasText: '56 分 30 秒' })
+  await expect(plot).toContainText('3390')
+  await expect(plot).toHaveAttribute('href', /BV1Wj411c7nG\/\?t=292$/)
+  await expect(page.locator('.plot-value').filter({ hasText: '19 分钟' })).toHaveAttribute(
+    'href',
+    /BV1Wj411c7nG\/\?t=358$/,
+  )
+  await page.getByRole('button', { name: '数据表', exact: true }).click()
+  const row = page.locator('.report-data tbody tr').filter({ hasText: '135 分钟' })
+  await expect(row).toContainText('84 分钟')
+  await expect(row).toContainText('85 分钟')
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy()
+})
+test('a map-only comparison opens without requiring synthetic chart averages', async ({ page }) => {
+  await page.goto('/#/device/sony-a6300')
+  await expect(page.locator('.map h2')).toHaveText('画面分布')
+  const points = page.locator('.map .region-cross a')
+  await expect(points).toHaveCount(4)
+  await expect(points.first()).toHaveAttribute('href', /BV1Az4y1773t\/\?t=578$/)
+  await expect(points.nth(1)).toContainText('709')
+  await expect(page.locator('.report-data')).toHaveCount(0)
+})

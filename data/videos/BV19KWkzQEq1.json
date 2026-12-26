@@ -227,7 +227,12 @@
           },
           "conditions": {
             "基准 ISO": "800",
-            "帧率": "25p"
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "original": {
+            "bvid": "BV1Pj411Q7Q4",
+            "at": 193
           }
         }
       ],
@@ -241,6 +246,7 @@
         "尼康",
         "Z 8"
       ],
+      "reprint": true,
       "batchName": "ZR 片中对照",
       "summaryAt": [
         74

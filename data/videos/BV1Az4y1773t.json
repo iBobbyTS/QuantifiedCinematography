@@ -1,0 +1,884 @@
+{
+  "bvid": "BV1Az4y1773t",
+  "title": "这才是年轻人的第一台摄影机！索尼a6700首发评测",
+  "date": "2023-07-12",
+  "duration": 1499.775,
+  "category": "camera",
+  "devices": [
+    {
+      "id": "sony-a6700",
+      "brand": "Sony",
+      "model": "α6700",
+      "type": "APS-C 无反相机",
+      "cover": 60,
+      "summary": "4K 25p、基准 ISO 800 的 SNR=2 为 12.8 档，后期降噪后为 13.6 档。4K 25p 和 50p 读出时间同为 15.82 ms。",
+      "measurements": [
+        {
+          "at": 150,
+          "label": "无损压缩 RAW",
+          "values": {
+            "burstshots": 32,
+            "buffersec": 4
+          },
+          "conditions": {
+            "存储卡": "Sony V90 SD"
+          }
+        },
+        {
+          "at": 150,
+          "label": "压缩 RAW",
+          "values": {
+            "burstshots": 80,
+            "buffersec": 4
+          },
+          "conditions": {
+            "存储卡": "Sony V90 SD"
+          }
+        },
+        {
+          "at": 150,
+          "label": "无损压缩 RAW + JPEG",
+          "values": {
+            "burstshots": 24,
+            "buffersec": 5
+          },
+          "conditions": {
+            "存储卡": "Sony V90 SD"
+          }
+        },
+        {
+          "at": 150,
+          "label": "压缩 RAW + JPEG",
+          "values": {
+            "burstshots": 50,
+            "buffersec": 5
+          },
+          "conditions": {
+            "存储卡": "Sony V90 SD"
+          }
+        },
+        {
+          "at": 268,
+          "label": "4K XAVC S-I",
+          "values": {
+            "snr2": 12.8,
+            "snr1": 14.1,
+            "slope": 16.3,
+            "drhigh": 9.18,
+            "drmedhigh": 11.2
+          },
+          "conditions": {
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "基准 ISO": "800"
+          },
+          "measuredOn": "2023-06-16"
+        },
+        {
+          "at": 336,
+          "label": "4K XAVC S-I",
+          "values": {
+            "snr2": 13.6,
+            "snr1": 14.7,
+            "slope": 16.3,
+            "drhigh": 10.2,
+            "drmedhigh": 11.9
+          },
+          "conditions": {
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "基准 ISO": "800",
+            "后期降噪": "5.4"
+          },
+          "measuredOn": "2023-07-01",
+          "note": "此帧左侧字幕写作 FX3。分析文件名标明 Sony6700 和 denoise5.4，随后汇总图也将该组读数列为 α6700 降噪后。",
+          "noteAt": 339
+        },
+        {
+          "at": 409,
+          "label": "4K XAVC S-I",
+          "values": {
+            "snr2": 10.8,
+            "snr1": 12.2,
+            "slope": 15.9,
+            "drhigh": 8.27,
+            "drmedhigh": 9.66
+          },
+          "conditions": {
+            "帧率": "100p",
+            "标板": "DSC Labs Xyla 21",
+            "基准 ISO": "800"
+          },
+          "measuredOn": "2023-06-16",
+          "note": "按左侧标注录入 XAVC S-I 4K 100p，图顶分析文件名中另有 HS4K 字样，编码标注存在差异。"
+        },
+        {
+          "at": 437,
+          "label": "4K XAVC S-I",
+          "values": {
+            "snr2": 12.6,
+            "snr1": 14,
+            "slope": 16.1,
+            "drhigh": 8.4,
+            "drmedhigh": 10.8
+          },
+          "conditions": {
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "基准 ISO": "2500"
+          },
+          "measuredOn": "2023-06-16"
+        },
+        {
+          "at": 445,
+          "label": "ISO 汇总",
+          "values": {
+            "snr2": 12.8,
+            "snr1": 14.1
+          },
+          "conditions": {
+            "ISO": "800",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "note": "不同 ISO 的对照柱状图，没有分列帧率或编码。"
+        },
+        {
+          "at": 445,
+          "label": "ISO 汇总",
+          "values": {
+            "snr2": 12.1,
+            "snr1": 13.5
+          },
+          "conditions": {
+            "ISO": "2000",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "note": "不同 ISO 的对照柱状图，没有分列帧率或编码。"
+        },
+        {
+          "at": 445,
+          "label": "ISO 汇总",
+          "values": {
+            "snr2": 12.6,
+            "snr1": 14
+          },
+          "conditions": {
+            "ISO": "2500",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "note": "不同 ISO 的对照柱状图，没有分列帧率或编码。"
+        },
+        {
+          "at": 445,
+          "label": "ISO 汇总",
+          "values": {
+            "snr2": 12.3,
+            "snr1": 13.9
+          },
+          "conditions": {
+            "ISO": "3200",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "note": "不同 ISO 的对照柱状图，没有分列帧率或编码。"
+        },
+        {
+          "at": 381,
+          "label": "人像高光拉回",
+          "values": {
+            "pullplus": 5
+          },
+          "conditions": {
+            "基准": "右侧脸颊反射式测光"
+          },
+          "note": "在 +6 EV 时开始损失细节。",
+          "kind": "subtitle",
+          "noteAt": 389
+        },
+        {
+          "at": 485,
+          "label": "人像噪声",
+          "values": {
+            "noiseiso": 12800
+          },
+          "kind": "subtitle"
+        },
+        {
+          "at": 505,
+          "label": "夜景降噪",
+          "values": {
+            "usableiso": 12800
+          },
+          "conditions": {
+            "处理": "后期降噪",
+            "交付": "HD"
+          },
+          "kind": "subtitle"
+        },
+        {
+          "at": 525,
+          "label": "4K XAVC S-I",
+          "values": {
+            "readout": 15.82
+          },
+          "conditions": {
+            "频闪灯": "1000 Hz LED",
+            "帧率": "25p"
+          }
+        },
+        {
+          "at": 525,
+          "label": "4K XAVC S-I",
+          "values": {
+            "readout": 15.82
+          },
+          "conditions": {
+            "频闪灯": "1000 Hz LED",
+            "帧率": "50p"
+          }
+        },
+        {
+          "at": 549,
+          "label": "HD XAVC S-I",
+          "values": {
+            "readout": 6.84
+          },
+          "conditions": {
+            "频闪灯": "1000 Hz LED",
+            "帧率": "25p"
+          }
+        },
+        {
+          "at": 549,
+          "label": "HD XAVC S-I",
+          "values": {
+            "readout": 6.84
+          },
+          "conditions": {
+            "频闪灯": "1000 Hz LED",
+            "帧率": "50p"
+          }
+        },
+        {
+          "at": 586,
+          "label": "HD",
+          "values": {},
+          "conditions": {
+            "帧率": "25p"
+          },
+          "note": "原图右侧被裁切，按图中各区域的 MTF50 读数记录，不估算加权摘要。",
+          "roi": [
+            775,
+            689,
+            666,
+            746,
+            793,
+            680,
+            697,
+            788,
+            732,
+            696,
+            693,
+            767,
+            801,
+            694,
+            692,
+            774,
+            766,
+            689,
+            667,
+            760,
+            784,
+            683,
+            688,
+            784,
+            817,
+            682,
+            691,
+            803,
+            823,
+            698,
+            693,
+            794,
+            822,
+            691,
+            703,
+            796,
+            806,
+            669,
+            696,
+            799,
+            750,
+            672,
+            669,
+            787,
+            818,
+            684,
+            678,
+            812,
+            782,
+            672,
+            696,
+            815,
+            836,
+            685,
+            675,
+            786,
+            775,
+            666,
+            665,
+            799
+          ]
+        },
+        {
+          "at": 640,
+          "label": "XAVC S-I",
+          "values": {
+            "thermalalarm": 1705,
+            "thermalstop": 1810,
+            "thermalagain": 75
+          },
+          "conditions": {
+            "帧率": "25p",
+            "环境温度": "25 °C",
+            "过热温度": "高",
+            "翻转屏": "打开",
+            "主动冷却时间": "1 小时"
+          }
+        },
+        {
+          "at": 640,
+          "label": "XAVC S-I",
+          "values": {
+            "thermalalarm": 1320,
+            "thermalstop": 1414,
+            "thermalagain": 88
+          },
+          "conditions": {
+            "帧率": "50p",
+            "环境温度": "25 °C",
+            "过热温度": "高",
+            "翻转屏": "打开",
+            "主动冷却时间": "1 小时"
+          }
+        },
+        {
+          "at": 640,
+          "label": "XAVC S",
+          "values": {
+            "thermalalarm": 2124,
+            "thermalstop": 2413,
+            "thermalagain": 253
+          },
+          "conditions": {
+            "帧率": "50p",
+            "环境温度": "25 °C",
+            "过热温度": "高",
+            "翻转屏": "打开",
+            "主动冷却时间": "1 小时"
+          }
+        },
+        {
+          "at": 645,
+          "label": "XAVC S-I",
+          "values": {
+            "thermalalarm": 1192,
+            "thermalstop": 1313,
+            "thermalagain": 111
+          },
+          "conditions": {
+            "帧率": "25p",
+            "环境温度": "35 °C",
+            "过热温度": "高",
+            "翻转屏": "打开",
+            "主动冷却时间": "1 小时"
+          }
+        },
+        {
+          "at": 645,
+          "label": "XAVC S-I",
+          "values": {
+            "thermalalarm": 739,
+            "thermalstop": 796,
+            "thermalagain": 65
+          },
+          "conditions": {
+            "帧率": "50p",
+            "环境温度": "35 °C",
+            "过热温度": "高",
+            "翻转屏": "打开",
+            "主动冷却时间": "1 小时"
+          }
+        },
+        {
+          "at": 645,
+          "label": "XAVC S",
+          "values": {
+            "thermalalarm": 1424,
+            "thermalstop": 1535,
+            "thermalagain": 95
+          },
+          "conditions": {
+            "帧率": "25p",
+            "环境温度": "35 °C",
+            "过热温度": "高",
+            "翻转屏": "打开",
+            "主动冷却时间": "1 小时"
+          }
+        },
+        {
+          "at": 645,
+          "label": "XAVC S",
+          "values": {
+            "thermalalarm": 885,
+            "thermalstop": 960,
+            "thermalagain": 76
+          },
+          "conditions": {
+            "帧率": "50p",
+            "环境温度": "35 °C",
+            "过热温度": "高",
+            "翻转屏": "打开",
+            "主动冷却时间": "1 小时"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 150,
+          "text": "使用 Sony V90 SD 卡时，JPEG 连拍栏为“无限制”，清空时间为“无感知”。"
+        },
+        {
+          "at": 357,
+          "text": "用人像右侧脸颊的反射式测光值作基准。"
+        },
+        {
+          "at": 475,
+          "text": "ISO 3200 时出现轻微偏色。"
+        },
+        {
+          "at": 490,
+          "text": "作者认为 ISO 25600 和 32000 的画面已接近不可用。"
+        },
+        {
+          "at": 529,
+          "text": "四机汇总图将 4K 读出时间取到小数点后一位，标为 15.8 ms。"
+        },
+        {
+          "at": 586,
+          "text": "HD 25p 的横纵读数比 α6300 更接近，片中认为没有明显跳行。"
+        },
+        {
+          "at": 640,
+          "text": "25 °C 时 XAVC S 25p 录到卡满，没有过热报警。"
+        }
+      ],
+      "aliases": [
+        "索尼",
+        "A6700",
+        "ILCE-6700"
+      ],
+      "summaryAt": [
+        268,
+        336,
+        339,
+        525
+      ],
+      "category": "camera"
+    },
+    {
+      "id": "sony-fx3",
+      "brand": "Sony",
+      "model": "FX3",
+      "type": "全画幅电影机",
+      "summary": "基准 ISO 800 下 4K 25p 的 SNR=2 为 13.9 档。同片滚动快门横向对照中读出时间为 8.7 ms。",
+      "measurements": [
+        {
+          "at": 292,
+          "label": "4K XAVC S-I",
+          "values": {
+            "snr2": 13.9,
+            "snr1": 14.9,
+            "slope": 16.1,
+            "drhigh": 10.6,
+            "drmedhigh": 12.4
+          },
+          "conditions": {
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "基准 ISO": "800"
+          },
+          "measuredOn": "2023-07-01"
+        },
+        {
+          "at": 529,
+          "label": "滚动快门对照",
+          "values": {
+            "readout": 8.7
+          },
+          "conditions": {
+            "频闪灯": "1000 Hz LED"
+          },
+          "note": "同图对照未逐机标明帧率与编码。"
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "索尼",
+        "ILME-FX3"
+      ],
+      "summaryAt": [
+        292,
+        529
+      ],
+      "batchName": "α6700 片中对照",
+      "category": "camera"
+    },
+    {
+      "id": "sony-a6300",
+      "brand": "Sony",
+      "model": "α6300",
+      "type": "APS-C 无反相机",
+      "summary": "HD 25p 对照中，标板中心方块上、左、右、下四边分别读到 422、709、725 和 424 LW/PH。",
+      "measurements": [
+        {
+          "at": 578,
+          "label": "HD",
+          "values": {},
+          "conditions": {
+            "帧率": "25p"
+          },
+          "note": "原图右侧被裁切，按图中各区域的 MTF50 读数记录，不估算加权摘要。",
+          "roi": [
+            403,
+            666,
+            681,
+            409,
+            421,
+            710,
+            700,
+            423,
+            417,
+            702,
+            723,
+            420,
+            427,
+            691,
+            709,
+            417,
+            416,
+            702,
+            684,
+            423,
+            408,
+            681,
+            676,
+            415,
+            421,
+            696,
+            711,
+            419,
+            422,
+            709,
+            725,
+            424,
+            423,
+            715,
+            706,
+            427,
+            419,
+            698,
+            695,
+            417,
+            397,
+            667,
+            666,
+            409,
+            403,
+            699,
+            698,
+            412,
+            402,
+            711,
+            706,
+            414,
+            409,
+            695,
+            696,
+            409,
+            407,
+            691,
+            694,
+            413
+          ]
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "索尼",
+        "A6300"
+      ],
+      "summaryAt": [
+        578
+      ],
+      "batchName": "α6700 片中对照",
+      "category": "camera"
+    },
+    {
+      "id": "canon-c70",
+      "brand": "Canon",
+      "model": "EOS C70",
+      "type": "Super 35 电影机",
+      "summary": "在 1000 Hz LED 频闪读出测试对照表中，C70 的读出时间为 15.6 ms。",
+      "measurements": [
+        {
+          "at": 529,
+          "label": "滚动快门对照",
+          "values": {
+            "readout": 15.6
+          },
+          "conditions": {
+            "频闪灯": "1000 Hz LED"
+          },
+          "note": "同图对照未逐机标明帧率与编码。"
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "佳能",
+        "Cinema EOS"
+      ],
+      "summaryAt": [
+        529
+      ],
+      "batchName": "α6700 片中对照",
+      "reprint": true,
+      "category": "camera"
+    },
+    {
+      "id": "panasonic-s5-ii",
+      "brand": "Panasonic",
+      "model": "S5 II",
+      "type": "全画幅无反相机",
+      "summary": "在 1000 Hz LED 频闪读出测试对照表中，S5 II 的读出时间为 22 ms。",
+      "measurements": [
+        {
+          "at": 529,
+          "label": "滚动快门对照",
+          "values": {
+            "readout": 22
+          },
+          "conditions": {
+            "频闪灯": "1000 Hz LED"
+          },
+          "note": "同图对照未逐机标明帧率与编码。"
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "松下",
+        "S5M2",
+        "S5MK2",
+        "Lumix"
+      ],
+      "summaryAt": [
+        529
+      ],
+      "batchName": "α6700 片中对照",
+      "reprint": true,
+      "category": "camera"
+    },
+    {
+      "id": "sony-fe-70-200-f4-macro-g-ii",
+      "brand": "Sony",
+      "model": "FE 70–200mm F4 Macro G OSS II",
+      "type": "全画幅变焦镜头",
+      "cover": 1260,
+      "summary": "70 mm 端四档光圈中 F5.6 的中心分辨率最高，为 2645 LW/PH。同光圈下 200 mm 端为 2417 LW/PH。",
+      "measurements": [
+        {
+          "at": 1291,
+          "label": "中心分辨率",
+          "values": {
+            "rescenter": 2563
+          },
+          "conditions": {
+            "焦距": "70 mm",
+            "光圈": "F4",
+            "标板": "ISO 12233:2017 eSFR",
+            "机身": "Sony α7R V"
+          }
+        },
+        {
+          "at": 1291,
+          "label": "中心分辨率",
+          "values": {
+            "rescenter": 2645
+          },
+          "conditions": {
+            "焦距": "70 mm",
+            "光圈": "F5.6",
+            "标板": "ISO 12233:2017 eSFR",
+            "机身": "Sony α7R V"
+          }
+        },
+        {
+          "at": 1291,
+          "label": "中心分辨率",
+          "values": {
+            "rescenter": 1972
+          },
+          "conditions": {
+            "焦距": "70 mm",
+            "光圈": "F8",
+            "标板": "ISO 12233:2017 eSFR",
+            "机身": "Sony α7R V"
+          }
+        },
+        {
+          "at": 1291,
+          "label": "中心分辨率",
+          "values": {
+            "rescenter": 1506
+          },
+          "conditions": {
+            "焦距": "70 mm",
+            "光圈": "F11",
+            "标板": "ISO 12233:2017 eSFR",
+            "机身": "Sony α7R V"
+          }
+        },
+        {
+          "at": 1299,
+          "label": "中心分辨率",
+          "values": {
+            "rescenter": 2029
+          },
+          "conditions": {
+            "焦距": "100 mm",
+            "光圈": "F5.6",
+            "标板": "ISO 12233:2017 eSFR",
+            "机身": "Sony α7R V"
+          }
+        },
+        {
+          "at": 1299,
+          "label": "中心分辨率",
+          "values": {
+            "rescenter": 2019
+          },
+          "conditions": {
+            "焦距": "135 mm",
+            "光圈": "F5.6",
+            "标板": "ISO 12233:2017 eSFR",
+            "机身": "Sony α7R V"
+          }
+        },
+        {
+          "at": 1299,
+          "label": "中心分辨率",
+          "values": {
+            "rescenter": 2417
+          },
+          "conditions": {
+            "焦距": "200 mm",
+            "光圈": "F5.6",
+            "标板": "ISO 12233:2017 eSFR",
+            "机身": "Sony α7R V"
+          }
+        },
+        {
+          "at": 1331,
+          "label": "棋盘格畸变",
+          "values": {
+            "smiaindex": 0.0342
+          },
+          "conditions": {
+            "焦距": "70 mm",
+            "光圈": "F8",
+            "校正": "机内校正后",
+            "机身": "Sony α7R V"
+          },
+          "note": "按原图指数记，正为桶形，负为枕形。"
+        },
+        {
+          "at": 1331,
+          "label": "棋盘格畸变",
+          "values": {
+            "smiaindex": 0.015
+          },
+          "conditions": {
+            "焦距": "100 mm",
+            "光圈": "F8",
+            "校正": "机内校正后",
+            "机身": "Sony α7R V"
+          },
+          "note": "按原图指数记，正为桶形，负为枕形。"
+        },
+        {
+          "at": 1331,
+          "label": "棋盘格畸变",
+          "values": {
+            "smiaindex": -0.000306
+          },
+          "conditions": {
+            "焦距": "135 mm",
+            "光圈": "F8",
+            "校正": "机内校正后",
+            "机身": "Sony α7R V"
+          },
+          "note": "按原图指数记，正为桶形，负为枕形。"
+        },
+        {
+          "at": 1331,
+          "label": "棋盘格畸变",
+          "values": {
+            "smiaindex": -0.0223
+          },
+          "conditions": {
+            "焦距": "200 mm",
+            "光圈": "F8",
+            "校正": "机内校正后",
+            "机身": "Sony α7R V"
+          },
+          "note": "按原图指数记，正为桶形，负为枕形。"
+        }
+      ],
+      "notes": [
+        {
+          "at": 1283,
+          "text": "分辨率测试使用 α7R V 机身，S-Log3 转线性。"
+        },
+        {
+          "at": 1299,
+          "text": "焦距对照图中的 70 mm F5.6 与前一张光圈对照图为同一读数。"
+        },
+        {
+          "at": 1319,
+          "text": "棋盘格测试从 70 mm 开始，开启机内畸变校正。"
+        },
+        {
+          "at": 1339,
+          "text": "100 mm F4 的标板局部放大，作者认为横向色散很轻。"
+        },
+        {
+          "at": 1347,
+          "text": "最近对焦距离下观察 135 mm F4 的轴向色散。"
+        },
+        {
+          "at": 1355,
+          "text": "关闭机内呼吸补偿，从最近对焦位置拉焦观察视角变化。"
+        }
+      ],
+      "aliases": [
+        "索尼",
+        "SEL70200G2",
+        "小三元"
+      ],
+      "category": "lens",
+      "summaryAt": [
+        1291,
+        1299
+      ]
+    }
+  ]
+}

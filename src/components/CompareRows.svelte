@@ -2,7 +2,7 @@
   import ArrowUpRight from '@lucide/svelte/icons/arrow-up-right'
   import Info from '@lucide/svelte/icons/info'
   import { conditionId, byMetric, metricIds, title, condition, timestamp } from '../library'
-  import { metrics, formatValue } from '../metrics'
+  import { durationLabel, metrics, formatValue } from '../metrics'
   import type { Run, Test } from '../schema'
   import ColourSamples from './ColourSamples.svelte'
   import ReadingNote from './ReadingNote.svelte'
@@ -74,6 +74,9 @@
                 <small>{title(runs[i])}</small>
                 <Source source={t.source} at={t.at} class="value">
                   {formatValue(v)} <small>{m.unit}</small>
+                  {#if durationLabel(m.unit, v)}<small class="duration-label">
+                      {durationLabel(m.unit, v)}
+                    </small>{/if}
                 </Source>
                 <Track value={v} {low} {high} />
                 <select

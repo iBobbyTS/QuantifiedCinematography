@@ -2,7 +2,7 @@
   import ArrowUpRight from '@lucide/svelte/icons/arrow-up-right'
   import type { Test } from '../schema'
   import { measurementsByCondition, condition, timestamp } from '../library'
-  import { metrics, formatValue } from '../metrics'
+  import { durationLabel, metrics, formatValue } from '../metrics'
   import Source from './Source.svelte'
   import ReadingNote from './ReadingNote.svelte'
   let { tests, ids }: { tests: Test[]; ids: string[] } = $props()
@@ -40,6 +40,9 @@
                   desc={metrics[id].name + ' ' + t.label}
                 >
                   <strong>{formatValue(t.values[id])}</strong>
+                  {#if durationLabel(metrics[id].unit, t.values[id])}<small class="duration-label">
+                      {durationLabel(metrics[id].unit, t.values[id])}
+                    </small>{/if}
                   <small>{t.date} {t.measuredOn ? '实测' : '发布'}</small>
                   <span>
                     {t.kind === 'voice' ? '口播 ' : t.kind === 'subtitle' ? '字幕 ' : ''}{timestamp(

@@ -1,0 +1,355 @@
+{
+  "bvid": "BV1Wj411c7nG",
+  "title": "梦中情机！索尼ZV-E1评测",
+  "date": "2023-04-10",
+  "duration": 1223.039,
+  "category": "camera",
+  "devices": [
+    {
+      "id": "sony-zv-e1",
+      "brand": "Sony",
+      "model": "ZV-E1",
+      "type": "全画幅无反相机",
+      "cover": 20,
+      "summary": "基准 ISO 640 和 12800 的 SNR=2 为 13.7、13.1 档。XAVC S-I 4K 25p 在室温组录到 56 分 30 秒，机身表面约 35 °C 时为 16 分 10 秒。",
+      "measurements": [
+        {
+          "at": 52,
+          "label": "4K",
+          "values": {
+            "snr2": 13.7,
+            "snr1": 14.7,
+            "slope": 15.5,
+            "drhigh": 10.6,
+            "drmedhigh": 12.4
+          },
+          "conditions": {
+            "基准 ISO": "640",
+            "分析文件": "3840 × 2160",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "measuredOn": "2023-04-08"
+        },
+        {
+          "at": 60,
+          "label": "4K",
+          "values": {
+            "snr2": 13.1,
+            "snr1": 14.3,
+            "slope": 15.7,
+            "drhigh": 8.77,
+            "drmedhigh": 11.1
+          },
+          "conditions": {
+            "基准 ISO": "12800",
+            "分析文件": "3840 × 2160",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "measuredOn": "2023-04-08"
+        },
+        {
+          "at": 110,
+          "label": "人像高光拉回",
+          "values": {
+            "pullplus": 6
+          },
+          "conditions": {
+            "测光": "右侧脸颊反射式"
+          },
+          "note": "两机使用同一测光基准设定 0 EV。",
+          "kind": "subtitle",
+          "noteAt": 107
+        },
+        {
+          "at": 134,
+          "label": "肤色曝光基准",
+          "values": {
+            "highlightmin": 3,
+            "highlightmax": 4
+          },
+          "conditions": {
+            "基准": "肤色正确曝光"
+          },
+          "note": "作者指出 FX3 和 ZV-E1 的肤色曝光高光空间相同。",
+          "kind": "subtitle",
+          "noteAt": 137
+        },
+        {
+          "at": 292,
+          "label": "4K XAVC S-I",
+          "values": {
+            "thermalalarm": 2810,
+            "thermalstop": 3390,
+            "thermalagain": 524
+          },
+          "conditions": {
+            "帧率": "25p",
+            "过热保护": "高",
+            "室温（表头）": "25 °C"
+          },
+          "note": "表头标为 25 °C，口述室温为 24 °C。",
+          "noteAt": 220
+        },
+        {
+          "at": 292,
+          "label": "4K XAVC S-I",
+          "values": {
+            "thermalalarm": 1675,
+            "thermalstop": 1800,
+            "thermalagain": 144
+          },
+          "conditions": {
+            "帧率": "50p",
+            "过热保护": "高",
+            "室温（表头）": "25 °C"
+          },
+          "note": "表头标为 25 °C，口述室温为 24 °C。",
+          "noteAt": 220
+        },
+        {
+          "at": 292,
+          "label": "4K XAVC S",
+          "values": {
+            "thermalalarmmin": 5040,
+            "thermalalarmmax": 5100,
+            "thermalstop": 8100,
+            "thermalagain": 1200
+          },
+          "conditions": {
+            "帧率": "25p",
+            "过热保护": "高",
+            "室温（表头）": "25 °C"
+          },
+          "note": "表头标为 25 °C，口述室温为 24 °C。",
+          "noteAt": 220
+        },
+        {
+          "at": 292,
+          "label": "4K XAVC S",
+          "values": {
+            "thermalalarm": 2160,
+            "thermalstop": 2395,
+            "thermalagain": 222
+          },
+          "conditions": {
+            "帧率": "50p",
+            "过热保护": "高",
+            "室温（表头）": "25 °C"
+          },
+          "note": "表头标为 25 °C，口述室温为 24 °C。",
+          "noteAt": 220
+        },
+        {
+          "at": 358,
+          "label": "4K XAVC S-I",
+          "values": {
+            "thermalalarm": 920,
+            "thermalstop": 970,
+            "thermalagain": 96
+          },
+          "conditions": {
+            "帧率": "25p",
+            "过热保护": "高",
+            "机身表面温度": "约 35 °C"
+          },
+          "note": "用空调直吹使机身表面达到约 35 °C，模拟夏天使用。",
+          "noteAt": 301
+        },
+        {
+          "at": 358,
+          "label": "4K XAVC S-I",
+          "values": {
+            "thermalalarm": 875,
+            "thermalstop": 927,
+            "thermalagain": 49
+          },
+          "conditions": {
+            "帧率": "50p",
+            "过热保护": "高",
+            "机身表面温度": "约 35 °C"
+          },
+          "note": "用空调直吹使机身表面达到约 35 °C，模拟夏天使用。",
+          "noteAt": 301
+        },
+        {
+          "at": 358,
+          "label": "4K XAVC S",
+          "values": {
+            "thermalalarm": 1194,
+            "thermalstop": 1369,
+            "thermalagain": 122
+          },
+          "conditions": {
+            "帧率": "25p",
+            "过热保护": "高",
+            "机身表面温度": "约 35 °C"
+          },
+          "note": "用空调直吹使机身表面达到约 35 °C，模拟夏天使用。",
+          "noteAt": 301
+        },
+        {
+          "at": 358,
+          "label": "4K XAVC S",
+          "values": {
+            "thermalalarm": 1060,
+            "thermalstop": 1140,
+            "thermalagain": 73
+          },
+          "conditions": {
+            "帧率": "50p",
+            "过热保护": "高",
+            "机身表面温度": "约 35 °C"
+          },
+          "note": "用空调直吹使机身表面达到约 35 °C，模拟夏天使用。",
+          "noteAt": 301
+        }
+      ],
+      "notes": [
+        {
+          "at": 46,
+          "text": "本期将 ZV-E1 和 FX3 一起重拍 Xyla 21 标板。"
+        },
+        {
+          "at": 87,
+          "text": "作者指出 ZV-E1 第一档基准 ISO 640 与 FX3 相差约三分之一档。"
+        },
+        {
+          "at": 104,
+          "text": "人像右侧脸颊反射式测光值作为曝光起点。"
+        },
+        {
+          "at": 119,
+          "text": "作者认为高于测光基准约两档时肤色还原较好。"
+        },
+        {
+          "at": 246,
+          "text": "室温组 XAVC S-I 25p 过热停机后，等待 10 至 15 秒再开录。"
+        },
+        {
+          "at": 251,
+          "text": "室温组 25p 第二段结束时 128 GB V90 SD 卡几乎录满。"
+        },
+        {
+          "at": 266,
+          "text": "室温组 XAVC S-I 50p 第二段录制也受到卡容量限制。"
+        },
+        {
+          "at": 271,
+          "text": "室温组 XAVC S 25p 的报警为 84 至 85 分钟，表内分别保留两端。"
+        },
+        {
+          "at": 281,
+          "text": "XAVC S 25p 的第二次录制在 20 分钟后卡满。"
+        },
+        {
+          "at": 296,
+          "text": "XAVC S 50p 第二次录制结束时卡内仍有余量。"
+        }
+      ],
+      "aliases": [
+        "索尼",
+        "ZVE1"
+      ],
+      "summaryAt": [
+        52,
+        60,
+        292,
+        301,
+        358
+      ],
+      "category": "camera"
+    },
+    {
+      "id": "sony-fx3",
+      "brand": "Sony",
+      "model": "FX3",
+      "type": "全画幅电影机",
+      "summary": "ZV-E1 对照中，FX3 低、高两档基准感光度的 SNR=2 分别为 13.4 和 13 档。",
+      "measurements": [
+        {
+          "at": 70,
+          "label": "4K",
+          "values": {
+            "snr2": 13.4,
+            "snr1": 14.3,
+            "slope": 14.9,
+            "drhigh": 10.6,
+            "drmedhigh": 12.2
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "分析文件": "3840 × 2160",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "measuredOn": "2023-04-08",
+          "note": "字幕与口播都说 FX3 从 ISO 800 起跳，软件画面文件名是 fx3_640.tif。此处依作者说明标注 ISO 800。",
+          "noteAt": 85
+        },
+        {
+          "at": 75,
+          "label": "4K",
+          "values": {
+            "snr2": 13,
+            "snr1": 14,
+            "slope": 14.7,
+            "drhigh": 8.75,
+            "drmedhigh": 11.1
+          },
+          "conditions": {
+            "基准 ISO": "12800",
+            "分析文件": "3840 × 2160",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "measuredOn": "2023-04-08"
+        },
+        {
+          "at": 110,
+          "label": "人像高光拉回",
+          "values": {
+            "pullplus": 6
+          },
+          "conditions": {
+            "测光": "右侧脸颊反射式"
+          },
+          "note": "两机使用同一测光基准设定 0 EV。",
+          "kind": "subtitle",
+          "noteAt": 107
+        },
+        {
+          "at": 134,
+          "label": "肤色曝光基准",
+          "values": {
+            "highlightmin": 3,
+            "highlightmax": 4
+          },
+          "conditions": {
+            "基准": "肤色正确曝光"
+          },
+          "note": "作者指出 FX3 和 ZV-E1 的肤色曝光高光空间相同。",
+          "kind": "subtitle",
+          "noteAt": 137
+        }
+      ],
+      "notes": [
+        {
+          "at": 46,
+          "text": "同期重拍 DSC Labs Xyla 21 标板。"
+        },
+        {
+          "at": 85,
+          "text": "讲解两部机身第一档基准 ISO 的差异。"
+        }
+      ],
+      "aliases": [
+        "索尼",
+        "ILME-FX3"
+      ],
+      "summaryAt": [
+        70,
+        75
+      ],
+      "batchName": "ZV-E1 片中对照",
+      "category": "camera"
+    }
+  ]
+}

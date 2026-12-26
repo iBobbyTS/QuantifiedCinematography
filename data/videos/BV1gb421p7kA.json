@@ -411,6 +411,10 @@
             "基准 ISO": "800",
             "帧率": "25p",
             "标板": "DSC Labs Xyla 21"
+          },
+          "original": {
+            "bvid": "BV1kX4y117Ac",
+            "at": 1376
           }
         },
         {
@@ -446,7 +450,8 @@
         "索尼",
         "ILME-FX6"
       ],
-      "measuredOn": "2023-02-03",
+      "reprint": true,
+      "measuredOn": "2023-02-02",
       "summaryAt": [
         282,
         290,

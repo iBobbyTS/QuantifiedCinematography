@@ -2,7 +2,7 @@
   import ArrowUpRight from '@lucide/svelte/icons/arrow-up-right'
   import type { Test } from '../schema'
   import { condition, timestamp } from '../library'
-  import { formatValue, metrics } from '../metrics'
+  import { durationLabel, formatValue, metrics } from '../metrics'
   import Track from './Track.svelte'
   import Source from './Source.svelte'
   import ReadingNote from './ReadingNote.svelte'
@@ -26,6 +26,9 @@
       <Track value={n} {low} {high} />
       <Source class="plot-value" at={t.at} source={t.source} desc={m.name + ' ' + t.label}>
         {formatValue(n)} <small>{m.unit}</small>
+        {#if durationLabel(m.unit, n)}<small class="duration-label">
+            {durationLabel(m.unit, n)}
+          </small>{/if}
       </Source>
       <Source class="origin" at={t.at} source={t.source}>
         <span>{t.date} {t.measuredOn ? '实测' : '发布'}</span><b>

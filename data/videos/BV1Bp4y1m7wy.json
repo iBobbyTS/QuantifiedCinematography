@@ -303,6 +303,10 @@
             "帧率": "25p"
           },
           "measuredOn": "2023-05-29",
+          "original": {
+            "bvid": "BV17u4y1Z75L",
+            "at": 340
+          },
           "note": "画面标 3.2K ProRes 4444 XQ，原图文件为 3840 × 2160。采用图片 EXIF 日期，分析图生成于 2023 年 6 月 3 日。",
           "noteAt": 393
         }
@@ -321,6 +325,7 @@
         395
       ],
       "batchName": "V-RAPTOR [X] 片中对照",
+      "reprint": true,
       "measuredOn": "2023-05-29",
       "category": "camera"
     }

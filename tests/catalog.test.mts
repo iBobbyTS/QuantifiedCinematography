@@ -57,7 +57,14 @@ test('all source timestamps and assets are valid', () => {
   assert.equal(new Set(items.map((r) => r.category)).size, 4)
   for (const d of items) {
     assert.ok(valueCount(d) > 0)
-    assert.ok(highlights(d).length > 0)
+    if (metricIds(d).length) assert.ok(highlights(d).length > 0)
+    else {
+      assert.ok(
+        resolutionMaps(d.tests).some((row) => row.points.some(Boolean)),
+        d.id,
+      )
+      assert.deepEqual(highlights(d), [])
+    }
     for (const r of d.runs) {
       if (r.cover !== undefined)
         assert.ok(existsSync('public/stills/' + d.id + '-' + r.source.bvid + '.webp'))
@@ -663,4 +670,49 @@ test('GFX100 II uses corrected timings and keeps its alternate subtitle with a s
   assert.equal(readout.find((t) => t.at === 576)?.values.readout, 26.47)
   assert.equal(readout.find((t) => t.at === 513)?.values.readout, 28.28)
   assert.match(readout.find((t) => t.at === 513)!.note!, /28\.25/)
+})
+
+import { durationLabel } from '../src/metrics.ts'
+test('duration labels preserve raw seconds and the stated reporting interval', () => {
+  const d = items.find((i) => i.id === 'sony-zv-e1')!
+  const thermal = byMetric(d, 'thermalstop')
+  assert.equal(thermal.length, 8)
+  const interval = thermal.find((t) => t.values.thermalstop === 8100)!
+  assert.equal(interval.values.thermalalarm, undefined)
+  assert.deepEqual([interval.values.thermalalarmmin, interval.values.thermalalarmmax], [5040, 5100])
+  assert.equal(interval.at, 292)
+  assert.equal(interval.noteAt, 220)
+  assert.equal(durationLabel('s', 3390), '56 分 30 秒')
+  assert.equal(durationLabel('s', 8100), '135 分钟')
+  for (const n of [59.5, 62.3, 0, -1, NaN]) assert.equal(durationLabel('s', n), '')
+  assert.equal(durationLabel('ms', 8100), '')
+})
+test('a lens tested within a camera review keeps separate aperture and zoom series', () => {
+  const d = items.find((i) => i.id === 'sony-fe-70-200-f4-macro-g-ii')!
+  assert.equal(d.category, 'lens')
+  const curves = sweeps(byMetric(d, 'rescenter'))
+  assert.deepEqual(
+    curves.find((x) => x.axis === 'F 值')?.list[0].points.map((p) => p.test.values.rescenter),
+    [2563, 2645, 1972, 1506],
+  )
+  assert.deepEqual(
+    curves.find((x) => x.axis === '焦距')?.list[0].points.map((p) => p.test.at),
+    [1291, 1299, 1299, 1299],
+  )
+})
+test('a later review citing the same chart does not create an extra measurement', () => {
+  for (const [id, quote, at, original, sec, day] of [
+    ['sony-fx3', 'BV1Pj411Q7Q4', 201, 'BV1kX4y117Ac', 1374, '2023-05-08'],
+    ['sony-fx3', 'BV1Lb4y1N7Lt', 420, 'BV1Az4y1773t', 292, '2023-07-01'],
+    ['sony-fx6', 'BV1gb421p7kA', 282, 'BV1kX4y117Ac', 1376, '2023-02-02'],
+    ['arri-alexa-mini', 'BV1Bp4y1m7wy', 395, 'BV17u4y1Z75L', 340, '2023-05-29'],
+    ['nikon-z8', 'BV19KWkzQEq1', 74, 'BV1Pj411Q7Q4', 193, '2023-06-16'],
+  ] as const) {
+    const d = items.find((i) => i.id === id)!
+    const found = selectRun(d, quote + '-1').tests.find((t) => t.at === at)!
+    assert.equal(found.originalSource?.bvid, original)
+    assert.equal(found.original?.at, sec)
+    assert.equal(found.measuredOn, day)
+    assert.ok(!d.tests.some((t) => t.source.bvid === quote && t.at === at))
+  }
 })

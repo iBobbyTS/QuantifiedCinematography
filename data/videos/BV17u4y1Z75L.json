@@ -1,0 +1,378 @@
+{
+  "bvid": "BV17u4y1Z75L",
+  "title": "多花两万值不值？RED KOMODO-X首发评测",
+  "date": "2023-06-05",
+  "duration": 1050.751,
+  "category": "camera",
+  "devices": [
+    {
+      "id": "red-komodo-x",
+      "brand": "RED",
+      "model": "KOMODO-X",
+      "type": "数字电影机",
+      "cover": 15,
+      "summary": "6K R3D HQ 25p 关闭色度降噪时 SNR=2 为 13.3 档，开启后为 14 档。4K ProRes 4444 测得 14.1 档。",
+      "measurements": [
+        {
+          "at": 258,
+          "label": "6K R3D HQ",
+          "values": {
+            "snr2": 13.3,
+            "snr1": 14.7,
+            "slope": 16.7,
+            "drhigh": 8.05,
+            "drmedhigh": 11.3
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21",
+            "帧率": "25p",
+            "基准 ISO": "800",
+            "曲线": "Log3G10",
+            "色度降噪": "关"
+          },
+          "note": "Camera RAW 中的色度降噪开关。",
+          "noteAt": 268,
+          "measuredOn": "2023-06-03"
+        },
+        {
+          "at": 278,
+          "label": "6K R3D HQ",
+          "values": {
+            "snr2": 14,
+            "snr1": 15.5,
+            "slope": 16.9,
+            "drhigh": 9.01,
+            "drmedhigh": 12.1
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21",
+            "帧率": "25p",
+            "基准 ISO": "800",
+            "曲线": "Log3G10",
+            "色度降噪": "开"
+          },
+          "note": "Camera RAW 中的色度降噪开关。",
+          "noteAt": 276,
+          "measuredOn": "2023-06-03"
+        },
+        {
+          "at": 365,
+          "label": "4K ProRes 4444",
+          "values": {
+            "snr2": 14.1,
+            "snr1": 15.4,
+            "slope": 16.9,
+            "drhigh": 9.46,
+            "drmedhigh": 12.3
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21",
+            "帧率": "25p",
+            "基准 ISO": "800",
+            "曲线": "Log3G10"
+          },
+          "note": "片中与文件名标为 4K ProRes，分析文件的 EXIF 显示为 6144 × 3240。",
+          "measuredOn": "2023-06-03"
+        },
+        {
+          "at": 389,
+          "label": "人像高光拉回",
+          "values": {
+            "pullplus": 4
+          },
+          "conditions": {
+            "基准": "右侧脸颊反射式测光"
+          },
+          "note": "三台 RED 在 +4 EV 时能恢复细节。到 +5 EV 仍有画面，但可见部分细节损失。",
+          "kind": "subtitle",
+          "noteAt": 410
+        },
+        {
+          "at": 545,
+          "label": "低照度实拍",
+          "values": {
+            "usableiso": 12800
+          },
+          "conditions": {
+            "处理": "降噪后"
+          },
+          "note": "作者认为在降噪后一定程度上能用。",
+          "kind": "subtitle",
+          "noteAt": 547
+        },
+        {
+          "at": 555,
+          "label": "低照度实拍",
+          "values": {
+            "usableiso": 3200
+          },
+          "conditions": {
+            "处理": "不降噪"
+          },
+          "note": "原片口述的不降噪条件。",
+          "kind": "subtitle",
+          "noteAt": 550
+        },
+        {
+          "at": 610,
+          "label": "欠曝拉回",
+          "values": {
+            "chromasevere": -7
+          },
+          "note": "作者强调在 −7 EV 这一极端档位下彩色噪声尤其明显，未确定首次出现的档位。",
+          "kind": "subtitle",
+          "noteAt": 612
+        }
+      ],
+      "notes": [
+        {
+          "at": 225,
+          "text": "6K 全域快门在 1000 Hz 频闪灯下的画面，原片没有给出读出时间的毫秒数。"
+        },
+        {
+          "at": 270,
+          "text": "解码设置里 ISO 为 800。"
+        },
+        {
+          "at": 377,
+          "text": "以人物右侧脸部反射式测光值为 0 EV。"
+        },
+        {
+          "at": 386,
+          "text": "以下高光拉回的结论覆盖 KOMODO-X、KOMODO 和 RAPTOR。"
+        },
+        {
+          "at": 392,
+          "text": "三机 +4 EV 的曝光能还原。"
+        },
+        {
+          "at": 455,
+          "text": "检查人像拉回后的颜色偏移。"
+        },
+        {
+          "at": 535,
+          "text": "整档提高 ISO 后同场比较肤色。"
+        },
+        {
+          "at": 625,
+          "text": "红光人像在 T8、1/50 s、ISO 800 下的渲染表现。"
+        }
+      ],
+      "aliases": [
+        "Komodo X",
+        "科莫多"
+      ],
+      "summaryAt": [
+        258,
+        268,
+        276,
+        278,
+        365
+      ],
+      "category": "camera"
+    },
+    {
+      "id": "red-komodo",
+      "brand": "RED",
+      "model": "KOMODO",
+      "type": "数字电影机",
+      "summary": "6K R3D HQ 25p 的动态范围为 SNR=1 14.3 档、SNR=2 13.1 档。作者回顾未降噪的可用感光度为 ISO 1600。",
+      "measurements": [
+        {
+          "at": 292,
+          "label": "6K R3D HQ",
+          "values": {
+            "snr2": 13.1,
+            "snr1": 14.3,
+            "slope": 16.1,
+            "drhigh": 8.01,
+            "drmedhigh": 11.2
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21",
+            "帧率": "25p",
+            "基准 ISO": "800",
+            "曲线": "Log3G10"
+          },
+          "measuredOn": "2023-06-03"
+        },
+        {
+          "at": 389,
+          "label": "人像高光拉回",
+          "values": {
+            "pullplus": 4
+          },
+          "conditions": {
+            "基准": "右侧脸颊反射式测光"
+          },
+          "note": "三台 RED 在 +4 EV 时能恢复细节。到 +5 EV 仍有画面，但可见部分细节损失。",
+          "kind": "subtitle",
+          "noteAt": 410
+        },
+        {
+          "at": 552,
+          "label": "低照度实拍",
+          "values": {
+            "usableiso": 1600
+          },
+          "conditions": {
+            "处理": "不降噪"
+          },
+          "note": "用于和 KOMODO-X 对比的作者估计。",
+          "kind": "subtitle"
+        }
+      ],
+      "notes": [
+        {
+          "at": 386,
+          "text": "三台 RED 采用同一高光判定。"
+        },
+        {
+          "at": 670,
+          "text": "纯色光下比较初代 KOMODO 的人像。"
+        }
+      ],
+      "aliases": [
+        "科莫多"
+      ],
+      "summaryAt": [
+        292,
+        550,
+        552
+      ],
+      "batchName": "KOMODO-X 片中对照",
+      "category": "camera"
+    },
+    {
+      "id": "red-v-raptor",
+      "brand": "RED",
+      "model": "V-RAPTOR",
+      "type": "数字电影机",
+      "summary": "8K 读出时间为 8.8 ms。作者指出 ISO 12800 时人像出现明显褪色。",
+      "measurements": [
+        {
+          "at": 219,
+          "label": "8K",
+          "values": {
+            "readout": 8.8
+          }
+        },
+        {
+          "at": 389,
+          "label": "人像高光拉回",
+          "values": {
+            "pullplus": 4
+          },
+          "conditions": {
+            "基准": "右侧脸颊反射式测光"
+          },
+          "note": "三台 RED 在 +4 EV 时能恢复细节。到 +5 EV 仍有画面，但可见部分细节损失。",
+          "kind": "subtitle",
+          "noteAt": 410
+        },
+        {
+          "at": 565,
+          "label": "低照度实拍",
+          "values": {
+            "colorlossiso": 12800
+          },
+          "note": "作者指出此档的颜色明显变淡。",
+          "kind": "subtitle",
+          "noteAt": 567
+        }
+      ],
+      "notes": [
+        {
+          "at": 386,
+          "text": "三机高光拉回的参照之一。"
+        }
+      ],
+      "aliases": [
+        "RED Raptor",
+        "猛禽"
+      ],
+      "summaryAt": [
+        219,
+        565,
+        567
+      ],
+      "batchName": "KOMODO-X 片中对照",
+      "category": "camera"
+    },
+    {
+      "id": "arri-alexa-mini",
+      "brand": "ARRI",
+      "model": "ALEXA Mini",
+      "type": "数字电影机",
+      "cover": 343,
+      "summary": "3.2K 读出时间为 6.61 ms。ProRes 4444 XQ 25p 的 SNR=2 为 14 档。",
+      "measurements": [
+        {
+          "at": 222,
+          "label": "3.2K",
+          "values": {
+            "readout": 6.61
+          }
+        },
+        {
+          "at": 340,
+          "label": "3.2K ProRes 4444 XQ",
+          "values": {
+            "snr2": 14,
+            "snr1": 15,
+            "slope": 15.7,
+            "drhigh": 10.1,
+            "drmedhigh": 12.7
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21",
+            "帧率": "25p"
+          },
+          "note": "文件名标为 3.2K，EXIF 中分析文件为 3840 × 2160。",
+          "measuredOn": "2023-05-29"
+        },
+        {
+          "at": 431,
+          "label": "人像高光拉回",
+          "values": {
+            "pullplus": 6
+          },
+          "conditions": {
+            "基准": "右侧脸颊反射式测光",
+            "标准": "保留细节"
+          },
+          "note": "若允许与 RED 在 +5 EV 时相似的细节损失，作者把可用上限放宽至 +7 EV。",
+          "kind": "subtitle",
+          "noteAt": 422
+        }
+      ],
+      "notes": [
+        {
+          "at": 337,
+          "text": "原片注明 3.2K、ProRes 4444 XQ、25p。"
+        },
+        {
+          "at": 580,
+          "text": "ARRIRAW、3.2K 至 UHD 的 EI 3200 低照度对照。"
+        },
+        {
+          "at": 600,
+          "text": "作者认为欠曝提亮后以黑白颗粒为主。"
+        },
+        {
+          "at": 650,
+          "text": "纯色光欠曝一档时的人像。"
+        }
+      ],
+      "aliases": [
+        "阿莱"
+      ],
+      "summaryAt": [
+        222,
+        340
+      ],
+      "batchName": "KOMODO-X 片中对照",
+      "category": "camera"
+    }
+  ]
+}

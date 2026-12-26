@@ -2692,3 +2692,12 @@ footer > div:first-child a {
   margin-inline-start: 0.6rem;
   color: var(--warning);
 }
+.duration-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 450;
+  line-height: 1.55;
+  letter-spacing: 0;
+  white-space: nowrap;
+  color: var(--muted);
+}

@@ -32,6 +32,13 @@ export function sweeps(tests: Test[]) {
     // A series can also vary a single numeric condition, with a fixed capture mode as its label.
     for (const [field, raw] of Object.entries(t.conditions ?? {})) {
       const v = raw.normalize('NFKC').trim()
+      const aperture = /^([FT])\s*(\d+(?:\.\d+)?)$/i.exec(v)
+      if (!m && (field === '光圈' || field === '光孔') && aperture) {
+        const prefix = aperture[1].toUpperCase()
+        add(prefix + ' 值', Number(aperture[2]), prefix + aperture[2], t.label, [field])
+      }
+      if (field === '帧率' && /^\d+(?:\.\d+)?p$/i.test(v))
+        add('帧率', Number(v.slice(0, -1)), v, t.label, [field])
       const sensitivity = /^(?:ISO\s*)?(\d+)$/i.exec(v)
       if (!iso && (field === 'ISO' || field === '基准 ISO' || field === 'EI') && sensitivity)
         add(field, Number(sensitivity[1]), field + ' ' + sensitivity[1], t.label, [field])

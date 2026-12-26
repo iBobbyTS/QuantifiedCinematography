@@ -305,6 +305,10 @@
             "帧率": "25p",
             "标板": "DSC Labs Xyla 21",
             "基准 ISO": "800"
+          },
+          "original": {
+            "bvid": "BV1Az4y1773t",
+            "at": 292
           }
         }
       ],
@@ -322,6 +326,7 @@
         "索尼",
         "ILME-FX3"
       ],
+      "reprint": true,
       "measuredOn": "2023-07-01",
       "summaryAt": [
         420

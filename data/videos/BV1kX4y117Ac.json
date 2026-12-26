@@ -1,0 +1,455 @@
+{
+  "bvid": "BV1kX4y117Ac",
+  "title": "驾驭天空！大疆INSPIRE 3首发评测",
+  "date": "2023-05-16",
+  "duration": 1945.514,
+  "category": "camera",
+  "devices": [
+    {
+      "id": "dji-inspire-3",
+      "brand": "DJI",
+      "model": "Inspire 3",
+      "type": "航拍电影机",
+      "cover": 639,
+      "summary": "X9-8K Air 的 8.1K ProRes RAW 25p 读出时间为 33.48 ms。基准 ISO 800 下，同帧率的 8.1K 与 4.1K 分别测得 SNR=2 为 12.7、13.4 档。",
+      "measurements": [
+        {
+          "at": 1354,
+          "label": "8.1K ProRes RAW",
+          "values": {
+            "snr2": 12.7,
+            "snr1": 13.9,
+            "slope": 15.3,
+            "drhigh": 8.72,
+            "drmedhigh": 11.1
+          },
+          "conditions": {
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "基准 ISO": "800",
+            "曲线": "D-Log"
+          },
+          "measuredOn": "2023-05-09"
+        },
+        {
+          "at": 1390,
+          "label": "8.1K ProRes RAW",
+          "values": {
+            "snr2": 14.2,
+            "snr1": 15.1,
+            "slope": 15.1,
+            "drhigh": 11.1,
+            "drmedhigh": 13.2
+          },
+          "conditions": {
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "后期降噪": "开",
+            "分析文件": "4096 × 2160",
+            "基准 ISO": "800",
+            "曲线": "D-Log"
+          },
+          "note": "画面展示时间和空间降噪设置，亮度及色度均为 5。此图分析文件是 4096 × 2160，不能将读数差异全部归于降噪。",
+          "noteAt": 1388,
+          "measuredOn": "2023-05-09"
+        },
+        {
+          "at": 1456,
+          "label": "8.1K ProRes RAW",
+          "values": {
+            "snr2": 12.3,
+            "snr1": 13.6,
+            "slope": 15.3,
+            "drhigh": 6.92,
+            "drmedhigh": 10
+          },
+          "conditions": {
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "基准 ISO": "4000",
+            "曲线": "D-Log"
+          },
+          "measuredOn": "2023-05-09"
+        },
+        {
+          "at": 1493,
+          "label": "4.1K ProRes RAW",
+          "values": {
+            "snr2": 13.4,
+            "snr1": 14.4,
+            "slope": 15.1,
+            "drhigh": 10,
+            "drmedhigh": 12.3
+          },
+          "conditions": {
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "基准 ISO": "800",
+            "曲线": "D-Log"
+          },
+          "measuredOn": "2023-05-09"
+        },
+        {
+          "at": 1497,
+          "label": "4.1K ProRes RAW",
+          "values": {
+            "snr2": 13.2,
+            "snr1": 14.2,
+            "slope": 15.1,
+            "drhigh": 9.04,
+            "drmedhigh": 11.9
+          },
+          "conditions": {
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "基准 ISO": "4000",
+            "曲线": "D-Log"
+          },
+          "measuredOn": "2023-05-09"
+        },
+        {
+          "at": 1533,
+          "label": "8.1K ProRes 422 HQ",
+          "values": {
+            "snr2": 13,
+            "snr1": 14.1,
+            "slope": 15.5,
+            "drhigh": 9.18,
+            "drmedhigh": 11.4
+          },
+          "conditions": {
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "机内降噪": "+2",
+            "基准 ISO": "800"
+          },
+          "note": "按角标记为降噪 2，口述为全开。软件文件名以 denoise1 开头。",
+          "measuredOn": "2023-05-14"
+        },
+        {
+          "at": 1537,
+          "label": "8.1K ProRes 422 HQ",
+          "values": {
+            "snr2": 11.4,
+            "snr1": 12.9,
+            "slope": 15.1,
+            "drhigh": 7.3,
+            "drmedhigh": 9.92
+          },
+          "conditions": {
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "机内降噪": "−2",
+            "基准 ISO": "800"
+          },
+          "measuredOn": "2023-05-14"
+        },
+        {
+          "at": 1541,
+          "label": "8.1K ProRes 422 HQ",
+          "values": {
+            "snr2": 12.1,
+            "snr1": 13.3,
+            "slope": 15.1,
+            "drhigh": 8.18,
+            "drmedhigh": 10.5
+          },
+          "conditions": {
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "机内降噪": "0",
+            "基准 ISO": "800"
+          },
+          "measuredOn": "2023-05-14"
+        },
+        {
+          "at": 1580,
+          "label": "8.1K ProRes RAW",
+          "values": {
+            "snr2": 13.1,
+            "snr1": 13.8,
+            "slope": 15.1,
+            "drhigh": 9.1,
+            "drmedhigh": 11.5
+          },
+          "conditions": {
+            "帧率": "50p",
+            "标板": "DSC Labs Xyla 21",
+            "基准 ISO": "320",
+            "曲线": "D-Log"
+          },
+          "measuredOn": "2023-05-09"
+        },
+        {
+          "at": 1588,
+          "label": "8.1K ProRes RAW",
+          "values": {
+            "snr2": 12.8,
+            "snr1": 13.7,
+            "slope": 14.7,
+            "drhigh": 4.29,
+            "drmedhigh": 10.9
+          },
+          "conditions": {
+            "帧率": "50p",
+            "标板": "DSC Labs Xyla 21",
+            "基准 ISO": "1600",
+            "曲线": "D-Log"
+          },
+          "measuredOn": "2023-05-09"
+        },
+        {
+          "at": 1606,
+          "label": "8.1K ProRes RAW",
+          "values": {
+            "snr2": 13.7,
+            "snr1": 14.7,
+            "slope": 14.9,
+            "drhigh": 9.4,
+            "drmedhigh": 12.5
+          },
+          "conditions": {
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "EI": "320",
+            "曲线": "D-Log"
+          },
+          "measuredOn": "2023-05-09"
+        },
+        {
+          "at": 1722,
+          "label": "5.5K ProRes RAW",
+          "values": {
+            "snr2": 12.1,
+            "snr1": 13.1,
+            "slope": 14.6,
+            "drhigh": 8.07,
+            "drmedhigh": 10.4
+          },
+          "conditions": {
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "画幅": "S35",
+            "分析文件": "5568 × 2952",
+            "基准 ISO": "800",
+            "曲线": "D-Log"
+          },
+          "note": "左侧角标为 8.1K，软件文件名为 S35 5.5K，EXIF 为 5568 × 2952。按分析文件记录。",
+          "measuredOn": "2023-05-09"
+        },
+        {
+          "at": 1726,
+          "label": "4.1K ProRes 422 HQ",
+          "values": {
+            "snr2": 11,
+            "snr1": 12.5,
+            "slope": 14.6,
+            "drhigh": 6.64,
+            "drmedhigh": 9.34
+          },
+          "conditions": {
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "画幅": "S35",
+            "分析文件": "4096 × 2160",
+            "曲线": "D-Log"
+          },
+          "note": "角标写作 8.1K、Base800，软件文件名为 S35 4.1K、Base4000。分辨率按文件名及 EXIF 记录，不指定感光度。",
+          "measuredOn": "2023-05-09"
+        },
+        {
+          "at": 1418,
+          "label": "8.1K ProRes RAW · 高光",
+          "values": {
+            "pullplus": 6
+          },
+          "conditions": {
+            "帧率": "25p",
+            "基准 ISO": "800",
+            "测光": "右侧脸颊反射式"
+          },
+          "note": "+7 EV 时画面不能正常还原。",
+          "kind": "subtitle",
+          "noteAt": 1426
+        },
+        {
+          "at": 1630,
+          "label": "8.1K ProRes RAW · 高光",
+          "values": {
+            "pullplus": 5
+          },
+          "conditions": {
+            "帧率": "50p",
+            "基准 ISO": "320",
+            "测光": "右侧脸颊反射式"
+          },
+          "note": "+6 EV 的人像细节明显受损。",
+          "kind": "subtitle",
+          "noteAt": 1626
+        },
+        {
+          "at": 1652,
+          "label": "8.1K ProRes RAW · 高光",
+          "values": {
+            "pullplus": 4
+          },
+          "conditions": {
+            "帧率": "50p",
+            "EI": "800",
+            "测光": "右侧脸颊反射式"
+          },
+          "note": "EI 800 下 +5 EV 恢复较勉强，作者以 +4 EV 为正常。",
+          "kind": "subtitle",
+          "noteAt": 1647
+        },
+        {
+          "at": 1430,
+          "label": "8.1K ProRes RAW · 高光估计",
+          "values": {
+            "highlightmin": 6,
+            "highlightmax": 7
+          },
+          "conditions": {
+            "帧率": "25p"
+          },
+          "note": "作者口述的高光宽容度范围，与实拍能恢复的最大整数档位分列。",
+          "kind": "subtitle"
+        },
+        {
+          "at": 1749,
+          "label": "8.1K ProRes RAW",
+          "values": {
+            "readout": 33.48
+          },
+          "conditions": {
+            "帧率": "25p",
+            "相机": "X9-8K Air"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 1340,
+          "text": "片中列出 ProRes RAW 和 ProRes 422 HQ 的多组测试格式。"
+        },
+        {
+          "at": 1386,
+          "text": "降噪对照使用三帧时间降噪，亮度和色度阈值均为 5。"
+        },
+        {
+          "at": 1410,
+          "text": "以人物右侧脸颊位置反射式测光。"
+        },
+        {
+          "at": 1531,
+          "text": "ProRes 422 HQ 测试切换三档机内降噪。"
+        },
+        {
+          "at": 1618,
+          "text": "作者比较改变帧率时的动态范围，因为基准也会变化，片中另测 25p 的 EI 320。"
+        },
+        {
+          "at": 1655,
+          "text": "作者不建议超过 30p 时继续按 EI 800 曝光。"
+        },
+        {
+          "at": 1665,
+          "text": "25p 时第二档基准 ISO 4000 相对第一档噪声略有增加。"
+        },
+        {
+          "at": 1705,
+          "text": "作者指出此处画面略微偏绿。"
+        },
+        {
+          "at": 1718,
+          "text": "切至 S35 裁切模式后观察信噪比。"
+        }
+      ],
+      "aliases": [
+        "大疆",
+        "悟3",
+        "X9-8K Air",
+        "禅思 X9-8K Air"
+      ],
+      "summaryAt": [
+        1749,
+        1354,
+        1493
+      ],
+      "category": "camera"
+    },
+    {
+      "id": "sony-fx3",
+      "brand": "Sony",
+      "model": "FX3",
+      "type": "全画幅电影机",
+      "summary": "悟 3 片中对照的 FX3 在 4K 25p 基准 ISO 800 测得 SNR=2 为 13.6 档。",
+      "measurements": [
+        {
+          "at": 1374,
+          "label": "4K XAVC S-I",
+          "values": {
+            "snr2": 13.6,
+            "snr1": 14.6,
+            "slope": 15.9,
+            "drhigh": 10.4,
+            "drmedhigh": 12.1
+          },
+          "conditions": {
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "基准 ISO": "800"
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "索尼",
+        "ILME-FX3"
+      ],
+      "summaryAt": [
+        1374
+      ],
+      "measuredOn": "2023-05-08",
+      "batchName": "悟 3 片中对照",
+      "category": "camera"
+    },
+    {
+      "id": "sony-fx6",
+      "brand": "Sony",
+      "model": "FX6",
+      "type": "全画幅电影机",
+      "summary": "FX6 在 4K 25p 基准 ISO 800 下的 SNR=2 为 13.1 档。",
+      "measurements": [
+        {
+          "at": 1376,
+          "label": "4K XAVC-I",
+          "values": {
+            "snr2": 13.1,
+            "snr1": 14.1,
+            "slope": 15.7,
+            "drhigh": 10,
+            "drmedhigh": 11.8
+          },
+          "conditions": {
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "基准 ISO": "800"
+          },
+          "note": "分析文件名写 XAVC-I，片中左侧写 XAVC S-I。"
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "索尼",
+        "ILME-FX6"
+      ],
+      "summaryAt": [
+        1376
+      ],
+      "measuredOn": "2023-02-02",
+      "batchName": "悟 3 片中对照",
+      "category": "camera"
+    }
+  ]
+}
