@@ -91,15 +91,15 @@ export function conditionId(t: Measurement) {
   ])
 }
 export function measurementsByCondition(rows: Test[], ids: string[]) {
-  const map = new Map<string, { main: Test; fields: Record<string, Test>; notes: Set<string> }>()
+  const map = new Map<string, { main: Test; fields: Record<string, Test>; notes: Map<string, Test> }>()
   for (const t of rows) {
     const keys = ids.filter((k) => Object.hasOwn(t.values, k))
     if (!keys.length) continue
     const id = conditionId(t)
-    if (!map.has(id)) map.set(id, { main: t, fields: {}, notes: new Set() })
+    if (!map.has(id)) map.set(id, { main: t, fields: {}, notes: new Map() })
     const line = map.get(id)!
     for (const k of keys) line.fields[k] = t
-    if (t.note) line.notes.add(t.note)
+    if (t.note) line.notes.set(JSON.stringify([t.source.bvid, t.noteAt, t.note]), t)
   }
   return [...map.values()]
 }
@@ -312,6 +312,7 @@ export function csv(data: Run[]) {
       '时间（秒）',
       '原片链接',
       '注释',
+      '补充出处',
     ],
   ]
   for (const r of data)
@@ -338,6 +339,7 @@ export function csv(data: Run[]) {
           t.at,
           sourceURL(t.source, t.at),
           t.note ?? '',
+          t.noteAt === undefined ? '' : sourceURL(t.source, t.noteAt),
         ])
       }
       for (const [id, n] of Object.entries(t.values)) add(metrics[id].name, n, metrics[id].unit)

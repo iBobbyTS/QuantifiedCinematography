@@ -12,6 +12,7 @@ type Line = {
   metric: string
   raw: string
   note?: string
+  noteAt?: string
   at: string
   kind: 'chart' | 'subtitle' | 'voice'
 }
@@ -106,6 +107,7 @@ export function Entry({
           values: l.metric === 'roi' ? {} : { [l.metric]: Number(l.raw) },
           roi: l.metric === 'roi' ? parseRegion(l.raw) : undefined,
           note: l.note?.trim() || undefined,
+          noteAt: l.note?.trim() && l.noteAt?.trim() ? Number(l.noteAt) : undefined,
           conditions,
           kind: l.kind,
         }
@@ -439,6 +441,20 @@ export function Entry({
                     placeholder="注明读数限制或图表差异"
                   />
                 </label>
+                {l.note?.trim() && (
+                  <label>
+                    备注对应秒数（可选）
+                    <input
+                      type="number"
+                      min="0"
+                      step="1"
+                      max={src ? Math.ceil(src.duration) - 1 : undefined}
+                      value={l.noteAt ?? ''}
+                      onChange={(e) => patch(i, { noteAt: e.target.value })}
+                      placeholder="与读数出处不同时填写"
+                    />
+                  </label>
+                )}
                 <label>
                   来源秒数
                   <input
@@ -519,7 +535,8 @@ export function Entry({
               <Source at={t.at} source={result} />
               <span>
                 {t.label} · {condition(t)} · {t.roi ? '画面分布测点' : metrics[lines[i].metric].name}　
-                {lines[i].raw} {t.roi ? 'LW/PH' : metrics[lines[i].metric].unit} {t.note}
+                {lines[i].raw} {t.roi ? 'LW/PH' : metrics[lines[i].metric].unit} {t.note}{' '}
+                {t.noteAt !== undefined && <Source at={t.noteAt} source={result} desc="读数备注" />}
               </span>
             </div>
           ))}

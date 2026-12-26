@@ -73,6 +73,20 @@ export function Source({
     </a>
   )
 }
+export function ReadingNote({ test }: { test: Test }) {
+  if (!test.note) return null
+  return (
+    <small className="attention">
+      {test.note}
+      {test.noteAt !== undefined && (
+        <>
+          {' '}
+          <Source source={test.source} at={test.noteAt} desc="读数备注" />
+        </>
+      )}
+    </small>
+  )
+}
 export function valuesLabel(id: string) {
   return id === 'snr2' ? '动态范围 · SNR 2' : id === 'snr1' ? '动态范围 · SNR 1' : metrics[id].short
 }
@@ -199,7 +213,7 @@ export function Card({ item, selection, index }: { item: Item; selection: Select
         {item.runs.length > 1 && (
           <span className="history-tag">
             <Layers size={12} />
-            {item.runs.length} 次测试
+            {item.runs.length} 组记录
           </span>
         )}
         <CompareButton compact item={item} selection={selection} />

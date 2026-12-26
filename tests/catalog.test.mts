@@ -230,3 +230,22 @@ test('same video samples are distinct and latest values retain the later citatio
   assert.equal(byMetric(device, 'snr2').find((t) => t.source.bvid === 'BV1ZkrdBxEen')?.at, 287)
   assert.equal(device.remarks.filter((r) => r.source.bvid === 'BV1jE421G7dj' && r.at === 437).length, 1)
 })
+
+test('a discrepancy retains both its primary chart and the separate correction timestamp', () => {
+  const d = items.find((i) => i.id === 'huawei-pura-70-ultra')!
+  const record = d.runs.find((r) => r.source.bvid === 'BV1As421N7U1')!
+  const t = byMetric(record, 'slope')[0]
+  assert.deepEqual([t.values.slope, t.at, t.noteAt], [15.1, 76, 82])
+  const row = csv([record])
+    .split('\r\n')
+    .find((r) => r.includes('15.5'))!
+  assert.match(row, /BV1As421N7U1\/\?t=76/)
+  assert.match(row, /BV1As421N7U1\/\?t=82/)
+  const invalid = structuredClone(record.source)
+  const source = invalid.devices[0].measurements.find((t) => t.noteAt === 82)!
+  source.noteAt = Math.ceil(invalid.duration)
+  assert.throws(() => validate(invalid))
+  source.noteAt = 0
+  delete source.note
+  assert.throws(() => validate(invalid))
+})

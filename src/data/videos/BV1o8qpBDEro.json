@@ -1,0 +1,262 @@
+{
+  "bvid": "BV1o8qpBDEro",
+  "title": "索尼 A7M5 评测：新世代的开始",
+  "date": "2025-12-18",
+  "duration": 1273.215,
+  "category": "camera",
+  "devices": [
+    {
+      "id": "sony-a7-v",
+      "brand": "Sony",
+      "model": "α7 V",
+      "type": "全画幅无反相机",
+      "cover": 2,
+      "summary": "全画幅 4K 25p 读出时间 14.51 ms。XAVC S-I、ISO 800 下，SNR=2 为 12.7 档，切换至 S35 后为 12.3 档。",
+      "measurements": [
+        {
+          "at": 86,
+          "label": "4K XAVC S-I",
+          "values": {
+            "snr2": 12.7,
+            "snr1": 13.7,
+            "slope": 15.1,
+            "drmedhigh": 11.4,
+            "drhigh": 9.59
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "帧率": "25p",
+            "基准 ISO": "800",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "note": "下方标注将 M-H 和 High 分别写为 SNR=4 和 SNR=10。"
+        },
+        {
+          "at": 239,
+          "label": "4K XAVC S-I",
+          "values": {
+            "snr2": 11.3,
+            "snr1": 12.8,
+            "slope": 14.4,
+            "drmedhigh": 9.58,
+            "drhigh": 7.2
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "帧率": "25p",
+            "ISO": "8000",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 709,
+          "label": "4K XAVC S-I",
+          "values": {
+            "snr2": 12.3,
+            "snr1": 13.4,
+            "slope": 14.7,
+            "drmedhigh": 10.9,
+            "drhigh": 9.11
+          },
+          "conditions": {
+            "画幅": "S35",
+            "帧率": "25p",
+            "基准 ISO": "800",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 714,
+          "label": "4K XAVC S-I",
+          "values": {
+            "snr2": 12.6,
+            "snr1": 13.6,
+            "slope": 14.9,
+            "drmedhigh": 11.2,
+            "drhigh": 9.4
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "帧率": "50p",
+            "基准 ISO": "800",
+            "标板": "DSC Labs Xyla 21",
+            "4K 视角优先": "开"
+          }
+        },
+        {
+          "at": 714,
+          "label": "4K XAVC S-I",
+          "values": {
+            "snr2": 12.4,
+            "snr1": 13.4,
+            "slope": 14.6,
+            "drmedhigh": 10.9,
+            "drhigh": 9.19
+          },
+          "conditions": {
+            "画幅": "S35",
+            "帧率": "50p",
+            "基准 ISO": "800",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 64,
+          "label": "4K",
+          "values": {
+            "readout": 14.51
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "帧率": "25p"
+          }
+        },
+        {
+          "at": 102,
+          "label": "人像 · 高光",
+          "values": {
+            "highlightmin": 5,
+            "highlightmax": 6
+          },
+          "conditions": {
+            "参考": "面部反射式测光 0 EV"
+          },
+          "note": "作者给出的高光保护范围，同场对照展示 +5 EV 拉回。",
+          "kind": "subtitle",
+          "noteAt": 107
+        },
+        {
+          "at": 160,
+          "label": "人像 · 暗部",
+          "values": {
+            "recovercolor": -7
+          },
+          "conditions": {
+            "还原目标": "+1 EV",
+            "参考": "面部反射式测光 0 EV"
+          },
+          "note": "作者口述的 −7 EV 以辨认基本色彩为标准。后续画面显示 +7 EV 和 +8 EV 提亮。",
+          "kind": "subtitle",
+          "noteAt": 170
+        },
+        {
+          "at": 1138,
+          "label": "机械快门 · 照片",
+          "values": {
+            "texturegap": -6
+          },
+          "conditions": {
+            "标板": "TE42",
+            "图样": "枯叶图"
+          },
+          "note": "作者认为 −5 EV 提亮仍不易看出纹理损失，−6 EV 开始出现区别。画面轮播与讲述有时间差。",
+          "kind": "subtitle",
+          "noteAt": 1146
+        }
+      ],
+      "notes": [
+        {
+          "at": 74,
+          "text": "使用 DSC Labs Xyla 21 标板对主机进行动态范围测试。"
+        },
+        {
+          "at": 121,
+          "text": "欠曝部分把目标定在 +1 EV，不能直接按还原到 0 EV 的测试比较。"
+        },
+        {
+          "at": 182,
+          "text": "作者指出大幅提亮后暗部有轻微的色度闪烁。"
+        },
+        {
+          "at": 246,
+          "text": "ISO 6400 到 8000 的实拍切换可以观察颗粒变化。"
+        },
+        {
+          "at": 539,
+          "text": "4K 50p 夜景对照中讨论了约 1.16 倍裁切和降噪。"
+        },
+        {
+          "at": 704,
+          "text": "作者描述 S35 读出时间与全画幅相同，此处未另行展示 S35 的毫秒数。"
+        },
+        {
+          "at": 966,
+          "text": "照片模式 −8 EV 提亮，机械快门与电子快门对比。"
+        }
+      ],
+      "aliases": [
+        "索尼",
+        "A7M5",
+        "α7M5",
+        "A7 V",
+        "A7 5",
+        "ILCE-7M5"
+      ],
+      "batchName": "α7 V 专测",
+      "summaryAt": [
+        64,
+        86,
+        709
+      ],
+      "category": "camera"
+    },
+    {
+      "id": "sony-a7-iv",
+      "brand": "Sony",
+      "model": "α7 IV",
+      "type": "全画幅无反相机",
+      "summary": "全画幅 4K 25p 下读出时间为 26.72 ms。ISO 800、XAVC S-I 的 SNR=2 为 13 档。",
+      "measurements": [
+        {
+          "at": 86,
+          "label": "4K XAVC S-I",
+          "values": {
+            "snr2": 13,
+            "snr1": 14,
+            "slope": 14.9,
+            "drmedhigh": 11.9,
+            "drhigh": 9.9
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "帧率": "25p",
+            "基准 ISO": "800",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "note": "下方标注将 M-H 和 High 分别写为 SNR=4 和 SNR=10。"
+        },
+        {
+          "at": 58,
+          "label": "4K",
+          "values": {
+            "readout": 26.72
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "帧率": "25p"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 107,
+          "text": "和 α7 V 同场对照 +5 EV 过曝恢复。"
+        }
+      ],
+      "aliases": [
+        "索尼",
+        "A7M4",
+        "α7M4",
+        "A7 IV",
+        "A7 4",
+        "ILCE-7M4"
+      ],
+      "batchName": "α7 V 同场对照",
+      "summaryAt": [
+        58,
+        86
+      ],
+      "category": "camera"
+    }
+  ]
+}

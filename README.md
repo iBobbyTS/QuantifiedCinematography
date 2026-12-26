@@ -79,6 +79,6 @@ docker compose -f docker-compose.prod.yml up -d --build
 1. 原片以 `bvid` 为键，`date` 为发布日期，`duration` 为总秒数。一个视频的 `devices` 可包含不同器材，也可包含同一器材的不同批次。纯方法不写入实测库。
 2. 同一型号复用 `id`、`brand`、`model` 与 `category`。同片多次测量使用递增的 `batch`。可用 `batchName` 区分样本与固件，用 `measuredOn` 填写已知实测日。录入未知日期时请省略该字段。
 3. `measurements` 每行包含工况 `label`、条件字典 `conditions`、数值字典 `values` 与整数秒 `at`。同一工况中来源秒数不同的读数分行保存。缺失字段省略。单位由指标 ID 决定。可选的 `roi` 包含 60 个 MTF50 测点，逐行、从左到右排列，每格依次为上、左、右、下，缺失位置设为 `null`。只有测点时传 `values: {}`。界面支持整图粘贴或以 `29=1420 30=1566` 形式只录入部分点，序号从 1 开始。同一批次同一工况不能重复录入相同指标。
-4. `kind` 可选 `chart`、`subtitle` 或 `voice`。每条 `notes` 也含独立的 `at`。使用 `summaryAt` 指明摘要涉及的原片秒数，缺省时提供该批次的全部测量时间。若有封面，填入 `cover` 秒数并提供 `public/stills/{id}-{bvid}.webp`。录入表单导出的无封面 JSON 同样可用。
+4. `kind` 可选 `chart`、`subtitle` 或 `voice`。若读数备注 `note` 涉及同片另一幅图或一段口播，可以用 `noteAt` 填写对应秒数，导出时列入「补充出处」。每条 `notes` 也含独立的 `at`。使用 `summaryAt` 指明摘要涉及的原片秒数，缺省时提供该批次的全部测量时间。若有封面，填入 `cover` 秒数并提供 `public/stills/{id}-{bvid}.webp`。录入表单导出的无封面 JSON 同样可用。
 5. 新增物理量时在 `src/metrics.ts` 注册新 ID，选择独立单位与合理范围。口径不同请使用不同 ID。新增或修改数据后运行 `npm run build`。
 6. 版本库仅包含站点、测试、读数和展示缩略图。完整视频、音轨、转写及本机私有配置不随站点分发。

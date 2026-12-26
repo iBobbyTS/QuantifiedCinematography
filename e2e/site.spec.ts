@@ -190,3 +190,15 @@ test('the correction episode links to both samples and the two can be compared d
   await expect(first.last()).toContainText('1726')
   await expect(first.last()).toHaveAttribute('href', /BV1jE421G7dj\/\?t=194$/)
 })
+test('a second chart can be opened from the affected measurement in both views', async ({ page }) => {
+  await page.goto('/#/device/huawei-pura-70-ultra/BV1As421N7U1-1')
+  const section = page.locator('.report-data')
+  await section.getByRole('button', { name: /Slope/i }).click()
+  const chart = section.locator('.plot').filter({ hasText: '15.5' })
+  await expect(chart.locator('a.plot-value')).toHaveAttribute('href', /BV1As421N7U1\/\?t=76$/)
+  await expect(chart.locator('.attention a')).toHaveAttribute('href', /BV1As421N7U1\/\?t=82$/)
+  await section.getByRole('button', { name: '数据表' }).click()
+  await expect(
+    section.locator('tr').filter({ hasText: '15.5' }).locator('.attention a'),
+  ).toHaveAttribute('href', /BV1As421N7U1\/\?t=82$/)
+})

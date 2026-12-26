@@ -28,7 +28,16 @@ import {
   timestamp,
 } from '../library'
 import { metrics, formatValue } from '../metrics'
-import { Source, Photo, CompareButton, RunPicker, VideoLine, download, type Selection } from './shared'
+import {
+  ReadingNote,
+  Source,
+  Photo,
+  CompareButton,
+  RunPicker,
+  VideoLine,
+  download,
+  type Selection,
+} from './shared'
 
 function Origin({ test }: { test: Test }) {
   return (
@@ -46,7 +55,7 @@ function Label({ test }: { test: Test }) {
     <div className="row-label">
       <strong>{test.label}</strong>
       {test.conditions && <small>{condition(test)}</small>}
-      {test.note && <small className="attention">{test.note}</small>}
+      <ReadingNote test={test} />
       {test.kind !== 'chart' && <small>{test.kind === 'voice' ? '原片口播' : '画面字幕'}</small>}
     </div>
   )
@@ -104,10 +113,8 @@ function DataTable({ run, ids }: { run: Run; ids: string[] }) {
                 <div className="row-label">
                   <strong>{main.label}</strong>
                   {main.conditions && <small>{condition(main)}</small>}
-                  {[...notes].map((note) => (
-                    <small className="attention" key={note}>
-                      {note}
-                    </small>
+                  {[...notes].map(([key, test]) => (
+                    <ReadingNote key={key} test={test} />
                   ))}
                 </div>
               </th>
@@ -334,7 +341,7 @@ export function Report({
             <span className="signal" />
             {item.type}
             <i />
-            {item.runs.length} 次测试
+            {item.runs.length} 组记录
           </div>
           <h1>{title(item)}</h1>
           <p>{run.summary}</p>

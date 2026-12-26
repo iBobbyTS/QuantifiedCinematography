@@ -24,6 +24,46 @@ const resolution = (name: string, detail: string) =>
 const lux = (name: string, detail: string) => spec(name, 'lx', '照度', detail, name, [0, 1e9])
 const color = (name: string, detail: string) => spec(name, '', '光色表现', detail, name, [-200, 100])
 export const metrics: Record<string, Metric> = {
+  recovercolor: spec(
+    '欠曝后辨色',
+    'EV',
+    '实拍宽容度',
+    '在给出的欠曝幅度下，作者仍能辨别基本色彩。此值不等于无噪声的可用宽容度，也不代表绝对极限。',
+  ),
+  texturegap: spec(
+    '纹理出现差异的欠曝量',
+    'EV',
+    '实拍宽容度',
+    '作者在同一机型的实拍提亮测试中开始看出纹理差异的欠曝幅度，判断受样张、输出倍率与降噪影响。',
+  ),
+  imagefile: spec(
+    '单张照片文件大小',
+    'MB',
+    '文件与分辨率',
+    '取自实拍样张的文件信息。编码、画面细节、画幅和拍摄模式均会改变文件大小。',
+  ),
+  imagepixels: spec(
+    '成片像素数',
+    '万像素',
+    '文件与分辨率',
+    '记录视频明确给出的输出像素数量，不能据此推断有效光学分辨率。',
+  ),
+  spl: spec(
+    '近场声级计读数',
+    'dB',
+    '散热与噪声',
+    '声级计紧靠机身时的瞬时示值。麦克风距离与风道位置影响很大，不能据此推算片场收音噪声或比较标准距离声压。',
+    '近场声级',
+    [0, 200],
+  ),
+  power: spec(
+    '实测输入功率',
+    'W',
+    '功率',
+    '灯具的实际输入功率，包括电源和散热等损耗。测量条件见对应色温与模式。',
+    '输入功率',
+    [0, 1e6],
+  ),
   smia: spec(
     'SMIA TV 畸变',
     '%',

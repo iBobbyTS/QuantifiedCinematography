@@ -3,7 +3,7 @@ import { Grid3X3 } from 'lucide-react'
 import { type Run } from '../schema'
 import { condition, timestamp } from '../library'
 import { cellMean, resolutionMaps } from '../regions'
-import { Source } from './shared'
+import { Source, ReadingNote } from './shared'
 
 export function ResolutionMap({ run }: { run: Run }) {
   const rows = resolutionMaps(run.tests)
@@ -121,6 +121,13 @@ export function ResolutionMap({ run }: { run: Run }) {
           <small>MTF50 · LW/PH</small>
         </div>
       </div>
+      {current.sources
+        .filter((t) => t.note)
+        .map((test, i) => (
+          <p key={i}>
+            <ReadingNote test={test} />
+          </p>
+        ))}
       {new Set(current.sources.map((t) => t.runKey)).size > 1 && (
         <p className="map-condition">* 该格包含不同批次的测点。可切换至单次测试查看原始分布。</p>
       )}

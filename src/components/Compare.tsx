@@ -23,7 +23,16 @@ import {
 } from '../library'
 import { metrics, formatValue } from '../metrics'
 import { categories, type Item, type Run, type Test } from '../schema'
-import { Photo, Source, RunPicker, Modal, SearchField, download, type Selection } from './shared'
+import {
+  ReadingNote,
+  Photo,
+  Source,
+  RunPicker,
+  Modal,
+  SearchField,
+  download,
+  type Selection,
+} from './shared'
 
 export function CompareTray({
   items,
@@ -91,7 +100,7 @@ export function Picker({
             <span>
               {title(d)}
               <small>
-                {categories[d.category]} · {d.runs.length} 次测试
+                {categories[d.category]} · {d.runs.length} 组记录
               </small>
             </span>
             <ArrowUpRight size={17} />
@@ -169,7 +178,7 @@ function CompareRows({ runs, all }: { runs: Run[]; all: boolean }) {
                     </select>
                     <p>
                       {condition(t)}
-                      {t.note && ' · ' + t.note}
+                      <ReadingNote test={t} />
                     </p>
                     <Source source={t.source} at={t.at}>
                       {t.date} · {timestamp(t.at)} <ArrowUpRight size={13} />

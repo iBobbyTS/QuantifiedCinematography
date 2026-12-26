@@ -18,8 +18,10 @@ const measurement = z
       .refine((p) => p.some((v) => v !== null))
       .optional(),
     note: text.optional(),
+    noteAt: time.optional(),
     kind: z.enum(['chart', 'voice', 'subtitle']).default('chart'),
   })
+  .refine((m) => m.noteAt === undefined || Boolean(m.note), '备注时间应当附有说明')
   .refine((m) => m.roi || Object.keys(m.values).length > 0, '测量至少需要一个有效读数')
 const clip = z.strictObject({ at: time, text })
 const equipment = z.strictObject({
@@ -62,7 +64,7 @@ export const videoSchema = z
       for (const t of [
         d.cover,
         ...(d.summaryAt ?? []),
-        ...d.measurements.map((x) => x.at),
+        ...d.measurements.flatMap((x) => [x.at, x.noteAt]),
         ...d.notes.map((x) => x.at),
       ]) {
         if (t !== undefined && t >= v.duration) error('Time outside video: ' + t)
