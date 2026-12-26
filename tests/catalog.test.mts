@@ -675,7 +675,7 @@ test('GFX100 II uses corrected timings and keeps its alternate subtitle with a s
 import { durationLabel } from '../src/metrics.ts'
 test('duration labels preserve raw seconds and the stated reporting interval', () => {
   const d = items.find((i) => i.id === 'sony-zv-e1')!
-  const thermal = byMetric(d, 'thermalstop')
+  const thermal = byMetric(selectRun(d, 'BV1Wj411c7nG-1'), 'thermalstop')
   assert.equal(thermal.length, 8)
   const interval = thermal.find((t) => t.values.thermalstop === 8100)!
   assert.equal(interval.values.thermalalarm, undefined)
@@ -686,6 +686,23 @@ test('duration labels preserve raw seconds and the stated reporting interval', (
   assert.equal(durationLabel('s', 8100), '135 分钟')
   for (const n of [59.5, 62.3, 0, -1, NaN]) assert.equal(durationLabel('s', n), '')
   assert.equal(durationLabel('ms', 8100), '')
+})
+test('new ZV-E1 summer runs retain the older tests without counting quoted charts twice', () => {
+  const d = items.find((i) => i.id === 'sony-zv-e1')!
+  const run = selectRun(d, 'BV1ta4y1c72a-1')
+  const thermal = byMetric(selectRun(d, 'latest'), 'thermalstop')
+  assert.equal(thermal.length, 10)
+  assert.equal(thermal.filter((t) => t.source.bvid === 'BV1Wj411c7nG').length, 8)
+  assert.deepEqual(
+    thermal
+      .filter((t) => t.source.bvid === 'BV1ta4y1c72a')
+      .map((t) => [t.at, t.values.thermalalarm, t.values.thermalstop])
+      .sort(([a], [b]) => a - b),
+    [[241, 1000, 1031], [297, 2100, 2304]],
+  )
+  assert.equal(byMetric(run, 'thermalstop').filter((t) => t.original).length, 8)
+  assert.equal(thermal.find((t) => t.values.thermalstop === 8100)?.at, 292)
+  assert.equal(byMetric(d, 'autocleanlimit')[0].at, 414)
 })
 test('a lens tested within a camera review keeps separate aperture and zoom series', () => {
   const d = items.find((i) => i.id === 'sony-fe-70-200-f4-macro-g-ii')!

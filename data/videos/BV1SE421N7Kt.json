@@ -1,0 +1,240 @@
+{
+  "bvid": "BV1SE421N7Kt",
+  "title": "尼康Z6 III开箱简评：离完美只差一步！",
+  "date": "2024-06-22",
+  "duration": 1066.239,
+  "category": "camera",
+  "devices": [
+    {
+      "id": "nikon-z6-iii",
+      "brand": "Nikon",
+      "model": "Z6III",
+      "type": "全画幅无反相机",
+      "cover": 148,
+      "summary": "ISO 800 下，6K 和 4K N-RAW 的 SNR=2 分别为 11.6、12.5 档。6K 素材加入少量后期降噪后达到 13 档。两种全画幅模式的读出时间都是 9.44 ms。",
+      "measurements": [
+        {
+          "at": 535,
+          "label": "6K N-RAW",
+          "values": {
+            "snr2": 11.6,
+            "snr1": 13.1,
+            "slope": 14.4,
+            "drhigh": 7.94,
+            "drmedhigh": 10.2
+          },
+          "conditions": {
+            "帧率": "50p",
+            "基准 ISO": "800",
+            "分析文件": "6048 × 3402",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "measuredOn": "2024-06-20"
+        },
+        {
+          "at": 649,
+          "label": "6K N-RAW",
+          "values": {
+            "snr2": 10.6,
+            "snr1": 12.4,
+            "slope": 14.2,
+            "drhigh": 5.58,
+            "drmedhigh": 9.07
+          },
+          "conditions": {
+            "帧率": "50p",
+            "基准 ISO": "6400",
+            "分析文件": "6048 × 3402",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "note": "Imatest 显示信噪比异常偏高的提示。",
+          "measuredOn": "2024-06-20"
+        },
+        {
+          "at": 667,
+          "label": "4K N-RAW",
+          "values": {
+            "snr2": 12.5,
+            "snr1": 13.8,
+            "slope": 14,
+            "drhigh": 9.4,
+            "drmedhigh": 11.2
+          },
+          "conditions": {
+            "帧率": "50p",
+            "基准 ISO": "800",
+            "分析文件": "4032 × 2268",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "measuredOn": "2024-06-20"
+        },
+        {
+          "at": 703,
+          "label": "6K N-RAW",
+          "values": {
+            "snr2": 13,
+            "snr1": 14.4,
+            "slope": 14.4,
+            "drhigh": 9.47,
+            "drmedhigh": 11.6
+          },
+          "conditions": {
+            "帧率": "50p",
+            "基准 ISO": "800",
+            "分析文件": "6048 × 3402",
+            "标板": "DSC Labs Xyla 21",
+            "后期降噪": "10"
+          },
+          "note": "Imatest 在 Low 读数旁标有星号，结果与斜率法数值相同。",
+          "measuredOn": "2024-06-20"
+        },
+        {
+          "at": 742,
+          "label": "6K N-RAW",
+          "values": {
+            "snr2": 11.5,
+            "snr1": 13.3,
+            "slope": 15.3,
+            "drhigh": 7.84,
+            "drmedhigh": 10.1
+          },
+          "conditions": {
+            "帧率": "50p",
+            "基准 ISO": "800",
+            "分析文件": "6048 × 3402",
+            "标板": "DSC Labs Xyla 21",
+            "色彩空间转换": "CST to V-Log"
+          },
+          "note": "Imatest 显示信噪比异常偏高的提示。",
+          "measuredOn": "2024-06-20"
+        },
+        {
+          "at": 754,
+          "label": "6K N-RAW",
+          "values": {
+            "snr2": 11.6,
+            "snr1": 13.3,
+            "slope": 15.3,
+            "drhigh": 7.85,
+            "drmedhigh": 10.1
+          },
+          "conditions": {
+            "帧率": "50p",
+            "基准 ISO": "800",
+            "分析文件": "6048 × 3402",
+            "标板": "DSC Labs Xyla 21",
+            "色彩空间转换": "CST to LogC3"
+          },
+          "measuredOn": "2024-06-20"
+        },
+        {
+          "at": 805,
+          "label": "人像噪声对照",
+          "values": {
+            "noisereset": 6400
+          },
+          "conditions": {
+            "对照 ISO": "5000"
+          },
+          "note": "画面左侧为 ISO 6400，右侧为 ISO 5000。作者称 ISO 6400 为疑似第二档基准。",
+          "kind": "subtitle",
+          "noteAt": 799
+        },
+        {
+          "at": 868,
+          "label": "全画幅 6K N-RAW",
+          "values": {
+            "readout": 9.44
+          }
+        },
+        {
+          "at": 868,
+          "label": "全画幅 4K N-RAW",
+          "values": {
+            "readout": 9.44
+          }
+        },
+        {
+          "at": 769,
+          "label": "人像高光拉回",
+          "values": {
+            "pullplus": 5
+          },
+          "conditions": {
+            "格式": "N-RAW 6K",
+            "ISO": "800",
+            "光圈": "F5.6",
+            "快门": "1/50 秒",
+            "白平衡": "5600 K"
+          },
+          "note": "按作者口述的高光保护能力记录。",
+          "kind": "subtitle"
+        },
+        {
+          "at": 784,
+          "label": "人像暗部拉回",
+          "values": {
+            "pullminus": -2
+          },
+          "conditions": {
+            "格式": "N-RAW 6K",
+            "ISO": "800",
+            "光圈": "F22",
+            "快门": "1/400 秒",
+            "白平衡": "5600 K"
+          },
+          "note": "这是作者按个人接受程度给出的欠曝拉回极限。",
+          "kind": "subtitle"
+        }
+      ],
+      "notes": [
+        {
+          "at": 542,
+          "text": "对照图右侧标注为家硕的实测结果，左侧其他作者的数据未收录。"
+        },
+        {
+          "at": 631,
+          "text": "片中用同一组数据代表此前的 Z8 和 Z9，对照组未拆成两次测量。"
+        },
+        {
+          "at": 698,
+          "text": "作者在原始 6K N-RAW 之上增加后期降噪，单独列出这一组读数。"
+        },
+        {
+          "at": 799,
+          "text": "ISO 6400 被称为疑似第二档基准感光度。"
+        },
+        {
+          "at": 805,
+          "text": "同场对照片中，ISO 6400 的面部暗部噪声少于 ISO 5000。"
+        },
+        {
+          "at": 817,
+          "text": "作者建议优先选择 ISO 800 或 1600。"
+        },
+        {
+          "at": 823,
+          "text": "需要再提高时，作者建议用 ISO 6400 或 12800。"
+        },
+        {
+          "at": 853,
+          "text": "画面并排比较 ISO 800 与 Lo 1 的暗部噪声。"
+        }
+      ],
+      "aliases": [
+        "尼康",
+        "Z6 III",
+        "Z 6III",
+        "Z63"
+      ],
+      "summaryAt": [
+        535,
+        667,
+        703,
+        868
+      ],
+      "batchName": "开箱实测 · 6K 与 4K N-RAW",
+      "category": "camera"
+    }
+  ]
+}

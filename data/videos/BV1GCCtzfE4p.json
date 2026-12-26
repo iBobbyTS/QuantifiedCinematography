@@ -1,0 +1,449 @@
+{
+  "bvid": "BV1GCCtzfE4p",
+  "title": "一条 Log 的诞生：DJI D-Log 2 背后的思考",
+  "date": "2026-12-11",
+  "duration": 2222.485,
+  "category": "camera",
+  "devices": [
+    {
+      "id": "dji-pocket-4p",
+      "brand": "DJI",
+      "model": "Pocket 4P",
+      "type": "云台相机",
+      "summary": "1× 主摄在 ISO 800、D-Log 2 下演示了欠曝 1 到 6 档的恢复过程。作者指出，示波器能看到的细小断层，在带有噪声的实拍画面里未必看得出。",
+      "measurements": [
+        {
+          "at": 1869,
+          "label": "D-Log 2 · 欠曝拉回",
+          "values": {
+            "pullshown": 1
+          },
+          "conditions": {
+            "方向": "欠曝",
+            "ISO": "800",
+            "镜头": "1×",
+            "录制": "4K 25p",
+            "快门": "1/120 秒"
+          },
+          "note": "按场记板上的曝光量记录实拍示例，不能据此判断可用极限。"
+        },
+        {
+          "at": 1870,
+          "label": "D-Log 2 · 欠曝拉回",
+          "values": {
+            "pullshown": 2
+          },
+          "conditions": {
+            "方向": "欠曝",
+            "ISO": "800",
+            "镜头": "1×",
+            "录制": "4K 25p",
+            "快门": "1/240 秒"
+          },
+          "note": "按场记板上的曝光量记录实拍示例，不能据此判断可用极限。"
+        },
+        {
+          "at": 1872,
+          "label": "D-Log 2 · 欠曝拉回",
+          "values": {
+            "pullshown": 3
+          },
+          "conditions": {
+            "方向": "欠曝",
+            "ISO": "800",
+            "镜头": "1×",
+            "录制": "4K 25p",
+            "快门": "1/500 秒"
+          },
+          "note": "按场记板上的曝光量记录实拍示例，不能据此判断可用极限。"
+        },
+        {
+          "at": 1874,
+          "label": "D-Log 2 · 欠曝拉回",
+          "values": {
+            "pullshown": 4
+          },
+          "conditions": {
+            "方向": "欠曝",
+            "ISO": "800",
+            "镜头": "1×",
+            "录制": "4K 25p",
+            "快门": "1/1000 秒"
+          },
+          "note": "按场记板上的曝光量记录实拍示例，不能据此判断可用极限。"
+        },
+        {
+          "at": 1878,
+          "label": "D-Log 2 · 欠曝拉回",
+          "values": {
+            "pullshown": 5
+          },
+          "conditions": {
+            "方向": "欠曝",
+            "ISO": "800",
+            "镜头": "1×",
+            "录制": "4K 25p",
+            "快门": "1/2000 秒"
+          },
+          "note": "按场记板上的曝光量记录实拍示例，不能据此判断可用极限。"
+        },
+        {
+          "at": 1880,
+          "label": "D-Log 2 · 欠曝拉回",
+          "values": {
+            "pullshown": 6
+          },
+          "conditions": {
+            "方向": "欠曝",
+            "ISO": "800",
+            "镜头": "1×",
+            "录制": "4K 25p",
+            "快门": "1/4000 秒"
+          },
+          "note": "按场记板上的曝光量记录实拍示例，不能据此判断可用极限。"
+        }
+      ],
+      "notes": [
+        {
+          "at": 1842,
+          "text": "前段用 ISO 3200 的画面展示暗部提亮后的局部细节。"
+        },
+        {
+          "at": 1868,
+          "text": "场记板标为 DJI Pocket 4 Pro，1×、4K 25p、ISO 800，0 EV 的快门为 1/60 秒。"
+        },
+        {
+          "at": 1874,
+          "text": "作者认为至少需要欠曝四至五档再拉回，才可能在示波器中看到这一量化问题。"
+        },
+        {
+          "at": 1878,
+          "text": "欠曝五档的实拍示例中，噪声已经明显。"
+        }
+      ],
+      "aliases": [
+        "大疆",
+        "Osmo Pocket 4P",
+        "Pocket4P",
+        "Pocket 4 Pro"
+      ],
+      "summaryAt": [
+        1869,
+        1874,
+        1878,
+        1880
+      ],
+      "batchName": "D-Log 2 量化与欠曝示例",
+      "category": "camera"
+    },
+    {
+      "id": "sony-fx5",
+      "brand": "Sony",
+      "model": "FX5",
+      "type": "全画幅电影机",
+      "summary": "为说明记录曲线对高光的影响，本片引用 FX5 测试中的两张全画幅 5K 16:9 动态范围表。两表均来自同一轮测试。",
+      "measurements": [
+        {
+          "at": 1467,
+          "label": "全画幅 5K 16:9 · X-OCN LT",
+          "values": {
+            "snr2": 11.9,
+            "snr1": 13,
+            "slope": 14.4
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "关",
+            "降噪": "关"
+          },
+          "original": {
+            "bvid": "BV1F4g66VERt",
+            "at": 1040
+          }
+        },
+        {
+          "at": 1467,
+          "label": "全画幅 5K 16:9 · X-OCN LT",
+          "values": {
+            "snr2": 12.1,
+            "snr1": 13,
+            "slope": 14.4
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "关",
+            "降噪": "低"
+          },
+          "original": {
+            "bvid": "BV1F4g66VERt",
+            "at": 1040
+          }
+        },
+        {
+          "at": 1467,
+          "label": "全画幅 5K 16:9 · X-OCN LT",
+          "values": {
+            "snr2": 12.2,
+            "snr1": 13.2,
+            "slope": 14.4
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "关",
+            "降噪": "中"
+          },
+          "original": {
+            "bvid": "BV1F4g66VERt",
+            "at": 1040
+          }
+        },
+        {
+          "at": 1467,
+          "label": "全画幅 5K 16:9 · X-OCN LT",
+          "values": {
+            "snr2": 12.4,
+            "snr1": 13.3,
+            "slope": 14.4
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "关",
+            "降噪": "高"
+          },
+          "original": {
+            "bvid": "BV1F4g66VERt",
+            "at": 1040
+          }
+        },
+        {
+          "at": 1467,
+          "label": "全画幅 5K 16:9 · 4K XAVC S-I",
+          "values": {
+            "snr2": 12.3,
+            "snr1": 13.3,
+            "slope": 14.9
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "关",
+            "降噪": "关"
+          },
+          "original": {
+            "bvid": "BV1F4g66VERt",
+            "at": 1040
+          }
+        },
+        {
+          "at": 1467,
+          "label": "全画幅 5K 16:9 · 4K XAVC S-I",
+          "values": {
+            "snr2": 12.5,
+            "snr1": 13.5,
+            "slope": 15.1
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "关",
+            "降噪": "低"
+          },
+          "original": {
+            "bvid": "BV1F4g66VERt",
+            "at": 1040
+          }
+        },
+        {
+          "at": 1467,
+          "label": "全画幅 5K 16:9 · 4K XAVC S-I",
+          "values": {
+            "snr2": 12.6,
+            "snr1": 13.7,
+            "slope": 15.1
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "关",
+            "降噪": "中"
+          },
+          "original": {
+            "bvid": "BV1F4g66VERt",
+            "at": 1040
+          }
+        },
+        {
+          "at": 1467,
+          "label": "全画幅 5K 16:9 · 4K XAVC S-I",
+          "values": {
+            "snr2": 12.6,
+            "snr1": 13.8,
+            "slope": 15.1
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "关",
+            "降噪": "高"
+          },
+          "original": {
+            "bvid": "BV1F4g66VERt",
+            "at": 1040
+          }
+        },
+        {
+          "at": 1475,
+          "label": "全画幅 5K 16:9 · X-OCN LT",
+          "values": {
+            "snr2": 14,
+            "snr1": 14.9,
+            "slope": 14.9
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "开",
+            "降噪": "关"
+          },
+          "original": {
+            "bvid": "BV1F4g66VERt",
+            "at": 1046
+          }
+        },
+        {
+          "at": 1475,
+          "label": "全画幅 5K 16:9 · X-OCN LT",
+          "values": {
+            "snr2": 14.6,
+            "snr1": 15.3,
+            "slope": 15.9
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "开",
+            "降噪": "低"
+          },
+          "original": {
+            "bvid": "BV1F4g66VERt",
+            "at": 1046
+          }
+        },
+        {
+          "at": 1475,
+          "label": "全画幅 5K 16:9 · X-OCN LT",
+          "values": {
+            "snr2": 14.4,
+            "snr1": 15.3,
+            "slope": 15.5
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "开",
+            "降噪": "中"
+          },
+          "original": {
+            "bvid": "BV1F4g66VERt",
+            "at": 1046
+          }
+        },
+        {
+          "at": 1475,
+          "label": "全画幅 5K 16:9 · X-OCN LT",
+          "values": {
+            "snr2": 14.3,
+            "snr1": 15.2,
+            "slope": 15.9
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "开",
+            "降噪": "高"
+          },
+          "original": {
+            "bvid": "BV1F4g66VERt",
+            "at": 1046
+          }
+        },
+        {
+          "at": 1475,
+          "label": "全画幅 5K 16:9 · 4K XAVC S-I",
+          "values": {
+            "snr2": 13.9,
+            "snr1": 15,
+            "slope": 16.9
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "开",
+            "降噪": "关"
+          },
+          "original": {
+            "bvid": "BV1F4g66VERt",
+            "at": 1046
+          }
+        },
+        {
+          "at": 1475,
+          "label": "全画幅 5K 16:9 · 4K XAVC S-I",
+          "values": {
+            "snr2": 14,
+            "snr1": 15,
+            "slope": 16.3
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "开",
+            "降噪": "低"
+          },
+          "original": {
+            "bvid": "BV1F4g66VERt",
+            "at": 1046
+          }
+        },
+        {
+          "at": 1475,
+          "label": "全画幅 5K 16:9 · 4K XAVC S-I",
+          "values": {
+            "snr2": 14,
+            "snr1": 15,
+            "slope": 16.7
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "开",
+            "降噪": "中"
+          },
+          "original": {
+            "bvid": "BV1F4g66VERt",
+            "at": 1046
+          }
+        },
+        {
+          "at": 1475,
+          "label": "全画幅 5K 16:9 · 4K XAVC S-I",
+          "values": {
+            "snr2": 14,
+            "snr1": 15,
+            "slope": 16.9
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "开",
+            "降噪": "高"
+          },
+          "original": {
+            "bvid": "BV1F4g66VERt",
+            "at": 1046
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "索尼",
+        "FX 5"
+      ],
+      "summaryAt": [
+        1467,
+        1475
+      ],
+      "batchName": "D-Log 2 片中引用",
+      "reprint": true,
+      "category": "camera"
+    }
+  ]
+}

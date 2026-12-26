@@ -1,0 +1,242 @@
+{
+  "bvid": "BV1ta4y1c72a",
+  "title": "千呼万唤始出来！索尼ZV-E1高帧率拍摄证书&散热方案指南",
+  "date": "2023-06-28",
+  "duration": 479.914,
+  "category": "camera",
+  "devices": [
+    {
+      "id": "sony-zv-e1",
+      "brand": "Sony",
+      "model": "ZV-E1",
+      "type": "全画幅无反相机",
+      "cover": 226,
+      "summary": "模拟 35 °C 夏日环境，用 XAVC S 录制 4K 100p，机身在 17 分 11 秒停机。装上铁头散热组件并开至最大功率后，停机时间为 38 分 24 秒。",
+      "measurements": [
+        {
+          "at": 241,
+          "label": "4K XAVC S",
+          "values": {
+            "thermalalarm": 1000,
+            "thermalstop": 1031
+          },
+          "conditions": {
+            "帧率": "100p",
+            "夏日模拟": "35 °C",
+            "散热组件": "未装"
+          },
+          "note": "沿用之前的夏日过热测试条件。",
+          "noteAt": 236
+        },
+        {
+          "at": 297,
+          "label": "4K XAVC S",
+          "values": {
+            "thermalalarm": 2100,
+            "thermalstop": 2304
+          },
+          "conditions": {
+            "帧率": "100p",
+            "夏日模拟": "35 °C",
+            "散热组件": "铁头 · 测试版固件",
+            "散热功率": "最大"
+          },
+          "note": "散热器开至最大功率。画面注明使用测试版固件，最终上市版本的表现可能变化。",
+          "noteAt": 293
+        },
+        {
+          "at": 414,
+          "label": "自动 ISO · 暗部噪声",
+          "values": {
+            "autocleanlimit": 16000
+          },
+          "conditions": {
+            "模式": "4K 50p · 自动 ISO",
+            "白平衡": "3200 K"
+          },
+          "note": "本项记录自动 ISO 上限的调整效果。画面中快门速度也有变化。",
+          "kind": "voice",
+          "noteAt": 402
+        },
+        {
+          "at": 229,
+          "label": "4K XAVC S-I",
+          "values": {
+            "thermalalarm": 2810,
+            "thermalstop": 3390,
+            "thermalagain": 524
+          },
+          "conditions": {
+            "帧率": "25p",
+            "过热保护": "高",
+            "室温（表头）": "25 °C"
+          },
+          "note": "本期重现 ZV-E1 原测试的表格。",
+          "original": {
+            "bvid": "BV1Wj411c7nG",
+            "at": 292
+          }
+        },
+        {
+          "at": 229,
+          "label": "4K XAVC S-I",
+          "values": {
+            "thermalalarm": 1675,
+            "thermalstop": 1800,
+            "thermalagain": 144
+          },
+          "conditions": {
+            "帧率": "50p",
+            "过热保护": "高",
+            "室温（表头）": "25 °C"
+          },
+          "note": "本期重现 ZV-E1 原测试的表格。",
+          "original": {
+            "bvid": "BV1Wj411c7nG",
+            "at": 292
+          }
+        },
+        {
+          "at": 229,
+          "label": "4K XAVC S",
+          "values": {
+            "thermalalarmmin": 5040,
+            "thermalalarmmax": 5100,
+            "thermalstop": 8100,
+            "thermalagain": 1200
+          },
+          "conditions": {
+            "帧率": "25p",
+            "过热保护": "高",
+            "室温（表头）": "25 °C"
+          },
+          "note": "本期重现 ZV-E1 原测试的表格。",
+          "original": {
+            "bvid": "BV1Wj411c7nG",
+            "at": 292
+          }
+        },
+        {
+          "at": 229,
+          "label": "4K XAVC S",
+          "values": {
+            "thermalalarm": 2160,
+            "thermalstop": 2395,
+            "thermalagain": 222
+          },
+          "conditions": {
+            "帧率": "50p",
+            "过热保护": "高",
+            "室温（表头）": "25 °C"
+          },
+          "note": "本期重现 ZV-E1 原测试的表格。",
+          "original": {
+            "bvid": "BV1Wj411c7nG",
+            "at": 292
+          }
+        },
+        {
+          "at": 233,
+          "label": "4K XAVC S-I",
+          "values": {
+            "thermalalarm": 920,
+            "thermalstop": 970,
+            "thermalagain": 96
+          },
+          "conditions": {
+            "帧率": "25p",
+            "过热保护": "高",
+            "机身表面温度": "约 35 °C"
+          },
+          "note": "本期重现 ZV-E1 原测试的表格。",
+          "original": {
+            "bvid": "BV1Wj411c7nG",
+            "at": 358
+          }
+        },
+        {
+          "at": 233,
+          "label": "4K XAVC S-I",
+          "values": {
+            "thermalalarm": 875,
+            "thermalstop": 927,
+            "thermalagain": 49
+          },
+          "conditions": {
+            "帧率": "50p",
+            "过热保护": "高",
+            "机身表面温度": "约 35 °C"
+          },
+          "note": "本期重现 ZV-E1 原测试的表格。",
+          "original": {
+            "bvid": "BV1Wj411c7nG",
+            "at": 358
+          }
+        },
+        {
+          "at": 233,
+          "label": "4K XAVC S",
+          "values": {
+            "thermalalarm": 1194,
+            "thermalstop": 1369,
+            "thermalagain": 122
+          },
+          "conditions": {
+            "帧率": "25p",
+            "过热保护": "高",
+            "机身表面温度": "约 35 °C"
+          },
+          "note": "本期重现 ZV-E1 原测试的表格。",
+          "original": {
+            "bvid": "BV1Wj411c7nG",
+            "at": 358
+          }
+        },
+        {
+          "at": 233,
+          "label": "4K XAVC S",
+          "values": {
+            "thermalalarm": 1060,
+            "thermalstop": 1140,
+            "thermalagain": 73
+          },
+          "conditions": {
+            "帧率": "50p",
+            "过热保护": "高",
+            "机身表面温度": "约 35 °C"
+          },
+          "note": "本期重现 ZV-E1 原测试的表格。",
+          "original": {
+            "bvid": "BV1Wj411c7nG",
+            "at": 358
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 402,
+          "text": "暗处自动 ISO 到 12800 时画面噪声明显，快门为 1/320 秒。"
+        },
+        {
+          "at": 414,
+          "text": "把自动 ISO 上限提高到 16000 后，作者观察到画面更干净。这时画面显示 ISO 16000、1/400 秒。"
+        },
+        {
+          "at": 424,
+          "text": "作者将这一现象与两档基准 ISO 的切换联系起来。"
+        }
+      ],
+      "aliases": [
+        "索尼",
+        "ZVE1"
+      ],
+      "summaryAt": [
+        241,
+        293,
+        297
+      ],
+      "batchName": "4K 100p 散热复测",
+      "category": "camera"
+    }
+  ]
+}
