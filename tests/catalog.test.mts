@@ -290,3 +290,30 @@ test('numeric condition sweeps stay in the same camera mode and preserve Bilibil
   ]
   assert.deepEqual(sweeps(split), [])
 })
+
+test('crossed zoom series and partial reuse of STORM charts preserve their own source and condition', () => {
+  const lens = items.find((d) => d.id === 'dzofilm-x-tract')!
+  const axes = sweeps(byMetric(lens, 'rescenter'))
+  const t = axes.find((axis) => axis.axis === 'T 值')!
+  const f = axes.find((axis) => axis.axis === '焦距')!
+  assert.equal(t.list.length, 9)
+  assert.equal(f.list.length, 6)
+  for (const axis of [t, f]) assert.equal(axis.list.flatMap((s) => s.points).length, 54)
+  const probe = f.list.find((s) => s.caption.startsWith('T16'))!
+  assert.deepEqual(
+    probe.points.map((p) => p.test.values.rescenter),
+    [633, 651, 664, 635, 652, 640, 631, 651, 658],
+  )
+  const x = items.find((d) => d.id === 'aputure-storm-1200x')!
+  const stitched = byMetric(x, 'dimlux').filter(
+    (m) => m.label === '1%' && m.conditions?.色温 === '5600 K',
+  )
+  assert.deepEqual(
+    stitched.map((m) => [m.values.dimlux, m.source.bvid, m.at]),
+    [
+      [86.8, 'BV1J9ybYvEs7', 450],
+      [86.9, 'BV1SZpqeMEez', 450],
+    ],
+  )
+  assert.equal(byMetric(x, 'bare').find((m) => m.label === '5600 K')!.values.bare, 8030)
+})

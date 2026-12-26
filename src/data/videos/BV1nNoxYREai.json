@@ -1,0 +1,1217 @@
+{
+  "bvid": "BV1nNoxYREai",
+  "title": "东正DZO X-TRACT“萃”镜头评测：探针镜头进入变焦时代！",
+  "date": "2025-03-26",
+  "duration": 595.028,
+  "category": "lens",
+  "devices": [
+    {
+      "id": "dzofilm-x-tract",
+      "brand": "DZOFILM",
+      "model": "X-TRACT 18–28mm T8",
+      "type": "变焦探针电影镜头",
+      "cover": 2,
+      "summary": "在 24 mm 时，T16 中心分辨率为 640 LW/PH，T22 边角为 470 LW/PH。中心读数覆盖 18 至 28 mm 间的九个焦距。",
+      "measurements": [
+        {
+          "at": 62,
+          "label": "T8",
+          "values": {
+            "rescenter": 585
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 70,
+          "label": "T8",
+          "values": {
+            "resedge": 282
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 62,
+          "label": "T11",
+          "values": {
+            "rescenter": 636
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 70,
+          "label": "T11",
+          "values": {
+            "resedge": 349
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 62,
+          "label": "T16",
+          "values": {
+            "rescenter": 640
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 70,
+          "label": "T16",
+          "values": {
+            "resedge": 418
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 62,
+          "label": "T22",
+          "values": {
+            "rescenter": 627
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 70,
+          "label": "T22",
+          "values": {
+            "resedge": 470
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 62,
+          "label": "T32",
+          "values": {
+            "rescenter": 568
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 70,
+          "label": "T32",
+          "values": {
+            "resedge": 458
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 62,
+          "label": "T45",
+          "values": {
+            "rescenter": 514
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 70,
+          "label": "T45",
+          "values": {
+            "resedge": 430
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 76,
+          "label": "T8",
+          "values": {
+            "v10": 0.894,
+            "v20": 0.697,
+            "v30": 0.507,
+            "h10": 0.886,
+            "h20": 0.681,
+            "h30": 0.486
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 76,
+          "label": "T11",
+          "values": {
+            "v10": 0.913,
+            "v20": 0.751,
+            "v30": 0.576,
+            "h10": 0.907,
+            "h20": 0.74,
+            "h30": 0.568
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 76,
+          "label": "T16",
+          "values": {
+            "v10": 0.907,
+            "v20": 0.748,
+            "v30": 0.583,
+            "h10": 0.906,
+            "h20": 0.753,
+            "h30": 0.59
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 84,
+          "label": "T22",
+          "values": {
+            "v10": 0.897,
+            "v20": 0.736,
+            "v30": 0.57,
+            "h10": 0.899,
+            "h20": 0.741,
+            "h30": 0.579
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 84,
+          "label": "T32",
+          "values": {
+            "v10": 0.88,
+            "v20": 0.703,
+            "v30": 0.532,
+            "h10": 0.881,
+            "h20": 0.707,
+            "h30": 0.541
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 84,
+          "label": "T45",
+          "values": {
+            "v10": 0.862,
+            "v20": 0.669,
+            "v30": 0.485,
+            "h10": 0.865,
+            "h20": 0.677,
+            "h30": 0.494
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T8",
+          "values": {
+            "rescenter": 650
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "18 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T8",
+          "values": {
+            "rescenter": 656
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "20 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T8",
+          "values": {
+            "rescenter": 648
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "21 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T8",
+          "values": {
+            "rescenter": 582
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "22 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T8",
+          "values": {
+            "rescenter": 605
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "23 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T8",
+          "values": {
+            "rescenter": 604
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "25 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T8",
+          "values": {
+            "rescenter": 616
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "26 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T8",
+          "values": {
+            "rescenter": 557
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "28 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T11",
+          "values": {
+            "rescenter": 668
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "18 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T11",
+          "values": {
+            "rescenter": 676
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "20 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T11",
+          "values": {
+            "rescenter": 649
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "21 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T11",
+          "values": {
+            "rescenter": 658
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "22 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T11",
+          "values": {
+            "rescenter": 663
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "23 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T11",
+          "values": {
+            "rescenter": 643
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "25 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T11",
+          "values": {
+            "rescenter": 644
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "26 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T11",
+          "values": {
+            "rescenter": 655
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "28 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T16",
+          "values": {
+            "rescenter": 633
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "18 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T16",
+          "values": {
+            "rescenter": 651
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "20 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T16",
+          "values": {
+            "rescenter": 664
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "21 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T16",
+          "values": {
+            "rescenter": 635
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "22 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T16",
+          "values": {
+            "rescenter": 652
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "23 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T16",
+          "values": {
+            "rescenter": 631
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "25 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T16",
+          "values": {
+            "rescenter": 651
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "26 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T16",
+          "values": {
+            "rescenter": 658
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "28 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T22",
+          "values": {
+            "rescenter": 629
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "18 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T22",
+          "values": {
+            "rescenter": 625
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "20 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T22",
+          "values": {
+            "rescenter": 628
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "21 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T22",
+          "values": {
+            "rescenter": 639
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "22 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T22",
+          "values": {
+            "rescenter": 619
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "23 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T22",
+          "values": {
+            "rescenter": 626
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "25 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T22",
+          "values": {
+            "rescenter": 637
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "26 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T22",
+          "values": {
+            "rescenter": 639
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "28 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T32",
+          "values": {
+            "rescenter": 560
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "18 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T32",
+          "values": {
+            "rescenter": 559
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "20 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T32",
+          "values": {
+            "rescenter": 556
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "21 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T32",
+          "values": {
+            "rescenter": 570
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "22 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T32",
+          "values": {
+            "rescenter": 556
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "23 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T32",
+          "values": {
+            "rescenter": 557
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "25 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T32",
+          "values": {
+            "rescenter": 554
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "26 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T32",
+          "values": {
+            "rescenter": 569
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "28 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T45",
+          "values": {
+            "rescenter": 511
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "18 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T45",
+          "values": {
+            "rescenter": 520
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "20 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T45",
+          "values": {
+            "rescenter": 512
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "21 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T45",
+          "values": {
+            "rescenter": 517
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "22 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T45",
+          "values": {
+            "rescenter": 509
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "23 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T45",
+          "values": {
+            "rescenter": 511
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "25 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T45",
+          "values": {
+            "rescenter": 510
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "26 mm"
+          }
+        },
+        {
+          "at": 208,
+          "label": "T45",
+          "values": {
+            "rescenter": 511
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "28 mm"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 62,
+          "text": "对照镜头为老蛙 Pro2be。图中 T45/40 分别对应东正 T45 和老蛙 T40。"
+        },
+        {
+          "at": 208,
+          "text": "九个焦距的中心分辨率图也列出 24 mm，与前面单独对照的六个读数一致。"
+        },
+        {
+          "at": 266,
+          "text": "近摄画面标有 18 mm / 28 mm、T8。"
+        },
+        {
+          "at": 294,
+          "text": "切至 T45 可回看放大倍率与景深的取舍。"
+        }
+      ],
+      "aliases": [
+        "东正",
+        "DZO",
+        "萃",
+        "X-TRACT",
+        "Probe Zoom"
+      ],
+      "batchName": "X-TRACT 专测",
+      "summaryAt": [
+        62,
+        70,
+        208
+      ],
+      "category": "lens"
+    },
+    {
+      "id": "laowa-24-t14-periprobe",
+      "brand": "LAOWA",
+      "model": "24mm T14 2X PeriProbe",
+      "type": "定焦探针电影镜头",
+      "summary": "T14 全开时，中心与边缘分辨率分别为 538 和 359 LW/PH。",
+      "measurements": [
+        {
+          "at": 46,
+          "label": "T14",
+          "values": {
+            "rescenter": 538,
+            "resedge": 359
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 46,
+          "label": "T16",
+          "values": {
+            "rescenter": 533,
+            "resedge": 374
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 46,
+          "label": "T22",
+          "values": {
+            "rescenter": 504,
+            "resedge": 348
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 46,
+          "label": "T32",
+          "values": {
+            "rescenter": 446,
+            "resedge": 402
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 46,
+          "label": "T40",
+          "values": {
+            "rescenter": 415,
+            "resedge": 364
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 48,
+          "label": "T16",
+          "values": {
+            "mtf20res": 910.4,
+            "caarea": 0.0432
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          },
+          "note": "图中截掉了加权 MTF50 摘要，只记录可见数值。边角等位置有 5 个方向未显示，以缺测保留。",
+          "roi": [
+            473,
+            null,
+            374,
+            437,
+            440,
+            419,
+            423,
+            465,
+            null,
+            526,
+            495,
+            488,
+            480,
+            490,
+            500,
+            485,
+            466,
+            433,
+            null,
+            477,
+            499,
+            384,
+            370,
+            522,
+            513,
+            497,
+            504,
+            529,
+            529,
+            526,
+            533,
+            518,
+            541,
+            518,
+            494,
+            519,
+            543,
+            483,
+            457,
+            524,
+            483,
+            null,
+            366,
+            507,
+            504,
+            437,
+            479,
+            503,
+            505,
+            545,
+            500,
+            567,
+            514,
+            489,
+            479,
+            530,
+            443,
+            405,
+            null,
+            485
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "at": 48,
+          "text": "此段复用老蛙评测的测试图，标注为 FX3、XAVC S-I 4K 25p。镜头焦距取自画面标题，EXIF 的 FL 栏另标为 70 mm。"
+        },
+        {
+          "at": 46,
+          "text": "原片图例的最后两项依次为 T40 和 T32，分别对应黄色和红色。"
+        }
+      ],
+      "aliases": [
+        "老蛙",
+        "探针镜头"
+      ],
+      "summaryAt": [
+        46,
+        48
+      ],
+      "batchName": "X-TRACT 片中引用",
+      "category": "lens"
+    },
+    {
+      "id": "laowa-24-t8-pro2be",
+      "brand": "LAOWA",
+      "model": "24mm T8 2X Macro Pro2be",
+      "type": "定焦探针电影镜头",
+      "summary": "T16 时中心为 623 LW/PH，边缘为 502 LW/PH。另有 T16 原图中的 60 个 MTF50 测点。",
+      "measurements": [
+        {
+          "at": 57,
+          "label": "T8",
+          "values": {
+            "rescenter": 413,
+            "resedge": 368
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 57,
+          "label": "T11",
+          "values": {
+            "rescenter": 605,
+            "resedge": 407
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 57,
+          "label": "T16",
+          "values": {
+            "rescenter": 623,
+            "resedge": 502
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 57,
+          "label": "T22",
+          "values": {
+            "rescenter": 581,
+            "resedge": 483
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 57,
+          "label": "T40",
+          "values": {
+            "rescenter": 439,
+            "resedge": 402
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 52,
+          "label": "T16",
+          "values": {
+            "mtf20res": 973.3,
+            "caarea": 0.2053
+          },
+          "conditions": {
+            "机身": "Sony FX3",
+            "标板": "ISO 12233:2017 eSFR 0.5×",
+            "焦距": "24 mm"
+          },
+          "note": "图中截掉了加权 MTF50 摘要，只记录可见数值。",
+          "roi": [
+            519,
+            502,
+            458,
+            483,
+            543,
+            562,
+            563,
+            562,
+            612,
+            609,
+            604,
+            603,
+            621,
+            620,
+            611,
+            614,
+            601,
+            534,
+            168,
+            578,
+            577,
+            536,
+            494,
+            562,
+            602,
+            601,
+            578,
+            566,
+            623,
+            586,
+            580,
+            560,
+            622,
+            592,
+            608,
+            551,
+            542,
+            567,
+            512,
+            480,
+            538,
+            527,
+            459,
+            521,
+            519,
+            564,
+            527,
+            515,
+            511,
+            564,
+            530,
+            509,
+            502,
+            523,
+            540,
+            458,
+            419,
+            450,
+            164,
+            398
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "at": 52,
+          "text": "此段复用老蛙评测的测试图，标注为 FX3、XAVC S-I 4K 25p。镜头焦距取自画面标题，EXIF 的 FL 栏另标为 70 mm。"
+        },
+        {
+          "at": 62,
+          "text": "老蛙在 24 mm 同图对照中使用 T40，与东正 T45 共用最右一列。"
+        },
+        {
+          "at": 70,
+          "text": "边角分辨率另有与 X-TRACT 的对照图。"
+        }
+      ],
+      "aliases": [
+        "老蛙",
+        "探针镜头"
+      ],
+      "summaryAt": [
+        57,
+        52
+      ],
+      "batchName": "X-TRACT 片中引用",
+      "category": "lens"
+    }
+  ]
+}
