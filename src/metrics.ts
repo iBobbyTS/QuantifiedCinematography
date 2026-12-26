@@ -24,6 +24,18 @@ const resolution = (name: string, detail: string) =>
 const lux = (name: string, detail: string) => spec(name, 'lx', '照度', detail, name, [0, 1e9])
 const color = (name: string, detail: string) => spec(name, '', '光色表现', detail, name, [-200, 100])
 export const metrics: Record<string, Metric> = {
+  asymx: spec(
+    'MTF 左右不对称度',
+    '%',
+    '分辨率',
+    'Imatest 标板图底部 MTF asymmetry 的 x 方向原始有符号百分比。',
+  ),
+  asymy: spec(
+    'MTF 上下不对称度',
+    '%',
+    '分辨率',
+    'Imatest 标板图底部 MTF asymmetry 的 y 方向原始有符号百分比。',
+  ),
   safezoom: spec(
     '全程焦点安全倍率',
     '倍',

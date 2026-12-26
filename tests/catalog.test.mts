@@ -398,3 +398,43 @@ test('CSV has one matching header per field for every batch, including charts an
     if (at('记录类型') === '同图引用') assert.match(at('同图首发片段'), /\/video\/BV\w{10}\/\?t=\d+$/)
   }
 })
+
+test('Mavic frames, readout times and partial chart remain distinct in the combined view', () => {
+  const item = items.find((x) => x.id === 'dji-mavic-4-pro')!
+  const run = selectRun(item, 'BV1BcEFztEsS-1')
+  const curves = sweeps(byMetric(run, 'snr2')).find((a) => a.axis === 'ISO')!
+  assert.equal(curves.list.length, 5)
+  assert.ok(curves.list.every((s) => s.points.length === 8))
+  const result = curves.list.find((s) => s.caption.includes('100p'))!.points[5]
+  assert.equal(result.n, 2000)
+  assert.equal(result.test.values.snr2, 9.9)
+  assert.equal(result.test.noteAt, 596)
+  assert.deepEqual(
+    byMetric(run, 'readout')
+      .map((t) => t.values.readout)
+      .sort((a, b) => a - b),
+    [10.99, 15.91, 17.66, 18.08, 20.81, 30.3, 30.3],
+  )
+  const maps = resolutionMaps(item.tests).filter((r) => r.main.source.bvid === 'BV1BcEFztEsS')
+  assert.equal(maps.length, 6)
+  assert.equal(maps.flatMap((r) => r.points).filter(Boolean).length, 358)
+  assert.ok(byMetric(item, 'reslpph').some((t) => t.at === 482))
+  assert.equal(byMetric(item, 'rescenter').find((t) => t.label === 'F2.8')?.values.rescenter, 1767)
+})
+
+test('lighting charts retain zero, gaps and discrepancies between graphics and voice', () => {
+  const x = items.find((d) => d.id === 'aputure-infinibar-pb6')!
+  const lamp = selectRun(x, 'BV18D4y1u7iW-1')
+  const lux = byMetric(lamp, 'dimlux')
+  assert.equal(lux.find((t) => t.label === '0.1%')?.values.dimlux, 0)
+  assert.deepEqual(
+    lux.filter((t) => t.label === '1%').map((t) => t.noteAt),
+    [509, 509],
+  )
+  assert.ok(!byMetric(lamp, 'cct').some((t) => t.label === '1%'))
+  assert.equal(byMetric(lamp, 'duv').filter((t) => t.values.duv === 0).length, 5)
+  for (const row of byMetric(lamp, 'ra')) {
+    const sum = Array.from({ length: 8 }, (_, j) => row.values['r' + (j + 1)]).reduce((a, b) => a + b)
+    assert.ok(Math.abs(sum / 8 - row.values.ra) < 0.101)
+  }
+})

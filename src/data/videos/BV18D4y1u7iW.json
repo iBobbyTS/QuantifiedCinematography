@@ -1,0 +1,1394 @@
+{
+  "bvid": "BV18D4y1u7iW",
+  "title": "告别圆形管灯！爱图仕INFINIBAR&艾蒙拉PT首发评测",
+  "date": "2023-02-28",
+  "duration": 887.466,
+  "category": "light",
+  "devices": [
+    {
+      "id": "aputure-infinibar-pb3",
+      "brand": "Aputure",
+      "model": "INFINIBAR PB3",
+      "type": "RGBWW 像素管灯",
+      "cover": 26,
+      "summary": "在 5600 K 档实测 5575 K，Ra 为 96.4，R9 为 88.5。2000 K 档的 R9 升至 96，Ra 降到 90。",
+      "measurements": [
+        {
+          "at": 470,
+          "label": "2000 K",
+          "values": {
+            "ra": 90,
+            "r1": 86.9,
+            "r2": 92.9,
+            "r3": 95.7,
+            "r4": 82,
+            "r5": 84.8,
+            "r6": 81.9,
+            "r7": 97.9,
+            "r8": 97.7,
+            "r9": 96,
+            "r10": 88,
+            "r11": 70.6,
+            "r12": 74.3,
+            "r13": 86.9,
+            "r14": 94.8,
+            "r15": 94
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 486,
+          "label": "2000 K",
+          "values": {
+            "tm30rf": 90,
+            "tm30rg": 102
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 550,
+          "label": "2000 K",
+          "values": {
+            "cct": 1998
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 470,
+          "label": "3200 K",
+          "values": {
+            "ra": 95.4,
+            "r1": 94.7,
+            "r2": 99.5,
+            "r3": 94.3,
+            "r4": 91.5,
+            "r5": 95.3,
+            "r6": 97.8,
+            "r7": 96.5,
+            "r8": 93.6,
+            "r9": 89.2,
+            "r10": 99.4,
+            "r11": 87.1,
+            "r12": 90.8,
+            "r13": 95.7,
+            "r14": 95.9,
+            "r15": 95.6
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 486,
+          "label": "3200 K",
+          "values": {
+            "tm30rf": 95,
+            "tm30rg": 104
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 550,
+          "label": "3200 K",
+          "values": {
+            "cct": 3217
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 470,
+          "label": "5600 K",
+          "values": {
+            "ra": 96.4,
+            "r1": 97.6,
+            "r2": 98.5,
+            "r3": 93.8,
+            "r4": 94.9,
+            "r5": 98.9,
+            "r6": 95.6,
+            "r7": 96.8,
+            "r8": 95,
+            "r9": 88.5,
+            "r10": 96.1,
+            "r11": 91.9,
+            "r12": 80.9,
+            "r13": 98.6,
+            "r14": 96.4,
+            "r15": 95.9
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 486,
+          "label": "5600 K",
+          "values": {
+            "tm30rf": 94,
+            "tm30rg": 103
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 550,
+          "label": "5600 K",
+          "values": {
+            "cct": 5575
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 470,
+          "label": "10000 K",
+          "values": {
+            "ra": 96.2,
+            "r1": 96.1,
+            "r2": 98.8,
+            "r3": 94.4,
+            "r4": 98.4,
+            "r5": 95.5,
+            "r6": 93,
+            "r7": 98.3,
+            "r8": 95.1,
+            "r9": 83.6,
+            "r10": 96.9,
+            "r11": 96.1,
+            "r12": 67.3,
+            "r13": 97.4,
+            "r14": 97,
+            "r15": 91.7
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 486,
+          "label": "10000 K",
+          "values": {
+            "tm30rf": 91,
+            "tm30rg": 100
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 550,
+          "label": "10000 K",
+          "values": {
+            "cct": 9839
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 546,
+          "label": "D55",
+          "values": {
+            "ssi": 73
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 546,
+          "label": "Tungsten",
+          "values": {
+            "ssi": 84
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 462,
+          "text": "使用世光 C-800 测试 INFINIBAR 系列。"
+        }
+      ],
+      "aliases": [
+        "爱图仕",
+        "PB3"
+      ],
+      "summaryAt": [
+        470,
+        550
+      ],
+      "category": "light"
+    },
+    {
+      "id": "aputure-infinibar-pb6",
+      "brand": "Aputure",
+      "model": "INFINIBAR PB6",
+      "type": "RGBWW 像素管灯",
+      "cover": 14,
+      "summary": "1 米处从 10% 调至满功率，照度由 32.4 lx 升至 321 lx。同区间 D’uv 读数在 0 和 0.0001 之间。",
+      "measurements": [
+        {
+          "at": 474,
+          "label": "2000 K",
+          "values": {
+            "ra": 85.7,
+            "r1": 81.3,
+            "r2": 90.4,
+            "r3": 94.7,
+            "r4": 74.6,
+            "r5": 78.4,
+            "r6": 76.8,
+            "r7": 98.2,
+            "r8": 91.3,
+            "r9": 87.5,
+            "r10": 82.4,
+            "r11": 60,
+            "r12": 66.5,
+            "r13": 81.6,
+            "r14": 94,
+            "r15": 89.5
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 490,
+          "label": "2000 K",
+          "values": {
+            "tm30rf": 87,
+            "tm30rg": 102
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 550,
+          "label": "2000 K",
+          "values": {
+            "cct": 1981
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 474,
+          "label": "3200 K",
+          "values": {
+            "ra": 95.2,
+            "r1": 94.3,
+            "r2": 99,
+            "r3": 94.8,
+            "r4": 91.4,
+            "r5": 94.8,
+            "r6": 97.1,
+            "r7": 96.9,
+            "r8": 93.7,
+            "r9": 88.7,
+            "r10": 98.5,
+            "r11": 87,
+            "r12": 91.2,
+            "r13": 95.2,
+            "r14": 96.2,
+            "r15": 95
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 490,
+          "label": "3200 K",
+          "values": {
+            "tm30rf": 95,
+            "tm30rg": 104
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 550,
+          "label": "3200 K",
+          "values": {
+            "cct": 3208
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 474,
+          "label": "5600 K",
+          "values": {
+            "ra": 96.2,
+            "r1": 96.6,
+            "r2": 98.8,
+            "r3": 94.1,
+            "r4": 94.7,
+            "r5": 98,
+            "r6": 95.8,
+            "r7": 97,
+            "r8": 94.3,
+            "r9": 86.1,
+            "r10": 97.2,
+            "r11": 91.6,
+            "r12": 81.4,
+            "r13": 97.6,
+            "r14": 96.4,
+            "r15": 94.8
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 490,
+          "label": "5600 K",
+          "values": {
+            "tm30rf": 94,
+            "tm30rg": 103
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 550,
+          "label": "5600 K",
+          "values": {
+            "cct": 5604
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 474,
+          "label": "10000 K",
+          "values": {
+            "ra": 95.9,
+            "r1": 95.4,
+            "r2": 98.5,
+            "r3": 94.7,
+            "r4": 97.8,
+            "r5": 95.1,
+            "r6": 93,
+            "r7": 97.9,
+            "r8": 94.4,
+            "r9": 81.2,
+            "r10": 97.4,
+            "r11": 96.3,
+            "r12": 67.6,
+            "r13": 96.6,
+            "r14": 97,
+            "r15": 90.9
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 490,
+          "label": "10000 K",
+          "values": {
+            "tm30rf": 90,
+            "tm30rg": 99
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 550,
+          "label": "10000 K",
+          "values": {
+            "cct": 9980
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 546,
+          "label": "D55",
+          "values": {
+            "ssi": 73
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 546,
+          "label": "Tungsten",
+          "values": {
+            "ssi": 85
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 510,
+          "label": "0.1%",
+          "values": {
+            "dimlux": 0
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "0.1%–1%",
+            "距离": "1 m"
+          },
+          "note": "按 0–1% 图中十档依序对应 0.1% 至 1%。图上首点为 0，不能据此断言灯灭。",
+          "noteAt": 566
+        },
+        {
+          "at": 510,
+          "label": "0.2%",
+          "values": {
+            "dimlux": 1.1
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "0.1%–1%",
+            "距离": "1 m"
+          }
+        },
+        {
+          "at": 510,
+          "label": "0.3%",
+          "values": {
+            "dimlux": 1.3
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "0.1%–1%",
+            "距离": "1 m"
+          }
+        },
+        {
+          "at": 510,
+          "label": "0.4%",
+          "values": {
+            "dimlux": 1.6
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "0.1%–1%",
+            "距离": "1 m"
+          }
+        },
+        {
+          "at": 510,
+          "label": "0.5%",
+          "values": {
+            "dimlux": 1.9
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "0.1%–1%",
+            "距离": "1 m"
+          }
+        },
+        {
+          "at": 510,
+          "label": "0.6%",
+          "values": {
+            "dimlux": 2.2
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "0.1%–1%",
+            "距离": "1 m"
+          }
+        },
+        {
+          "at": 510,
+          "label": "0.7%",
+          "values": {
+            "dimlux": 2.6
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "0.1%–1%",
+            "距离": "1 m"
+          }
+        },
+        {
+          "at": 510,
+          "label": "0.8%",
+          "values": {
+            "dimlux": 2.8
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "0.1%–1%",
+            "距离": "1 m"
+          }
+        },
+        {
+          "at": 510,
+          "label": "0.9%",
+          "values": {
+            "dimlux": 3.2
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "0.1%–1%",
+            "距离": "1 m"
+          }
+        },
+        {
+          "at": 510,
+          "label": "1%",
+          "values": {
+            "dimlux": 3.3
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "0.1%–1%",
+            "距离": "1 m"
+          },
+          "note": "两张曲线在交界处均标 3.3 lx。口播称 1% 时一米外测不到光，与图不符。",
+          "noteAt": 509
+        },
+        {
+          "at": 518,
+          "label": "1%",
+          "values": {
+            "dimlux": 3.3
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "1%–10%",
+            "距离": "1 m"
+          },
+          "note": "两张曲线在交界处均标 3.3 lx。口播称 1% 时一米外测不到光，与图不符。",
+          "noteAt": 509
+        },
+        {
+          "at": 518,
+          "label": "2%",
+          "values": {
+            "dimlux": 6.4
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "1%–10%",
+            "距离": "1 m"
+          }
+        },
+        {
+          "at": 518,
+          "label": "3%",
+          "values": {
+            "dimlux": 9.6
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "1%–10%",
+            "距离": "1 m"
+          }
+        },
+        {
+          "at": 518,
+          "label": "4%",
+          "values": {
+            "dimlux": 13
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "1%–10%",
+            "距离": "1 m"
+          }
+        },
+        {
+          "at": 518,
+          "label": "5%",
+          "values": {
+            "dimlux": 16.4
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "1%–10%",
+            "距离": "1 m"
+          }
+        },
+        {
+          "at": 518,
+          "label": "6%",
+          "values": {
+            "dimlux": 19.5
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "1%–10%",
+            "距离": "1 m"
+          }
+        },
+        {
+          "at": 518,
+          "label": "7%",
+          "values": {
+            "dimlux": 22.8
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "1%–10%",
+            "距离": "1 m"
+          }
+        },
+        {
+          "at": 518,
+          "label": "8%",
+          "values": {
+            "dimlux": 26.1
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "1%–10%",
+            "距离": "1 m"
+          }
+        },
+        {
+          "at": 518,
+          "label": "9%",
+          "values": {
+            "dimlux": 29.2
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "1%–10%",
+            "距离": "1 m"
+          }
+        },
+        {
+          "at": 518,
+          "label": "10%",
+          "values": {
+            "dimlux": 32.4
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "1%–10%",
+            "距离": "1 m"
+          }
+        },
+        {
+          "at": 526,
+          "label": "10%",
+          "values": {
+            "dimlux": 32.4
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "10%–100%",
+            "距离": "1 m"
+          }
+        },
+        {
+          "at": 526,
+          "label": "20%",
+          "values": {
+            "dimlux": 65.2
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "10%–100%",
+            "距离": "1 m"
+          }
+        },
+        {
+          "at": 526,
+          "label": "30%",
+          "values": {
+            "dimlux": 96.6
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "10%–100%",
+            "距离": "1 m"
+          }
+        },
+        {
+          "at": 526,
+          "label": "40%",
+          "values": {
+            "dimlux": 129
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "10%–100%",
+            "距离": "1 m"
+          }
+        },
+        {
+          "at": 526,
+          "label": "50%",
+          "values": {
+            "dimlux": 161
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "10%–100%",
+            "距离": "1 m"
+          }
+        },
+        {
+          "at": 526,
+          "label": "60%",
+          "values": {
+            "dimlux": 193
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "10%–100%",
+            "距离": "1 m"
+          }
+        },
+        {
+          "at": 526,
+          "label": "70%",
+          "values": {
+            "dimlux": 225
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "10%–100%",
+            "距离": "1 m"
+          }
+        },
+        {
+          "at": 526,
+          "label": "80%",
+          "values": {
+            "dimlux": 257
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "10%–100%",
+            "距离": "1 m"
+          }
+        },
+        {
+          "at": 526,
+          "label": "90%",
+          "values": {
+            "dimlux": 289
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "10%–100%",
+            "距离": "1 m"
+          }
+        },
+        {
+          "at": 526,
+          "label": "100%",
+          "values": {
+            "dimlux": 321
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "10%–100%",
+            "距离": "1 m"
+          }
+        },
+        {
+          "at": 530,
+          "label": "2%",
+          "values": {
+            "cct": 5440
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "1%–10%"
+          },
+          "note": "色温曲线从第 2 个横坐标开始。1% 缺少色温读数。"
+        },
+        {
+          "at": 530,
+          "label": "3%",
+          "values": {
+            "cct": 5490
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 530,
+          "label": "4%",
+          "values": {
+            "cct": 5570
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 530,
+          "label": "5%",
+          "values": {
+            "cct": 5639
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 530,
+          "label": "6%",
+          "values": {
+            "cct": 5627
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 530,
+          "label": "7%",
+          "values": {
+            "cct": 5646
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 530,
+          "label": "8%",
+          "values": {
+            "cct": 5621
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 530,
+          "label": "9%",
+          "values": {
+            "cct": 5636
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 530,
+          "label": "10%",
+          "values": {
+            "cct": 5646
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 534,
+          "label": "10%",
+          "values": {
+            "cct": 5646
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 534,
+          "label": "20%",
+          "values": {
+            "cct": 5583
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 534,
+          "label": "30%",
+          "values": {
+            "cct": 5608
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 534,
+          "label": "40%",
+          "values": {
+            "cct": 5601
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 534,
+          "label": "50%",
+          "values": {
+            "cct": 5605
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 534,
+          "label": "60%",
+          "values": {
+            "cct": 5608
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 534,
+          "label": "70%",
+          "values": {
+            "cct": 5607
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 534,
+          "label": "80%",
+          "values": {
+            "cct": 5601
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 534,
+          "label": "90%",
+          "values": {
+            "cct": 5604
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 534,
+          "label": "100%",
+          "values": {
+            "cct": 5602
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 542,
+          "label": "10%",
+          "values": {
+            "duv": 0.0001
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 542,
+          "label": "20%",
+          "values": {
+            "duv": 0.0001
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 542,
+          "label": "30%",
+          "values": {
+            "duv": 0
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 542,
+          "label": "40%",
+          "values": {
+            "duv": 0.0001
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 542,
+          "label": "50%",
+          "values": {
+            "duv": 0.0001
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 542,
+          "label": "60%",
+          "values": {
+            "duv": 0
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 542,
+          "label": "70%",
+          "values": {
+            "duv": 0
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 542,
+          "label": "80%",
+          "values": {
+            "duv": 0.0001
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 542,
+          "label": "90%",
+          "values": {
+            "duv": 0
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 542,
+          "label": "100%",
+          "values": {
+            "duv": 0
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800",
+            "区间": "10%–100%"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 462,
+          "text": "使用世光 C-800 测试 INFINIBAR 系列。"
+        },
+        {
+          "at": 509,
+          "text": "作者在口播中说 1% 时一米外无法测到光。"
+        },
+        {
+          "at": 518,
+          "text": "1%–10% 调光照度曲线首点为 3.3 lx。"
+        },
+        {
+          "at": 566,
+          "text": "5600 K 下，作者观察到 0.1% 至 0.4% 处的实拍画面略偏绿。"
+        }
+      ],
+      "aliases": [
+        "爱图仕",
+        "PB6"
+      ],
+      "summaryAt": [
+        526,
+        542
+      ],
+      "category": "light"
+    },
+    {
+      "id": "aputure-infinibar-pb12",
+      "brand": "Aputure",
+      "model": "INFINIBAR PB12",
+      "type": "RGBWW 像素管灯",
+      "cover": 42,
+      "summary": "2000 K 档的 Ra 为 78.2，R11 为 41.3。切至 3200 K，Ra 升至 95.1，R11 升至 87。",
+      "measurements": [
+        {
+          "at": 478,
+          "label": "2000 K",
+          "values": {
+            "ra": 78.2,
+            "r1": 71.9,
+            "r2": 85.9,
+            "r3": 93.7,
+            "r4": 61.9,
+            "r5": 67.5,
+            "r6": 67.4,
+            "r7": 95.2,
+            "r8": 82.2,
+            "r9": 72.2,
+            "r10": 72.3,
+            "r11": 41.3,
+            "r12": 52.2,
+            "r13": 72.6,
+            "r14": 93.1,
+            "r15": 82.5
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          },
+          "note": "R13 的柱状图读数为 72.6，旁边的大字摘要写作 72.8。此处取仪器图表值。"
+        },
+        {
+          "at": 498,
+          "label": "2000 K",
+          "values": {
+            "tm30rf": 81,
+            "tm30rg": 102
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 550,
+          "label": "2000 K",
+          "values": {
+            "cct": 1970
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 478,
+          "label": "3200 K",
+          "values": {
+            "ra": 95.1,
+            "r1": 94,
+            "r2": 98.5,
+            "r3": 95.2,
+            "r4": 91.4,
+            "r5": 94.5,
+            "r6": 96.5,
+            "r7": 97.1,
+            "r8": 93.6,
+            "r9": 88.1,
+            "r10": 97.5,
+            "r11": 87,
+            "r12": 91.5,
+            "r13": 94.8,
+            "r14": 96.3,
+            "r15": 94.6
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 498,
+          "label": "3200 K",
+          "values": {
+            "tm30rf": 95,
+            "tm30rg": 104
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 550,
+          "label": "3200 K",
+          "values": {
+            "cct": 3159
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 478,
+          "label": "5600 K",
+          "values": {
+            "ra": 95.8,
+            "r1": 95.5,
+            "r2": 98.5,
+            "r3": 94.4,
+            "r4": 94.7,
+            "r5": 96.9,
+            "r6": 95.6,
+            "r7": 97.4,
+            "r8": 93.3,
+            "r9": 82.3,
+            "r10": 97.7,
+            "r11": 91.7,
+            "r12": 81.8,
+            "r13": 96.4,
+            "r14": 96.5,
+            "r15": 93.1
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 498,
+          "label": "5600 K",
+          "values": {
+            "tm30rf": 94,
+            "tm30rg": 103
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 550,
+          "label": "5600 K",
+          "values": {
+            "cct": 5601
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 478,
+          "label": "10000 K",
+          "values": {
+            "ra": 94.7,
+            "r1": 93.5,
+            "r2": 97.1,
+            "r3": 95,
+            "r4": 96.3,
+            "r5": 93.9,
+            "r6": 92.5,
+            "r7": 97.2,
+            "r8": 92.4,
+            "r9": 73.9,
+            "r10": 96.4,
+            "r11": 96,
+            "r12": 67.6,
+            "r13": 94.6,
+            "r14": 97,
+            "r15": 88.7
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 498,
+          "label": "10000 K",
+          "values": {
+            "tm30rf": 90,
+            "tm30rg": 99
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 550,
+          "label": "10000 K",
+          "values": {
+            "cct": 10207
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 546,
+          "label": "D55",
+          "values": {
+            "ssi": 73
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 546,
+          "label": "Tungsten",
+          "values": {
+            "ssi": 85
+          },
+          "conditions": {
+            "仪器": "Sekonic C-800"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 462,
+          "text": "使用世光 C-800 测试 INFINIBAR 系列。"
+        }
+      ],
+      "aliases": [
+        "爱图仕",
+        "PB12"
+      ],
+      "summaryAt": [
+        478
+      ],
+      "category": "light"
+    }
+  ]
+}
