@@ -1,0 +1,727 @@
+{
+  "bvid": "BV1mH4y167cY",
+  "title": "千元级监视器不能买？致迅影眸NANO+iPhone才是入门首选！",
+  "date": "2023-10-28",
+  "duration": 541.737,
+  "category": "phone",
+  "devices": [
+    {
+      "id": "apple-iphone-15-pro-max",
+      "brand": "Apple",
+      "model": "iPhone 15 Pro Max",
+      "type": "影像手机",
+      "measurements": [
+        {
+          "at": 306,
+          "label": "校准前",
+          "values": {
+            "displayrec": 105.651
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709"
+          }
+        },
+        {
+          "at": 307,
+          "label": "校准前",
+          "values": {
+            "displaygamma": 2.2
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709"
+          },
+          "kind": "voice"
+        },
+        {
+          "at": 300,
+          "label": "灰阶 1",
+          "values": {
+            "screencct": 7203,
+            "screenx": 0.002,
+            "screeny": 0.004,
+            "screenz": 0.001,
+            "displayx": 0.238
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准前"
+          }
+        },
+        {
+          "at": 300,
+          "label": "灰阶 2",
+          "values": {
+            "screencct": 6904,
+            "screenx": 0.375,
+            "screeny": 0.407,
+            "screenz": 0.447,
+            "displayx": 0.305
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准前"
+          }
+        },
+        {
+          "at": 300,
+          "label": "灰阶 3",
+          "values": {
+            "screencct": 6646,
+            "screenx": 1.578,
+            "screeny": 1.734,
+            "screenz": 1.803,
+            "displayx": 0.308
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准前"
+          }
+        },
+        {
+          "at": 300,
+          "label": "灰阶 4",
+          "values": {
+            "screencct": 6636,
+            "screenx": 3.593,
+            "screeny": 3.805,
+            "screenz": 4.179,
+            "displayx": 0.31
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准前"
+          }
+        },
+        {
+          "at": 300,
+          "label": "灰阶 5",
+          "values": {
+            "screencct": 6646,
+            "screenx": 6.931,
+            "screeny": 7.309,
+            "screenz": 8.092,
+            "displayx": 0.31
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准前"
+          }
+        },
+        {
+          "at": 306,
+          "label": "白",
+          "values": {
+            "screenx": 249.321,
+            "screeny": 261.992,
+            "screenz": 289.133,
+            "displayx": 0.311,
+            "displayy": 0.327,
+            "displayup": 0.198
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准前"
+          }
+        },
+        {
+          "at": 306,
+          "label": "红",
+          "values": {
+            "screenx": 109.269,
+            "screeny": 55.782,
+            "screenz": 3.888,
+            "displayx": 0.647,
+            "displayy": 0.33,
+            "displayup": 0.456
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准前"
+          }
+        },
+        {
+          "at": 306,
+          "label": "绿",
+          "values": {
+            "screenx": 91.357,
+            "screeny": 185.915,
+            "screenz": 30.238,
+            "displayx": 0.297,
+            "displayy": 0.605,
+            "displayup": 0.123
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准前"
+          }
+        },
+        {
+          "at": 312,
+          "label": "暗肤",
+          "values": {
+            "screenx": 27.809,
+            "screeny": 24.884,
+            "screenz": 15.667,
+            "displayx": 0.407,
+            "displayy": 0.364,
+            "displayup": 0.248
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准前"
+          }
+        },
+        {
+          "at": 312,
+          "label": "明肤",
+          "values": {
+            "screenx": 100.647,
+            "screeny": 91.966,
+            "screenz": 68.221,
+            "displayx": 0.386,
+            "displayy": 0.353,
+            "displayup": 0.239
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准前"
+          }
+        },
+        {
+          "at": 312,
+          "label": "蓝天",
+          "values": {
+            "screenx": 44.115,
+            "screeny": 47.904,
+            "screenz": 90.944,
+            "displayx": 0.241,
+            "displayy": 0.262,
+            "displayup": 0.17
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准前"
+          }
+        },
+        {
+          "at": 312,
+          "label": "橄榄绿",
+          "values": {
+            "screenx": 26.508,
+            "screeny": 33.822,
+            "screenz": 16.254,
+            "displayx": 0.346,
+            "displayy": 0.442,
+            "displayup": 0.182
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准前"
+          }
+        },
+        {
+          "at": 315,
+          "label": "红1 · 第一组",
+          "values": {
+            "screenx": 2.838,
+            "screeny": 1.362,
+            "screenz": 0.001,
+            "displayx": 0.675,
+            "displayy": 0.324,
+            "displayup": 0.488
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准前"
+          }
+        },
+        {
+          "at": 315,
+          "label": "红2 · 第一组",
+          "values": {
+            "screenx": 13.447,
+            "screeny": 6.613,
+            "screenz": 0.149,
+            "displayx": 0.665,
+            "displayy": 0.327,
+            "displayup": 0.476
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准前"
+          }
+        },
+        {
+          "at": 315,
+          "label": "红3 · 第一组",
+          "values": {
+            "screenx": 34.487,
+            "screeny": 17.204,
+            "screenz": 0.772,
+            "displayx": 0.657,
+            "displayy": 0.328,
+            "displayup": 0.468
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准前"
+          }
+        },
+        {
+          "at": 315,
+          "label": "红4 · 第一组",
+          "values": {
+            "screenx": 65.68,
+            "screeny": 33.375,
+            "screenz": 1.996,
+            "displayx": 0.65,
+            "displayy": 0.33,
+            "displayup": 0.459
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准前"
+          }
+        },
+        {
+          "at": 321,
+          "label": "红1 · 第二组",
+          "values": {
+            "screenx": 172.005,
+            "screeny": 149.528,
+            "screenz": 132.289,
+            "displayx": 0.379,
+            "displayy": 0.329,
+            "displayup": 0.245
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准前"
+          }
+        },
+        {
+          "at": 321,
+          "label": "红2 · 第二组",
+          "values": {
+            "screenx": 142.244,
+            "screeny": 106.386,
+            "screenz": 72.132,
+            "displayx": 0.443,
+            "displayy": 0.332,
+            "displayup": 0.291
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准前"
+          }
+        },
+        {
+          "at": 321,
+          "label": "红3 · 第二组",
+          "values": {
+            "screenx": 128.323,
+            "screeny": 83.072,
+            "screenz": 40.79,
+            "displayx": 0.509,
+            "displayy": 0.329,
+            "displayup": 0.343
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准前"
+          }
+        },
+        {
+          "at": 321,
+          "label": "红4 · 第二组",
+          "values": {
+            "screenx": 117.701,
+            "screeny": 68.119,
+            "screenz": 20.252,
+            "displayx": 0.571,
+            "displayy": 0.331,
+            "displayup": 0.392
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准前"
+          }
+        },
+        {
+          "at": 345,
+          "label": "校准后",
+          "values": {
+            "displayrec": 98.5159
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709"
+          }
+        },
+        {
+          "at": 345,
+          "label": "校准后",
+          "values": {
+            "displaygamma": 2.4
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709"
+          },
+          "kind": "voice"
+        },
+        {
+          "at": 360,
+          "label": "校准后",
+          "values": {
+            "deavglt": 2
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709"
+          },
+          "note": "平均 ΔE 2000 小于 2。",
+          "kind": "voice",
+          "noteAt": 360
+        },
+        {
+          "at": 339,
+          "label": "灰阶 1",
+          "values": {
+            "screencct": 12001,
+            "screenx": 0.001,
+            "screeny": 0.001,
+            "screenz": 0.003,
+            "displayx": 0.167
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准后"
+          }
+        },
+        {
+          "at": 339,
+          "label": "灰阶 2",
+          "values": {
+            "screencct": 7732,
+            "screenx": 0.189,
+            "screeny": 0.201,
+            "screenz": 0.248,
+            "displayx": 0.296
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准后"
+          }
+        },
+        {
+          "at": 339,
+          "label": "灰阶 3",
+          "values": {
+            "screencct": 6296,
+            "screenx": 1.024,
+            "screeny": 1.056,
+            "screenz": 1.153,
+            "displayx": 0.317
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准后"
+          }
+        },
+        {
+          "at": 339,
+          "label": "灰阶 4",
+          "values": {
+            "screencct": 6760,
+            "screenx": 2.373,
+            "screeny": 2.439,
+            "screenz": 2.847,
+            "displayx": 0.31
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准后"
+          }
+        },
+        {
+          "at": 339,
+          "label": "灰阶 5",
+          "values": {
+            "screencct": 6746,
+            "screenx": 4.945,
+            "screeny": 5.012,
+            "screenz": 5.957,
+            "displayx": 0.311
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准后"
+          }
+        },
+        {
+          "at": 345,
+          "label": "白",
+          "values": {
+            "screenx": 231.255,
+            "screeny": 242.641,
+            "screenz": 264.504,
+            "displayx": 0.313,
+            "displayy": 0.329,
+            "displayup": 0.198
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准后"
+          }
+        },
+        {
+          "at": 345,
+          "label": "红",
+          "values": {
+            "screenx": 100.809,
+            "screeny": 51.462,
+            "screenz": 3.586,
+            "displayx": 0.647,
+            "displayy": 0.33,
+            "displayup": 0.456
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准后"
+          }
+        },
+        {
+          "at": 345,
+          "label": "绿",
+          "values": {
+            "screenx": 86.526,
+            "screeny": 172.855,
+            "screenz": 28.368,
+            "displayx": 0.301,
+            "displayy": 0.601,
+            "displayup": 0.125
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准后"
+          }
+        },
+        {
+          "at": 351,
+          "label": "暗肤",
+          "values": {
+            "screenx": 22.072,
+            "screeny": 19.136,
+            "screenz": 11.916,
+            "displayx": 0.415,
+            "displayy": 0.36,
+            "displayup": 0.256
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准后"
+          }
+        },
+        {
+          "at": 351,
+          "label": "明肤",
+          "values": {
+            "screenx": 86.542,
+            "screeny": 77.725,
+            "screenz": 56.728,
+            "displayx": 0.392,
+            "displayy": 0.352,
+            "displayup": 0.243
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准后"
+          }
+        },
+        {
+          "at": 351,
+          "label": "蓝天",
+          "values": {
+            "screenx": 36.886,
+            "screeny": 39.079,
+            "screenz": 78.356,
+            "displayx": 0.239,
+            "displayy": 0.253,
+            "displayup": 0.172
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准后"
+          }
+        },
+        {
+          "at": 351,
+          "label": "橄榄绿",
+          "values": {
+            "screenx": 20.978,
+            "screeny": 26.777,
+            "screenz": 12.413,
+            "displayx": 0.349,
+            "displayy": 0.445,
+            "displayup": 0.182
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准后"
+          }
+        },
+        {
+          "at": 357,
+          "label": "红1 · 第一组",
+          "values": {
+            "screenx": 2.071,
+            "screeny": 0.976,
+            "screenz": 0.001,
+            "displayx": 0.679,
+            "displayy": 0.32,
+            "displayup": 0.496
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准后"
+          }
+        },
+        {
+          "at": 357,
+          "label": "红2 · 第一组",
+          "values": {
+            "screenx": 10.69,
+            "screeny": 5.209,
+            "screenz": 0.092,
+            "displayx": 0.668,
+            "displayy": 0.326,
+            "displayup": 0.48
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准后"
+          }
+        },
+        {
+          "at": 357,
+          "label": "红3 · 第一组",
+          "values": {
+            "screenx": 29.564,
+            "screeny": 14.728,
+            "screenz": 0.619,
+            "displayx": 0.658,
+            "displayy": 0.328,
+            "displayup": 0.469
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准后"
+          }
+        },
+        {
+          "at": 357,
+          "label": "红4 · 第一组",
+          "values": {
+            "screenx": 58.014,
+            "screeny": 29.145,
+            "screenz": 1.692,
+            "displayx": 0.653,
+            "displayy": 0.328,
+            "displayup": 0.464
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准后"
+          }
+        },
+        {
+          "at": 363,
+          "label": "红1 · 第二组",
+          "values": {
+            "screenx": 156.577,
+            "screeny": 133.573,
+            "screenz": 116.088,
+            "displayx": 0.385,
+            "displayy": 0.329,
+            "displayup": 0.25
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准后"
+          }
+        },
+        {
+          "at": 363,
+          "label": "红2 · 第二组",
+          "values": {
+            "screenx": 127.144,
+            "screeny": 92.47,
+            "screenz": 60.547,
+            "displayx": 0.454,
+            "displayy": 0.33,
+            "displayup": 0.3
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准后"
+          }
+        },
+        {
+          "at": 363,
+          "label": "红3 · 第二组",
+          "values": {
+            "screenx": 115.732,
+            "screeny": 72.493,
+            "screenz": 32.616,
+            "displayx": 0.524,
+            "displayy": 0.328,
+            "displayup": 0.356
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准后"
+          }
+        },
+        {
+          "at": 363,
+          "label": "红4 · 第二组",
+          "values": {
+            "screenx": 106.111,
+            "screeny": 59.952,
+            "screenz": 16.476,
+            "displayx": 0.581,
+            "displayy": 0.328,
+            "displayup": 0.402
+          },
+          "conditions": {
+            "色域标准": "HDTV Rec.709",
+            "状态": "校准后"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 303,
+          "text": "作者用自己的 iPhone 15 Pro Max 测试监看效果。"
+        },
+        {
+          "at": 317,
+          "text": "校准前只有少数色样的 ΔE 超过 2，超过 3 的更少。"
+        },
+        {
+          "at": 339,
+          "text": "以下数据来自作者自行校准后的屏幕。"
+        },
+        {
+          "at": 352,
+          "text": "作者报告校准后只有两个纯色样本超出色差阈值，仍在 ΔE 3 以内。"
+        }
+      ],
+      "aliases": [
+        "苹果",
+        "iPhone15ProMax",
+        "15PM"
+      ],
+      "batchName": "监看屏幕校准",
+      "category": "phone"
+    }
+  ]
+}

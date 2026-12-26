@@ -11,7 +11,6 @@
       "model": "Pura 70 Ultra",
       "type": "影像手机",
       "cover": 50,
-      "summary": "1× 单帧 RAW 在 SNR=2 下为 10.5 档。默认模式在 1000 lx 下，中心和边缘 MTF50 分别是 2463 和 2535 LW/PH。",
       "measurements": [
         {
           "at": 76,
@@ -34,9 +33,7 @@
           },
           "conditions": {
             "标板": "DSC Labs Xyla 21"
-          },
-          "note": "原始软件读数与口播均为 15.1 档，同片横评图标为 15.5 档。",
-          "noteAt": 82
+          }
         },
         {
           "at": 300,
@@ -74,8 +71,7 @@
             "ISO": "50",
             "快门": "1/281 s",
             "尺寸": "4368 × 6308"
-          },
-          "note": "树叶实拍样张，大小按相册显示值记录。"
+          }
         },
         {
           "at": 373,
@@ -89,8 +85,7 @@
             "ISO": "50",
             "快门": "1/277 s",
             "尺寸": "3072 × 4440"
-          },
-          "note": "树叶实拍样张，大小按相册显示值记录。"
+          }
         },
         {
           "at": 565,
@@ -98,9 +93,7 @@
           "values": {
             "imagepixels": 1188
           },
-          "note": "口述所指的主摄输出。前面动态范围测试使用的文件另标为 3000 × 4000。",
-          "kind": "subtitle",
-          "noteAt": 72
+          "kind": "subtitle"
         },
         {
           "at": 569,
@@ -112,7 +105,8 @@
             "等效焦距": "27 mm"
           },
           "note": "作者指出其中包含上采样。",
-          "kind": "subtitle"
+          "kind": "subtitle",
+          "noteAt": 569
         }
       ],
       "notes": [
@@ -133,10 +127,6 @@
         "华为",
         "Pura70Ultra"
       ],
-      "summaryAt": [
-        76,
-        300
-      ],
       "batchName": "Pura 70 Ultra 专测",
       "category": "phone"
     },
@@ -145,7 +135,6 @@
       "brand": "OPPO",
       "model": "Find X7 Ultra",
       "type": "影像手机",
-      "summary": "1× RAW MAX 在 SNR=2 下为 12.3 档。默认模式在 1000 lx 下的主摄中心 MTF50 为 2036 LW/PH。",
       "measurements": [
         {
           "at": 82,
@@ -194,11 +183,6 @@
         "欧珀",
         "RawMAX"
       ],
-      "summaryAt": [
-        82,
-        300,
-        306
-      ],
       "batchName": "Pura 70 Ultra 同图对照",
       "category": "phone"
     },
@@ -207,7 +191,6 @@
       "brand": "Xiaomi",
       "model": "14 Ultra",
       "type": "影像手机",
-      "summary": "本片三机对照的 UltraRAW 在 SNR=2 下为 12.1 档。主摄分辨率取自带更正说明的图表。",
       "measurements": [
         {
           "at": 82,
@@ -231,8 +214,7 @@
           "conditions": {
             "标板": "TE42-LL 2AR",
             "照度": "1000 lx"
-          },
-          "note": "片头更正说明适用于这组 1× 对照，图表已替换，口播未同步修改。"
+          }
         },
         {
           "at": 306,
@@ -244,24 +226,13 @@
           "conditions": {
             "标板": "TE42-LL 2AR",
             "照度": "10 lx"
-          },
-          "note": "片头更正说明适用于这组 1× 对照，图表已替换，口播未同步修改。"
+          }
         }
       ],
-      "notes": [
-        {
-          "at": 300,
-          "text": "原片红字提示小米 14 Ultra 的主观测试卡和 TE42-LL 2AR 结论有变动。这组数值也见后续品控复测，按同图引用看待。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "小米",
         "小米14Ultra"
-      ],
-      "summaryAt": [
-        82,
-        300,
-        306
       ],
       "batchName": "Pura 70 Ultra 同图对照",
       "category": "phone"

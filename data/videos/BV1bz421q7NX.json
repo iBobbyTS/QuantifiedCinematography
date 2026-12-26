@@ -11,7 +11,6 @@
       "model": "GH7",
       "type": "M4/3 无反相机",
       "cover": 15,
-      "summary": "5.8K Open Gate 25p 下，V-Log 基准 ISO 500 的 SNR=2 为 13.3 档，LogC3 基准 ISO 320 为 13.1 档。C4K 100p 的读出为 7.04 ms。",
       "measurements": [
         {
           "at": 248,
@@ -44,8 +43,7 @@
             "帧率": "25p",
             "ISO": "800",
             "标板": "DSC Labs Xyla 21"
-          },
-          "note": "取自汇总图，未给出 High 和 M-H。"
+          }
         },
         {
           "at": 410,
@@ -130,11 +128,10 @@
           },
           "conditions": {
             "曲线": "V-Log",
-            "帧率": "50p（图注） / 25P（文件名）",
+            "帧率": "50p",
             "基准 ISO": "500",
             "标板": "DSC Labs Xyla 21"
-          },
-          "note": "左侧图注标 50P，右侧软件文件名包含 25P，帧率存疑。"
+          }
         },
         {
           "at": 550,
@@ -198,7 +195,8 @@
             "基准": "脸颊反射式测光"
           },
           "note": "作者以右脸颊的测光区域为准，+5 EV 有极轻微的细节损失，+4 EV 可完整恢复。",
-          "kind": "subtitle"
+          "kind": "subtitle",
+          "noteAt": 498
         },
         {
           "at": 514,
@@ -211,18 +209,15 @@
             "曲线": "LogC3",
             "基准": "脸颊反射式测光"
           },
-          "note": "作者判断 +5 EV 的人像细节损失严重，取 +4 EV 为高光档位。",
-          "kind": "subtitle"
+          "note": "作者判断 +5 EV 的人像细节损失严重。",
+          "kind": "subtitle",
+          "noteAt": 514
         }
       ],
       "notes": [
         {
           "at": 270,
           "text": "同图比较 GH7 和 GH6 的 V-Log 结果。"
-        },
-        {
-          "at": 435,
-          "text": "两条曲线均在 ISO 800 时，V-Log 和 LogC3 的 SNR=2 相差 0.2 档。"
         },
         {
           "at": 456,
@@ -249,11 +244,6 @@
         "松下",
         "Lumix"
       ],
-      "summaryAt": [
-        248,
-        410,
-        575
-      ],
       "category": "camera"
     },
     {
@@ -261,7 +251,6 @@
       "brand": "Panasonic",
       "model": "GH6",
       "type": "M4/3 无反相机",
-      "summary": "5.8K Open Gate 25p、V-Log 下，基准 ISO 2000 的 SNR=2 为 13 档，ISO 500 时为 11 档。",
       "measurements": [
         {
           "at": 256,
@@ -298,7 +287,8 @@
             "标板": "DSC Labs Xyla 21"
           },
           "note": "本组 ISO 500 为扩展感光度。",
-          "measuredOn": "2024-06-17"
+          "measuredOn": "2024-06-17",
+          "noteAt": 265
         }
       ],
       "notes": [
@@ -310,10 +300,6 @@
       "aliases": [
         "松下",
         "Lumix"
-      ],
-      "summaryAt": [
-        256,
-        265
       ],
       "category": "camera"
     }

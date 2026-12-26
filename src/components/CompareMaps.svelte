@@ -42,9 +42,7 @@
       </small>{/if}
   </h3>
   <p class="map-help">
-    点选任意方格，同步查看各机型同一位置。颜色越亮，{ca
-      ? '色差面积越大'
-      : '分辨率越高'}。每格为四边均值，缺测时不计算。星号表示测点来自不同批次。
+    点选任意方格，同步查看各机型同一位置。每格为四边均值，缺测时不计算。星号表示测点来自不同批次。
   </p>
   <div class="compare-grid">
     {#each columns as { index, current, labels }, i}
@@ -78,12 +76,8 @@
             {/each}
           </div>
           {#each current.sources as test}
-            {#if test.note || test.original || test.reprint}<p>
-                <ReadingNote {test} />{#if test.note && test.noteAt === undefined}<Source
-                    source={test.source}
-                    at={test.at}
-                    desc="读数备注"
-                  />{/if}
+            {#if test.note || test.original || test.reprint || test.kind === 'description' || test.kind === 'pinned'}<p>
+                <ReadingNote {test} />
               </p>{/if}
           {/each}
         </div>

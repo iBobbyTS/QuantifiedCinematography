@@ -13,7 +13,6 @@ z.record(
     name: word,
     unit: z.string(),
     group: word,
-    detail: word,
     short: word,
     range: z
       .tuple([z.number(), z.number()])
@@ -22,10 +21,24 @@ z.record(
   }),
 ).parse(metrics)
 const read = (file) => JSON.parse(readFileSync(new URL('../data/' + file, import.meta.url), 'utf8'))
+const colour = z.string().regex(/^#[a-f0-9]{6}$/i)
+z.strictObject({
+  rendering: z.record(
+    slug.refine((key) => Object.hasOwn(metrics, key)),
+    colour,
+  ),
+  series: z.array(colour).min(4),
+}).parse(read('colour.json'))
 const files = readdirSync(new URL('../data/videos', import.meta.url))
   .filter((name) => name.endsWith('.json'))
   .sort()
 const videos = combine(files.map((f) => read('videos/' + f)))
+for (const v of videos) {
+  if (v.excluded || !v.devices.length) throw Error('待核对的片目应放在 review/ 目录 ' + v.bvid)
+  for (const device of v.devices) {
+    if (device.summary && !device.summaryAt?.length) throw Error('作者说明须定位到具体秒数 ' + device.id)
+  }
+}
 const items = catalog(videos)
 if (!items.length) throw Error('器材库为空')
 const featured = z

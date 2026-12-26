@@ -11,7 +11,6 @@
       "model": "V-RAPTOR [X]",
       "type": "数字电影机",
       "cover": 15,
-      "summary": "8K R3D HQ 在基准 ISO 800 下，启用高光扩展前、后的 SNR=2 为 14.3、16.7 档。标题里的 20 档对应的是斜率法测得的 19.9 档。",
       "measurements": [
         {
           "at": 97,
@@ -66,7 +65,8 @@
             "noiseiso": 6400
           },
           "note": "作者认为在 ISO 6400 出现明显分界。",
-          "kind": "subtitle"
+          "kind": "subtitle",
+          "noteAt": 168
         },
         {
           "at": 213,
@@ -92,16 +92,10 @@
             "高光扩展": "开",
             "ISO": "800"
           },
-          "note": "原片手写板写 +9 EV，作者明确修正为 +8 又 2/3 EV。保留三位小数用于绘图。",
-          "kind": "subtitle",
-          "noteAt": 475
+          "kind": "subtitle"
         }
       ],
       "notes": [
-        {
-          "at": 111,
-          "text": "未开启高光扩展时，与 V-RAPTOR 的两档信噪比阈值实测均相差 0.3 档。"
-        },
         {
           "at": 134,
           "text": "对照同等进光量与 ISO 12800 的暗部表现。"
@@ -148,11 +142,6 @@
         "V-RAPTOR-X",
         "猛禽"
       ],
-      "summaryAt": [
-        97,
-        295,
-        310
-      ],
       "category": "camera"
     },
     {
@@ -161,7 +150,6 @@
       "model": "V-RAPTOR",
       "type": "数字电影机",
       "cover": 35,
-      "summary": "同场对照的 V-RAPTOR 使用 8K R3D HQ 25p，基准 ISO 800 时 SNR=1 为 16.2 档，SNR=2 为 14.6 档。",
       "measurements": [
         {
           "at": 107,
@@ -215,9 +203,6 @@
         "RED Raptor",
         "猛禽"
       ],
-      "summaryAt": [
-        107
-      ],
       "batchName": "V-RAPTOR [X] 片中对照",
       "category": "camera"
     },
@@ -227,7 +212,6 @@
       "model": "ALEXA 35",
       "type": "数字电影机",
       "cover": 358,
-      "summary": "4.6K Open Gate 25p、EI 800 的 SNR=2 为 17 档。斜率法的 18.5 档在另一张图中与 V-RAPTOR [X] 对照。",
       "measurements": [
         {
           "at": 338,
@@ -264,19 +248,11 @@
         {
           "at": 345,
           "text": "SNR=1 与 SNR=2 的两机对照。"
-        },
-        {
-          "at": 472,
-          "text": "+9 EV 人像测试。"
         }
       ],
       "aliases": [
         "阿莱",
         "Alexa35"
-      ],
-      "summaryAt": [
-        338,
-        405
       ],
       "batchName": "V-RAPTOR [X] 片中对照",
       "category": "camera"
@@ -286,7 +262,6 @@
       "brand": "ARRI",
       "model": "ALEXA Mini",
       "type": "数字电影机",
-      "summary": "3.2K ProRes 4444 XQ 25p 的测试图上，SNR=1 为 15 档，SNR=2 为 14 档。",
       "measurements": [
         {
           "at": 395,
@@ -306,9 +281,7 @@
           "original": {
             "bvid": "BV17u4y1Z75L",
             "at": 340
-          },
-          "note": "画面标 3.2K ProRes 4444 XQ，原图文件为 3840 × 2160。采用图片 EXIF 日期，分析图生成于 2023 年 6 月 3 日。",
-          "noteAt": 393
+          }
         }
       ],
       "notes": [
@@ -319,10 +292,6 @@
       ],
       "aliases": [
         "阿莱"
-      ],
-      "summaryAt": [
-        393,
-        395
       ],
       "batchName": "V-RAPTOR [X] 片中对照",
       "reprint": true,

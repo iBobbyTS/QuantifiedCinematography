@@ -11,7 +11,6 @@
       "model": "EOS C80",
       "type": "全画幅电影机",
       "cover": 2,
-      "summary": "6K RAW 在三档基准 ISO 下的 SNR=2 分别为 12.1、11.1、9.68 档。4K XF-AVC 对应为 13.6、12.6、11.5 档。",
       "measurements": [
         {
           "at": 638,
@@ -59,9 +58,7 @@
           "conditions": {
             "基准 ISO": "800",
             "标板": "DSC Labs Xyla 21"
-          },
-          "note": "在随后与 C70 对照的图中，C80 的同档读数相同。",
-          "noteAt": 650
+          }
         },
         {
           "at": 650,
@@ -73,7 +70,6 @@
             "基准 ISO": "800",
             "标板": "DSC Labs Xyla 21"
           },
-          "note": "作者连读 16.5、14.8、13.6，后两项对应本图 C80 基准 ISO 800 的 SNR=1 与 SNR=2。",
           "kind": "subtitle"
         },
         {
@@ -86,9 +82,7 @@
           "conditions": {
             "基准 ISO": "3200",
             "标板": "DSC Labs Xyla 21"
-          },
-          "note": "在随后与 C70 对照的图中，C80 的同档读数相同。",
-          "noteAt": 650
+          }
         },
         {
           "at": 644,
@@ -100,9 +94,7 @@
           "conditions": {
             "基准 ISO": "12800",
             "标板": "DSC Labs Xyla 21"
-          },
-          "note": "在随后与 C70 对照的图中，C80 的同档读数相同。",
-          "noteAt": 650
+          }
         },
         {
           "at": 661,
@@ -111,7 +103,6 @@
             "highlightmin": 5,
             "highlightmax": 6
           },
-          "note": "按作者口述的区间记录。这一秒的实拍示例画面标为 +4 EV。",
           "kind": "subtitle"
         }
       ],
@@ -137,10 +128,6 @@
         "佳能",
         "Cinema EOS"
       ],
-      "summaryAt": [
-        638,
-        644
-      ],
       "category": "camera"
     },
     {
@@ -149,7 +136,6 @@
       "model": "EOS C400",
       "type": "全画幅电影机",
       "cover": 408,
-      "summary": "本期对照图中，基准 ISO 800 的 6K RAW 和 4K XF-AVC 在 SNR=2 下分别为 12.5 和 13.9 档。",
       "measurements": [
         {
           "at": 638,
@@ -224,19 +210,10 @@
           }
         }
       ],
-      "notes": [
-        {
-          "at": 635,
-          "text": "本期与 EOS C80 同图比较，另有作者历史汇总的数据。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "佳能",
         "Cinema EOS"
-      ],
-      "summaryAt": [
-        638,
-        644
       ],
       "category": "camera"
     },
@@ -246,7 +223,6 @@
       "model": "EOS C70",
       "type": "Super 35 电影机",
       "cover": 185,
-      "summary": "4K XF-AVC 的 SNR=2 在 ISO 800、3200 和 12800 分别为 14、13.1 和 11 档。",
       "measurements": [
         {
           "at": 650,
@@ -287,24 +263,13 @@
       ],
       "notes": [
         {
-          "at": 650,
-          "text": "图中只有 ISO 800 标为 Base ISO，另两档保留一般 ISO 标签。"
-        },
-        {
           "at": 701,
           "text": "作者观察到 C70 欠曝拉回后的噪声颗粒更细。"
-        },
-        {
-          "at": 724,
-          "text": "到 ISO 12800 时，C70 的低照度表现落后于 C80。"
         }
       ],
       "aliases": [
         "佳能",
         "Cinema EOS"
-      ],
-      "summaryAt": [
-        650
       ],
       "category": "camera"
     }

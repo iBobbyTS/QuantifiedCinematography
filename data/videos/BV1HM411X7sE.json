@@ -11,7 +11,6 @@
       "model": "iPhone 15 Pro Max",
       "type": "影像手机",
       "cover": 14,
-      "summary": "Protake 录制 ProRes 4444，九档感光度中 SNR=2 的最高值为 ISO 1600 下的 14.8 档。实拍可恢复的高光约从 ISO 55 的 +2 EV 增至 ISO 3200 的 +5 EV。",
       "measurements": [
         {
           "at": 75,
@@ -30,8 +29,6 @@
             "软件": "Protake",
             "编码": "ProRes 4444"
           },
-          "note": "Low、Med 均带星号，达到斜率法上限。",
-          "noteAt": 147,
           "measuredOn": "2023-10-21"
         },
         {
@@ -51,8 +48,6 @@
             "软件": "Protake",
             "编码": "ProRes 4444"
           },
-          "note": "Low、Med 均带星号，达到斜率法上限。",
-          "noteAt": 147,
           "measuredOn": "2023-10-21"
         },
         {
@@ -72,8 +67,6 @@
             "软件": "Protake",
             "编码": "ProRes 4444"
           },
-          "note": "Low、Med 均带星号，达到斜率法上限。",
-          "noteAt": 147,
           "measuredOn": "2023-10-21"
         },
         {
@@ -93,8 +86,6 @@
             "软件": "Protake",
             "编码": "ProRes 4444"
           },
-          "note": "Low、Med 均带星号，达到斜率法上限。",
-          "noteAt": 147,
           "measuredOn": "2023-10-21"
         },
         {
@@ -114,8 +105,6 @@
             "软件": "Protake",
             "编码": "ProRes 4444"
           },
-          "note": "Low 带星号，达到斜率法上限。",
-          "noteAt": 147,
           "measuredOn": "2023-10-21"
         },
         {
@@ -135,8 +124,6 @@
             "软件": "Protake",
             "编码": "ProRes 4444"
           },
-          "note": "Low 带星号，达到斜率法上限。",
-          "noteAt": 147,
           "measuredOn": "2023-10-21"
         },
         {
@@ -156,8 +143,6 @@
             "软件": "Protake",
             "编码": "ProRes 4444"
           },
-          "note": "Low 带星号，达到斜率法上限。",
-          "noteAt": 147,
           "measuredOn": "2023-10-21"
         },
         {
@@ -177,8 +162,6 @@
             "软件": "Protake",
             "编码": "ProRes 4444"
           },
-          "note": "Low 带星号，达到斜率法上限。",
-          "noteAt": 147,
           "measuredOn": "2023-10-21"
         },
         {
@@ -198,8 +181,6 @@
             "软件": "Protake",
             "编码": "ProRes 4444"
           },
-          "note": "左侧条件写成 ISO 1600。文件名与汇总图均列为 ISO 3200，按后两者记录。",
-          "noteAt": 209,
           "measuredOn": "2023-10-21"
         },
         {
@@ -219,7 +200,6 @@
             "软件": "原相机",
             "编码": "ProRes 422 HQ"
           },
-          "note": "ISO 取自图中左侧标签，文件名只写 incam。与 Protake 的编码不同，Low、Med 均带星号。",
           "measuredOn": "2023-10-21"
         },
         {
@@ -231,9 +211,7 @@
           "conditions": {
             "ISO": "55"
           },
-          "note": "约 +2 EV 能恢复细节，更高时可见肤色褪色。",
-          "kind": "subtitle",
-          "noteAt": 490
+          "kind": "subtitle"
         },
         {
           "at": 524,
@@ -257,9 +235,7 @@
           "conditions": {
             "ISO": "800"
           },
-          "note": "+3 EV 时细节改善，与 ISO 400 相比约多一档余量。",
-          "kind": "subtitle",
-          "noteAt": 530
+          "kind": "subtitle"
         },
         {
           "at": 557,
@@ -270,9 +246,7 @@
           "conditions": {
             "ISO": "1600"
           },
-          "note": "+4 EV 仍能恢复肤色细节，到 +5 EV 时有明显损失。",
-          "kind": "subtitle",
-          "noteAt": 560
+          "kind": "subtitle"
         },
         {
           "at": 574,
@@ -292,10 +266,6 @@
         {
           "at": 69,
           "text": "动态范围测试使用 DSC Labs Xyla 21。"
-        },
-        {
-          "at": 147,
-          "text": "图例的星号表示达到斜率法上限，不能据此量化机内降噪强度。"
         },
         {
           "at": 209,
@@ -330,11 +300,6 @@
         "苹果",
         "15PM"
       ],
-      "summaryAt": [
-        209,
-        495,
-        574
-      ],
       "batchName": "Apple Log 专测",
       "category": "phone"
     },
@@ -343,7 +308,6 @@
       "brand": "Sony",
       "model": "FX3",
       "type": "全画幅电影机",
-      "summary": "4K 25p 录制 XAVC-I，S-Log3 下的 SNR=1、SNR=2 分别为 14.7 档和 13.7 档。",
       "measurements": [
         {
           "at": 98,
@@ -361,8 +325,7 @@
             "基准 ISO": "800",
             "曲线": "S-Log3",
             "色域": "S-Gamut3.Cine"
-          },
-          "note": "软件提示可能存在图像处理，结果按图例照录。"
+          }
         }
       ],
       "notes": [],
@@ -372,17 +335,13 @@
       ],
       "category": "camera",
       "measuredOn": "2023-10-22",
-      "batchName": "Apple Log 片中对照",
-      "summaryAt": [
-        98
-      ]
+      "batchName": "Apple Log 片中对照"
     },
     {
       "id": "arri-alexa-mini",
       "brand": "ARRI",
       "model": "ALEXA Mini",
       "type": "数字电影机",
-      "summary": "4K 25p 的 ARRIRAW 对照图，EI 800 与 EI 160 下的 SNR=2 分别为 14.5 档和 14.4 档。",
       "measurements": [
         {
           "at": 116,
@@ -418,8 +377,7 @@
             "EI": "160",
             "曲线": "LogC3",
             "色域": "ARRI Wide Gamut"
-          },
-          "note": "低 EI 下，Low、Med 均达到软件给出的斜率法上限。"
+          }
         }
       ],
       "notes": [],
@@ -428,11 +386,7 @@
       ],
       "category": "camera",
       "measuredOn": "2023-10-22",
-      "batchName": "Apple Log 片中对照",
-      "summaryAt": [
-        116,
-        118
-      ]
+      "batchName": "Apple Log 片中对照"
     }
   ]
 }

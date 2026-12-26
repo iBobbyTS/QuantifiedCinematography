@@ -25,6 +25,68 @@ const all = combine(
     .map((p) => JSON.parse(readFileSync(root + p, 'utf8'))),
 )
 const items = catalog(all)
+test('source notes accept only Bilibili ID anchors and retain the video position in all exports', () => {
+  const d = items.find((i) => i.id === 'canon-c400')!
+  const run = selectRun(d, 'BV1gb421p7kA-1')
+  const t = run.tests.find((t) => t.at === 540)!
+  assert.equal(t.noteOrigin, 'pinned')
+  assert.equal(
+    sourceURL(t.source, t.noteAt!, t.rpid),
+    'https://www.bilibili.com/video/BV1gb421p7kA/?t=514#reply226755476576',
+  )
+  assert.match(csv([run]), /t=540.*反射式测光.*作者置顶评论.*t=514.*t=514#reply226755476576/)
+  const clone = structuredClone(t.source)
+  const row = clone.devices[0].measurements.find((m) => m.at === 540)!
+  for (const value of [undefined, '', '-3', 'https://example.org', '0123', '1#?t=3']) {
+    row.rpid = value
+    assert.throws(() => validate(clone))
+  }
+  assert.throws(() => sourceURL(t.source, t.at, '1&extra'))
+  delete row.rpid
+  row.noteOrigin = 'description'
+  assert.equal(
+    validate(clone).devices[0].measurements.find((x) => x.at === 540)?.noteOrigin,
+    'description',
+  )
+})
+test('the production inventory has no private review text or lesson-only entries', () => {
+  assert.ok(all.every((v) => v.devices.length > 0 && !v.excluded))
+  assert.ok(Object.values(metrics).every((m) => !('detail' in m)))
+  for (const v of all) {
+    for (const d of v.devices) {
+      if (d.summary) assert.ok(d.summaryAt?.length)
+      for (const m of d.measurements) if (m.note) assert.ok(Number.isInteger(m.noteAt))
+      const publicText = [
+        d.batchName,
+        d.summary,
+        ...d.notes.map((n) => n.text),
+        ...d.measurements.flatMap((t) => [t.label, ...Object.values(t.conditions ?? {}), t.note]),
+      ].join('\n')
+      assert.doesNotMatch(
+        publicText,
+        /勘误|口误|误标|标错|存疑|核对文件|未作为|暂不参与|无法确认|与文件名不符|不作交集|更正图|按原图保留|未将.+录入|可能有误/,
+      )
+    }
+  }
+})
+test('display calibration, camera performance and incomplete chart rows stay distinct', () => {
+  const phone = items.find((d) => d.id === 'apple-iphone-15-pro-max')!
+  const run = selectRun(phone, 'BV1mH4y167cY-1')
+  assert.equal(valueCount(run), 235)
+  assert.equal(byMetric(run, 'snr2').length, 0)
+  assert.ok(byMetric(phone, 'snr2').length)
+  assert.deepEqual(
+    byMetric(phone, 'displayrec').map((t) => [t.at, t.values.displayrec]),
+    [
+      [306, 105.651],
+      [345, 98.5159],
+    ],
+  )
+  assert.equal(byMetric(run, 'displayx').length, 40)
+  assert.equal(byMetric(run, 'displayy').length, 30)
+  assert.equal(byMetric(phone, 'deavglt')[0].kind, 'voice')
+  assert.match(csv([run]), /平均 ΔE 2000 严格上限.*t=360/)
+})
 const fixture = (
   id: string,
   day: string,
@@ -238,18 +300,23 @@ test('same video samples are distinct and latest values retain the later citatio
   assert.equal(device.remarks.filter((r) => r.source.bvid === 'BV1jE421G7dj' && r.at === 437).length, 1)
 })
 
-test('a discrepancy retains both its primary chart and the separate correction timestamp', () => {
+test('review-only notes stay out of the catalog and exports, and author notes retain a timestamp', () => {
   const d = items.find((i) => i.id === 'huawei-pura-70-ultra')!
   const record = d.runs.find((r) => r.source.bvid === 'BV1As421N7U1')!
   const t = byMetric(record, 'slope')[0]
-  assert.deepEqual([t.values.slope, t.at, t.noteAt], [15.1, 76, 82])
+  assert.deepEqual([t.values.slope, t.at, t.noteAt], [15.1, 76, undefined])
   const row = csv([record])
     .split('\r\n')
-    .find((r) => r.includes('15.5'))!
+    .find((r) => r.includes('"15.1"'))!
   assert.match(row, /BV1As421N7U1\/\?t=76/)
-  assert.match(row, /BV1As421N7U1\/\?t=82/)
-  const invalid = structuredClone(record.source)
-  const source = invalid.devices[0].measurements.find((t) => t.noteAt === 82)!
+  assert.doesNotMatch(row, /15\.5|同片横评图|有出入/)
+  const observed = selectRun(
+    items.find((i) => i.id === 'panasonic-s5-ii')!,
+    'BV1TT411m7uE-1',
+  )
+  assert.match(csv([observed]), /超采样.*t=416/)
+  const invalid = structuredClone(observed.source)
+  const source = invalid.devices.flatMap((d) => d.measurements).find((t) => t.noteAt === 416)!
   source.noteAt = Math.ceil(invalid.duration)
   assert.throws(() => validate(invalid))
   source.noteAt = 0
@@ -415,7 +482,8 @@ test('Mavic frames, readout times and partial chart remain distinct in the combi
   const result = curves.list.find((s) => s.caption.includes('100p'))!.points[5]
   assert.equal(result.n, 2000)
   assert.equal(result.test.values.snr2, 9.9)
-  assert.equal(result.test.noteAt, 596)
+  assert.equal(result.test.at, 594)
+  assert.equal(result.test.note, undefined)
   assert.deepEqual(
     byMetric(run, 'readout')
       .map((t) => t.values.readout)
@@ -429,14 +497,17 @@ test('Mavic frames, readout times and partial chart remain distinct in the combi
   assert.equal(byMetric(item, 'rescenter').find((t) => t.label === 'F2.8')?.values.rescenter, 1767)
 })
 
-test('lighting charts retain zero, gaps and discrepancies between graphics and voice', () => {
+test('lighting charts retain zero, gaps and both independent source frames', () => {
   const x = items.find((d) => d.id === 'aputure-infinibar-pb6')!
   const lamp = selectRun(x, 'BV18D4y1u7iW-1')
   const lux = byMetric(lamp, 'dimlux')
   assert.equal(lux.find((t) => t.label === '0.1%')?.values.dimlux, 0)
   assert.deepEqual(
-    lux.filter((t) => t.label === '1%').map((t) => t.noteAt),
-    [509, 509],
+    lux.filter((t) => t.label === '1%').map((t) => [t.at, t.values.dimlux, t.note]),
+    [
+      [510, 3.3, undefined],
+      [518, 3.3, undefined],
+    ],
   )
   assert.ok(!byMetric(lamp, 'cct').some((t) => t.label === '1%'))
   assert.equal(byMetric(lamp, 'duv').filter((t) => t.values.duv === 0).length, 5)
@@ -472,7 +543,64 @@ test('report filters use round-trippable names and reset only when changing metr
   assert.equal(view().params.get('cell'), '7')
 })
 
-import { colourSamples, swatch } from '../src/colour.ts'
+import { colourSamples, swatch, renderingProfiles, criKeys, xyReadings, rgbSets } from '../src/colour.ts'
+test('rendering profiles prefer the shared setting and keep each timecode', () => {
+  const lamps = ['aputure-mt-pro', 'astera-titan-tube'].map((k) => items.find((v) => v.id === k)!)
+  const profile = renderingProfiles(lamps, criKeys)
+  assert.equal(profile.keys.length, 16)
+  assert.deepEqual(
+    profile.defaults.map((row) => [row.main.label, row.fields.r9.values.r9, row.fields.r9.at]),
+    [
+      ['5600 K', 83.8, 1062],
+      ['5600 K', 94.9, 1087],
+    ],
+  )
+  const selected = byMetric(lamps[0], 'ra').filter((t) => t.label === '2500 K')
+  assert.deepEqual(
+    renderingProfiles([lamps[0]], criKeys, selected).choices[0].map((r) => r.main.label),
+    ['2500 K'],
+  )
+})
+test('missing CRI and chromaticity fields can come from distinct tests', () => {
+  const [lamp] = catalog([
+    fixture('old', '2022-01-01', { ra: 90, r9: 87, r12: -3, ciex: 0.65, ciey: 0.3 }, 13),
+    fixture('new', '2023-02-01', { r9: 0, ciex: 0.61 }, 27),
+  ])
+  const row = renderingProfiles([lamp], criKeys).defaults[0]
+  assert.equal(row.fields.ra.at, 13)
+  assert.equal(row.fields.r9.at, 27)
+  assert.equal(row.fields.r9.values.r9, 0)
+  assert.equal(row.fields.r12.values.r12, -3)
+  const [p] = xyReadings([lamp], true)
+  assert.deepEqual(p.point, { x: 0.61, y: 0.3 })
+  assert.ok(p.split)
+  assert.equal(p.tx?.at, 27)
+  assert.equal(p.ty?.at, 13)
+  const partial = xyReadings([selectRun(lamp, 'BVnew1111111-1')], true)
+  assert.equal(partial[0].point, undefined)
+})
+test('only connect a set of three RGB primaries from the same run and conditions', () => {
+  const lamps = ['amaran-t2c', 'godox-tl60'].map((k) => items.find((v) => v.id === k)!)
+  const points = xyReadings(lamps, false)
+  assert.equal(points.length, 6)
+  assert.equal(rgbSets(points).length, 2)
+  assert.deepEqual(points[0].point, { x: 0.6639, y: 0.2924 })
+  assert.equal(points[0].main.at, 1369)
+  assert.equal(points[3].main.at, 1364)
+  assert.equal(rgbSets(points.slice(1)).length, 1)
+  assert.equal(rgbSets(points.map((p, i) => (i === 0 ? { ...p, split: true } : p))).length, 1)
+  assert.equal(
+    rgbSets(points.map((p, i) => (i === 1 ? { ...p, main: { ...p.main, runKey: 'another' } } : p)))
+      .length,
+    1,
+  )
+  assert.equal(
+    rgbSets(
+      points.map((p, i) => (i === 2 ? { ...p, main: { ...p.main, conditions: { power: '5' } } } : p)),
+    ).length,
+    1,
+  )
+})
 test('HSI colour targets keep distinct fixtures, readings and second links', () => {
   const lamps = ['arri-orbiter', 'prolycht-675fs', 'aputure-600c-pro'].map((id) =>
     items.find((x) => x.id === id)!,
@@ -561,7 +689,7 @@ test('PAVO active T stop, partial maps and conflicting original charts remain in
   const map = resolutionMaps(lens.tests).find((r) => r.main.label === 'T11')!
   assert.equal(bar.values.rescenter, 981)
   assert.equal(bar.at, 370)
-  assert.equal(bar.noteAt, 366)
+  assert.equal(bar.note, undefined)
   assert.equal(map.points[31]?.value, 891)
   assert.equal(map.points[31]?.test.at, 366)
   assert.equal(map.points[8], null)
@@ -664,12 +792,24 @@ test('ATHENA keeps both centre charts and separates local and whole-frame CA', (
   assert.equal(byMetric(r, 'caareapx')[0].values.caareapx, 0.167)
   assert.equal(byMetric(r, 'cabgx')[0].at, 560)
 })
-test('GFX100 II uses corrected timings and keeps its alternate subtitle with a source', () => {
+test('GFX100 II follows the author correction subtitles, with a single public reading', () => {
   const d = items.find((i) => i.id === 'fuji-gfx-100-ii')!
   const readout = byMetric(selectRun(d, 'BV1cj411x7hK-1'), 'readout')
-  assert.equal(readout.find((t) => t.at === 576)?.values.readout, 26.47)
-  assert.equal(readout.find((t) => t.at === 513)?.values.readout, 28.28)
-  assert.match(readout.find((t) => t.at === 513)!.note!, /28\.25/)
+  assert.deepEqual(
+    readout.map((t) => [t.at, t.values.readout]),
+    [
+      [510, 26.05],
+      [513, 28.25],
+      [519, 27.95],
+      [531, 31.92],
+      [563, 14.93],
+      [576, 26.47],
+    ],
+  )
+  assert.ok(readout.every((t) => t.kind === 'subtitle' && !t.note))
+  const data = csv([selectRun(d, 'BV1cj411x7hK-1')])
+  assert.match(data, /28\.25.*BV1cj411x7hK\/\?t=513/)
+  assert.doesNotMatch(data, /28\.28|38\.83/)
 })
 
 import { durationLabel } from '../src/metrics.ts'
@@ -681,7 +821,8 @@ test('duration labels preserve raw seconds and the stated reporting interval', (
   assert.equal(interval.values.thermalalarm, undefined)
   assert.deepEqual([interval.values.thermalalarmmin, interval.values.thermalalarmmax], [5040, 5100])
   assert.equal(interval.at, 292)
-  assert.equal(interval.noteAt, 220)
+  assert.equal(interval.conditions?.['室温（表头）'], '25 °C')
+  assert.equal(interval.note, undefined)
   assert.equal(durationLabel('s', 3390), '56 分 30 秒')
   assert.equal(durationLabel('s', 8100), '135 分钟')
   for (const n of [59.5, 62.3, 0, -1, NaN]) assert.equal(durationLabel('s', n), '')
@@ -698,7 +839,10 @@ test('new ZV-E1 summer runs retain the older tests without counting quoted chart
       .filter((t) => t.source.bvid === 'BV1ta4y1c72a')
       .map((t) => [t.at, t.values.thermalalarm, t.values.thermalstop])
       .sort(([a], [b]) => a - b),
-    [[241, 1000, 1031], [297, 2100, 2304]],
+    [
+      [241, 1000, 1031],
+      [297, 2100, 2304],
+    ],
   )
   assert.equal(byMetric(run, 'thermalstop').filter((t) => t.original).length, 8)
   assert.equal(thermal.find((t) => t.values.thermalstop === 8100)?.at, 292)

@@ -11,7 +11,6 @@
       "model": "Inspire 3",
       "type": "航拍电影机",
       "cover": 639,
-      "summary": "X9-8K Air 的 8.1K ProRes RAW 25p 读出时间为 33.48 ms。基准 ISO 800 下，同帧率的 8.1K 与 4.1K 分别测得 SNR=2 为 12.7、13.4 档。",
       "measurements": [
         {
           "at": 1354,
@@ -49,7 +48,7 @@
             "基准 ISO": "800",
             "曲线": "D-Log"
           },
-          "note": "画面展示时间和空间降噪设置，亮度及色度均为 5。此图分析文件是 4096 × 2160，不能将读数差异全部归于降噪。",
+          "note": "时间和空间降噪设置中，亮度及色度均为 5。",
           "noteAt": 1388,
           "measuredOn": "2023-05-09"
         },
@@ -123,7 +122,6 @@
             "机内降噪": "+2",
             "基准 ISO": "800"
           },
-          "note": "按角标记为降噪 2，口述为全开。软件文件名以 denoise1 开头。",
           "measuredOn": "2023-05-14"
         },
         {
@@ -234,7 +232,6 @@
             "基准 ISO": "800",
             "曲线": "D-Log"
           },
-          "note": "左侧角标为 8.1K，软件文件名为 S35 5.5K，EXIF 为 5568 × 2952。按分析文件记录。",
           "measuredOn": "2023-05-09"
         },
         {
@@ -254,7 +251,6 @@
             "分析文件": "4096 × 2160",
             "曲线": "D-Log"
           },
-          "note": "角标写作 8.1K、Base800，软件文件名为 S35 4.1K、Base4000。分辨率按文件名及 EXIF 记录，不指定感光度。",
           "measuredOn": "2023-05-09"
         },
         {
@@ -268,9 +264,7 @@
             "基准 ISO": "800",
             "测光": "右侧脸颊反射式"
           },
-          "note": "+7 EV 时画面不能正常还原。",
-          "kind": "subtitle",
-          "noteAt": 1426
+          "kind": "subtitle"
         },
         {
           "at": 1630,
@@ -283,9 +277,7 @@
             "基准 ISO": "320",
             "测光": "右侧脸颊反射式"
           },
-          "note": "+6 EV 的人像细节明显受损。",
-          "kind": "subtitle",
-          "noteAt": 1626
+          "kind": "subtitle"
         },
         {
           "at": 1652,
@@ -312,7 +304,6 @@
           "conditions": {
             "帧率": "25p"
           },
-          "note": "作者口述的高光宽容度范围，与实拍能恢复的最大整数档位分列。",
           "kind": "subtitle"
         },
         {
@@ -353,10 +344,6 @@
           "text": "作者不建议超过 30p 时继续按 EI 800 曝光。"
         },
         {
-          "at": 1665,
-          "text": "25p 时第二档基准 ISO 4000 相对第一档噪声略有增加。"
-        },
-        {
           "at": 1705,
           "text": "作者指出此处画面略微偏绿。"
         },
@@ -371,11 +358,6 @@
         "X9-8K Air",
         "禅思 X9-8K Air"
       ],
-      "summaryAt": [
-        1749,
-        1354,
-        1493
-      ],
       "category": "camera"
     },
     {
@@ -383,7 +365,6 @@
       "brand": "Sony",
       "model": "FX3",
       "type": "全画幅电影机",
-      "summary": "悟 3 片中对照的 FX3 在 4K 25p 基准 ISO 800 测得 SNR=2 为 13.6 档。",
       "measurements": [
         {
           "at": 1374,
@@ -407,9 +388,6 @@
         "索尼",
         "ILME-FX3"
       ],
-      "summaryAt": [
-        1374
-      ],
       "measuredOn": "2023-05-08",
       "batchName": "悟 3 片中对照",
       "category": "camera"
@@ -419,7 +397,6 @@
       "brand": "Sony",
       "model": "FX6",
       "type": "全画幅电影机",
-      "summary": "FX6 在 4K 25p 基准 ISO 800 下的 SNR=2 为 13.1 档。",
       "measurements": [
         {
           "at": 1376,
@@ -436,7 +413,6 @@
             "标板": "DSC Labs Xyla 21",
             "基准 ISO": "800"
           },
-          "note": "分析文件名写 XAVC-I，片中左侧写 XAVC S-I。",
           "original": {
             "bvid": "BV1EA41127xY",
             "at": 276
@@ -449,9 +425,6 @@
         "ILME-FX6"
       ],
       "reprint": true,
-      "summaryAt": [
-        1376
-      ],
       "measuredOn": "2023-02-02",
       "batchName": "悟 3 片中对照",
       "category": "camera"

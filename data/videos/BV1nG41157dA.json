@@ -11,7 +11,6 @@
       "model": "MT Pro",
       "type": "全彩 LED 管灯",
       "cover": 32,
-      "summary": "5600 K 档测得 5425 K，Ra 为 96.1，R9 为 83.8。以 CIE D55 为参照，SSI 为 73。",
       "measurements": [
         {
           "at": 1062,
@@ -92,8 +91,7 @@
           },
           "conditions": {
             "参照": "Tungsten 3200 K"
-          },
-          "note": "3200 K 来自仪表参考光源一栏。"
+          }
         },
         {
           "at": 1112,
@@ -104,8 +102,7 @@
           },
           "conditions": {
             "参照": "CIE D55"
-          },
-          "note": "本行取仪表读数。口播说 MT Pro 为 84，原片字幕更正为 73。84 出现在前面的钨丝灯对照。"
+          }
         }
       ],
       "notes": [
@@ -122,16 +119,8 @@
           "text": "使用色温表进行测量。"
         },
         {
-          "at": 1073,
-          "text": "本图为 2500 K 档，下一张为 7100 K 档。"
-        },
-        {
           "at": 1087,
           "text": "与 Titan Tube 在相同标称色温下的 CRI 逐项对照。"
-        },
-        {
-          "at": 1112,
-          "text": "画面列出了口播的勘误，以仪器读数为准。"
         }
       ],
       "aliases": [
@@ -140,10 +129,6 @@
         "MTPro",
         "MT Pro 1尺"
       ],
-      "summaryAt": [
-        1062,
-        1112
-      ],
       "category": "light"
     },
     {
@@ -151,7 +136,6 @@
       "brand": "Astera",
       "model": "Titan Tube",
       "type": "全彩 LED 管灯",
-      "summary": "同片 5600 K 对照实测 5540 K，Ra 为 97.3，R9 为 94.9。以 CIE D55 为参照的 SSI 为 70。",
       "measurements": [
         {
           "at": 1087,
@@ -186,8 +170,7 @@
           },
           "conditions": {
             "参照": "Tungsten 3200 K"
-          },
-          "note": "3200 K 来自仪表参考光源一栏。"
+          }
         },
         {
           "at": 1112,
@@ -198,8 +181,7 @@
           },
           "conditions": {
             "参照": "CIE D55"
-          },
-          "note": "本行取仪表读数。口播说 MT Pro 为 84，原片字幕更正为 73。84 出现在前面的钨丝灯对照。"
+          }
         }
       ],
       "notes": [
@@ -216,10 +198,6 @@
         "泰坦",
         "TITAN",
         "Astera Titan"
-      ],
-      "summaryAt": [
-        1087,
-        1112
       ],
       "batchName": "MT Pro 片中对照",
       "category": "light"

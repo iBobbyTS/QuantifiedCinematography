@@ -11,7 +11,6 @@
       "model": "SkyPanel X",
       "type": "全彩 LED 平板灯",
       "cover": 2,
-      "summary": "3 米柔光、5500 K，高输出模式的照度为 1820 lx，Ra 为 91.6。切至 High CRI Vari Fan 后 Ra 为 98。",
       "measurements": [
         {
           "at": 306,
@@ -192,9 +191,7 @@
             "附件": "Soft Diffusion",
             "仪器": "Sekonic C-800",
             "模式": "High Output"
-          },
-          "noteAt": 1224,
-          "note": "后段四灯横评也列出这组高输出模式的显色读数。"
+          }
         },
         {
           "at": 388,
@@ -207,9 +204,7 @@
             "附件": "Soft Diffusion",
             "仪器": "Sekonic C-800",
             "模式": "High Output"
-          },
-          "noteAt": 1224,
-          "note": "后段四灯横评也列出这组高输出模式的显色读数。"
+          }
         },
         {
           "at": 388,
@@ -222,9 +217,7 @@
             "附件": "Soft Diffusion",
             "仪器": "Sekonic C-800",
             "模式": "High Output"
-          },
-          "noteAt": 1224,
-          "note": "后段四灯横评也列出这组高输出模式的显色读数。"
+          }
         },
         {
           "at": 388,
@@ -237,9 +230,7 @@
             "附件": "Soft Diffusion",
             "仪器": "Sekonic C-800",
             "模式": "High Output"
-          },
-          "noteAt": 1224,
-          "note": "后段四灯横评也列出这组高输出模式的显色读数。"
+          }
         },
         {
           "at": 388,
@@ -252,9 +243,7 @@
             "附件": "Soft Diffusion",
             "仪器": "Sekonic C-800",
             "模式": "High Output"
-          },
-          "noteAt": 1224,
-          "note": "后段四灯横评也列出这组高输出模式的显色读数。"
+          }
         },
         {
           "at": 388,
@@ -267,9 +256,7 @@
             "附件": "Soft Diffusion",
             "仪器": "Sekonic C-800",
             "模式": "High Output"
-          },
-          "noteAt": 1224,
-          "note": "后段四灯横评也列出这组高输出模式的显色读数。"
+          }
         },
         {
           "at": 388,
@@ -509,9 +496,7 @@
             "距离": "3 m",
             "附件": "Soft Diffusion",
             "仪器": "Sekonic C-800"
-          },
-          "noteAt": 1634,
-          "note": "四灯对照列出的 SkyPanel X 读数，和后段标为高输出模式的六个数值一致。"
+          }
         },
         {
           "at": 1237,
@@ -523,9 +508,7 @@
             "距离": "3 m",
             "附件": "Soft Diffusion",
             "仪器": "Sekonic C-800"
-          },
-          "noteAt": 1634,
-          "note": "四灯对照列出的 SkyPanel X 读数，和后段标为高输出模式的六个数值一致。"
+          }
         },
         {
           "at": 1237,
@@ -537,9 +520,7 @@
             "距离": "3 m",
             "附件": "Soft Diffusion",
             "仪器": "Sekonic C-800"
-          },
-          "noteAt": 1634,
-          "note": "四灯对照列出的 SkyPanel X 读数，和后段标为高输出模式的六个数值一致。"
+          }
         },
         {
           "at": 1237,
@@ -551,9 +532,7 @@
             "距离": "3 m",
             "附件": "Soft Diffusion",
             "仪器": "Sekonic C-800"
-          },
-          "noteAt": 1634,
-          "note": "四灯对照列出的 SkyPanel X 读数，和后段标为高输出模式的六个数值一致。"
+          }
         },
         {
           "at": 1237,
@@ -565,9 +544,7 @@
             "距离": "3 m",
             "附件": "Soft Diffusion",
             "仪器": "Sekonic C-800"
-          },
-          "noteAt": 1634,
-          "note": "四灯对照列出的 SkyPanel X 读数，和后段标为高输出模式的六个数值一致。"
+          }
         },
         {
           "at": 1237,
@@ -579,9 +556,7 @@
             "距离": "3 m",
             "附件": "Soft Diffusion",
             "仪器": "Sekonic C-800"
-          },
-          "noteAt": 1634,
-          "note": "四灯对照列出的 SkyPanel X 读数，和后段标为高输出模式的六个数值一致。"
+          }
         },
         {
           "at": 1242,
@@ -960,19 +935,10 @@
         {
           "at": 1538,
           "text": "自然日光对照图标注 5260 K。"
-        },
-        {
-          "at": 1618,
-          "text": "后段五种模式中的 ARRI ALEXA 指灯具的相机适配选项。"
         }
       ],
       "aliases": [
         "阿莱"
-      ],
-      "summaryAt": [
-        354,
-        388,
-        408
       ],
       "batchName": "SkyPanel X 专测",
       "category": "light"
@@ -983,7 +949,6 @@
       "model": "SkyPanel S60-C",
       "type": "全彩 LED 平板灯",
       "cover": 98,
-      "summary": "3 米柔光、5500 K 时照度 1450 lx，Ra 为 95.9，R9 为 75.6。",
       "measurements": [
         {
           "at": 306,
@@ -1278,11 +1243,6 @@
       "aliases": [
         "阿莱"
       ],
-      "summaryAt": [
-        306,
-        1224,
-        1231
-      ],
       "batchName": "SkyPanel X 同场对照",
       "category": "light"
     },
@@ -1292,7 +1252,6 @@
       "model": "Vortex8",
       "type": "全彩 LED 平板灯",
       "cover": 156,
-      "summary": "3 米柔光、5500 K 时照度 1230 lx，Ra 为 97，R9 为 76.5。",
       "measurements": [
         {
           "at": 306,
@@ -1633,11 +1592,6 @@
         "Cream Source",
         "V8"
       ],
-      "summaryAt": [
-        306,
-        1224,
-        1231
-      ],
       "batchName": "SkyPanel X 同场对照",
       "category": "light"
     },
@@ -1646,7 +1600,6 @@
       "brand": "Aputure",
       "model": "NOVA P600c",
       "type": "全彩 LED 平板灯",
-      "summary": "3 米柔光、5500 K 时照度 2150 lx，Ra 为 97，R9 为 95。",
       "measurements": [
         {
           "at": 306,
@@ -1989,19 +1942,10 @@
         {
           "at": 110,
           "text": "5600 K 人像对照中，NOVA P600c 一侧特别标出 EI 500。"
-        },
-        {
-          "at": 1254,
-          "text": "5500 K 时与 Vortex8 的 Ra 同为 97，后段另有两灯肤色还原的对比。"
         }
       ],
       "aliases": [
         "爱图仕"
-      ],
-      "summaryAt": [
-        306,
-        1224,
-        1231
       ],
       "batchName": "SkyPanel X 同场对照",
       "category": "light"
@@ -2012,7 +1956,6 @@
       "model": "STORM 1200x",
       "type": "双色温 LED 影视灯",
       "cover": 454,
-      "summary": "本片引用低亮度调光曲线。3 米裸灯、0.1% 档，3200 K 和 5600 K 的照度分别为 9.7 和 9.3 lx。",
       "measurements": [
         {
           "at": 446,
@@ -2299,10 +2242,6 @@
       "aliases": [
         "爱图仕"
       ],
-      "summaryAt": [
-        446,
-        450
-      ],
       "batchName": "SkyPanel X 调光引用",
       "category": "light"
     },
@@ -2311,7 +2250,6 @@
       "brand": "NANLUX",
       "model": "EVOKE 1200B",
       "type": "双色温 LED 影视灯",
-      "summary": "本片引用低亮度调光曲线。3 米裸灯、0.1% 档，3200 K 和 5600 K 的照度分别为 38 和 42 lx。",
       "measurements": [
         {
           "at": 446,
@@ -2599,10 +2537,6 @@
         "南光",
         "南冠"
       ],
-      "summaryAt": [
-        446,
-        450
-      ],
       "batchName": "SkyPanel X 调光引用",
       "category": "light"
     },
@@ -2611,7 +2545,6 @@
       "brand": "Godox",
       "model": "MG1200Bi",
       "type": "双色温 LED 影视灯",
-      "summary": "本片引用低亮度调光曲线。3 米裸灯、0.1% 档，3200 K 和 5600 K 的照度分别为 20.2 和 44.9 lx。",
       "measurements": [
         {
           "at": 446,
@@ -2898,10 +2831,6 @@
       "aliases": [
         "神牛",
         "KNOWLED 1200Bi"
-      ],
-      "summaryAt": [
-        446,
-        450
       ],
       "batchName": "SkyPanel X 调光引用",
       "category": "light"

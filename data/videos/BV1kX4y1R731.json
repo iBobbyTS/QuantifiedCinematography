@@ -1,0 +1,48 @@
+{
+  "bvid": "BV1kX4y1R731",
+  "title": "「聊天向」我真是太喜欢这台机器了！简单上手ZV-E1体验",
+  "date": "2023-03-30",
+  "duration": 742.015,
+  "category": "camera",
+  "devices": [
+    {
+      "id": "sony-zv-e1",
+      "brand": "Sony",
+      "model": "ZV-E1",
+      "type": "全画幅无反相机",
+      "measurements": [
+        {
+          "at": 178,
+          "label": "增强稳定开启",
+          "values": {
+            "stabcroplow": 4,
+            "stabcrophigh": 5
+          },
+          "conditions": {
+            "镜头": "20–70 mm",
+            "拍摄": "步行跟拍"
+          },
+          "kind": "voice",
+          "note": "作者用 20–70 mm 镜头举例，开启后视角大致相当于 24–75 mm。",
+          "noteAt": 181
+        }
+      ],
+      "notes": [
+        {
+          "at": 145,
+          "text": "开启增强稳定，步行跟拍。"
+        },
+        {
+          "at": 173,
+          "text": "作者表示这是实测所得的约数。"
+        }
+      ],
+      "aliases": [
+        "索尼",
+        "ZVE1"
+      ],
+      "batchName": "步行跟拍 · 增强稳定",
+      "category": "camera"
+    }
+  ]
+}

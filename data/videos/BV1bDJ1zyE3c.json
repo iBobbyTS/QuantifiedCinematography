@@ -1,0 +1,55 @@
+{
+  "bvid": "BV1bDJ1zyE3c",
+  "title": "扫街日记ep5：没有性能可聊，重在体验的X2DII",
+  "date": "2025-09-23",
+  "duration": 762.751,
+  "category": "camera",
+  "devices": [
+    {
+      "id": "hasselblad-x2d-ii-100c",
+      "brand": "Hasselblad",
+      "model": "X2D II 100C",
+      "type": "中画幅无反相机",
+      "cover": 31,
+      "measurements": [
+        {
+          "at": 661,
+          "label": "转接镜头 · 防抖实拍",
+          "values": {
+            "handexposure": 0.1
+          },
+          "conditions": {
+            "镜头": "Dallmeyer Super-Six 63 F1.9",
+            "焦距": "63 mm",
+            "光圈": "F1.9",
+            "ISO": "50",
+            "快门": "电子快门"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 624,
+          "text": "作者说明转接这类镜头时使用电子快门。"
+        },
+        {
+          "at": 656,
+          "text": "作者提到 1/10 秒或 1/15 秒有时可以使用，片中这一张样片明确标注 1/10 秒。"
+        },
+        {
+          "at": 667,
+          "text": "转接镜头需要在机内防抖菜单中自行设定焦距。"
+        }
+      ],
+      "aliases": [
+        "哈苏",
+        "X2DII",
+        "X2D2",
+        "X2D 2",
+        "刀梅"
+      ],
+      "batchName": "转接镜头防抖实拍",
+      "category": "camera"
+    }
+  ]
+}

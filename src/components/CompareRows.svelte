@@ -7,12 +7,16 @@
   import { mapComparisons } from '../regions'
   import CompareMaps from './CompareMaps.svelte'
   import ColourSamples from './ColourSamples.svelte'
+  import Rendering from './Rendering.svelte'
+  import Chromaticity from './Chromaticity.svelte'
+  import { isCri } from '../colour'
   import ReadingNote from './ReadingNote.svelte'
   import Track from './Track.svelte'
   import Source from './Source.svelte'
   let { runs, all }: { runs: Run[]; all: boolean } = $props()
   let settings = $state<Record<string, number>>({})
   let group = $state('')
+  let splitCri = $state(false)
   let ids = $derived([...new Set(runs.flatMap(metricIds))])
   let available = $derived(all ? ids : ids.filter((k) => runs.every((r) => byMetric(r, k).length)))
   let maps = $derived(mapComparisons(runs, all))
@@ -22,6 +26,8 @@
   ])
   let active = $derived(groups.includes(group) ? group : '')
   let keys = $derived(available.filter((k) => !active || metrics[k].group === active))
+  let profiles = $derived(keys.filter(isCri).length > 1)
+  let separate = $derived(profiles && !splitCri ? keys.filter((k) => !isCri(k)) : keys)
   function compare(id: string) {
     const tests = runs.map((r) => byMetric(r, id))
     const matched = tests[0]
@@ -72,7 +78,14 @@
       {/each}
     {/if}
     {#if keys.some((k) => k === 'hue' || k === 'sat')}<ColourSamples {runs} {all} />{/if}
-    {#each keys as id (id)}
+    {#if keys.includes('ciex') && keys.includes('ciey')}<Chromaticity {runs} {all} />{/if}
+    {#if profiles}
+      <Rendering {runs} {keys} />
+      <label class="check">
+        <input type="checkbox" bind:checked={splitCri} />逐项选择显色指数的对比工况
+      </label>
+    {/if}
+    {#each separate as id (id)}
       {const m = $derived(metrics[id])}
       {const { options, low, high, different } = $derived(compare(id))}
       <section class="compare-row">

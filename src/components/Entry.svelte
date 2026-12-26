@@ -82,7 +82,8 @@
             batchName: text('name') || undefined,
             measuredOn: text('date') || undefined,
             batch,
-            summary: text('summary'),
+            summary: text('summary') || undefined,
+            summaryAt: text('summary') ? [Number(text('summaryAt') || lines[0].at)] : undefined,
             measurements: lines.map(measurement),
           },
         ],
@@ -125,7 +126,7 @@
   <h1>录入测试</h1>
   <p class="subtitle">
     每次保存新增一个批次，保留此前的实测。相同型号、工况名与条件下，逐项采用最新读数。请只录入家硕 B
-    站原片中可核对的结果。
+    站原片、对应简介或作者置顶评论中可核对的结果。作者有勘误字幕时，以勘误字幕为准。
   </p>
   <Backup
     {videos}
@@ -233,7 +234,11 @@
           {minSec}
           {maxSec}
           patch={(p) => replace(lines.map((x, j) => (j === i ? { ...x, ...p } : x)))}
-          copy={() => replace([...lines, { ...l, raw: '', note: '', noteAt: '' }])}
+          copy={() =>
+            replace([
+              ...lines,
+              { ...l, raw: '', note: '', noteAt: '', noteOrigin: undefined, rpid: undefined },
+            ])}
           remove={lines.length > 1 ? () => replace(lines.filter((_, j) => j !== i)) : undefined}
         />
       {/each}
@@ -241,7 +246,16 @@
         <Plus size={16} />增加读数
       </button>
       <label>
-        本批次摘要<textarea required name="summary" placeholder="简述测试结果和必要的限制"></textarea>
+        作者说明（可选）<textarea name="summary" placeholder="只填作者发布的说明，保留原意。"></textarea>
+      </label>
+      <label>
+        说明对应秒数（默认首项读数）<input
+          name="summaryAt"
+          type="number"
+          min={minSec}
+          max={maxSec}
+          step="1"
+        />
       </label>
       <button type="submit" class="button primary">检查并预览</button>
     </section>
@@ -250,6 +264,12 @@
     {const checked = $derived(result)}
     <section class="panel">
       <h2>核对原片与读数</h2>
+      {#if checked.devices[0].summary && checked.devices[0].summaryAt}
+        <p>
+          作者说明 · {checked.devices[0].summary}
+          <Source at={checked.devices[0].summaryAt[0]} source={checked} desc="作者说明" />
+        </p>
+      {/if}
       {#each checked.devices[0].measurements as t, i}
         <div class="note">
           <Source at={t.at} source={checked} />
@@ -260,7 +280,12 @@
             {lines[i].raw}
             {t.roi ? regionUnit(t) : metrics[lines[i].metric].unit}
             {t.note ?? ''}
-            {#if t.noteAt !== undefined}<Source at={t.noteAt} source={checked} desc="读数备注" />{/if}
+            {#if t.noteAt !== undefined}<Source
+                at={t.noteAt}
+                source={checked}
+                reply={t.noteOrigin === 'pinned' ? t.rpid : undefined}
+                desc="作者说明"
+              />{/if}
           </span>
         </div>
       {/each}

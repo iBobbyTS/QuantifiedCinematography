@@ -1112,6 +1112,25 @@ form label select,
   color: var(--muted);
   text-wrap: pretty;
 }
+.author-summary {
+  margin-top: 8px;
+  font-size: 14px;
+}
+.author-note {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.author-note .source,
+.author-summary .source {
+  display: inline-flex;
+  gap: 4px;
+  align-items: center;
+  font: 500 12px/1.4 var(--mono);
+  margin-left: 3px;
+  color: var(--accent);
+}
 .citations,
 .note a,
 .times .source {

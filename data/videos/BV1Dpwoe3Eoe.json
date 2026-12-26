@@ -11,7 +11,6 @@
       "model": "Ensō Prime 18mm T2.1",
       "type": "定焦电影镜头",
       "cover": 673,
-      "summary": "Mini LF 上全开时，中心和边角分辨率为 1,769 和 1,347 LW/PH，加权 MTF50 为 1,672 LW/PH。另有 α7R V 上的 10、50、80 线对测量。",
       "measurements": [
         {
           "at": 198,
@@ -233,11 +232,11 @@
         },
         {
           "at": 527,
-          "text": "高线对测试改用 Sony α7R V。两台机身的 MTF 图按不同工况列出。"
+          "text": "高线对测试改用 Sony α7R V。"
         },
         {
           "at": 683,
-          "text": "畸变以同屏棋盘格呈现，未标百分比。"
+          "text": "畸变棋盘格对照。"
         },
         {
           "at": 707,
@@ -249,11 +248,6 @@
         "Enso Prime",
         "Enso 18"
       ],
-      "summaryAt": [
-        198,
-        234,
-        535
-      ],
       "category": "lens"
     },
     {
@@ -262,7 +256,6 @@
       "model": "Ensō Prime 24mm T2.1",
       "type": "定焦电影镜头",
       "cover": 150,
-      "summary": "Mini LF 上全开时，中心和边角分辨率为 1,775 和 1,344 LW/PH，加权 MTF50 为 1,679 LW/PH。另有 α7R V 上的 10、50、80 线对测量。",
       "measurements": [
         {
           "at": 206,
@@ -516,11 +509,11 @@
         },
         {
           "at": 527,
-          "text": "高线对测试改用 Sony α7R V。两台机身的 MTF 图按不同工况列出。"
+          "text": "高线对测试改用 Sony α7R V。"
         },
         {
           "at": 683,
-          "text": "畸变以同屏棋盘格呈现，未标百分比。"
+          "text": "畸变棋盘格对照。"
         },
         {
           "at": 704,
@@ -532,11 +525,6 @@
         "Enso Prime",
         "Enso 24"
       ],
-      "summaryAt": [
-        206,
-        234,
-        539
-      ],
       "category": "lens"
     },
     {
@@ -545,7 +533,6 @@
       "model": "Ensō Prime 32mm T2.1",
       "type": "定焦电影镜头",
       "cover": 675,
-      "summary": "Mini LF 上全开时，中心和边角分辨率为 1,744 和 1,467 LW/PH，加权 MTF50 为 1,644 LW/PH。另有 α7R V 上的 10、50、80 线对测量。",
       "measurements": [
         {
           "at": 210,
@@ -783,34 +770,21 @@
         },
         {
           "at": 527,
-          "text": "高线对测试改用 Sony α7R V。两台机身的 MTF 图按不同工况列出。"
+          "text": "高线对测试改用 Sony α7R V。"
         },
         {
           "at": 689,
-          "text": "畸变以同屏棋盘格呈现，未标百分比。"
+          "text": "畸变棋盘格对照。"
         },
         {
           "at": 704,
           "text": "作者评价 24 至 105 mm 几支镜头的呼吸较轻。"
-        },
-        {
-          "at": 482,
-          "text": "和 Signature Prime 的对照重现了这张 T2.1 分布图，60 个测点一致。"
-        },
-        {
-          "at": 562,
-          "text": "画面上方沿用 Mini LF 标注。左图与 α7R V 的 T2.1 图一致，右图 EXIF 也为 Sony，未再次计入左图。"
         }
       ],
       "aliases": [
         "阿莱",
         "Enso Prime",
         "Enso 32"
-      ],
-      "summaryAt": [
-        210,
-        238,
-        544
       ],
       "category": "lens"
     },
@@ -820,7 +794,6 @@
       "model": "Ensō Prime 47mm T2.1",
       "type": "定焦电影镜头",
       "cover": 90,
-      "summary": "Mini LF 上全开时，中心和边角分辨率为 1,780 和 1,304 LW/PH，加权 MTF50 为 1,671 LW/PH。另有 α7R V 上的 10、50、80 线对测量。",
       "measurements": [
         {
           "at": 214,
@@ -1042,11 +1015,11 @@
         },
         {
           "at": 527,
-          "text": "高线对测试改用 Sony α7R V。两台机身的 MTF 图按不同工况列出。"
+          "text": "高线对测试改用 Sony α7R V。"
         },
         {
           "at": 689,
-          "text": "畸变以同屏棋盘格呈现，未标百分比。"
+          "text": "畸变棋盘格对照。"
         },
         {
           "at": 704,
@@ -1058,11 +1031,6 @@
         "Enso Prime",
         "Enso 47"
       ],
-      "summaryAt": [
-        214,
-        238,
-        549
-      ],
       "category": "lens"
     },
     {
@@ -1071,7 +1039,6 @@
       "model": "Ensō Prime 75mm T2.1",
       "type": "定焦电影镜头",
       "cover": 86,
-      "summary": "Mini LF 上全开时，中心和边角分辨率为 1,783 和 1,529 LW/PH，加权 MTF50 为 1,710 LW/PH。另有 α7R V 上的 10、50、80 线对测量。",
       "measurements": [
         {
           "at": 222,
@@ -1293,11 +1260,11 @@
         },
         {
           "at": 527,
-          "text": "高线对测试改用 Sony α7R V。两台机身的 MTF 图按不同工况列出。"
+          "text": "高线对测试改用 Sony α7R V。"
         },
         {
           "at": 693,
-          "text": "畸变以同屏棋盘格呈现，未标百分比。"
+          "text": "畸变棋盘格对照。"
         },
         {
           "at": 704,
@@ -1309,11 +1276,6 @@
         "Enso Prime",
         "Enso 75"
       ],
-      "summaryAt": [
-        222,
-        242,
-        554
-      ],
       "category": "lens"
     },
     {
@@ -1322,7 +1284,6 @@
       "model": "Ensō Prime 105mm T2.1",
       "type": "定焦电影镜头",
       "cover": 74,
-      "summary": "Mini LF 上全开时，中心和边角分辨率为 1,760 和 1,316 LW/PH，加权 MTF50 为 1,640 LW/PH。另有 α7R V 上的 10、50、80 线对测量。",
       "measurements": [
         {
           "at": 230,
@@ -1576,11 +1537,11 @@
         },
         {
           "at": 527,
-          "text": "高线对测试改用 Sony α7R V。两台机身的 MTF 图按不同工况列出。"
+          "text": "高线对测试改用 Sony α7R V。"
         },
         {
           "at": 693,
-          "text": "畸变以同屏棋盘格呈现，未标百分比。"
+          "text": "畸变棋盘格对照。"
         },
         {
           "at": 704,
@@ -1592,11 +1553,6 @@
         "Enso Prime",
         "Enso 105"
       ],
-      "summaryAt": [
-        230,
-        242,
-        558
-      ],
       "category": "lens"
     },
     {
@@ -1605,7 +1561,6 @@
       "model": "Signature Prime 35mm T1.8",
       "type": "定焦电影镜头",
       "cover": 126,
-      "summary": "Mini LF 的 T1.8 分布图中，加权 MTF50 为 1,417 LW/PH。30 线对的垂直、水平 MTF 分别为 0.443 和 0.423。",
       "measurements": [
         {
           "at": 482,
@@ -1713,20 +1668,10 @@
           "conditions": {
             "机身": "Sony α7R V",
             "标板": "ISO 12233:2017 eSFR"
-          },
-          "note": "图内文件为 ARRI SP 35mm T 1.8.ARW，EXIF 为 Sony。外框下方写 32 mm，上方写 Mini LF，均与图内信息冲突。按原文件记录，并保留冲突说明。",
-          "noteAt": 527
+          }
         }
       ],
       "notes": [
-        {
-          "at": 466,
-          "text": "此图下方及文件名都标为 35 mm。"
-        },
-        {
-          "at": 482,
-          "text": "分布图上的文件名为 ASP_35_1.8.tif。"
-        },
         {
           "at": 675,
           "text": "画面展示 Signature Prime 35 mm 和 Ensō Prime 32 mm 的外观区别。"
@@ -1735,10 +1680,6 @@
       "aliases": [
         "阿莱",
         "ASP 35"
-      ],
-      "summaryAt": [
-        482,
-        466
       ],
       "batchName": "Ensō Prime 同场对照",
       "category": "lens"

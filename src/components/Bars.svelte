@@ -21,7 +21,9 @@
         <strong>{t.label}</strong>
         {#if t.conditions}<small>{condition(t)}</small>{/if}
         <ReadingNote test={t} />
-        {#if t.kind !== 'chart'}<small>{t.kind === 'voice' ? '原片口播' : '画面字幕'}</small>{/if}
+        {#if t.kind === 'voice' || t.kind === 'subtitle'}<small>
+            {t.kind === 'voice' ? '原片口播' : '画面字幕'}
+          </small>{/if}
       </div>
       <Track value={n} {low} {high} />
       <Source class="plot-value" at={t.at} source={t.source} desc={m.name + ' ' + t.label}>

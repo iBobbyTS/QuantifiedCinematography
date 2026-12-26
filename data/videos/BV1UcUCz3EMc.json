@@ -11,7 +11,6 @@
       "model": "FP2",
       "type": "全画幅无反相机",
       "cover": 70,
-      "summary": "同为 ISO 1250，6K L-Log 内录在 SNR=2 下达到 12.5 档，6K ProRes RAW 外录为 11.1 档。编码与降噪会改变图表读数。",
       "measurements": [
         {
           "at": 325,
@@ -79,23 +78,15 @@
       ],
       "notes": [
         {
-          "at": 344,
-          "text": "欠曝拉回的画面可用来检查压缩与降噪对暗部纹理的影响。"
-        },
-        {
           "at": 434,
-          "text": "左右对照两种编码下的暗部噪声。动态范围数值不能单独代表后期调整空间。"
+          "text": "左右对照两种编码下的暗部噪声。"
         }
       ],
       "aliases": [
         "适马",
         "fp 2"
       ],
-      "category": "camera",
-      "summaryAt": [
-        325,
-        406
-      ]
+      "category": "camera"
     }
   ]
 }

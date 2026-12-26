@@ -190,19 +190,40 @@ test('the correction episode links to both samples and the two can be compared d
   await expect(first.last()).toContainText('1726')
   await expect(first.last()).toHaveAttribute('href', /BV1jE421G7dj\/\?t=194$/)
 })
-test('a second chart can be opened from the affected measurement in both views', async ({ page }) => {
+test('working notes are absent in bars and tables and corrected figures link to the actual frame', async ({
+  page,
+}) => {
   await page.goto('/#/device/huawei-pura-70-ultra/BV1As421N7U1-1')
   const section = page.locator('.report-data')
   await section.getByRole('button', { name: /Slope/i }).click()
-  const chart = section.locator('.plot').filter({ hasText: '15.5' })
+  const chart = section.locator('.plot').filter({ hasText: '15.1' })
   await expect(chart.locator('a.plot-value')).toHaveAttribute('href', /BV1As421N7U1\/\?t=76$/)
-  await expect(chart.locator('.attention a')).toHaveAttribute('href', /BV1As421N7U1\/\?t=82$/)
+  await expect(section).not.toContainText('15.5')
   await section.getByRole('button', { name: '数据表' }).click()
-  await expect(
-    section.locator('tr').filter({ hasText: '15.5' }).locator('.attention a'),
-  ).toHaveAttribute('href', /BV1As421N7U1\/\?t=82$/)
+  await expect(section).not.toContainText('15.5')
+  await page.goto('/#/device/fuji-gfx-100-ii?metric=readout')
+  const fx = section.locator('.plot').filter({ hasText: 'Premista' })
+  await expect(fx).toContainText('28.25')
+  await expect(fx.locator('a.plot-value')).toHaveAttribute('href', /BV1cj411x7hK\/\?t=513$/)
+  await expect(page.locator('main')).not.toContainText('28.28')
+  await section.getByRole('button', { name: '数据表' }).click()
+  await expect(section.locator('td a').filter({ hasText: '28.25' })).toHaveAttribute(
+    'href',
+    /BV1cj411x7hK\/\?t=513$/,
+  )
 })
 
+test('the author pin accompanies its measured value without replacing the frame link', async ({
+  page,
+}) => {
+  await page.goto('/#/device/canon-c400/BV1gb421p7kA-1?metric=highlight')
+  const note = page.locator('.report-data .author-note').filter({ hasText: '作者置顶评论' })
+  await expect(note).toContainText('反射式测光')
+  await expect(note.locator('a')).toHaveAttribute('href', /\?t=514#reply226755476576$/)
+  await expect(page.locator('.plot-value').first()).toHaveAttribute('href', /\?t=540$/)
+  await page.getByRole('button', { name: '数据表', exact: true }).click()
+  await expect(note.locator('a')).toHaveAttribute('href', /\?t=514#reply226755476576$/)
+})
 test('export filtered Bilibili source list with its earliest data time', async ({ page }) => {
   await page.setViewportSize({ width: 360, height: 740 })
   await page.goto('/#/videos')
@@ -249,7 +270,7 @@ test('past measurements shown in a compilation stay accessible separately from a
   await p.locator('.review-refs a').filter({ hasText: 'ALEXA 35' }).click()
   const first = page.locator('.plot-value').first()
   await expect(first).toHaveAttribute('href', /BV1D9ySzsEUg\/\?t=18$/)
-  await expect(page.locator('.plots .attention').first()).toContainText('历史汇总')
+  await expect(page.locator('.plots .author-note').first()).toContainText('历史汇总')
   await page.goto('/#/device/nikon-zr')
   await page.getByLabel('Nikon ZR 测试批次').selectOption('BV1D9ySzsEUg-2')
   await expect(first).toHaveAttribute('href', /BV1D9ySzsEUg\/\?t=21$/)

@@ -11,7 +11,6 @@
       "model": "ZR",
       "type": "全画幅电影机",
       "cover": 614,
-      "summary": "固件 2.0 测试覆盖多种编码与降噪等级。建议先选择相同基准 ISO 和分辨率，再对比不同处理方式的读数。",
       "measurements": [
         {
           "at": 158,
@@ -411,8 +410,7 @@
           "conditions": {
             "基准 ISO": "6400",
             "降噪": "关"
-          },
-          "note": "取自图顶端的降噪关闭基准值，未列出斜率法读数。"
+          }
         },
         {
           "at": 310,
@@ -424,8 +422,7 @@
           "conditions": {
             "基准 ISO": "6400",
             "降噪": "关"
-          },
-          "note": "取自图顶端的降噪关闭基准值，未列出斜率法读数。"
+          }
         },
         {
           "at": 314,
@@ -437,34 +434,22 @@
           "conditions": {
             "基准 ISO": "6400",
             "降噪": "关"
-          },
-          "note": "取自图顶端的降噪关闭基准值，未列出斜率法读数。"
+          }
         }
       ],
-      "notes": [
-        {
-          "at": 482,
-          "text": "可回看欠曝拉回后的画面，检查降噪对纹理的影响。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "尼康",
         "ZR 2.0"
       ],
       "batchName": "固件 2.0",
-      "category": "camera",
-      "summaryAt": [
-        158,
-        230,
-        254
-      ]
+      "category": "camera"
     },
     {
       "id": "red-v-raptor-x",
       "brand": "RED",
       "model": "V-RAPTOR [X]",
       "type": "数字电影机",
-      "summary": "片头历史汇总表中，8K R3D、ISO 800、Log3G10、高光扩展开 的 SNR=2 为 16.3 档。",
       "measurements": [
         {
           "at": 18,
@@ -494,21 +479,13 @@
           }
         }
       ],
-      "notes": [
-        {
-          "at": 14,
-          "text": "原表为作者此前发布的动态范围汇总，本期展示了旧表，没有标明各行的实测日。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "RED Raptor X",
         "V-RAPTOR-X",
         "猛禽"
       ],
       "batchName": "历史汇总 · ZR 2.0 片头",
-      "summaryAt": [
-        18
-      ],
       "reprint": true,
       "category": "camera"
     },
@@ -517,7 +494,6 @@
       "brand": "ARRI",
       "model": "ALEXA 35",
       "type": "数字电影机",
-      "summary": "片头历史汇总表中，4.6K ARRIRAW Open Gate、EI 800、LogC4 的 SNR=2 为 15.8 档。",
       "measurements": [
         {
           "at": 18,
@@ -533,20 +509,12 @@
           }
         }
       ],
-      "notes": [
-        {
-          "at": 14,
-          "text": "原表为作者此前发布的动态范围汇总，本期展示了旧表，没有标明各行的实测日。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "阿莱",
         "Alexa35"
       ],
       "batchName": "历史汇总 · ZR 2.0 片头",
-      "summaryAt": [
-        18
-      ],
       "reprint": true,
       "category": "camera"
     },
@@ -555,7 +523,6 @@
       "brand": "RED",
       "model": "V-RAPTOR",
       "type": "数字电影机",
-      "summary": "片头历史汇总表中，8K R3D、ISO 800、Log3G10 的 SNR=2 为 14 档。",
       "measurements": [
         {
           "at": 18,
@@ -571,20 +538,12 @@
           }
         }
       ],
-      "notes": [
-        {
-          "at": 14,
-          "text": "原表为作者此前发布的动态范围汇总，本期展示了旧表，没有标明各行的实测日。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "RED Raptor",
         "猛禽"
       ],
       "batchName": "历史汇总 · ZR 2.0 片头",
-      "summaryAt": [
-        18
-      ],
       "reprint": true,
       "category": "camera"
     },
@@ -593,7 +552,6 @@
       "brand": "Panasonic",
       "model": "S1 II",
       "type": "全画幅无反相机",
-      "summary": "片头历史汇总表中，6K H.265 Open Gate、ISO 1000、V-Log、DR Boost开 的 SNR=2 为 13.6 档。",
       "measurements": [
         {
           "at": 18,
@@ -650,21 +608,13 @@
           }
         }
       ],
-      "notes": [
-        {
-          "at": 14,
-          "text": "原表为作者此前发布的动态范围汇总，本期展示了旧表，没有标明各行的实测日。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "松下",
         "Lumix",
         "S1M2"
       ],
       "batchName": "历史汇总 · ZR 2.0 片头",
-      "summaryAt": [
-        18
-      ],
       "reprint": true,
       "category": "camera"
     },
@@ -673,7 +623,6 @@
       "brand": "RED",
       "model": "KOMODO-X",
       "type": "数字电影机",
-      "summary": "片头历史汇总表中，6K R3D、ISO 800、Log3G10 的 SNR=2 为 13.4 档。",
       "measurements": [
         {
           "at": 18,
@@ -689,20 +638,12 @@
           }
         }
       ],
-      "notes": [
-        {
-          "at": 14,
-          "text": "原表为作者此前发布的动态范围汇总，本期展示了旧表，没有标明各行的实测日。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "Komodo X",
         "科莫多"
       ],
       "batchName": "历史汇总 · ZR 2.0 片头",
-      "summaryAt": [
-        18
-      ],
       "reprint": true,
       "category": "camera"
     },
@@ -711,7 +652,6 @@
       "brand": "RED",
       "model": "KOMODO",
       "type": "数字电影机",
-      "summary": "片头历史汇总表中，6K R3D、ISO 800、Log3G10 的 SNR=2 为 13.4 档。",
       "measurements": [
         {
           "at": 18,
@@ -727,19 +667,11 @@
           }
         }
       ],
-      "notes": [
-        {
-          "at": 14,
-          "text": "原表为作者此前发布的动态范围汇总，本期展示了旧表，没有标明各行的实测日。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "科莫多"
       ],
       "batchName": "历史汇总 · ZR 2.0 片头",
-      "summaryAt": [
-        18
-      ],
       "reprint": true,
       "category": "camera"
     },
@@ -748,7 +680,6 @@
       "brand": "Blackmagic",
       "model": "URSA Cine 12K LF",
       "type": "数字电影机",
-      "summary": "片头历史汇总表中，12K BRAW、ISO 800、BMDFILM 的 SNR=2 为 13 档。",
       "measurements": [
         {
           "at": 18,
@@ -764,20 +695,12 @@
           }
         }
       ],
-      "notes": [
-        {
-          "at": 14,
-          "text": "原表为作者此前发布的动态范围汇总，本期展示了旧表，没有标明各行的实测日。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "BMD",
         "Blackmagic Design"
       ],
       "batchName": "历史汇总 · ZR 2.0 片头",
-      "summaryAt": [
-        18
-      ],
       "reprint": true,
       "category": "camera"
     },
@@ -786,7 +709,6 @@
       "brand": "Blackmagic",
       "model": "URSA Cine 17K 65",
       "type": "数字电影机",
-      "summary": "片头历史汇总表中，17K BRAW、ISO 800、BMDFILM 的 SNR=2 为 13.1 档。",
       "measurements": [
         {
           "at": 18,
@@ -802,20 +724,12 @@
           }
         }
       ],
-      "notes": [
-        {
-          "at": 14,
-          "text": "原表为作者此前发布的动态范围汇总，本期展示了旧表，没有标明各行的实测日。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "BMD",
         "Blackmagic Design"
       ],
       "batchName": "历史汇总 · ZR 2.0 片头",
-      "summaryAt": [
-        18
-      ],
       "reprint": true,
       "category": "camera"
     },
@@ -824,7 +738,6 @@
       "brand": "Sony",
       "model": "α1 II",
       "type": "全画幅无反相机",
-      "summary": "片头历史汇总表中，4K XAVC-I、ISO 800、S-Log3 的 SNR=2 为 13.2 档。",
       "measurements": [
         {
           "at": 18,
@@ -840,12 +753,7 @@
           }
         }
       ],
-      "notes": [
-        {
-          "at": 14,
-          "text": "原表为作者此前发布的动态范围汇总，本期展示了旧表，没有标明各行的实测日。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "索尼",
         "A1 II",
@@ -853,9 +761,6 @@
         "α1M2"
       ],
       "batchName": "历史汇总 · ZR 2.0 片头",
-      "summaryAt": [
-        18
-      ],
       "reprint": true,
       "category": "camera"
     },
@@ -864,7 +769,6 @@
       "brand": "Sony",
       "model": "α7 IV",
       "type": "全画幅无反相机",
-      "summary": "片头历史汇总表中，4K XAVC-I、ISO 800、S-Log3、画幅全画幅 的 SNR=2 为 13.2 档。",
       "measurements": [
         {
           "at": 18,
@@ -895,21 +799,13 @@
           }
         }
       ],
-      "notes": [
-        {
-          "at": 14,
-          "text": "原表为作者此前发布的动态范围汇总，本期展示了旧表，没有标明各行的实测日。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "索尼",
         "A7 IV",
         "A7M4"
       ],
       "batchName": "历史汇总 · ZR 2.0 片头",
-      "summaryAt": [
-        18
-      ],
       "reprint": true,
       "category": "camera"
     },
@@ -918,7 +814,6 @@
       "brand": "DJI",
       "model": "Ronin 4D 6K",
       "type": "云台电影机",
-      "summary": "片头历史汇总表中，6K ProRes RAW、ISO 800、D-Log 的 SNR=2 为 13 档。",
       "measurements": [
         {
           "at": 18,
@@ -934,20 +829,12 @@
           }
         }
       ],
-      "notes": [
-        {
-          "at": 14,
-          "text": "原表为作者此前发布的动态范围汇总，本期展示了旧表，没有标明各行的实测日。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "大疆",
         "如影 4D 6K"
       ],
       "batchName": "历史汇总 · ZR 2.0 片头",
-      "summaryAt": [
-        18
-      ],
       "reprint": true,
       "category": "camera"
     },
@@ -956,7 +843,6 @@
       "brand": "ARRI",
       "model": "ALEXA Mini",
       "type": "数字电影机",
-      "summary": "片头历史汇总表中，3.2K ARRIRAW Open Gate、EI 800、LogC3 的 SNR=2 为 13 档。",
       "measurements": [
         {
           "at": 18,
@@ -972,19 +858,11 @@
           }
         }
       ],
-      "notes": [
-        {
-          "at": 14,
-          "text": "原表为作者此前发布的动态范围汇总，本期展示了旧表，没有标明各行的实测日。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "阿莱"
       ],
       "batchName": "历史汇总 · ZR 2.0 片头",
-      "summaryAt": [
-        18
-      ],
       "reprint": true,
       "category": "camera"
     },
@@ -993,7 +871,6 @@
       "brand": "Sony",
       "model": "FX3",
       "type": "全画幅电影机",
-      "summary": "片头历史汇总表中，4K XAVC-I、ISO 800、S-Log3 的 SNR=2 为 12.9 档。",
       "measurements": [
         {
           "at": 18,
@@ -1009,20 +886,12 @@
           }
         }
       ],
-      "notes": [
-        {
-          "at": 14,
-          "text": "原表为作者此前发布的动态范围汇总，本期展示了旧表，没有标明各行的实测日。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "索尼",
         "ILME-FX3"
       ],
       "batchName": "历史汇总 · ZR 2.0 片头",
-      "summaryAt": [
-        18
-      ],
       "reprint": true,
       "category": "camera"
     },
@@ -1031,7 +900,6 @@
       "brand": "DJI",
       "model": "Ronin 4D 8K",
       "type": "云台电影机",
-      "summary": "片头历史汇总表中，8K ProRes RAW、ISO 800、D-Log、拓展动态范围开 的 SNR=2 为 12.7 档。原表将 DJI Ronin 4D 8K 与 Inspire 3 合列，两个型号指向同一行，无法分别归因。",
       "measurements": [
         {
           "at": 18,
@@ -1045,8 +913,7 @@
             "基准 ISO": "800",
             "曲线": "D-Log",
             "拓展动态范围": "开"
-          },
-          "note": "原表将 DJI Ronin 4D 8K 与 Inspire 3 合列，两个型号指向同一行，无法分别归因。"
+          }
         },
         {
           "at": 21,
@@ -1059,24 +926,15 @@
           "conditions": {
             "基准 ISO": "320",
             "曲线": "D-Log"
-          },
-          "note": "原表将 DJI Ronin 4D 8K 与 Inspire 3 合列，两个型号指向同一行，无法分别归因。"
+          }
         }
       ],
-      "notes": [
-        {
-          "at": 14,
-          "text": "原表为作者此前发布的动态范围汇总，本期展示了旧表，没有标明各行的实测日。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "大疆",
         "如影4D-8K"
       ],
       "batchName": "历史汇总 · ZR 2.0 片头",
-      "summaryAt": [
-        18
-      ],
       "reprint": true,
       "category": "camera"
     },
@@ -1085,7 +943,6 @@
       "brand": "DJI",
       "model": "Inspire 3",
       "type": "航拍电影机",
-      "summary": "片头历史汇总表中，8K ProRes RAW、ISO 800、D-Log、拓展动态范围开 的 SNR=2 为 12.7 档。原表将 DJI Ronin 4D 8K 与 Inspire 3 合列，两个型号指向同一行，无法分别归因。",
       "measurements": [
         {
           "at": 18,
@@ -1099,8 +956,7 @@
             "基准 ISO": "800",
             "曲线": "D-Log",
             "拓展动态范围": "开"
-          },
-          "note": "原表将 DJI Ronin 4D 8K 与 Inspire 3 合列，两个型号指向同一行，无法分别归因。"
+          }
         },
         {
           "at": 21,
@@ -1113,24 +969,15 @@
           "conditions": {
             "基准 ISO": "320",
             "曲线": "D-Log"
-          },
-          "note": "原表将 DJI Ronin 4D 8K 与 Inspire 3 合列，两个型号指向同一行，无法分别归因。"
+          }
         }
       ],
-      "notes": [
-        {
-          "at": 14,
-          "text": "原表为作者此前发布的动态范围汇总，本期展示了旧表，没有标明各行的实测日。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "大疆",
         "悟3"
       ],
       "batchName": "历史汇总 · ZR 2.0 片头",
-      "summaryAt": [
-        18
-      ],
       "reprint": true,
       "category": "camera"
     },
@@ -1139,7 +986,6 @@
       "brand": "FUJIFILM",
       "model": "X-H2S",
       "type": "APS-C 无反相机",
-      "summary": "片头历史汇总表中，6K ProRes HQ、ISO 1250、F-Log2 的 SNR=2 为 12 档。",
       "measurements": [
         {
           "at": 18,
@@ -1155,20 +1001,12 @@
           }
         }
       ],
-      "notes": [
-        {
-          "at": 14,
-          "text": "原表为作者此前发布的动态范围汇总，本期展示了旧表，没有标明各行的实测日。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "富士",
         "XH2S"
       ],
       "batchName": "历史汇总 · ZR 2.0 片头",
-      "summaryAt": [
-        18
-      ],
       "reprint": true,
       "category": "camera"
     },
@@ -1177,7 +1015,6 @@
       "brand": "Panasonic",
       "model": "S5 II",
       "type": "全画幅无反相机",
-      "summary": "片头历史汇总表中，6K H.265 Open Gate、ISO 640、V-Log 的 SNR=2 为 12.3 档。",
       "measurements": [
         {
           "at": 18,
@@ -1193,12 +1030,7 @@
           }
         }
       ],
-      "notes": [
-        {
-          "at": 14,
-          "text": "原表为作者此前发布的动态范围汇总，本期展示了旧表，没有标明各行的实测日。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "松下",
         "S5M2",
@@ -1206,9 +1038,6 @@
         "Lumix"
       ],
       "batchName": "历史汇总 · ZR 2.0 片头",
-      "summaryAt": [
-        18
-      ],
       "reprint": true,
       "category": "camera"
     },
@@ -1217,7 +1046,6 @@
       "brand": "Panasonic",
       "model": "GH7",
       "type": "M4/3 无反相机",
-      "summary": "片头历史汇总表中，5.7K H.265 Open Gate、ISO 500、V-Log 的 SNR=2 为 12.2 档。",
       "measurements": [
         {
           "at": 18,
@@ -1246,20 +1074,12 @@
           }
         }
       ],
-      "notes": [
-        {
-          "at": 14,
-          "text": "原表为作者此前发布的动态范围汇总，本期展示了旧表，没有标明各行的实测日。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "松下",
         "Lumix"
       ],
       "batchName": "历史汇总 · ZR 2.0 片头",
-      "summaryAt": [
-        18
-      ],
       "reprint": true,
       "category": "camera"
     },
@@ -1268,7 +1088,6 @@
       "brand": "Sony",
       "model": "CineAlta V 2",
       "type": "数字电影机",
-      "summary": "片头历史汇总表中，8K X-OCN、ISO 800、S-Log3 的 SNR=2 为 12.1 档。",
       "measurements": [
         {
           "at": 21,
@@ -1284,12 +1103,7 @@
           }
         }
       ],
-      "notes": [
-        {
-          "at": 14,
-          "text": "原表为作者此前发布的动态范围汇总，本期展示了旧表，没有标明各行的实测日。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "索尼",
         "VENICE 2",
@@ -1297,9 +1111,6 @@
         "CineAltaV 2"
       ],
       "batchName": "历史汇总 · ZR 2.0 片头",
-      "summaryAt": [
-        21
-      ],
       "reprint": true,
       "category": "camera"
     },
@@ -1308,7 +1119,6 @@
       "brand": "Sony",
       "model": "CineAlta B",
       "type": "数字电影机",
-      "summary": "片头历史汇总表中，8K X-OCN、ISO 800、S-Log3 的 SNR=2 为 11.8 档。",
       "measurements": [
         {
           "at": 21,
@@ -1324,21 +1134,13 @@
           }
         }
       ],
-      "notes": [
-        {
-          "at": 14,
-          "text": "原表为作者此前发布的动态范围汇总，本期展示了旧表，没有标明各行的实测日。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "索尼",
         "BURANO",
         "CineAltaB"
       ],
       "batchName": "历史汇总 · ZR 2.0 片头",
-      "summaryAt": [
-        21
-      ],
       "reprint": true,
       "category": "camera"
     },
@@ -1347,7 +1149,6 @@
       "brand": "Panasonic",
       "model": "GH6",
       "type": "M4/3 无反相机",
-      "summary": "片头历史汇总表中，5.7K H.265 Open Gate、ISO 2000、V-Log、DGO开 的 SNR=2 为 12 档。",
       "measurements": [
         {
           "at": 21,
@@ -1377,20 +1178,12 @@
           }
         }
       ],
-      "notes": [
-        {
-          "at": 14,
-          "text": "原表为作者此前发布的动态范围汇总，本期展示了旧表，没有标明各行的实测日。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "松下",
         "Lumix"
       ],
       "batchName": "历史汇总 · ZR 2.0 片头",
-      "summaryAt": [
-        21
-      ],
       "reprint": true,
       "category": "camera"
     },
@@ -1399,7 +1192,6 @@
       "brand": "Sony",
       "model": "α9 III",
       "type": "全画幅无反相机",
-      "summary": "片头历史汇总表中，4K XAVC-I、ISO 2000、S-Log3 的 SNR=2 为 11.8 档。",
       "measurements": [
         {
           "at": 21,
@@ -1415,12 +1207,7 @@
           }
         }
       ],
-      "notes": [
-        {
-          "at": 14,
-          "text": "原表为作者此前发布的动态范围汇总，本期展示了旧表，没有标明各行的实测日。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "索尼",
         "A93",
@@ -1429,9 +1216,6 @@
         "α9M3"
       ],
       "batchName": "历史汇总 · ZR 2.0 片头",
-      "summaryAt": [
-        21
-      ],
       "reprint": true,
       "category": "camera"
     },
@@ -1440,7 +1224,6 @@
       "brand": "DJI",
       "model": "Mavic 4 Pro",
       "type": "航拍相机",
-      "summary": "片头历史汇总表中，6K H.264、ISO 800、D-Log、镜头1× 的 SNR=2 为 11.6 档。",
       "measurements": [
         {
           "at": 21,
@@ -1485,21 +1268,13 @@
           }
         }
       ],
-      "notes": [
-        {
-          "at": 14,
-          "text": "原表为作者此前发布的动态范围汇总，本期展示了旧表，没有标明各行的实测日。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "大疆",
         "御4 Pro",
         "Mavic4 Pro"
       ],
       "batchName": "历史汇总 · ZR 2.0 片头",
-      "summaryAt": [
-        21
-      ],
       "reprint": true,
       "category": "camera"
     },
@@ -1508,7 +1283,6 @@
       "brand": "Sony",
       "model": "α7R V",
       "type": "全画幅无反相机",
-      "summary": "片头历史汇总表中，4K XAVC-I、ISO 800、S-Log3 的 SNR=2 为 11.7 档。",
       "measurements": [
         {
           "at": 21,
@@ -1524,12 +1298,7 @@
           }
         }
       ],
-      "notes": [
-        {
-          "at": 14,
-          "text": "原表为作者此前发布的动态范围汇总，本期展示了旧表，没有标明各行的实测日。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "索尼",
         "A7R5",
@@ -1537,9 +1306,6 @@
         "A7RM5"
       ],
       "batchName": "历史汇总 · ZR 2.0 片头",
-      "summaryAt": [
-        21
-      ],
       "reprint": true,
       "category": "camera"
     },
@@ -1548,7 +1314,6 @@
       "brand": "Sony",
       "model": "α6700",
       "type": "APS-C 无反相机",
-      "summary": "片头历史汇总表中，4K XAVC-I、ISO 800、S-Log3 的 SNR=2 为 11.8 档。",
       "measurements": [
         {
           "at": 21,
@@ -1564,21 +1329,13 @@
           }
         }
       ],
-      "notes": [
-        {
-          "at": 14,
-          "text": "原表为作者此前发布的动态范围汇总，本期展示了旧表，没有标明各行的实测日。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "索尼",
         "A6700",
         "ILCE-6700"
       ],
       "batchName": "历史汇总 · ZR 2.0 片头",
-      "summaryAt": [
-        21
-      ],
       "reprint": true,
       "category": "camera"
     },
@@ -1587,7 +1344,6 @@
       "brand": "FUJIFILM",
       "model": "GFX100 II",
       "type": "中画幅无反相机",
-      "summary": "片头历史汇总表中，4K ProRes HQ、ISO 800、F-Log2C、画幅GF 的 SNR=2 为 10.9 档。",
       "measurements": [
         {
           "at": 21,
@@ -1604,21 +1360,13 @@
           }
         }
       ],
-      "notes": [
-        {
-          "at": 14,
-          "text": "原表为作者此前发布的动态范围汇总，本期展示了旧表，没有标明各行的实测日。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "富士",
         "GFX 100II",
         "GFX 100 II"
       ],
       "batchName": "历史汇总 · ZR 2.0 片头",
-      "summaryAt": [
-        21
-      ],
       "reprint": true,
       "category": "camera"
     },
@@ -1627,7 +1375,6 @@
       "brand": "Canon",
       "model": "EOS C80",
       "type": "全画幅电影机",
-      "summary": "片头历史汇总表中，6K Cinema RAW Light、ISO 800、C-Log2 的 SNR=2 为 11.5 档。",
       "measurements": [
         {
           "at": 21,
@@ -1643,20 +1390,12 @@
           }
         }
       ],
-      "notes": [
-        {
-          "at": 14,
-          "text": "原表为作者此前发布的动态范围汇总，本期展示了旧表，没有标明各行的实测日。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "佳能",
         "Cinema EOS"
       ],
       "batchName": "历史汇总 · ZR 2.0 片头",
-      "summaryAt": [
-        21
-      ],
       "reprint": true,
       "category": "camera"
     },
@@ -1665,7 +1404,6 @@
       "brand": "Canon",
       "model": "EOS C400",
       "type": "全画幅电影机",
-      "summary": "片头历史汇总表中，6K Cinema RAW Light、ISO 800、C-Log2 的 SNR=2 为 11.4 档。",
       "measurements": [
         {
           "at": 21,
@@ -1681,20 +1419,12 @@
           }
         }
       ],
-      "notes": [
-        {
-          "at": 14,
-          "text": "原表为作者此前发布的动态范围汇总，本期展示了旧表，没有标明各行的实测日。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "佳能",
         "Cinema EOS"
       ],
       "batchName": "历史汇总 · ZR 2.0 片头",
-      "summaryAt": [
-        21
-      ],
       "reprint": true,
       "category": "camera"
     },
@@ -1703,7 +1433,6 @@
       "brand": "Nikon",
       "model": "ZR",
       "type": "全画幅电影机",
-      "summary": "片头历史汇总表中，6K R3D、ISO 800、Log3G10 的 SNR=2 为 11 档。",
       "measurements": [
         {
           "at": 21,
@@ -1716,8 +1445,7 @@
           "conditions": {
             "基准 ISO": "800",
             "曲线": "Log3G10"
-          },
-          "note": "本行来自开头的旧榜单，与同片新测或早期专测的数值不同，原图没有写出帧率。"
+          }
         },
         {
           "at": 21,
@@ -1730,23 +1458,14 @@
           "conditions": {
             "基准 ISO": "800",
             "曲线": "N-Log"
-          },
-          "note": "本行来自开头的旧榜单，与同片新测或早期专测的数值不同，原图没有写出帧率。"
+          }
         }
       ],
-      "notes": [
-        {
-          "at": 14,
-          "text": "原表为作者此前发布的动态范围汇总，本期展示了旧表，没有标明各行的实测日。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "尼康"
       ],
       "batchName": "历史汇总 · ZR 2.0 片头",
-      "summaryAt": [
-        21
-      ],
       "reprint": true,
       "batch": 2,
       "category": "camera"
@@ -1756,7 +1475,6 @@
       "brand": "Nikon",
       "model": "Z8",
       "type": "全画幅无反相机",
-      "summary": "片头历史汇总表中，8K NRAW、ISO 800、N-Log 的 SNR=2 为 10.3 档。原表将 Nikon Z8 与 Z9 合列，这是一行共用数据。",
       "measurements": [
         {
           "at": 21,
@@ -1769,24 +1487,15 @@
           "conditions": {
             "ISO": "800",
             "曲线": "N-Log"
-          },
-          "note": "原表将 Nikon Z8 与 Z9 合列，这是一行共用数据。"
+          }
         }
       ],
-      "notes": [
-        {
-          "at": 14,
-          "text": "原表为作者此前发布的动态范围汇总，本期展示了旧表，没有标明各行的实测日。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "尼康",
         "Z 8"
       ],
       "batchName": "历史汇总 · ZR 2.0 片头",
-      "summaryAt": [
-        21
-      ],
       "reprint": true,
       "category": "camera"
     },
@@ -1795,7 +1504,6 @@
       "brand": "Nikon",
       "model": "Z9",
       "type": "全画幅无反相机",
-      "summary": "片头历史汇总表中，8K NRAW、ISO 800、N-Log 的 SNR=2 为 10.3 档。原表将 Nikon Z8 与 Z9 合列，这是一行共用数据。",
       "measurements": [
         {
           "at": 21,
@@ -1808,24 +1516,15 @@
           "conditions": {
             "ISO": "800",
             "曲线": "N-Log"
-          },
-          "note": "原表将 Nikon Z8 与 Z9 合列，这是一行共用数据。"
+          }
         }
       ],
-      "notes": [
-        {
-          "at": 14,
-          "text": "原表为作者此前发布的动态范围汇总，本期展示了旧表，没有标明各行的实测日。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "尼康",
         "Z 9"
       ],
       "batchName": "历史汇总 · ZR 2.0 片头",
-      "summaryAt": [
-        21
-      ],
       "reprint": true,
       "category": "camera"
     },
@@ -1834,7 +1533,6 @@
       "brand": "Canon",
       "model": "EOS R5 Mark II",
       "type": "全画幅无反相机",
-      "summary": "片头历史汇总表中，8K Cinema RAW Light、ISO 800、C-Log2 的 SNR=2 为 10.8 档。",
       "measurements": [
         {
           "at": 21,
@@ -1850,12 +1548,7 @@
           }
         }
       ],
-      "notes": [
-        {
-          "at": 14,
-          "text": "原表为作者此前发布的动态范围汇总，本期展示了旧表，没有标明各行的实测日。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "佳能",
         "R5 II",
@@ -1863,9 +1556,6 @@
         "R5M2"
       ],
       "batchName": "历史汇总 · ZR 2.0 片头",
-      "summaryAt": [
-        21
-      ],
       "reprint": true,
       "category": "camera"
     },
@@ -1874,7 +1564,6 @@
       "brand": "Canon",
       "model": "EOS R6 Mark II",
       "type": "全画幅无反相机",
-      "summary": "片头历史汇总表中，4K H.264、ISO 800、C-Log3 的 SNR=2 为 11 档。",
       "measurements": [
         {
           "at": 21,
@@ -1890,12 +1579,7 @@
           }
         }
       ],
-      "notes": [
-        {
-          "at": 14,
-          "text": "原表为作者此前发布的动态范围汇总，本期展示了旧表，没有标明各行的实测日。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "佳能",
         "R6 II",
@@ -1903,9 +1587,6 @@
         "R6M2"
       ],
       "batchName": "历史汇总 · ZR 2.0 片头",
-      "summaryAt": [
-        21
-      ],
       "reprint": true,
       "category": "camera"
     },
@@ -1914,7 +1595,6 @@
       "brand": "Canon",
       "model": "EOS R5 C",
       "type": "全画幅电影机",
-      "summary": "片头历史汇总表中，8K Cinema RAW Light、ISO 800、C-Log2 的 SNR=2 为 10.4 档。",
       "measurements": [
         {
           "at": 21,
@@ -1930,21 +1610,13 @@
           }
         }
       ],
-      "notes": [
-        {
-          "at": 14,
-          "text": "原表为作者此前发布的动态范围汇总，本期展示了旧表，没有标明各行的实测日。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "佳能",
         "R5C",
         "Cinema EOS"
       ],
       "batchName": "历史汇总 · ZR 2.0 片头",
-      "summaryAt": [
-        21
-      ],
       "reprint": true,
       "category": "camera"
     }

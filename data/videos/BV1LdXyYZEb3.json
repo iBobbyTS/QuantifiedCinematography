@@ -1,0 +1,118 @@
+{
+  "bvid": "BV1LdXyYZEb3",
+  "title": "扫街日记ep3：佳能V1，我们轻松一点聊",
+  "date": "2025-03-22",
+  "duration": 1332.1,
+  "category": "camera",
+  "devices": [
+    {
+      "id": "canon-powershot-v1",
+      "brand": "Canon",
+      "model": "PowerShot V1",
+      "type": "便携数码相机",
+      "cover": 170,
+      "measurements": [
+        {
+          "at": 776,
+          "label": "ISO 800",
+          "values": {
+            "snr2": 11.6,
+            "snr1": 12.4,
+            "slope": 12.4,
+            "drhigh": 7.31,
+            "drmedhigh": 9.91
+          },
+          "conditions": {
+            "曲线": "C-Log3",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "measuredOn": "2025-03-03"
+        },
+        {
+          "at": 782,
+          "label": "ISO L 400",
+          "values": {
+            "snr2": 12.9,
+            "snr1": 13,
+            "slope": 13,
+            "drhigh": 8.51,
+            "drmedhigh": 11.1
+          },
+          "conditions": {
+            "曲线": "C-Log3",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "measuredOn": "2025-03-03"
+        },
+        {
+          "at": 784,
+          "label": "ISO 1600",
+          "values": {
+            "snr2": 11.1,
+            "snr1": 12.3,
+            "slope": 12.4,
+            "drhigh": 7.01,
+            "drmedhigh": 9.32
+          },
+          "conditions": {
+            "曲线": "C-Log3",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "measuredOn": "2025-03-03"
+        },
+        {
+          "at": 786,
+          "label": "ISO 3200",
+          "values": {
+            "snr2": 10.9,
+            "snr1": 12.1,
+            "slope": 12.4,
+            "drhigh": 6.41,
+            "drmedhigh": 8.83
+          },
+          "conditions": {
+            "曲线": "C-Log3",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "measuredOn": "2025-03-03"
+        }
+      ],
+      "notes": [
+        {
+          "at": 783,
+          "text": "作者建议白天可以尝试降低至 ISO 400，改善噪声表现。"
+        },
+        {
+          "at": 789,
+          "text": "以下是 C-Log3 的感光度样片，先从 L ISO 400 开始。"
+        },
+        {
+          "at": 791,
+          "text": "基准 ISO 800 的标准测试场景。"
+        },
+        {
+          "at": 793,
+          "text": "ISO 1600 的标准测试场景。"
+        },
+        {
+          "at": 795,
+          "text": "ISO 3200 的标准测试场景。"
+        },
+        {
+          "at": 798,
+          "text": "ISO 6400 的标准测试场景。"
+        },
+        {
+          "at": 800,
+          "text": "ISO 12800 的标准测试场景。"
+        }
+      ],
+      "aliases": [
+        "佳能",
+        "PowerShotV1",
+        "佳能 V1"
+      ],
+      "category": "camera"
+    }
+  ]
+}

@@ -6,15 +6,23 @@
   let {
     source,
     at,
+    reply,
     children,
     class: style = '',
     desc = '',
-  }: { source: Video; at: number; children?: Snippet; class?: string; desc?: string } = $props()
+  }: {
+    source: Video
+    at: number
+    reply?: string
+    children?: Snippet
+    class?: string
+    desc?: string
+  } = $props()
   let label = $derived(timestamp(at))
 </script>
 
 <a
-  href={sourceURL(source, at)}
+  href={sourceURL(source, at, reply)}
   class={'source ' + style}
   target="_blank"
   rel="noopener noreferrer"

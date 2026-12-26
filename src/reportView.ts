@@ -12,7 +12,7 @@ export function reportView(hash: string, replace: (href: string) => void) {
     if (reset) {
       for (const key of [...next.keys()]) {
         if (
-          (reset === 'filters' && key.startsWith('f.')) ||
+          (reset === 'filters' && (key.startsWith('f.') || key === 'cri')) ||
           (reset !== 'line' && (key === 'axis' || key === 'solo')) ||
           key === 'line' ||
           key === 'point'

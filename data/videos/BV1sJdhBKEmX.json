@@ -11,7 +11,6 @@
       "model": "AF 35mm F1.8 EVO",
       "type": "定焦镜头",
       "cover": 56,
-      "summary": "在 α7R V 上，全开光圈的加权 MTF50 为 2384 LW/PH。收至 F2.8 后升到 3206 LW/PH。",
       "measurements": [
         {
           "at": 167,
@@ -388,11 +387,7 @@
         "唯卓仕",
         "APO"
       ],
-      "category": "lens",
-      "summaryAt": [
-        167,
-        186
-      ]
+      "category": "lens"
     },
     {
       "id": "viltrox-evo-55",
@@ -400,7 +395,6 @@
       "model": "AF 55mm F1.8 EVO",
       "type": "定焦镜头",
       "cover": 50,
-      "summary": "全开时的加权 MTF50 和同系列 35mm 接近，但在 F2.8，两者的加权读数相差超过 400 LW/PH。",
       "measurements": [
         {
           "at": 167,
@@ -772,11 +766,7 @@
         "唯卓仕",
         "APO"
       ],
-      "category": "lens",
-      "summaryAt": [
-        167,
-        186
-      ]
+      "category": "lens"
     }
   ]
 }

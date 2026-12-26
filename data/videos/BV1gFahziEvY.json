@@ -11,7 +11,6 @@
       "model": "VESPID PRIME 16mm",
       "type": "定焦电影镜头",
       "cover": 18,
-      "summary": "T2.8 时加权 MTF50 为 1684 LW/PH。原片中心分辨率图中，T4 的读数最高，为 3136 LW/PH。",
       "measurements": [
         {
           "at": 494,
@@ -189,10 +188,6 @@
         "玄蜂1",
         "VP"
       ],
-      "summaryAt": [
-        494,
-        478
-      ],
       "category": "lens"
     },
     {
@@ -201,7 +196,6 @@
       "model": "VESPID PRIME 25mm",
       "type": "定焦电影镜头",
       "cover": 18,
-      "summary": "T2.1 时加权 MTF50 为 1587 LW/PH。原片中心分辨率图中，T4 的读数最高，为 3446 LW/PH。",
       "measurements": [
         {
           "at": 494,
@@ -303,8 +297,7 @@
           "conditions": {
             "机身": "Sony α7R V",
             "标板": "ISO 12233:2017 eSFR"
-          },
-          "note": "图表将 T2 与 T2.1 合并标注。"
+          }
         },
         {
           "at": 478,
@@ -396,10 +389,6 @@
         "玄蜂1",
         "VP"
       ],
-      "summaryAt": [
-        494,
-        478
-      ],
       "category": "lens"
     },
     {
@@ -408,7 +397,6 @@
       "model": "VESPID PRIME 35mm",
       "type": "定焦电影镜头",
       "cover": 18,
-      "summary": "T2.1 时加权 MTF50 为 1599 LW/PH。原片中心分辨率图中，T4 的读数最高，为 3638 LW/PH。",
       "measurements": [
         {
           "at": 494,
@@ -510,8 +498,7 @@
           "conditions": {
             "机身": "Sony α7R V",
             "标板": "ISO 12233:2017 eSFR"
-          },
-          "note": "图表将 T2 与 T2.1 合并标注。"
+          }
         },
         {
           "at": 478,
@@ -598,10 +585,6 @@
         "玄蜂1",
         "VP"
       ],
-      "summaryAt": [
-        494,
-        478
-      ],
       "category": "lens"
     },
     {
@@ -610,7 +593,6 @@
       "model": "VESPID PRIME 50mm",
       "type": "定焦电影镜头",
       "cover": 18,
-      "summary": "T2.1 时加权 MTF50 为 1225 LW/PH。原片中心分辨率图中，T5.6 的读数最高，为 3324 LW/PH。",
       "measurements": [
         {
           "at": 494,
@@ -712,8 +694,7 @@
           "conditions": {
             "机身": "Sony α7R V",
             "标板": "ISO 12233:2017 eSFR"
-          },
-          "note": "图表将 T2 与 T2.1 合并标注。"
+          }
         },
         {
           "at": 478,
@@ -793,21 +774,12 @@
           }
         }
       ],
-      "notes": [
-        {
-          "at": 490,
-          "text": "原片放大了中央格的四个测点，局部最高为 2013 LW/PH。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "东正光学",
         "玄蜂",
         "玄蜂1",
         "VP"
-      ],
-      "summaryAt": [
-        494,
-        478
       ],
       "category": "lens"
     },
@@ -817,7 +789,6 @@
       "model": "VESPID PRIME 75mm",
       "type": "定焦电影镜头",
       "cover": 18,
-      "summary": "T2.1 时加权 MTF50 为 2085 LW/PH。原片中心分辨率图中，T4 的读数最高，为 3668 LW/PH。",
       "measurements": [
         {
           "at": 494,
@@ -919,8 +890,7 @@
           "conditions": {
             "机身": "Sony α7R V",
             "标板": "ISO 12233:2017 eSFR"
-          },
-          "note": "图表将 T2 与 T2.1 合并标注。"
+          }
         },
         {
           "at": 478,
@@ -1007,10 +977,6 @@
         "玄蜂1",
         "VP"
       ],
-      "summaryAt": [
-        494,
-        478
-      ],
       "category": "lens"
     },
     {
@@ -1019,7 +985,6 @@
       "model": "VESPID PRIME 100mm",
       "type": "定焦电影镜头",
       "cover": 18,
-      "summary": "T2.1 时加权 MTF50 为 1363 LW/PH。原片中心分辨率图中，T5.6 的读数最高，为 3407 LW/PH。",
       "measurements": [
         {
           "at": 494,
@@ -1121,8 +1086,7 @@
           "conditions": {
             "机身": "Sony α7R V",
             "标板": "ISO 12233:2017 eSFR"
-          },
-          "note": "原图标题写中心分辨率，数值与分布图中最高值一致，该点在中央格右侧。"
+          }
         },
         {
           "at": 478,
@@ -1209,10 +1173,6 @@
         "玄蜂1",
         "VP"
       ],
-      "summaryAt": [
-        494,
-        478
-      ],
       "category": "lens"
     },
     {
@@ -1221,7 +1181,6 @@
       "model": "VESPID PRIME II 18mm",
       "type": "定焦电影镜头",
       "cover": 158,
-      "summary": "T1.9 时加权 MTF50 为 1589 LW/PH。原片中心分辨率图中，T2.8 的读数最高，为 3219 LW/PH。",
       "measurements": [
         {
           "at": 526,
@@ -1334,8 +1293,7 @@
           "conditions": {
             "机身": "Sony α7R V",
             "标板": "ISO 12233:2017 eSFR"
-          },
-          "note": "图表将 T2 与 T2.1 合并标注。"
+          }
         },
         {
           "at": 522,
@@ -1422,10 +1380,6 @@
         "玄蜂2",
         "VP2"
       ],
-      "summaryAt": [
-        526,
-        522
-      ],
       "category": "lens"
     },
     {
@@ -1434,7 +1388,6 @@
       "model": "VESPID PRIME II 24mm",
       "type": "定焦电影镜头",
       "cover": 162,
-      "summary": "T1.9 时加权 MTF50 为 1358 LW/PH。原片中心分辨率图中，T5.6 的读数最高，为 3394 LW/PH。",
       "measurements": [
         {
           "at": 526,
@@ -1547,8 +1500,7 @@
           "conditions": {
             "机身": "Sony α7R V",
             "标板": "ISO 12233:2017 eSFR"
-          },
-          "note": "图表将 T2 与 T2.1 合并标注。"
+          }
         },
         {
           "at": 522,
@@ -1635,10 +1587,6 @@
         "玄蜂2",
         "VP2"
       ],
-      "summaryAt": [
-        526,
-        522
-      ],
       "category": "lens"
     },
     {
@@ -1647,7 +1595,6 @@
       "model": "VESPID PRIME II 35mm",
       "type": "定焦电影镜头",
       "cover": 216,
-      "summary": "T1.9 时加权 MTF50 为 1908 LW/PH。原片中心分辨率图中，T4 的读数最高，为 3648 LW/PH。",
       "measurements": [
         {
           "at": 526,
@@ -1760,8 +1707,7 @@
           "conditions": {
             "机身": "Sony α7R V",
             "标板": "ISO 12233:2017 eSFR"
-          },
-          "note": "图表将 T2 与 T2.1 合并标注。"
+          }
         },
         {
           "at": 522,
@@ -1848,10 +1794,6 @@
         "玄蜂2",
         "VP2"
       ],
-      "summaryAt": [
-        526,
-        522
-      ],
       "category": "lens"
     },
     {
@@ -1860,7 +1802,6 @@
       "model": "VESPID PRIME II 50mm",
       "type": "定焦电影镜头",
       "cover": 962,
-      "summary": "T1.9 时加权 MTF50 为 2087 LW/PH。原片中心分辨率图中，T5.6 的读数最高，为 3620 LW/PH。",
       "measurements": [
         {
           "at": 526,
@@ -1973,8 +1914,7 @@
           "conditions": {
             "机身": "Sony α7R V",
             "标板": "ISO 12233:2017 eSFR"
-          },
-          "note": "图表将 T2 与 T2.1 合并标注。"
+          }
         },
         {
           "at": 522,
@@ -2061,10 +2001,6 @@
         "玄蜂2",
         "VP2"
       ],
-      "summaryAt": [
-        526,
-        522
-      ],
       "category": "lens"
     },
     {
@@ -2073,7 +2009,6 @@
       "model": "VESPID PRIME II 85mm",
       "type": "定焦电影镜头",
       "cover": 194,
-      "summary": "T1.9 时加权 MTF50 为 1586 LW/PH。原片中心分辨率图中，T2.8 的读数最高，为 3096 LW/PH。",
       "measurements": [
         {
           "at": 526,
@@ -2186,8 +2121,7 @@
           "conditions": {
             "机身": "Sony α7R V",
             "标板": "ISO 12233:2017 eSFR"
-          },
-          "note": "图表将 T2 与 T2.1 合并标注。"
+          }
         },
         {
           "at": 522,
@@ -2274,10 +2208,6 @@
         "玄蜂2",
         "VP2"
       ],
-      "summaryAt": [
-        526,
-        522
-      ],
       "category": "lens"
     },
     {
@@ -2286,7 +2216,6 @@
       "model": "VESPID PRIME II 105mm",
       "type": "定焦电影镜头",
       "cover": 198,
-      "summary": "T1.9 时加权 MTF50 为 1917 LW/PH。原片中心分辨率图中，T5.6 的读数最高，为 3421 LW/PH。",
       "measurements": [
         {
           "at": 526,
@@ -2388,8 +2317,7 @@
           "conditions": {
             "机身": "Sony α7R V",
             "标板": "ISO 12233:2017 eSFR"
-          },
-          "note": "原图标题写中心分辨率，数值与分布图中最高值一致，该点在中央格右侧。"
+          }
         },
         {
           "at": 522,
@@ -2400,8 +2328,7 @@
           "conditions": {
             "机身": "Sony α7R V",
             "标板": "ISO 12233:2017 eSFR"
-          },
-          "note": "图表将 T2 与 T2.1 合并标注。"
+          }
         },
         {
           "at": 522,
@@ -2487,10 +2414,6 @@
         "玄蜂二代",
         "玄蜂2",
         "VP2"
-      ],
-      "summaryAt": [
-        526,
-        522
       ],
       "category": "lens"
     }

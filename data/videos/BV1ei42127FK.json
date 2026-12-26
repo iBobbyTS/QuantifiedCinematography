@@ -11,7 +11,6 @@
       "model": "Nano Prime 18mm T1.5",
       "type": "E 卡口电影定焦镜头",
       "cover": 62,
-      "summary": "T1.5 全开时中心 MTF50 为 1307 LW/PH，边缘为 792 LW/PH。中心最高值出现在 T11，达到 2317 LW/PH。",
       "measurements": [
         {
           "at": 274,
@@ -106,7 +105,7 @@
         },
         {
           "at": 231,
-          "text": "作者在实景卡上数线对，口述约为 44 至 46。未明确归一化单位，和 MTF50 图分开。"
+          "text": "作者在实景卡上数线对，口述约为 44 至 46。"
         },
         {
           "at": 284,
@@ -118,9 +117,6 @@
         "Nano Primes",
         "NP 18"
       ],
-      "summaryAt": [
-        274
-      ],
       "category": "lens"
     },
     {
@@ -129,7 +125,6 @@
       "model": "Nano Prime 35mm T1.5",
       "type": "E 卡口电影定焦镜头",
       "cover": 66,
-      "summary": "T1.5 全开时中心 MTF50 为 2286 LW/PH，边缘为 766 LW/PH。中心最高值出现在 T5.6，达到 2677 LW/PH。",
       "measurements": [
         {
           "at": 394,
@@ -236,9 +231,6 @@
         "Nano Primes",
         "NP 35"
       ],
-      "summaryAt": [
-        394
-      ],
       "category": "lens"
     },
     {
@@ -247,7 +239,6 @@
       "model": "Nano Prime 50mm T1.5",
       "type": "E 卡口电影定焦镜头",
       "cover": 70,
-      "summary": "T1.5 全开时中心 MTF50 为 1643 LW/PH，边缘为 962 LW/PH。中心最高值出现在 T5.6，达到 2866 LW/PH。",
       "measurements": [
         {
           "at": 458,
@@ -350,9 +341,6 @@
         "Nano Primes",
         "NP 50"
       ],
-      "summaryAt": [
-        458
-      ],
       "category": "lens"
     },
     {
@@ -361,7 +349,6 @@
       "model": "Nano Prime 75mm T1.5",
       "type": "E 卡口电影定焦镜头",
       "cover": 74,
-      "summary": "T1.5 全开时中心 MTF50 为 2285 LW/PH，边缘为 1199 LW/PH。中心最高值出现在 T5.6，达到 2829 LW/PH。",
       "measurements": [
         {
           "at": 486,
@@ -460,9 +447,6 @@
         "Nano Primes",
         "NP 75"
       ],
-      "summaryAt": [
-        486
-      ],
       "category": "lens"
     },
     {
@@ -471,7 +455,6 @@
       "model": "Nano Prime 100mm T1.5",
       "type": "E 卡口电影定焦镜头",
       "cover": 98,
-      "summary": "T1.5 全开时中心 MTF50 为 1562 LW/PH，边缘为 1023 LW/PH。中心最高值出现在 T5.6，达到 2682 LW/PH。",
       "measurements": [
         {
           "at": 526,
@@ -561,10 +544,6 @@
           "text": "本组分辨率图使用 TE42-LL 2AR 标板。"
         },
         {
-          "at": 98,
-          "text": "作者介绍 100 mm 的重量为 1.26 kg，未见独立称量过程。"
-        },
-        {
           "at": 498,
           "text": "实景卡展示 100 mm 全开细节。"
         },
@@ -577,9 +556,6 @@
         "蔡司",
         "Nano Primes",
         "NP 100"
-      ],
-      "summaryAt": [
-        526
       ],
       "category": "lens"
     }

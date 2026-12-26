@@ -6,8 +6,9 @@
   import Link2 from '@lucide/svelte/icons/link-horizontal'
   import Check from '@lucide/svelte/icons/check'
   import Download from '@lucide/svelte/icons/download'
+  import ArrowUpRight from '@lucide/svelte/icons/arrow-up-right'
   import { onDestroy } from 'svelte'
-  import { categories, type Item } from '../schema'
+  import { categories, originLabels, type Item } from '../schema'
   import { title, metricIds, runLabel, selectRun, valueCount, sourceURL, csv } from '../library'
   import type { ReportView } from '../reportView'
   import { type Selection, download } from './shared'
@@ -48,7 +49,7 @@
   }
   let sources = $derived(run === item ? item.runs : [run])
   let primary = $derived(run === item ? item.runs.find((r) => r.key === item.key)! : run)
-  let times = $derived(primary.summaryAt ?? [...new Set(primary.tests.map((t) => t.at))])
+  let times = $derived([...new Set(primary.tests.map((t) => t.at))].sort((a, b) => a - b))
   let cover = $derived(
     run.cover !== undefined ? run : (item.runs.find((x) => x.cover !== undefined) ?? run),
   )
@@ -80,9 +81,20 @@
   <div class="detail-intro">
     <div class="eyebrow"><span class="signal"></span>{item.type}<i></i>{item.runs.length} 组记录</div>
     <h1>{title(item)}</h1>
-    <p>{run.summary}</p>
+    <p>
+      <Source source={primary.source} at={times[0]}>
+        {primary.source.title}
+        <ArrowUpRight size={14} />
+      </Source>
+    </p>
+    {#if primary.summary && primary.summaryAt?.length}
+      <p class="author-summary">
+        作者说明 · {primary.summary}
+        {#each primary.summaryAt as at}<Source {at} source={primary.source} desc="作者说明" />{/each}
+      </p>
+    {/if}
     <div class="citations">
-      <span>摘要来源</span>
+      <span>本片测点</span>
       {#each times.slice(0, expanded ? undefined : 6) as t}<Source
           at={t}
           source={primary.source}
@@ -146,11 +158,14 @@
 <div class="supplement">
   {#if run.remarks.length}
     <section class="panel">
-      <h2>测试备注</h2>
+      <h2>原片说明与片段</h2>
       {#each run.remarks as n}
         <div class="note">
-          <Source source={n.source} at={n.at} />
-          <p>{n.text}</p>
+          <Source source={n.source} at={n.at} reply={n.rpid} />
+          <p>
+            {#if n.origin && n.origin !== 'video'}{originLabels[n.origin]} ·
+            {/if}{n.text}
+          </p>
         </div>
       {/each}
     </section>

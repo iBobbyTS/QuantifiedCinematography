@@ -11,7 +11,6 @@
       "model": "AF 85mm F2.0 EVO",
       "type": "定焦镜头",
       "cover": 42,
-      "summary": "从 F2 收到 F2.8，加权 MTF50 从 2458 升到 3190 LW/PH。F2.8 的分布图还给出了 80 线对/毫米下两个方向的对比度。",
       "measurements": [
         {
           "at": 150,
@@ -501,11 +500,6 @@
         "唯卓仕",
         "85mm"
       ],
-      "summaryAt": [
-        150,
-        202,
-        210
-      ],
       "measuredOn": "2025-10-01",
       "category": "lens"
     },
@@ -514,7 +508,6 @@
       "brand": "Viltrox",
       "model": "AF 85mm F1.8 II FE",
       "type": "定焦镜头",
-      "summary": "样本在 F1.8 的加权 MTF50 为 1631 LW/PH，F4 为 2494 LW/PH。原片提到这支样本有偏心迹象。",
       "measurements": [
         {
           "at": 150,
@@ -1061,16 +1054,12 @@
       "notes": [
         {
           "at": 150,
-          "text": "原片指出这支样本有偏心问题，读数只代表本次测试样本。"
+          "text": "作者指出本次测试的样本存在偏心。"
         }
       ],
       "aliases": [
         "唯卓仕",
         "85mm"
-      ],
-      "summaryAt": [
-        150,
-        240
       ],
       "measuredOn": "2025-10-01",
       "category": "lens"

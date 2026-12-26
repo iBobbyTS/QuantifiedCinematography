@@ -11,7 +11,6 @@
       "model": "Pocket 4P",
       "type": "云台相机",
       "cover": 382,
-      "summary": "1× 主摄、D-Log 2、降噪 −2 时，ISO 1600 测得 SNR = 1 为 17.4 档、SNR = 2 为 16.5 档。1× 和 3× 模组的读出时间分别为 10.98 ms 和 9.44 ms。",
       "measurements": [
         {
           "at": 246,
@@ -438,18 +437,6 @@
           "text": "主摄 D-Log 2 在 ISO 800 与 ISO 1600 的放大对照图。"
         },
         {
-          "at": 286,
-          "text": "这里展示编码曲线的设计范围，器材实测值见各 ISO 下的动态范围。"
-        },
-        {
-          "at": 498,
-          "text": "右侧 3× 图下方写 ISO 400，文件名显示 ISO 800。该图读数也与后面的 ISO 800 一致，不作为另一条 ISO 400 记录。"
-        },
-        {
-          "at": 502,
-          "text": "右侧相同图表在此处明确标注了 ISO 800。"
-        },
-        {
           "at": 794,
           "text": "锐化与降噪设置对标板细节的影响。"
         }
@@ -459,10 +446,6 @@
         "Osmo Pocket 4P",
         "Pocket4P"
       ],
-      "summaryAt": [
-        246,
-        602
-      ],
       "category": "camera"
     },
     {
@@ -471,7 +454,6 @@
       "model": "Pocket 3",
       "type": "云台相机",
       "cover": 2,
-      "summary": "在与 Pocket 4P 的同图对照中，30p 读出用时 21.01 ms，60p 读出用时 8.12 ms。",
       "measurements": [
         {
           "at": 602,

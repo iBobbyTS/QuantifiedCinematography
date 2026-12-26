@@ -9,7 +9,9 @@ export type Line = {
   note: string
   noteAt: string
   at: string
-  kind: 'chart' | 'subtitle' | 'voice'
+  kind: Measurement['kind']
+  noteOrigin?: Measurement['noteOrigin']
+  rpid?: string
 }
 const starter = { camera: 'snr2', phone: 'snr2', light: 'bare', lens: 'mtf50' }
 export const blank = (category: Category): Line => ({
@@ -52,7 +54,10 @@ export function measurement(l: Line): Measurement {
     roiUnit: isMap(l.metric) && l.metric !== 'roi' ? mapTypes[l.metric] : undefined,
     roi: isMap(l.metric) ? parseRegion(l.raw) : undefined,
     note: l.note.trim() || undefined,
-    noteAt: l.note.trim() && l.noteAt.trim() ? Number(l.noteAt) : undefined,
+    noteAt: l.note.trim() ? Number(l.noteAt.trim() || l.at) : undefined,
+    noteOrigin: l.note.trim() ? l.noteOrigin : undefined,
+    rpid:
+      l.kind === 'pinned' || (l.note.trim() && l.noteOrigin === 'pinned') ? l.rpid?.trim() : undefined,
     conditions,
     kind: l.kind,
   }

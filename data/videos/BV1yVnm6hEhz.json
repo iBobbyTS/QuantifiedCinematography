@@ -11,7 +11,6 @@
       "model": "Find X10 Pro Max",
       "type": "影像手机",
       "cover": 26,
-      "summary": "1× 主摄在 O-Log 2 Open Gate 30p、基准 ISO 500 下，SNR=2 为 13 档。3× 长焦和 0.5× 超广角在 60p 下的读数均低于 30p。",
       "measurements": [
         {
           "at": 188,
@@ -236,10 +235,6 @@
       ],
       "notes": [
         {
-          "at": 508,
-          "text": "原片将两列 3× 读出时间都标为 4K 30p，分别为 32.52 和 9.96 ms。帧率对应关系不明确，两项暂不参与对比。"
-        },
-        {
           "at": 650,
           "text": "可对照不同照度下的标板，观察明暗细节保留。"
         }
@@ -248,12 +243,7 @@
         "欧珀",
         "Find X10PM"
       ],
-      "category": "phone",
-      "summaryAt": [
-        188,
-        526,
-        530
-      ]
+      "category": "phone"
     }
   ]
 }

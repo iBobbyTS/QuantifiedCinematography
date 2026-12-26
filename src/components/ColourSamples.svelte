@@ -33,7 +33,7 @@
 {#if rows.length}
   <section class="colour-samples" aria-label="色光样本对照">
     <h3>色光样本对照</h3>
-    <p>H 为色相角，S 为饱和度百分比。色块用相同明度的 HSV 示意读数差异，实际光色请看原片。</p>
+    <p>色块为示意。点击 H、S 数值查看原片。</p>
     <!-- svelte-ignore a11y_no_noninteractive_tabindex (Scrollable region needs keyboard access.) -->
     <div class="scroll" tabindex="0" role="region" aria-label="目标和各灯色相与饱和度">
       <table>

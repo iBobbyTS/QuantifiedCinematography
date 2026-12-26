@@ -11,7 +11,6 @@
       "model": "STORM XT52",
       "type": "双色温 LED 影视灯",
       "cover": 2,
-      "summary": "搭配 Parallel Beam 70，直射 5 米处为 77,300 lx，80 米处为 540 lx。另列标准罩对照与光流板反射测试。",
       "measurements": [
         {
           "at": 194,
@@ -558,12 +557,6 @@
         "Parallel Beam 70",
         "平行光"
       ],
-      "summaryAt": [
-        194,
-        234,
-        470,
-        490
-      ],
       "batchName": "PB70 横评",
       "category": "light"
     },
@@ -573,7 +566,6 @@
       "model": "EVOKE 5000B",
       "type": "双色温 LED 影视灯",
       "cover": 14,
-      "summary": "搭配 NL70 Parallel Beam，直射 5 米处为 92,500 lx，80 米处为 374 lx。另列标准罩对照与光流板反射测试。",
       "measurements": [
         {
           "at": 194,
@@ -803,8 +795,7 @@
           },
           "conditions": {
             "附件": "NL70 Parallel Beam"
-          },
-          "note": "原片增益图在此距离的标值与两张照度表相除所得有明显差异，按原图保留。"
+          }
         },
         {
           "at": 242,
@@ -814,8 +805,7 @@
           },
           "conditions": {
             "附件": "NL70 Parallel Beam"
-          },
-          "note": "原片增益图在此距离的标值与两张照度表相除所得有明显差异，按原图保留。"
+          }
         },
         {
           "at": 242,
@@ -825,8 +815,7 @@
           },
           "conditions": {
             "附件": "NL70 Parallel Beam"
-          },
-          "note": "原片增益图在此距离的标值与两张照度表相除所得有明显差异，按原图保留。"
+          }
         },
         {
           "at": 338,
@@ -1124,12 +1113,6 @@
         "NL70 Parallel Beam",
         "平行光"
       ],
-      "summaryAt": [
-        194,
-        234,
-        470,
-        490
-      ],
       "batchName": "PB70 横评",
       "category": "light"
     },
@@ -1138,7 +1121,6 @@
       "brand": "Godox",
       "model": "MG6K",
       "type": "双色温 LED 影视灯",
-      "summary": "搭配 BeamLight MAX60，直射 5 米处为 86,000 lx，80 米处为 545 lx。另列标准罩对照与光流板反射测试。",
       "measurements": [
         {
           "at": 194,
@@ -1684,12 +1666,6 @@
         "MAX60",
         "BeamLight MAX60",
         "平行光"
-      ],
-      "summaryAt": [
-        194,
-        234,
-        470,
-        490
       ],
       "batchName": "PB70 横评",
       "category": "light"

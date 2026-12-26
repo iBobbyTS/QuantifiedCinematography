@@ -123,14 +123,25 @@
       <small>引用其他日期的测试图时单独填写。留空沿用本批次日期。</small>
     </label>
     <label>
-      读数备注（可选）
+      作者对该读数的说明（可选）
       <input
         value={l.note}
         oninput={(e) => patch({ note: e.currentTarget.value })}
-        placeholder="注明读数限制或图表差异"
+        placeholder="仅录入作者发布的解释"
       />
     </label>
     {#if l.note.trim()}
+      <label>
+        说明位置
+        <select
+          value={l.noteOrigin ?? 'video'}
+          onchange={(e) => patch({ noteOrigin: e.currentTarget.value as Line['noteOrigin'] })}
+        >
+          <option value="video">原片</option>
+          <option value="description">原片简介</option>
+          <option value="pinned">作者置顶评论</option>
+        </select>
+      </label>
       <label>
         备注对应秒数（可选）
         <input
@@ -161,8 +172,21 @@
         <option value="chart">原片图表</option>
         <option value="subtitle">画面字幕</option>
         <option value="voice">人工复听口播</option>
+        <option value="description">原片简介</option>
+        <option value="pinned">作者置顶评论</option>
       </select>
     </label>
+    {#if l.kind === 'pinned' || (l.note.trim() && l.noteOrigin === 'pinned')}
+      <label>
+        作者置顶评论 ID<input
+          required
+          inputmode="numeric"
+          value={l.rpid ?? ''}
+          pattern="[1-9][0-9]*"
+          oninput={(e) => patch({ rpid: e.currentTarget.value })}
+        />
+      </label>
+    {/if}
   </div>
   <div class="actions">
     <button type="button" class="link" onclick={copy}><Copy size={14} />复制工况</button>

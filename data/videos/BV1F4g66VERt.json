@@ -11,7 +11,6 @@
       "model": "FX5",
       "type": "全画幅电影机",
       "cover": 198,
-      "summary": "5K Open Gate、ISO 800、关闭机内降噪时，开启 DCG 后，SNR=2 从 12 档升到 14 档。同一开画幅下，X-OCN LT / C1 和 C2 的读出时间也有差异。",
       "measurements": [
         {
           "at": 970,
@@ -394,10 +393,6 @@
           "text": "同图列出 CineAlta B 和 CineAlta V2 的 8K 3:2 Open Gate、X-OCN HQ 参照结果，SNR=2 分别为 11.8 和 12.1 档。"
         },
         {
-          "at": 1026,
-          "text": "5K 16:9、X-OCN LT 关闭降噪时，单张对照图的 Slope-based DR 为 14.7 档，与后续汇总图的 14.4 档有出入。对比表统一采用汇总图。"
-        },
-        {
           "at": 1106,
           "text": "标准测试场景可对照关闭降噪和中等降噪的细节差异。"
         }
@@ -405,10 +400,6 @@
       "aliases": [
         "索尼",
         "FX 5"
-      ],
-      "summaryAt": [
-        970,
-        534
       ],
       "category": "camera"
     }

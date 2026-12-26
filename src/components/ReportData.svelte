@@ -1,5 +1,4 @@
 <script lang="ts">
-  import Info from '@lucide/svelte/icons/info'
   import ChartNoAxesColumn from '@lucide/svelte/icons/chart-no-axes-column'
   import Table2 from '@lucide/svelte/icons/table-2'
   import { metricIds } from '../library'
@@ -55,7 +54,10 @@
           </button>{/each}
       </div>
     {/if}
-    {#if !table}<div class="definition"><Info size={15} /><span>{m.detail}</span></div>{/if}
+    {#if !table}<div class="definition">
+        {m.name}{#if m.unit}
+          · {m.unit}{/if}
+      </div>{/if}
     {#key table ? m.group : metric}
       <Results {view} {run} {keys} {metric} {table} />
     {/key}

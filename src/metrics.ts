@@ -3,7 +3,6 @@ export type Metric = {
   name: string
   unit: string
   group: string
-  detail: string
   short: string
   range?: number[]
 }

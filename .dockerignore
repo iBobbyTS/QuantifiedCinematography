@@ -10,4 +10,7 @@ playwright-report
 .wrangler
 .dev.vars*
 .generated
+.agents
+review
+.video-work
 .wrangler-state

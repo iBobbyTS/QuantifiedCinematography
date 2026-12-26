@@ -11,7 +11,6 @@
       "model": "ZR",
       "type": "全画幅电影机",
       "cover": 42,
-      "summary": "6K 50p、基准 ISO 800 下，NRAW 与 R3D NE 的 SNR=2 分别为 10.6 和 11.4 档。换成 4K 50p，两者分别为 12 和 12.8 档。",
       "measurements": [
         {
           "at": 66,
@@ -42,7 +41,8 @@
             "ISO": "400",
             "帧率": "50p"
           },
-          "note": "机内的 Lo.1 档，对应 ISO 400。"
+          "note": "机内的 Lo.1 档，对应 ISO 400。",
+          "noteAt": 90
         },
         {
           "at": 114,
@@ -57,8 +57,7 @@
           "conditions": {
             "基准 ISO": "800",
             "帧率": "50p"
-          },
-          "note": "图中标注 Maximum Detected Patch 为 ON。"
+          }
         },
         {
           "at": 330,
@@ -73,9 +72,7 @@
           "conditions": {
             "基准 ISO": "800",
             "帧率": "50p"
-          },
-          "note": "此处为原生 NRAW 的另一种解码处理，用于与机内 R3D NE 分开对比。",
-          "noteAt": 342
+          }
         },
         {
           "at": 498,
@@ -118,9 +115,7 @@
             "基准 ISO": "800",
             "测光": "反射式"
           },
-          "note": "作者在实拍中给出的高光拉回范围。",
-          "kind": "subtitle",
-          "noteAt": 176
+          "kind": "subtitle"
         },
         {
           "at": 198,
@@ -132,7 +127,6 @@
             "基准 ISO": "800",
             "测光": "反射式"
           },
-          "note": "以作者认为的可接受极限为准。",
           "kind": "subtitle"
         },
         {
@@ -145,9 +139,7 @@
             "基准 ISO": "800",
             "测光": "反射式"
           },
-          "note": "与同机 NRAW 相比，高光保留能力减少约一档。",
-          "kind": "subtitle",
-          "noteAt": 183
+          "kind": "subtitle"
         },
         {
           "at": 851,
@@ -155,9 +147,7 @@
           "values": {
             "readout": 9
           },
-          "note": "作者对各模式的概述，未给出逐个格式的精确读出时间。",
-          "kind": "subtitle",
-          "noteAt": 848
+          "kind": "subtitle"
         }
       ],
       "notes": [
@@ -176,10 +166,6 @@
         {
           "at": 154,
           "text": "实拍以反射式测光设定 0 EV。"
-        },
-        {
-          "at": 186,
-          "text": "R3D NE 过曝 5 档的表现与 NRAW 过曝 6 档相近。"
         },
         {
           "at": 230,
@@ -202,12 +188,6 @@
         "尼康"
       ],
       "batchName": "ZR 首次评测",
-      "summaryAt": [
-        66,
-        114,
-        498,
-        501
-      ],
       "category": "camera"
     },
     {
@@ -215,7 +195,6 @@
       "brand": "Nikon",
       "model": "Z8",
       "type": "全画幅无反相机",
-      "summary": "在与 ZR 的横向比较中，8K 25p、NRAW、基准 ISO 800 测得 SNR=1 为 13.3 档，SNR=2 为 11.3 档。",
       "measurements": [
         {
           "at": 74,
@@ -248,9 +227,6 @@
       ],
       "reprint": true,
       "batchName": "ZR 片中对照",
-      "summaryAt": [
-        74
-      ],
       "category": "camera"
     }
   ]

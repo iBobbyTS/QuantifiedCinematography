@@ -1,0 +1,168 @@
+{
+  "bvid": "BV1iYFFenEeK",
+  "title": "扫街日记ep2：徕卡最强35下的年味，值不值7万块？",
+  "date": "2025-01-26",
+  "duration": 953.258,
+  "category": "lens",
+  "devices": [
+    {
+      "id": "leica-apo-summicron-m-35-f2-asph",
+      "brand": "Leica",
+      "model": "APO-Summicron-M 35mm F2 ASPH.",
+      "type": "全画幅定焦镜头",
+      "cover": 117,
+      "measurements": [
+        {
+          "at": 726,
+          "label": "F2",
+          "values": {
+            "rescenter": 4049
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "焦距": "35 mm",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 726,
+          "label": "F2.8",
+          "values": {
+            "rescenter": 4042
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "焦距": "35 mm",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 726,
+          "label": "F4",
+          "values": {
+            "rescenter": 3804
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "焦距": "35 mm",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 726,
+          "label": "F5.6",
+          "values": {
+            "rescenter": 3542
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "焦距": "35 mm",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 726,
+          "label": "F8",
+          "values": {
+            "rescenter": 2988
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "焦距": "35 mm",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 726,
+          "label": "F11",
+          "values": {
+            "rescenter": 2419
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "焦距": "35 mm",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 726,
+          "label": "F16",
+          "values": {
+            "rescenter": 1927
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "焦距": "35 mm",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 652,
+          "label": "F2",
+          "values": {
+            "v10": 0.875,
+            "v20": 0.682,
+            "v40": 0.476,
+            "h10": 0.919,
+            "h20": 0.776,
+            "h40": 0.523
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "焦距": "35 mm",
+            "分析文件": "9568 × 6376",
+            "测试区域": "60 个 · 30H / 30V"
+          },
+          "measuredOn": "2025-01-15"
+        }
+      ],
+      "notes": [
+        {
+          "at": 574,
+          "text": "F2 下的中央标板与细节局部。"
+        },
+        {
+          "at": 578,
+          "text": "F2.8 下的标准场景。"
+        },
+        {
+          "at": 584,
+          "text": "F4 下的局部细节。"
+        },
+        {
+          "at": 590,
+          "text": "F5.6 下的局部细节。"
+        },
+        {
+          "at": 594,
+          "text": "F8 下的局部细节。"
+        },
+        {
+          "at": 600,
+          "text": "F11 下的局部细节。"
+        },
+        {
+          "at": 604,
+          "text": "F16 下的局部细节。"
+        },
+        {
+          "at": 612,
+          "text": "离轴色散测试中，作者认为色散很轻。"
+        },
+        {
+          "at": 654,
+          "text": "作者指出画面中心到边缘之间出现一处低谷。这一段用箭头标在 Imatest 实测图上。"
+        }
+      ],
+      "aliases": [
+        "徕卡",
+        "35 APO",
+        "APO 35",
+        "35/2 ASPH",
+        "35mm f/2",
+        "APO-Summicron-M 35 f/2 ASPH"
+      ],
+      "category": "lens"
+    }
+  ]
+}

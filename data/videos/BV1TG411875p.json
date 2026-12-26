@@ -11,7 +11,6 @@
       "model": "X-H2S",
       "type": "APS-C 无反相机",
       "cover": 139,
-      "summary": "4K ProRes HQ 25p 实拍，过曝 4 档以内能较好保留细节。作者认为 F-Log2 下 ISO 6400 以内可用，超过 3200 需要降噪。",
       "measurements": [
         {
           "at": 416,
@@ -87,20 +86,11 @@
         {
           "at": 479,
           "text": "对照 ISO 1600、3200，作者没有观察到明显的噪声重置。"
-        },
-        {
-          "at": 494,
-          "text": "本次测试中也没有看到 ISO 8000 附近有明显变化。"
         }
       ],
       "aliases": [
         "富士",
         "XH2S"
-      ],
-      "summaryAt": [
-        416,
-        461,
-        465
       ],
       "category": "camera"
     }

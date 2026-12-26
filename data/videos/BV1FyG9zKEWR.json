@@ -11,7 +11,6 @@
       "model": "AUREUS Prime 18mm T1.4",
       "type": "定焦电影镜头",
       "cover": 890,
-      "summary": "全画幅中心分辨率从 T1.4 的 37.56 LP/mm 提升至 T2 的 43.15 LP/mm。另有八档光圈的 MTF 数据，色温差为 -242 K。",
       "measurements": [
         {
           "at": 326,
@@ -217,21 +216,11 @@
         {
           "at": 382,
           "text": "作者表示这套镜头在 GFX 的 GF 全宽视频模式下均可覆盖。"
-        },
-        {
-          "at": 390,
-          "text": "切到照片模式可见画面边角明显变暗。"
         }
       ],
       "aliases": [
         "耐司",
         "18mm T1.4"
-      ],
-      "summaryAt": [
-        334,
-        342,
-        347,
-        650
       ],
       "batchName": "AUREUS 五支横评",
       "category": "lens"
@@ -242,7 +231,6 @@
       "model": "AUREUS Prime 24mm T1.4",
       "type": "定焦电影镜头",
       "cover": 58,
-      "summary": "全画幅中心分辨率从 T1.4 的 37.65 LP/mm 提升至 T2 的 51.6 LP/mm。另有八档光圈的 MTF 数据，色温差为 -246 K。",
       "measurements": [
         {
           "at": 326,
@@ -458,12 +446,6 @@
         "耐司",
         "24mm T1.4"
       ],
-      "summaryAt": [
-        334,
-        342,
-        347,
-        654
-      ],
       "batchName": "AUREUS 五支横评",
       "category": "lens"
     },
@@ -473,7 +455,6 @@
       "model": "AUREUS Prime 35mm T1.4",
       "type": "定焦电影镜头",
       "cover": 146,
-      "summary": "全画幅中心分辨率从 T1.4 的 42.17 LP/mm 提升至 T2 的 56.6 LP/mm。另有八档光圈的 MTF 数据，色温差为 -220 K。",
       "measurements": [
         {
           "at": 326,
@@ -681,10 +662,6 @@
           "text": "作者表示这套镜头在 GFX 的 GF 全宽视频模式下均可覆盖。"
         },
         {
-          "at": 398,
-          "text": "照片模式实拍里只有轻微的边缘失光。"
-        },
-        {
           "at": 418,
           "text": "同时展示在 BMD 17K 上的装机试验。"
         }
@@ -692,12 +669,6 @@
       "aliases": [
         "耐司",
         "35mm T1.4"
-      ],
-      "summaryAt": [
-        334,
-        342,
-        347,
-        658
       ],
       "batchName": "AUREUS 五支横评",
       "category": "lens"
@@ -708,7 +679,6 @@
       "model": "AUREUS Prime 50mm T1.4",
       "type": "定焦电影镜头",
       "cover": 38,
-      "summary": "全画幅中心分辨率从 T1.4 的 43.54 LP/mm 提升至 T2 的 49.35 LP/mm。另有八档光圈的 MTF 数据，色温差为 -212 K。",
       "measurements": [
         {
           "at": 326,
@@ -903,9 +873,7 @@
           "values": {
             "lensct": -212,
             "lensgm": 3.51
-          },
-          "note": "50 mm 和 85 mm 的两项标值均相同，按各自画面保留。",
-          "noteAt": 670
+          }
         }
       ],
       "notes": [
@@ -926,12 +894,6 @@
         "耐司",
         "50mm T1.4"
       ],
-      "summaryAt": [
-        334,
-        342,
-        347,
-        664
-      ],
       "batchName": "AUREUS 五支横评",
       "category": "lens"
     },
@@ -941,7 +903,6 @@
       "model": "AUREUS Prime 85mm T1.4",
       "type": "定焦电影镜头",
       "cover": 65,
-      "summary": "全画幅中心分辨率从 T1.4 的 49 LP/mm 提升至 T2 的 56.31 LP/mm。另有八档光圈的 MTF 数据，色温差为 -212 K。",
       "measurements": [
         {
           "at": 326,
@@ -1136,9 +1097,7 @@
           "values": {
             "lensct": -212,
             "lensgm": 3.51
-          },
-          "note": "50 mm 和 85 mm 的两项标值均相同，按各自画面保留。",
-          "noteAt": 664
+          }
         }
       ],
       "notes": [
@@ -1158,12 +1117,6 @@
       "aliases": [
         "耐司",
         "85mm T1.4"
-      ],
-      "summaryAt": [
-        334,
-        342,
-        347,
-        670
       ],
       "batchName": "AUREUS 五支横评",
       "category": "lens"

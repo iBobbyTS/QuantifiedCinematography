@@ -11,7 +11,6 @@
       "model": "STORM 1000c",
       "type": "全彩 LED 影视灯",
       "cover": 814,
-      "summary": "6500 K 下 Ra 为 96.6，R9 为 96.8。标准罩最高照度为 15,400 lx。原片另给出 3200 K 下三段调光曲线。",
       "measurements": [
         {
           "at": 650,
@@ -23,9 +22,7 @@
             "仪器": "Sekonic C-7000",
             "附件": "标准罩",
             "距离": "3 m"
-          },
-          "noteAt": 670,
-          "note": "四灯对照图重复列出该数值。"
+          }
         },
         {
           "at": 706,
@@ -36,8 +33,7 @@
           "conditions": {
             "仪器": "Sekonic C-7000",
             "附件": "裸灯"
-          },
-          "note": "裸灯图未单独标出测距。"
+          }
         },
         {
           "at": 192,
@@ -70,7 +66,8 @@
           "conditions": {
             "仪器": "Sekonic C-7000"
           },
-          "note": "原片采用 TM-30-16。"
+          "note": "原片采用 TM-30-16。",
+          "noteAt": 204
         },
         {
           "at": 118,
@@ -633,13 +630,6 @@
         "爱图仕"
       ],
       "batchName": "STORM 1000c 横评",
-      "summaryAt": [
-        192,
-        650,
-        726,
-        730,
-        734
-      ],
       "category": "light"
     },
     {
@@ -647,7 +637,6 @@
       "brand": "Godox",
       "model": "MG1200R",
       "type": "全彩 LED 影视灯",
-      "summary": "6500 K 下 Ra 为 94.3，R9 为 94.3。标准罩最高照度为 23,400 lx。原片另给出 3200 K 下三段调光曲线。",
       "measurements": [
         {
           "at": 678,
@@ -659,9 +648,7 @@
             "仪器": "Sekonic C-7000",
             "附件": "标准罩",
             "距离": "3 m"
-          },
-          "noteAt": 670,
-          "note": "四灯对照图重复列出该数值。"
+          }
         },
         {
           "at": 706,
@@ -672,8 +659,7 @@
           "conditions": {
             "仪器": "Sekonic C-7000",
             "附件": "裸灯"
-          },
-          "note": "裸灯图未单独标出测距。"
+          }
         },
         {
           "at": 192,
@@ -706,7 +692,8 @@
           "conditions": {
             "仪器": "Sekonic C-7000"
           },
-          "note": "原片采用 TM-30-16。"
+          "note": "原片采用 TM-30-16。",
+          "noteAt": 204
         },
         {
           "at": 726,
@@ -1074,13 +1061,6 @@
         "神牛"
       ],
       "batchName": "STORM 1000c 横评",
-      "summaryAt": [
-        192,
-        678,
-        726,
-        730,
-        734
-      ],
       "category": "light"
     },
     {
@@ -1088,7 +1068,6 @@
       "brand": "NANLUX",
       "model": "EVOKE 900C",
       "type": "全彩 LED 影视灯",
-      "summary": "6500 K 下 Ra 为 94.3，R9 为 79.1。标准罩最高照度为 14,500 lx。原片另给出 3200 K 下三段调光曲线。",
       "measurements": [
         {
           "at": 670,
@@ -1099,8 +1078,7 @@
           "conditions": {
             "仪器": "Sekonic C-7000",
             "附件": "标准罩"
-          },
-          "note": "本图标注标准罩，未单独标出测距。"
+          }
         },
         {
           "at": 706,
@@ -1111,8 +1089,7 @@
           "conditions": {
             "仪器": "Sekonic C-7000",
             "附件": "裸灯"
-          },
-          "note": "裸灯图未单独标出测距。"
+          }
         },
         {
           "at": 192,
@@ -1145,7 +1122,8 @@
           "conditions": {
             "仪器": "Sekonic C-7000"
           },
-          "note": "原片采用 TM-30-16。"
+          "note": "原片采用 TM-30-16。",
+          "noteAt": 204
         },
         {
           "at": 410,
@@ -1555,13 +1533,6 @@
         "南冠"
       ],
       "batchName": "STORM 1000c 横评",
-      "summaryAt": [
-        192,
-        670,
-        726,
-        730,
-        734
-      ],
       "category": "light"
     },
     {
@@ -1570,7 +1541,6 @@
       "model": "Orbiter",
       "type": "全彩 LED 影视灯",
       "cover": 106,
-      "summary": "6500 K 下 Ra 为 98.6，R9 为 93.9。标准罩最高照度为 7,040 lx。原片另给出 3200 K 下三段调光曲线。",
       "measurements": [
         {
           "at": 670,
@@ -1581,8 +1551,7 @@
           "conditions": {
             "仪器": "Sekonic C-7000",
             "附件": "标准罩"
-          },
-          "note": "本图标注标准罩，未单独标出测距。"
+          }
         },
         {
           "at": 192,
@@ -1615,7 +1584,8 @@
           "conditions": {
             "仪器": "Sekonic C-7000"
           },
-          "note": "原片采用 TM-30-16。"
+          "note": "原片采用 TM-30-16。",
+          "noteAt": 204
         },
         {
           "at": 118,
@@ -1919,9 +1889,7 @@
             "仪器": "Sekonic C-7000",
             "色温": "3200 K",
             "区间": "10%–100%"
-          },
-          "noteAt": 730,
-          "note": "两段曲线的 10% 端点不一致，分别按各自标注保留。"
+          }
         },
         {
           "at": 734,
@@ -2035,20 +2003,13 @@
       "notes": [
         {
           "at": 706,
-          "text": "裸灯照度不适用。图例说明 Orbiter 须搭配附件使用，表中的 0 是占位符。"
+          "text": "图例注明 Orbiter 需搭配附件使用。"
         }
       ],
       "aliases": [
         "阿莱"
       ],
       "batchName": "STORM 1000c 横评",
-      "summaryAt": [
-        192,
-        670,
-        726,
-        730,
-        734
-      ],
       "category": "light"
     },
     {
@@ -2056,7 +2017,6 @@
       "brand": "ARRI",
       "model": "SkyPanel X",
       "type": "全彩 LED 平板灯",
-      "summary": "原片引用 SkyPanel X 横评的 3 米柔光测试图。6500 K 的 D’uv 为 0.0044。",
       "measurements": [
         {
           "at": 530,
@@ -2136,9 +2096,6 @@
         "阿莱"
       ],
       "batchName": "SkyPanel X 横评引用",
-      "summaryAt": [
-        530
-      ],
       "category": "light"
     },
     {
@@ -2146,7 +2103,6 @@
       "brand": "ARRI",
       "model": "SkyPanel S60-C",
       "type": "全彩 LED 平板灯",
-      "summary": "原片引用 SkyPanel X 横评的 3 米柔光测试图。6500 K 的 D’uv 为 0.0034。",
       "measurements": [
         {
           "at": 530,
@@ -2214,9 +2170,6 @@
         "阿莱"
       ],
       "batchName": "SkyPanel X 横评引用",
-      "summaryAt": [
-        530
-      ],
       "category": "light"
     },
     {
@@ -2224,7 +2177,6 @@
       "brand": "Creamsource",
       "model": "Vortex8",
       "type": "全彩 LED 平板灯",
-      "summary": "原片引用 SkyPanel X 横评的 3 米柔光测试图。6500 K 的 D’uv 为 0.003。",
       "measurements": [
         {
           "at": 530,
@@ -2305,9 +2257,6 @@
         "V8"
       ],
       "batchName": "SkyPanel X 横评引用",
-      "summaryAt": [
-        530
-      ],
       "category": "light"
     },
     {
@@ -2315,7 +2264,6 @@
       "brand": "Aputure",
       "model": "NOVA P600c",
       "type": "全彩 LED 平板灯",
-      "summary": "原片引用 SkyPanel X 横评的 3 米柔光测试图。6500 K 的 D’uv 为 0。",
       "measurements": [
         {
           "at": 530,
@@ -2395,9 +2343,6 @@
         "爱图仕"
       ],
       "batchName": "SkyPanel X 横评引用",
-      "summaryAt": [
-        530
-      ],
       "category": "light"
     },
     {
@@ -2405,7 +2350,6 @@
       "brand": "Aputure",
       "model": "STORM 1200x",
       "type": "双色温 LED 影视灯",
-      "summary": "3 米处使用标准罩，最高照度为 19,100 lx。",
       "measurements": [
         {
           "at": 650,
@@ -2425,9 +2369,6 @@
         "爱图仕"
       ],
       "batchName": "STORM 1000c 亮度对照",
-      "summaryAt": [
-        650
-      ],
       "category": "light"
     },
     {
@@ -2435,7 +2376,6 @@
       "brand": "Aputure",
       "model": "LS 1200d Pro",
       "type": "日光 LED 影视灯",
-      "summary": "3 米处使用标准罩，最高照度为 13,100 lx。",
       "measurements": [
         {
           "at": 650,
@@ -2455,9 +2395,6 @@
         "爱图仕"
       ],
       "batchName": "STORM 1000c 亮度对照",
-      "summaryAt": [
-        650
-      ],
       "category": "light"
     },
     {
@@ -2465,7 +2402,6 @@
       "brand": "Aputure",
       "model": "Electro Storm CS15",
       "type": "全彩 LED 影视灯",
-      "summary": "3 米处使用标准罩，最高照度为 16,740 lx。",
       "measurements": [
         {
           "at": 650,
@@ -2485,9 +2421,6 @@
         "爱图仕"
       ],
       "batchName": "STORM 1000c 亮度对照",
-      "summaryAt": [
-        650
-      ],
       "category": "light"
     },
     {
@@ -2495,7 +2428,6 @@
       "brand": "Aputure",
       "model": "Electro Storm XT26",
       "type": "双色温 LED 影视灯",
-      "summary": "3 米处使用标准罩，最高照度为 33,600 lx。",
       "measurements": [
         {
           "at": 650,
@@ -2515,9 +2447,6 @@
         "爱图仕"
       ],
       "batchName": "STORM 1000c 亮度对照",
-      "summaryAt": [
-        650
-      ],
       "category": "light"
     },
     {
@@ -2525,7 +2454,6 @@
       "brand": "Aputure",
       "model": "600c Pro II",
       "type": "全彩 LED 影视灯",
-      "summary": "3 米处使用标准罩，最高照度为 10,200 lx。",
       "measurements": [
         {
           "at": 650,
@@ -2546,9 +2474,6 @@
         "LS 600c Pro II"
       ],
       "batchName": "STORM 1000c 亮度对照",
-      "summaryAt": [
-        650
-      ],
       "category": "light"
     },
     {
@@ -2556,7 +2481,6 @@
       "brand": "Aputure",
       "model": "LS 600x Pro",
       "type": "双色温 LED 影视灯",
-      "summary": "3 米处使用标准罩，最高照度为 5,610 lx。",
       "measurements": [
         {
           "at": 650,
@@ -2576,9 +2500,6 @@
         "爱图仕"
       ],
       "batchName": "STORM 1000c 亮度对照",
-      "summaryAt": [
-        650
-      ],
       "category": "light"
     },
     {
@@ -2586,7 +2507,6 @@
       "brand": "Godox",
       "model": "MG1200Bi",
       "type": "双色温 LED 影视灯",
-      "summary": "3 米处使用标准罩，最高照度为 27,500 lx。",
       "measurements": [
         {
           "at": 678,
@@ -2606,9 +2526,6 @@
         "神牛"
       ],
       "batchName": "STORM 1000c 亮度对照",
-      "summaryAt": [
-        678
-      ],
       "category": "light"
     },
     {
@@ -2617,7 +2534,6 @@
       "model": "STORM 80c",
       "type": "全彩 LED 影视灯",
       "cover": 897,
-      "summary": "1 米标准罩下最高照度为 23,700 lx。蓝光照度 1160 lx，蓝光光谱的峰值波长为 449 nm。",
       "measurements": [
         {
           "at": 1150,
@@ -2678,21 +2594,11 @@
           }
         }
       ],
-      "notes": [
-        {
-          "at": 1010,
-          "text": "作者介绍装配方式时提到灯体约重 1 公斤，画面未展示称重。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "爱图仕"
       ],
       "batchName": "STORM 80c 横评",
-      "summaryAt": [
-        1150,
-        1170,
-        1190
-      ],
       "category": "light"
     },
     {
@@ -2700,7 +2606,6 @@
       "brand": "Nanlite",
       "model": "Forza 60C",
       "type": "全彩 LED 影视灯",
-      "summary": "1 米标准罩下最高照度为 12,500 lx。蓝光照度 1920 lx，蓝光光谱的峰值波长为 449 nm。",
       "measurements": [
         {
           "at": 1150,
@@ -2766,11 +2671,6 @@
         "南光"
       ],
       "batchName": "STORM 80c 横评",
-      "summaryAt": [
-        1150,
-        1170,
-        1190
-      ],
       "category": "light"
     },
     {
@@ -2778,7 +2678,6 @@
       "brand": "Aputure",
       "model": "LS 60d",
       "type": "日光 LED 影视灯",
-      "summary": "1 米照度图中，45° 为 9,014 lx，15° 为 54,300 lx。",
       "measurements": [
         {
           "at": 1150,
@@ -2812,9 +2711,6 @@
         "爱图仕"
       ],
       "batchName": "STORM 80c 横评",
-      "summaryAt": [
-        1150
-      ],
       "category": "light"
     },
     {
@@ -2822,7 +2718,6 @@
       "brand": "Aputure",
       "model": "LS 60x",
       "type": "双色温 LED 影视灯",
-      "summary": "1 米照度图中，45° 为 5,803 lx，15° 为 33,480 lx。",
       "measurements": [
         {
           "at": 1150,
@@ -2856,9 +2751,6 @@
         "爱图仕"
       ],
       "batchName": "STORM 80c 横评",
-      "summaryAt": [
-        1150
-      ],
       "category": "light"
     }
   ]

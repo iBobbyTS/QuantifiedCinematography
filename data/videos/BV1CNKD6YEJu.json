@@ -11,7 +11,6 @@
       "model": "V-RAPTOR XE",
       "type": "数字电影机",
       "cover": 842,
-      "summary": "这一组自动对焦标板实测中，视频给出的 XE 响应约为 0.4 秒。原片也展示了从基准曝光到欠曝 8 档的实拍画面，见测试备注。",
       "measurements": [
         {
           "at": 1032,
@@ -19,7 +18,6 @@
           "values": {
             "afresponse": 0.4
           },
-          "note": "原片字幕给出的约数。两处游标的精确横坐标单列。",
           "kind": "subtitle"
         },
         {
@@ -32,10 +30,6 @@
         }
       ],
       "notes": [
-        {
-          "at": 99,
-          "text": "此处的 8K R3D HQ 动态范围引用 V-RAPTOR-X 旧测，并非 XE。开启拓展高光时，SNR=1 为 18.1 档，SNR=2 为 16.7 档。"
-        },
         {
           "at": 598,
           "text": "8K 17:9、ISO 800，T2.8、1/50 s，0 EV 参照。"
@@ -78,11 +72,6 @@
         "RAPTOR XE",
         "V RAPTOR XE"
       ],
-      "summaryAt": [
-        1032,
-        598,
-        630
-      ],
       "category": "camera"
     },
     {
@@ -90,7 +79,6 @@
       "brand": "Nikon",
       "model": "ZR",
       "type": "全画幅电影机",
-      "summary": "在与 RED V-RAPTOR XE 的同场切焦对比中，视频给出的 ZR 响应约为 0.2 秒。",
       "measurements": [
         {
           "at": 1022,
@@ -98,7 +86,6 @@
           "values": {
             "afresponse": 0.2
           },
-          "note": "原片字幕给出的约数。两处游标的精确横坐标单列。",
           "kind": "subtitle"
         },
         {
@@ -127,7 +114,6 @@
       "brand": "RED",
       "model": "V-RAPTOR [X]",
       "type": "数字电影机",
-      "summary": "本期展示 V-RAPTOR [X] 开启高光扩展的旧图。原测 SNR=2 为 16.7 档，属于 [X] 机型。",
       "measurements": [
         {
           "at": 97,
@@ -145,27 +131,17 @@
             "基准 ISO": "800",
             "高光扩展": "开"
           },
-          "note": "文件名 RAPTORX_EH_ON_ISO800.tif 与原测一致，EXIF 均为 2024 年 1 月 28 日 18 时 58 分 04 秒。",
           "original": {
             "bvid": "BV1Bp4y1m7wy",
             "at": 295
           }
         }
       ],
-      "notes": [
-        {
-          "at": 99,
-          "text": "放大后可读出 High 8.4 档、M-H 12.7 档。"
-        }
-      ],
+      "notes": [],
       "aliases": [
         "RED Raptor X",
         "V-RAPTOR-X",
         "猛禽"
-      ],
-      "summaryAt": [
-        97,
-        99
       ],
       "reprint": true,
       "measuredOn": "2024-01-28",

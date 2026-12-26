@@ -11,7 +11,6 @@
       "model": "STORM CS32",
       "type": "全彩 LED 影视灯",
       "cover": 58,
-      "summary": "5600 K、3 米处的裸灯照度为 15,900 lx。装上 30° 标准罩，照度升至 110,000 lx。不同灯罩的光束角不同，不能据此直接推断总光通量。",
       "measurements": [
         {
           "at": 196,
@@ -220,8 +219,7 @@
           "conditions": {
             "距离": "3 m",
             "附件": "30° 标准罩"
-          },
-          "note": "原图标题标为 SSI，纵轴误标为 Lux。按无量纲的 SSI 记录。"
+          }
         },
         {
           "at": 454,
@@ -232,8 +230,7 @@
           "conditions": {
             "距离": "3 m",
             "附件": "30° 标准罩"
-          },
-          "note": "原图标题标为 SSI，纵轴误标为 Lux。按无量纲的 SSI 记录。"
+          }
         },
         {
           "at": 356,
@@ -304,26 +301,22 @@
       "notes": [
         {
           "at": 209,
-          "text": "同图参照：ARRI M40 在 5600 K 栏为 101,000 lx。"
+          "text": "ARRI M40 在 5600 K 栏为 101,000 lx。"
         },
         {
           "at": 454,
-          "text": "同图参照：3200 K 钨丝灯 SSI 99，5600 K ARRI M40 SSI 86。"
+          "text": "3200 K 钨丝灯 SSI 99，5600 K ARRI M40 SSI 86。"
         },
         {
           "at": 475,
-          "text": "光色模拟环节列出五组目标光源，目标色温不计入灯具实测。"
+          "text": "光色模拟环节展示五组目标光源。"
         }
       ],
       "aliases": [
         "爱图仕",
         "CS32"
       ],
-      "category": "light",
-      "summaryAt": [
-        196,
-        209
-      ]
+      "category": "light"
     },
     {
       "id": "godox-knowled-mg4kr",
@@ -331,7 +324,6 @@
       "model": "KNOWLED MG4KR",
       "type": "全彩 LED 影视灯",
       "cover": 70,
-      "summary": "同场比对中，5600 K 裸灯在 3 米处为 11,200 lx。搭配 25° 标准罩时为 167,000 lx。",
       "measurements": [
         {
           "at": 196,
@@ -518,8 +510,7 @@
           "conditions": {
             "距离": "3 m",
             "附件": "25° 标准罩"
-          },
-          "note": "原图标题标为 SSI，纵轴误标为 Lux。按无量纲的 SSI 记录。"
+          }
         },
         {
           "at": 454,
@@ -530,8 +521,7 @@
           "conditions": {
             "距离": "3 m",
             "附件": "25° 标准罩"
-          },
-          "note": "原图标题标为 SSI，纵轴误标为 Lux。按无量纲的 SSI 记录。"
+          }
         },
         {
           "at": 331,
@@ -610,11 +600,7 @@
         "神牛",
         "MG4KR"
       ],
-      "category": "light",
-      "summaryAt": [
-        196,
-        209
-      ]
+      "category": "light"
     }
   ]
 }

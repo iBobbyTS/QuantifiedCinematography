@@ -4,6 +4,9 @@
   import Bars from './Bars.svelte'
   import SeriesPlot from './SeriesPlot.svelte'
   import ColourSamples from './ColourSamples.svelte'
+  import Rendering from './Rendering.svelte'
+  import Chromaticity from './Chromaticity.svelte'
+  import { isCri } from '../colour'
   import DataTable from './DataTable.svelte'
   let {
     run,
@@ -64,6 +67,8 @@
   <DataTable tests={rows} ids={shown} />
 {:else}
   {#if metric === 'hue' || metric === 'sat'}<ColourSamples runs={[run]} selected={rows} />{/if}
+  {#if isCri(metric)}<Rendering runs={[run]} {view} {keys} {metric} selected={rows} />{/if}
+  {#if metric === 'ciex' || metric === 'ciey'}<Chromaticity runs={[run]} selected={rows} />{/if}
   {#key JSON.stringify(filter)}
     <SeriesPlot {rows} {metric} {view} />
   {/key}

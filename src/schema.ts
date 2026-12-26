@@ -7,6 +7,9 @@ const text = z.string().trim().min(1)
 const slug = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/)
 const time = z.number().int().nonnegative()
 const bvid = z.string().regex(/^BV[A-Za-z0-9]{10}$/)
+const authorOrigin = z.enum(['video', 'description', 'pinned'])
+const replyId = z.string().regex(/^[1-9][0-9]{0,23}$/)
+export const originLabels = { video: '作者说明', description: '原片简介', pinned: '作者置顶评论' }
 const measurement = z
   .strictObject({
     at: time,
@@ -23,8 +26,10 @@ const measurement = z
       .optional(),
     note: text.optional(),
     noteAt: time.optional(),
+    noteOrigin: authorOrigin.optional(),
+    rpid: replyId.optional(),
     original: z.strictObject({ bvid, at: time }).optional(),
-    kind: z.enum(['chart', 'voice', 'subtitle']).default('chart'),
+    kind: z.enum(['chart', 'voice', 'subtitle', 'description', 'pinned']).default('chart'),
   })
   .refine(
     (m) => m.roiUnit !== '%Ctr-Cor' || m.roi?.every((n) => n === null || n <= 100),
@@ -36,8 +41,15 @@ const measurement = z
   )
   .refine((m) => m.roi || !m.roiUnit, '分布图单位需要对应测点')
   .refine((m) => m.noteAt === undefined || Boolean(m.note), '备注时间应当附有说明')
+  .refine((m) => !m.noteOrigin || Boolean(m.note), '说明出处应当附有原作者说明')
+  .refine(
+    (m) => (m.noteOrigin === 'pinned' || m.kind === 'pinned') === Boolean(m.rpid),
+    '作者置顶评论须附 B 站评论 ID，其他出处请留空',
+  )
   .refine((m) => m.roi || Object.keys(m.values).length > 0, '测量至少需要一个有效读数')
-const clip = z.strictObject({ at: time, text })
+const clip = z
+  .strictObject({ at: time, text, origin: authorOrigin.optional(), rpid: replyId.optional() })
+  .refine((m) => (m.origin === 'pinned') === Boolean(m.rpid), '作者置顶评论须附评论 ID')
 const equipment = z.strictObject({
   id: slug,
   brand: text,
@@ -50,7 +62,7 @@ const equipment = z.strictObject({
   type: text,
   aliases: z.array(text).optional(),
   cover: time.optional(),
-  summary: text,
+  summary: text.optional(),
   summaryAt: z.array(time).min(1).optional(),
   measurements: z.array(measurement).min(1),
   notes: z.array(clip).default([]),

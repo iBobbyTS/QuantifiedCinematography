@@ -2,6 +2,7 @@ import { metrics } from './metrics.ts'
 import {
   videoSchema,
   categories,
+  originLabels,
   type Video,
   type Item,
   type Device,
@@ -11,9 +12,10 @@ import {
 } from './schema.ts'
 
 export const channel = 'https://space.bilibili.com/228311343/video'
-export function sourceURL(v: Pick<Video, 'bvid' | 'duration'>, at: number) {
+export function sourceURL(v: Pick<Video, 'bvid' | 'duration'>, at: number, reply?: string) {
   if (!Number.isInteger(at) || at < 0 || at >= v.duration) throw Error('时间码超出视频范围')
-  return 'https://www.bilibili.com/video/' + v.bvid + '/?t=' + at
+  if (reply !== undefined && !/^[1-9][0-9]{0,23}$/.test(reply)) throw Error('无效的 B 站评论 ID')
+  return 'https://www.bilibili.com/video/' + v.bvid + '/?t=' + at + (reply ? '#reply' + reply : '')
 }
 export function timestamp(at: number) {
   return [Math.floor(at / 60), Math.floor(at % 60)].map((x) => String(x).padStart(2, '0')).join(':')
@@ -130,8 +132,11 @@ export function measurementsByCondition(rows: Test[], ids: string[]) {
     if (!map.has(id)) map.set(id, { main: t, fields: {}, notes: new Map() })
     const line = map.get(id)!
     for (const k of keys) line.fields[k] = t
-    if (t.note || t.reprint || t.original)
-      line.notes.set(JSON.stringify([t.source.bvid, t.noteAt, t.note, t.original]), t)
+    if (t.note || t.reprint || t.original || t.kind === 'pinned' || t.kind === 'description')
+      line.notes.set(
+        JSON.stringify([t.source.bvid, t.noteAt, t.note, t.noteOrigin, t.rpid, t.original]),
+        t,
+      )
   }
   return [...map.values()]
 }
@@ -309,7 +314,7 @@ export function catalog(videos: Video[]): Item[] {
           ...new Map(
             runs
               .flatMap((r) => r.remarks)
-              .map((x) => [JSON.stringify([x.source.bvid, x.at, x.text]), x]),
+              .map((x) => [JSON.stringify([x.source.bvid, x.at, x.text, x.origin, x.rpid]), x]),
           ).values(),
         ],
         runs,
@@ -419,8 +424,10 @@ export function csv(data: Run[]) {
       'BV',
       '时间（秒）',
       '原片链接',
-      '注释',
+      '作者说明',
+      '说明位置',
       '补充出处',
+      '作者置顶评论',
       '同图首发片段',
       'B 站发布者',
     ],
@@ -450,7 +457,11 @@ export function csv(data: Run[]) {
           t.at,
           sourceURL(t.source, t.at),
           t.note ?? '',
-          t.noteAt === undefined ? '' : sourceURL(t.source, t.noteAt),
+          t.note ? originLabels[t.noteOrigin ?? 'video'] : '',
+          t.note ? sourceURL(t.source, t.noteAt ?? t.at) : '',
+          t.rpid
+            ? sourceURL(t.source, t.noteOrigin === 'pinned' ? (t.noteAt ?? t.at) : t.at, t.rpid)
+            : '',
           t.original && t.originalSource ? sourceURL(t.originalSource, t.original.at) : '',
           t.source.collaboration?.uploader ?? '家硕_JiashuoMedia',
         ])
@@ -479,34 +490,24 @@ export function sourceTimes(v: Video) {
 }
 export function indexCSV(videos: Video[]) {
   return toCSV([
-    [
-      '类别',
-      '发布日期',
-      '标题',
-      'BV',
-      'B 站发布者',
-      '器材',
-      '首个片段',
-      '实测秒数',
-      '未录入原因',
-      '联合投稿测试段落',
-    ],
-    ...videos.map((v) => {
-      const times = sourceTimes(v)
-      const p = v.collaboration
-      return [
-        categories[v.category],
-        v.date,
-        v.title,
-        v.bvid,
-        p?.uploader ?? '家硕_JiashuoMedia',
-        [...new Set(v.devices.map((d) => title(d)))].join('、'),
-        sourceURL(v, times[0] ?? v.excludedAt ?? p?.start ?? 0),
-        times.join(' '),
-        v.excluded ?? '',
-        p ? timestamp(p.start) + '–' + timestamp(p.end) : '',
-      ]
-    }),
+    ['类别', '发布日期', '标题', 'BV', 'B 站发布者', '器材', '首个片段', '实测秒数', '联合投稿测试段落'],
+    ...videos
+      .filter((v) => v.devices.length)
+      .map((v) => {
+        const times = sourceTimes(v)
+        const p = v.collaboration
+        return [
+          categories[v.category],
+          v.date,
+          v.title,
+          v.bvid,
+          p?.uploader ?? '家硕_JiashuoMedia',
+          [...new Set(v.devices.map((d) => title(d)))].join('、'),
+          sourceURL(v, times[0]),
+          times.join(' '),
+          p ? timestamp(p.start) + '–' + timestamp(p.end) : '',
+        ]
+      }),
   ])
 }
 function toCSV(lines: (number | string)[][]) {

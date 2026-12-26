@@ -11,7 +11,6 @@
       "model": "Ronin 4D 6K",
       "type": "云台电影机",
       "cover": 20,
-      "summary": "全画幅 6K、全画幅 4K 和裁切 4K 各测三组感光度。全画幅 4K 调到 4000 时，SNR=2 达到 13.1 档。人像过曝 7 档时右脸测光点仍能还原，额头和鼻梁已损失细节。",
       "measurements": [
         {
           "at": 130,
@@ -62,9 +61,7 @@
             "帧率": "25p",
             "标板": "DSC Labs Xyla 21"
           },
-          "measuredOn": "2023-02-02",
-          "note": "按片中工况表命名。这里将第二档的起点调整为 EI 4000，原生第二档标定为 5000。",
-          "noteAt": 216
+          "measuredOn": "2023-02-02"
         },
         {
           "at": 195,
@@ -115,9 +112,7 @@
             "帧率": "25p",
             "标板": "DSC Labs Xyla 21"
           },
-          "measuredOn": "2023-02-02",
-          "note": "按片中工况表命名。这里将第二档的起点调整为 EI 4000，原生第二档标定为 5000。",
-          "noteAt": 216
+          "measuredOn": "2023-02-02"
         },
         {
           "at": 235,
@@ -168,9 +163,7 @@
             "帧率": "25p",
             "标板": "DSC Labs Xyla 21"
           },
-          "measuredOn": "2023-02-02",
-          "note": "按片中工况表命名。这里将第二档的起点调整为 EI 4000，原生第二档标定为 5000。",
-          "noteAt": 216
+          "measuredOn": "2023-02-02"
         },
         {
           "at": 522,
@@ -236,24 +229,8 @@
           "text": "以人物右脸颊反射测光，T22 为起点。"
         },
         {
-          "at": 418,
-          "text": "过曝 6 档时还原损失很小。"
-        },
-        {
-          "at": 565,
-          "text": "欠曝 3 档时反差进一步降低，色彩损失增大。"
-        },
-        {
-          "at": 653,
-          "text": "第二档 ISO 5000 下相较 ISO 800，噪声增加、饱和度略降。"
-        },
-        {
-          "at": 668,
-          "text": "第二档调低至 4000 后，噪声与 800 更接近。"
-        },
-        {
           "at": 695,
-          "text": "作者借 EI 分布示意图解释第二档的标定。此图与前面标板实测分开。"
+          "text": "作者以 EI 分布示意图解释第二档标定。"
         },
         {
           "at": 1374,
@@ -266,13 +243,6 @@
         "X9-6K",
         "R4D"
       ],
-      "summaryAt": [
-        120,
-        219,
-        424,
-        433,
-        522
-      ],
       "category": "camera"
     },
     {
@@ -281,7 +251,6 @@
       "model": "FX6",
       "type": "全画幅电影机",
       "cover": 100,
-      "summary": "4K XAVC-I 两档基准 ISO 800 和 12800 的 SNR=2 分别为 13.1 和 12.4 档。人像过曝 6 档仍能恢复。",
       "measurements": [
         {
           "at": 276,
@@ -326,9 +295,7 @@
           "conditions": {
             "基准": "右侧脸颊反射式测光"
           },
-          "note": "+7 EV 时有较多信息丢失。",
-          "kind": "subtitle",
-          "noteAt": 479
+          "kind": "subtitle"
         },
         {
           "at": 539,
@@ -336,9 +303,7 @@
           "values": {
             "pullminus": -2
           },
-          "note": "色彩有损失，饱和度和反差仍较好。",
-          "kind": "voice",
-          "noteAt": 545
+          "kind": "voice"
         },
         {
           "at": 571,
@@ -347,7 +312,8 @@
             "recovercolor": -3
           },
           "note": "作者认为相较如影 4D，FX6 仍能保持一定色彩还原能力。",
-          "kind": "voice"
+          "kind": "voice",
+          "noteAt": 571
         }
       ],
       "notes": [
@@ -368,11 +334,6 @@
         "索尼",
         "ILME-FX6"
       ],
-      "summaryAt": [
-        276,
-        284,
-        467
-      ],
       "batchName": "如影 4D 片中对照",
       "category": "camera"
     },
@@ -382,7 +343,6 @@
       "model": "KOMODO",
       "type": "数字电影机",
       "cover": 269,
-      "summary": "基准 ISO 800 时，6K 和 4K R3D 均测得 SNR=2 为 12.7 档。切换到 4K ProRes 422 HQ 后为 12.1 档。",
       "measurements": [
         {
           "at": 345,
@@ -444,9 +404,7 @@
           "conditions": {
             "基准": "右侧脸颊反射式测光"
           },
-          "note": "+7 EV 时大面积细节损失。",
-          "kind": "subtitle",
-          "noteAt": 511
+          "kind": "subtitle"
         },
         {
           "at": 585,
@@ -463,9 +421,7 @@
             "shadowchroma": -2,
             "shadowgreen": -2
           },
-          "note": "Camera RAW 色度降噪可减弱部分噪声，画面仍整体偏绿。",
-          "kind": "voice",
-          "noteAt": 595
+          "kind": "voice"
         },
         {
           "at": 771,
@@ -491,19 +447,10 @@
         {
           "at": 499,
           "text": "通过 Camera RAW 调整 ISO 还原曝光。"
-        },
-        {
-          "at": 785,
-          "text": "作者对 ISO 6400 和 12800 的画面评价较低。"
         }
       ],
       "aliases": [
         "科莫多"
-      ],
-      "summaryAt": [
-        345,
-        353,
-        369
       ],
       "batchName": "如影 4D 片中对照",
       "category": "camera"

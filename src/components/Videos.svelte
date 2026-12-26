@@ -2,7 +2,6 @@
   import ArrowUpRight from '@lucide/svelte/icons/arrow-up-right'
   import ChevronRight from '@lucide/svelte/icons/chevron-right'
   import Download from '@lucide/svelte/icons/download'
-  import Play from '@lucide/svelte/icons/play'
   import { type Video, type Category, categories } from '../schema'
   import { indexCSV, searchVideo, sourceTimes, timestamp } from '../library'
   import { download } from './shared'
@@ -14,12 +13,11 @@
   let { videos }: { videos: Video[] } = $props()
   let q = $state('')
   let category = $state<Category | ''>('')
-  let only = $state(true)
   let results = $derived(
     videos.filter(
       (v) =>
         (!category || v.category === category || v.devices.some((d) => d.category === category)) &&
-        (!only || v.devices.length > 0) &&
+        v.devices.length > 0 &&
         searchVideo(v, q),
     ),
   )
@@ -56,26 +54,22 @@
       <Download size={14} />导出片单
     </button>
   </div>
-  <label class="check"><input type="checkbox" bind:checked={only} />仅有实测数据</label>
 </div>
 <div class="video-list">
   {#each results as v (v.bvid)}
     {const times = $derived(sourceTimes(v))}
-    {const start = $derived(times[0] ?? v.excludedAt ?? v.collaboration?.start ?? 0)}
+    {const start = $derived(times[0])}
     {const count = $derived(v.devices.filter((d) => d.reprint).length)}
     <article>
       <div><time>{v.date}</time><small>{categories[v.category]}</small></div>
       <div>
         <Source source={v} at={start}><h3>{v.title} <ArrowUpRight size={16} /></h3></Source>
         <Collaboration {v} />
-        {#if v.excluded}<p>未录入 · {v.excluded}</p>
-        {:else}
-          {@render links(v, false)}
-          {#if count}
-            <details class="review-refs" open={!!q.trim()}>
-              <summary>片中引用的历史汇总 · {count} 款</summary>{@render links(v, true)}
-            </details>
-          {/if}
+        {@render links(v, false)}
+        {#if count}
+          <details class="review-refs" open={!!q.trim()}>
+            <summary>片中引用的历史汇总 · {count} 款</summary>{@render links(v, true)}
+          </details>
         {/if}
         <small>{v.bvid}　·　{timestamp(v.duration)}</small>
       </div>
@@ -88,8 +82,6 @@
                 source={v}
               />{/each}
           </details>
-        {:else if !times.length}
-          <Source source={v} at={start}><Play size={12} /> {timestamp(start)}</Source>
         {/if}
       </div>
     </article>
@@ -100,6 +92,5 @@
     reset={() => {
       q = ''
       category = ''
-      only = false
     }}
   />{/if}

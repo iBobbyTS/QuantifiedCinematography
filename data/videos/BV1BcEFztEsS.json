@@ -11,7 +11,6 @@
       "model": "Mavic 4 Pro",
       "type": "航拍相机",
       "cover": 262,
-      "summary": "主摄在 ISO 400、25p、降噪 −2 下，6K 和 4K 的 SNR=2 分别为 13.3 和 14.4 档。主摄读出时间从 25p 的 30.3 ms 降至 50p 的 18.08 ms。",
       "measurements": [
         {
           "at": 338,
@@ -100,9 +99,7 @@
             "镜头": "1×",
             "分辨率": "6K",
             "降噪": "-1"
-          },
-          "note": "本图为降噪调整对照，图中没有另列 ISO 和帧率。降噪 −2 的详细读数在前一张图。",
-          "noteAt": 338
+          }
         },
         {
           "at": 378,
@@ -115,9 +112,7 @@
             "镜头": "1×",
             "分辨率": "6K",
             "降噪": "0"
-          },
-          "note": "本图为降噪调整对照，图中没有另列 ISO 和帧率。降噪 −2 的详细读数在前一张图。",
-          "noteAt": 338
+          }
         },
         {
           "at": 378,
@@ -130,9 +125,7 @@
             "镜头": "1×",
             "分辨率": "6K",
             "降噪": "+1"
-          },
-          "note": "本图为降噪调整对照，图中没有另列 ISO 和帧率。降噪 −2 的详细读数在前一张图。",
-          "noteAt": 338
+          }
         },
         {
           "at": 602,
@@ -145,9 +138,7 @@
             "镜头": "1×",
             "帧率": "25p",
             "ISO": "400"
-          },
-          "note": "感光度曲线从基准 ISO 400 开始，读数与前面降噪 −2 图相同。本图未单列降噪，整条曲线保留。",
-          "noteAt": 342
+          }
         },
         {
           "at": 602,
@@ -355,9 +346,7 @@
             "镜头": "1×",
             "帧率": "100p",
             "ISO": "400"
-          },
-          "note": "数据图写 100P，口播和字幕讨论 120 帧模式。按数据图归类。",
-          "noteAt": 596
+          }
         },
         {
           "at": 594,
@@ -370,9 +359,7 @@
             "镜头": "1×",
             "帧率": "100p",
             "ISO": "800"
-          },
-          "note": "数据图写 100P，口播和字幕讨论 120 帧模式。按数据图归类。",
-          "noteAt": 596
+          }
         },
         {
           "at": 594,
@@ -385,9 +372,7 @@
             "镜头": "1×",
             "帧率": "100p",
             "ISO": "1000"
-          },
-          "note": "数据图写 100P，口播和字幕讨论 120 帧模式。按数据图归类。",
-          "noteAt": 596
+          }
         },
         {
           "at": 594,
@@ -400,9 +385,7 @@
             "镜头": "1×",
             "帧率": "100p",
             "ISO": "1250"
-          },
-          "note": "数据图写 100P，口播和字幕讨论 120 帧模式。按数据图归类。",
-          "noteAt": 596
+          }
         },
         {
           "at": 594,
@@ -415,9 +398,7 @@
             "镜头": "1×",
             "帧率": "100p",
             "ISO": "1600"
-          },
-          "note": "数据图写 100P，口播和字幕讨论 120 帧模式。按数据图归类。",
-          "noteAt": 596
+          }
         },
         {
           "at": 594,
@@ -430,9 +411,7 @@
             "镜头": "1×",
             "帧率": "100p",
             "ISO": "2000"
-          },
-          "note": "数据图写 100P，口播和字幕讨论 120 帧模式。按数据图归类。",
-          "noteAt": 596
+          }
         },
         {
           "at": 594,
@@ -445,9 +424,7 @@
             "镜头": "1×",
             "帧率": "100p",
             "ISO": "2500"
-          },
-          "note": "数据图写 100P，口播和字幕讨论 120 帧模式。按数据图归类。",
-          "noteAt": 596
+          }
         },
         {
           "at": 594,
@@ -460,9 +437,7 @@
             "镜头": "1×",
             "帧率": "100p",
             "ISO": "3200"
-          },
-          "note": "数据图写 100P，口播和字幕讨论 120 帧模式。按数据图归类。",
-          "noteAt": 596
+          }
         },
         {
           "at": 878,
@@ -475,9 +450,7 @@
             "镜头": "6×",
             "帧率": "25p",
             "ISO": "400"
-          },
-          "note": "感光度曲线从基准 ISO 400 开始，读数与前面降噪 −2 图相同。本图未单列降噪，整条曲线保留。",
-          "noteAt": 410
+          }
         },
         {
           "at": 878,
@@ -684,7 +657,7 @@
             "标板": "DSC Labs Xyla 21",
             "基准": "18% 灰 · 10 bit 码值 408"
           },
-          "note": "作者估计约六档多一点。以图中 10 bit 码值为灰阶参考，不把 408 当成 IRE 百分比。",
+          "note": "作者估计约六档多一点。",
           "kind": "subtitle",
           "noteAt": 635
         },
@@ -699,7 +672,7 @@
             "照度": "10 lx",
             "后期": "+2 EV"
           },
-          "note": "作者结合两组照片估计高光少约一档，未作为单个 ISO 的精确测值。",
+          "note": "作者结合两组照片估计高光少约一档。",
           "kind": "subtitle",
           "noteAt": 1049
         },
@@ -789,8 +762,7 @@
           "conditions": {
             "镜头": "1×",
             "模式": "视频"
-          },
-          "note": "按图例采用 LW/PH，纵轴刻度沿用 EV 字样。原图没有标注 MTF 阈值。"
+          }
         },
         {
           "at": 1162,
@@ -801,8 +773,7 @@
           "conditions": {
             "镜头": "1×",
             "模式": "视频"
-          },
-          "note": "按图例采用 LW/PH，纵轴刻度沿用 EV 字样。原图没有标注 MTF 阈值。"
+          }
         },
         {
           "at": 1162,
@@ -813,8 +784,7 @@
           "conditions": {
             "镜头": "1×",
             "模式": "视频"
-          },
-          "note": "按图例采用 LW/PH，纵轴刻度沿用 EV 字样。原图没有标注 MTF 阈值。"
+          }
         },
         {
           "at": 1162,
@@ -825,8 +795,7 @@
           "conditions": {
             "镜头": "1×",
             "模式": "视频"
-          },
-          "note": "按图例采用 LW/PH，纵轴刻度沿用 EV 字样。原图没有标注 MTF 阈值。"
+          }
         },
         {
           "at": 1162,
@@ -837,8 +806,7 @@
           "conditions": {
             "镜头": "1×",
             "模式": "视频"
-          },
-          "note": "按图例采用 LW/PH，纵轴刻度沿用 EV 字样。原图没有标注 MTF 阈值。"
+          }
         },
         {
           "at": 1162,
@@ -849,8 +817,7 @@
           "conditions": {
             "镜头": "1×",
             "模式": "视频"
-          },
-          "note": "按图例采用 LW/PH，纵轴刻度沿用 EV 字样。原图没有标注 MTF 阈值。"
+          }
         },
         {
           "at": 1186,
@@ -867,7 +834,6 @@
             "光圈": "F2",
             "帧率": "120p"
           },
-          "note": "原图共 58 个测点，右上角和右下角均缺右侧点，留空。图中 EXIF 的机型字段为 GFX100 II，未用其推断曝光参数和拍摄日期。",
           "roi": [
             896,
             855,
@@ -946,7 +912,6 @@
             "光圈": "F2",
             "帧率": "25p"
           },
-          "note": "图中 EXIF 的机型字段为 GFX100 II，未用其推断曝光参数和拍摄日期。",
           "roi": [
             755,
             754,
@@ -1025,7 +990,6 @@
             "光圈": "F2.8",
             "帧率": "120p"
           },
-          "note": "图中 EXIF 的机型字段为 GFX100 II，未用其推断曝光参数和拍摄日期。",
           "roi": [
             943,
             952,
@@ -1104,7 +1068,6 @@
             "光圈": "F2.8",
             "帧率": "25p"
           },
-          "note": "图中 EXIF 的机型字段为 GFX100 II，未用其推断曝光参数和拍摄日期。",
           "roi": [
             851,
             805,
@@ -1182,7 +1145,6 @@
             "镜头": "6×",
             "光圈": "F2.8"
           },
-          "note": "下方大字为 4K 120P，图中源文件名为 6x_SLO 4K 100P_f 2.8.tif，帧率有出入。图中 EXIF 的机型字段为 GFX100 II，未用其推断曝光参数和拍摄日期。",
           "roi": [
             802,
             736,
@@ -1261,7 +1223,6 @@
             "光圈": "F2.8",
             "帧率": "25p"
           },
-          "note": "图中 EXIF 的机型字段为 GFX100 II，未用其推断曝光参数和拍摄日期。",
           "roi": [
             785,
             731,
@@ -1336,10 +1297,6 @@
           "text": "本段说明前一组读数的锐化和降噪设置。"
         },
         {
-          "at": 378,
-          "text": "1× 6K 降噪从 −2 调到 +1，SNR=1 从 14.5 档变为 15.1 档。"
-        },
-        {
           "at": 422,
           "text": "同屏对照三颗镜头的动态范围，以及主摄 6K 和 4K 的差异。"
         },
@@ -1348,20 +1305,12 @@
           "text": "并排显示低照度下不同降噪设置的实景测试卡。"
         },
         {
-          "at": 602,
-          "text": "主摄 4K 100p 在 ISO 2000 处出现回升，同屏的 25p 曲线没有同样的变化。"
-        },
-        {
           "at": 838,
           "text": "原图将主摄的 6K 和 4K 50p 读出时间合并标注。"
         },
         {
           "at": 1042,
           "text": "在 10 lx 下提亮 2 档，对照 ISO 100 时主摄的 100 MP 与 25 MP 照片。"
-        },
-        {
-          "at": 1194,
-          "text": "6× 慢动作图的文件名为 100P，下方画面标为 120P，数值保留，帧率存疑。"
         }
       ],
       "aliases": [
@@ -1370,13 +1319,6 @@
         "Mavic4 Pro"
       ],
       "batchName": "三摄系统首测",
-      "summaryAt": [
-        338,
-        342,
-        818,
-        822,
-        838
-      ],
       "category": "camera"
     },
     {
@@ -1384,7 +1326,6 @@
       "brand": "ARRI",
       "model": "ALEXA 65",
       "type": "数字电影机",
-      "summary": "与大疆主摄比较的 EI 800 原图显示 SNR=1 为 15.2 档，SNR=2 为 14 档。",
       "measurements": [
         {
           "at": 350,
@@ -1400,8 +1341,7 @@
             "标板": "DSC Labs Xyla 21",
             "分析尺寸": "6560 × 3100",
             "软件": "Imatest 24.2.2 Master"
-          },
-          "note": "原图文件名为 65 EI 800_1.5.1.tif，画面标 ALEV3。口播提到 Mini，未将本图当成 Mini 的独立读数。"
+          }
         }
       ],
       "notes": [
@@ -1414,9 +1354,6 @@
         "阿莱",
         "Alexa65"
       ],
-      "summaryAt": [
-        350
-      ],
       "measuredOn": "2025-04-09",
       "batchName": "Mavic 4 Pro 片中对照",
       "category": "camera"
@@ -1426,15 +1363,13 @@
       "brand": "Canon",
       "model": "EOS C80",
       "type": "全画幅电影机",
-      "summary": "Mavic 4 Pro 横向对比图中，4K 的 SNR=1 为 14.8 档。",
       "measurements": [
         {
           "at": 354,
           "label": "4K",
           "values": {
             "snr1": 14.8
-          },
-          "note": "横向比较图仅列 SNR=1，没有列出测试日期、编码和感光度。"
+          }
         }
       ],
       "notes": [],
@@ -1444,9 +1379,6 @@
       ],
       "reprint": true,
       "batchName": "历史对比 · Mavic 4 Pro",
-      "summaryAt": [
-        354
-      ],
       "category": "camera"
     },
     {
@@ -1454,15 +1386,13 @@
       "brand": "Canon",
       "model": "EOS C400",
       "type": "全画幅电影机",
-      "summary": "Mavic 4 Pro 横向对比图中，4K 的 SNR=1 为 15 档。",
       "measurements": [
         {
           "at": 354,
           "label": "4K",
           "values": {
             "snr1": 15
-          },
-          "note": "横向比较图仅列 SNR=1，没有列出测试日期、编码和感光度。"
+          }
         }
       ],
       "notes": [],
@@ -1472,9 +1402,6 @@
       ],
       "reprint": true,
       "batchName": "历史对比 · Mavic 4 Pro",
-      "summaryAt": [
-        354
-      ],
       "category": "camera"
     },
     {
@@ -1482,15 +1409,13 @@
       "brand": "Canon",
       "model": "EOS R5 Mark II",
       "type": "全画幅无反相机",
-      "summary": "Mavic 4 Pro 横向对比图中，4K 的 SNR=1 为 15 档。",
       "measurements": [
         {
           "at": 354,
           "label": "4K",
           "values": {
             "snr1": 15
-          },
-          "note": "横向比较图仅列 SNR=1，没有列出测试日期、编码和感光度。"
+          }
         }
       ],
       "notes": [],
@@ -1502,9 +1427,6 @@
       ],
       "reprint": true,
       "batchName": "历史对比 · Mavic 4 Pro",
-      "summaryAt": [
-        354
-      ],
       "category": "camera"
     },
     {
@@ -1512,15 +1434,13 @@
       "brand": "Panasonic",
       "model": "GH7",
       "type": "M4/3 无反相机",
-      "summary": "Mavic 4 Pro 横向对比图中，OG 的 SNR=1 为 14.4 档。",
       "measurements": [
         {
           "at": 354,
           "label": "OG",
           "values": {
             "snr1": 14.4
-          },
-          "note": "横向比较图仅列 SNR=1，没有列出测试日期、编码和感光度。"
+          }
         }
       ],
       "notes": [],
@@ -1530,9 +1450,6 @@
       ],
       "reprint": true,
       "batchName": "历史对比 · Mavic 4 Pro",
-      "summaryAt": [
-        354
-      ],
       "category": "camera"
     },
     {
@@ -1540,15 +1457,13 @@
       "brand": "Nikon",
       "model": "Z6III",
       "type": "全画幅无反相机",
-      "summary": "Mavic 4 Pro 横向对比图中，4K 的 SNR=1 为 13.1 档。",
       "measurements": [
         {
           "at": 354,
           "label": "4K",
           "values": {
             "snr1": 13.1
-          },
-          "note": "横向比较图仅列 SNR=1，没有列出测试日期、编码和感光度。"
+          }
         }
       ],
       "notes": [],
@@ -1560,9 +1475,6 @@
       ],
       "reprint": true,
       "batchName": "历史对比 · Mavic 4 Pro",
-      "summaryAt": [
-        354
-      ],
       "category": "camera"
     },
     {
@@ -1570,15 +1482,13 @@
       "brand": "Nikon",
       "model": "Z9",
       "type": "全画幅无反相机",
-      "summary": "Mavic 4 Pro 横向对比图中，4K 的 SNR=1 为 13.3 档。",
       "measurements": [
         {
           "at": 354,
           "label": "4K",
           "values": {
             "snr1": 13.3
-          },
-          "note": "横向比较图仅列 SNR=1，没有列出测试日期、编码和感光度。原表把 Z9 和 Z8 列在同一行，不能分别归因。"
+          }
         }
       ],
       "notes": [],
@@ -1588,9 +1498,6 @@
       ],
       "reprint": true,
       "batchName": "历史对比 · Mavic 4 Pro",
-      "summaryAt": [
-        354
-      ],
       "category": "camera"
     },
     {
@@ -1598,15 +1505,13 @@
       "brand": "Nikon",
       "model": "Z8",
       "type": "全画幅无反相机",
-      "summary": "Mavic 4 Pro 横向对比图中，4K 的 SNR=1 为 13.3 档。",
       "measurements": [
         {
           "at": 354,
           "label": "4K",
           "values": {
             "snr1": 13.3
-          },
-          "note": "横向比较图仅列 SNR=1，没有列出测试日期、编码和感光度。原表把 Z9 和 Z8 列在同一行，不能分别归因。"
+          }
         }
       ],
       "notes": [],
@@ -1616,9 +1521,6 @@
       ],
       "reprint": true,
       "batchName": "历史对比 · Mavic 4 Pro",
-      "summaryAt": [
-        354
-      ],
       "category": "camera"
     },
     {
@@ -1626,15 +1528,13 @@
       "brand": "RED",
       "model": "V-RAPTOR",
       "type": "数字电影机",
-      "summary": "Mavic 4 Pro 横向对比图中，VV 的 SNR=1 为 16.2 档。",
       "measurements": [
         {
           "at": 354,
           "label": "VV",
           "values": {
             "snr1": 16.2
-          },
-          "note": "横向比较图仅列 SNR=1，没有列出测试日期、编码和感光度。"
+          }
         }
       ],
       "notes": [],
@@ -1644,9 +1544,6 @@
       ],
       "reprint": true,
       "batchName": "历史对比 · Mavic 4 Pro",
-      "summaryAt": [
-        354
-      ],
       "category": "camera"
     },
     {
@@ -1654,15 +1551,13 @@
       "brand": "RED",
       "model": "V-RAPTOR [X]",
       "type": "数字电影机",
-      "summary": "Mavic 4 Pro 横向对比图中，VV 的 SNR=1 为 18.1 档。",
       "measurements": [
         {
           "at": 354,
           "label": "VV",
           "values": {
             "snr1": 18.1
-          },
-          "note": "横向比较图仅列 SNR=1，没有列出测试日期、编码和感光度。"
+          }
         }
       ],
       "notes": [],
@@ -1673,9 +1568,6 @@
       ],
       "reprint": true,
       "batchName": "历史对比 · Mavic 4 Pro",
-      "summaryAt": [
-        354
-      ],
       "category": "camera"
     },
     {
@@ -1683,15 +1575,13 @@
       "brand": "ARRI",
       "model": "ALEXA 35",
       "type": "数字电影机",
-      "summary": "Mavic 4 Pro 横向对比图中，OG 的 SNR=1 为 18.2 档。",
       "measurements": [
         {
           "at": 354,
           "label": "OG",
           "values": {
             "snr1": 18.2
-          },
-          "note": "横向比较图仅列 SNR=1，没有列出测试日期、编码和感光度。"
+          }
         }
       ],
       "notes": [],
@@ -1701,9 +1591,6 @@
       ],
       "reprint": true,
       "batchName": "历史对比 · Mavic 4 Pro",
-      "summaryAt": [
-        354
-      ],
       "category": "camera"
     },
     {
@@ -1711,23 +1598,20 @@
       "brand": "DJI",
       "model": "Ronin 4D 8K",
       "type": "云台电影机",
-      "summary": "Mavic 4 Pro 横向对比图中，8K 的 SNR=1 为 14.8 档，4K 的 SNR=1 为 15.4 档。",
       "measurements": [
         {
           "at": 354,
           "label": "8K",
           "values": {
             "snr1": 14.8
-          },
-          "note": "横向比较图仅列 SNR=1，没有列出测试日期、编码和感光度。"
+          }
         },
         {
           "at": 354,
           "label": "4K",
           "values": {
             "snr1": 15.4
-          },
-          "note": "横向比较图仅列 SNR=1，没有列出测试日期、编码和感光度。"
+          }
         }
       ],
       "notes": [],
@@ -1737,9 +1621,6 @@
       ],
       "reprint": true,
       "batchName": "历史对比 · Mavic 4 Pro",
-      "summaryAt": [
-        354
-      ],
       "category": "camera"
     },
     {
@@ -1747,23 +1628,20 @@
       "brand": "Sony",
       "model": "CineAlta B",
       "type": "数字电影机",
-      "summary": "Mavic 4 Pro 横向对比图中，8K 的 SNR=1 为 14.1 档，4K 的 SNR=1 为 14.9 档。",
       "measurements": [
         {
           "at": 354,
           "label": "8K",
           "values": {
             "snr1": 14.1
-          },
-          "note": "横向比较图仅列 SNR=1，没有列出测试日期、编码和感光度。"
+          }
         },
         {
           "at": 354,
           "label": "4K",
           "values": {
             "snr1": 14.9
-          },
-          "note": "横向比较图仅列 SNR=1，没有列出测试日期、编码和感光度。"
+          }
         }
       ],
       "notes": [],
@@ -1774,9 +1652,6 @@
       ],
       "reprint": true,
       "batchName": "历史对比 · Mavic 4 Pro",
-      "summaryAt": [
-        354
-      ],
       "category": "camera"
     },
     {
@@ -1784,15 +1659,13 @@
       "brand": "Sony",
       "model": "CineAlta V 2",
       "type": "数字电影机",
-      "summary": "Mavic 4 Pro 横向对比图中，8.6K 的 SNR=1 为 14.3 档。",
       "measurements": [
         {
           "at": 354,
           "label": "8.6K",
           "values": {
             "snr1": 14.3
-          },
-          "note": "横向比较图仅列 SNR=1，没有列出测试日期、编码和感光度。"
+          }
         }
       ],
       "notes": [],
@@ -1804,9 +1677,6 @@
       ],
       "reprint": true,
       "batchName": "历史对比 · Mavic 4 Pro",
-      "summaryAt": [
-        354
-      ],
       "category": "camera"
     },
     {
@@ -1814,15 +1684,13 @@
       "brand": "Sony",
       "model": "FX3",
       "type": "全画幅电影机",
-      "summary": "Mavic 4 Pro 横向对比图中，4K 的 SNR=1 为 14.1 档。",
       "measurements": [
         {
           "at": 354,
           "label": "4K",
           "values": {
             "snr1": 14.1
-          },
-          "note": "横向比较图仅列 SNR=1，没有列出测试日期、编码和感光度。"
+          }
         }
       ],
       "notes": [],
@@ -1832,9 +1700,6 @@
       ],
       "reprint": true,
       "batchName": "历史对比 · Mavic 4 Pro",
-      "summaryAt": [
-        354
-      ],
       "category": "camera"
     }
   ]

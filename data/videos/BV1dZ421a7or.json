@@ -11,7 +11,6 @@
       "model": "CN-R 24mm T1.5",
       "type": "RF 卡口电影定焦镜头",
       "cover": 26,
-      "summary": "T1.5 全开时中心读数为 1489，边缘为 748。收至 T4 时分别为 2521 和 1923。原图未标单位。",
       "measurements": [
         {
           "at": 188,
@@ -180,10 +179,6 @@
           "text": "采用 ISO 12233:2017 eSFR 分辨率标板。"
         },
         {
-          "at": 188,
-          "text": "图中未标出单位和 MTF 阈值，仅列本片的图示数值。"
-        },
-        {
           "at": 210,
           "text": "同一焦距的三组边缘数据由左到右依次为 CN-R、CN-E 和 Sumire Prime。"
         }
@@ -193,10 +188,6 @@
         "CNR 24",
         "CN-R 24"
       ],
-      "summaryAt": [
-        188,
-        210
-      ],
       "category": "lens"
     },
     {
@@ -205,7 +196,6 @@
       "model": "CN-R 35mm T1.5",
       "type": "RF 卡口电影定焦镜头",
       "cover": 26,
-      "summary": "T1.5 全开时中心读数为 1831，边缘为 766。收至 T4 时分别为 2250 和 1929。原图未标单位。",
       "measurements": [
         {
           "at": 190,
@@ -374,10 +364,6 @@
           "text": "采用 ISO 12233:2017 eSFR 分辨率标板。"
         },
         {
-          "at": 190,
-          "text": "图中未标出单位和 MTF 阈值，仅列本片的图示数值。"
-        },
-        {
           "at": 214,
           "text": "同一焦距的三组边缘数据由左到右依次为 CN-R、CN-E 和 Sumire Prime。"
         }
@@ -387,10 +373,6 @@
         "CNR 35",
         "CN-R 35"
       ],
-      "summaryAt": [
-        190,
-        214
-      ],
       "category": "lens"
     },
     {
@@ -399,7 +381,6 @@
       "model": "CN-R 50mm T1.3",
       "type": "RF 卡口电影定焦镜头",
       "cover": 122,
-      "summary": "T1.3 全开时中心读数为 1125，边缘为 705。收至 T4 时分别为 1882 和 1639。原图未标单位。",
       "measurements": [
         {
           "at": 194,
@@ -568,10 +549,6 @@
           "text": "采用 ISO 12233:2017 eSFR 分辨率标板。"
         },
         {
-          "at": 194,
-          "text": "图中未标出单位和 MTF 阈值，仅列本片的图示数值。"
-        },
-        {
           "at": 218,
           "text": "同一焦距的三组边缘数据由左到右依次为 CN-R、CN-E 和 Sumire Prime。"
         }
@@ -581,10 +558,6 @@
         "CNR 50",
         "CN-R 50"
       ],
-      "summaryAt": [
-        194,
-        218
-      ],
       "category": "lens"
     },
     {
@@ -592,7 +565,6 @@
       "brand": "Canon",
       "model": "CN-E 24mm T1.5",
       "type": "EF 卡口电影定焦镜头",
-      "summary": "T1.5 全开时中心读数为 1504，边缘为 789。收至 T4 时分别为 2514 和 1849。原图未标单位。",
       "measurements": [
         {
           "at": 188,
@@ -761,10 +733,6 @@
           "text": "采用 ISO 12233:2017 eSFR 分辨率标板。"
         },
         {
-          "at": 188,
-          "text": "图中未标出单位和 MTF 阈值，仅列本片的图示数值。"
-        },
-        {
           "at": 210,
           "text": "同一焦距的三组边缘数据由左到右依次为 CN-R、CN-E 和 Sumire Prime。"
         }
@@ -774,10 +742,6 @@
         "CNE 24",
         "CN-E 24"
       ],
-      "summaryAt": [
-        188,
-        210
-      ],
       "category": "lens"
     },
     {
@@ -785,7 +749,6 @@
       "brand": "Canon",
       "model": "CN-E 35mm T1.5",
       "type": "EF 卡口电影定焦镜头",
-      "summary": "T1.5 全开时中心读数为 1584，边缘为 827。收至 T4 时分别为 2508 和 2132。原图未标单位。",
       "measurements": [
         {
           "at": 190,
@@ -954,10 +917,6 @@
           "text": "采用 ISO 12233:2017 eSFR 分辨率标板。"
         },
         {
-          "at": 190,
-          "text": "图中未标出单位和 MTF 阈值，仅列本片的图示数值。"
-        },
-        {
           "at": 214,
           "text": "同一焦距的三组边缘数据由左到右依次为 CN-R、CN-E 和 Sumire Prime。"
         }
@@ -967,10 +926,6 @@
         "CNE 35",
         "CN-E 35"
       ],
-      "summaryAt": [
-        190,
-        214
-      ],
       "category": "lens"
     },
     {
@@ -978,7 +933,6 @@
       "brand": "Canon",
       "model": "CN-E 50mm T1.3",
       "type": "EF 卡口电影定焦镜头",
-      "summary": "T1.3 全开时中心读数为 1144，边缘为 713。收至 T4 时分别为 2389 和 1520。原图未标单位。",
       "measurements": [
         {
           "at": 194,
@@ -1147,10 +1101,6 @@
           "text": "采用 ISO 12233:2017 eSFR 分辨率标板。"
         },
         {
-          "at": 194,
-          "text": "图中未标出单位和 MTF 阈值，仅列本片的图示数值。"
-        },
-        {
           "at": 218,
           "text": "同一焦距的三组边缘数据由左到右依次为 CN-R、CN-E 和 Sumire Prime。"
         }
@@ -1160,10 +1110,6 @@
         "CNE 50",
         "CN-E 50"
       ],
-      "summaryAt": [
-        194,
-        218
-      ],
       "category": "lens"
     },
     {
@@ -1171,7 +1117,6 @@
       "brand": "Canon",
       "model": "Sumire Prime 24mm T1.5",
       "type": "PL 卡口电影定焦镜头",
-      "summary": "T1.5 全开时中心读数为 551，边缘为 649。收至 T4 时分别为 1536 和 1504。原图未标单位。",
       "measurements": [
         {
           "at": 188,
@@ -1340,10 +1285,6 @@
           "text": "采用 ISO 12233:2017 eSFR 分辨率标板。"
         },
         {
-          "at": 188,
-          "text": "图中未标出单位和 MTF 阈值，仅列本片的图示数值。"
-        },
-        {
           "at": 210,
           "text": "同一焦距的三组边缘数据由左到右依次为 CN-R、CN-E 和 Sumire Prime。"
         }
@@ -1353,10 +1294,6 @@
         "CN-E Sumire 24",
         "Sumire Prime 24"
       ],
-      "summaryAt": [
-        188,
-        210
-      ],
       "category": "lens"
     },
     {
@@ -1365,7 +1302,6 @@
       "model": "Sumire Prime 35mm T1.5",
       "type": "PL 卡口电影定焦镜头",
       "cover": 74,
-      "summary": "T1.5 全开时中心读数为 921，边缘为 683。收至 T4 时分别为 1659 和 1808。原图未标单位。",
       "measurements": [
         {
           "at": 190,
@@ -1534,10 +1470,6 @@
           "text": "采用 ISO 12233:2017 eSFR 分辨率标板。"
         },
         {
-          "at": 190,
-          "text": "图中未标出单位和 MTF 阈值，仅列本片的图示数值。"
-        },
-        {
           "at": 214,
           "text": "同一焦距的三组边缘数据由左到右依次为 CN-R、CN-E 和 Sumire Prime。"
         }
@@ -1547,10 +1479,6 @@
         "CN-E Sumire 35",
         "Sumire Prime 35"
       ],
-      "summaryAt": [
-        190,
-        214
-      ],
       "category": "lens"
     },
     {
@@ -1558,7 +1486,6 @@
       "brand": "Canon",
       "model": "Sumire Prime 50mm T1.3",
       "type": "PL 卡口电影定焦镜头",
-      "summary": "T1.3 全开时中心读数为 508，边缘为 416。收至 T4 时分别为 1808 和 1372。原图未标单位。",
       "measurements": [
         {
           "at": 194,
@@ -1727,10 +1654,6 @@
           "text": "采用 ISO 12233:2017 eSFR 分辨率标板。"
         },
         {
-          "at": 194,
-          "text": "图中未标出单位和 MTF 阈值，仅列本片的图示数值。"
-        },
-        {
           "at": 218,
           "text": "同一焦距的三组边缘数据由左到右依次为 CN-R、CN-E 和 Sumire Prime。"
         }
@@ -1739,10 +1662,6 @@
         "佳能",
         "CN-E Sumire 50",
         "Sumire Prime 50"
-      ],
-      "summaryAt": [
-        194,
-        218
       ],
       "category": "lens"
     }
