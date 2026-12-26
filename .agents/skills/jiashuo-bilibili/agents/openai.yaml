@@ -1,0 +1,6 @@
+interface:
+  display_name: "家硕 B 站器材实测提取"
+  short_description: "从家硕的 B 站原片核对器材实测，提取秒级出处并校验网站数据。"
+  default_prompt: "使用 $jiashuo-bilibili 处理这期家硕 B 站视频。核对作者、简介、置顶和勘误，提取四类器材的实测读数，输出可入库的 JSON，并把疑点分开记录。"
+policy:
+  allow_implicit_invocation: true

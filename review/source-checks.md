@@ -496,4 +496,5 @@
 - [00:32](https://www.bilibili.com/video/BV1BcypY2EmU/?t=32)　关于vivo X200 Pro眩光问题，没有哪边是无辜的　手机和镜头的眩光实拍对比，画面显示了焦段和拍摄设置，未发现可核对的眩光量化读数。
 - [07:01](https://www.bilibili.com/video/BV1ph411u7xm/?t=421)　首发上手！索尼FX3 3.0固件详解　FX3 3.0 固件的反挤压显示、呼吸补偿等功能演示。给出的是菜单选项和监看设置，未见可核实的性能测量值。
 - [03:50](https://www.bilibili.com/video/BV1hK41167dG/?t=230)　【上集】顶级全彩LED到底好在哪？正面硬刚的对比测试带你揭晓！　上集为三灯的操作体验。ThunderOne Pro 色光图出现于产品介绍，未确认是作者实测。三款主测灯的照度、调光、显色和光谱实测见下集。
+- [12:41](https://www.bilibili.com/video/BV1ra411P7Yi/?t=761)　【全网首测】索尼CineAltaV 2 8K上手体验　索尼 CineAltaV 2 8K 上手。时长表按 1 TB AXS 卡、各模式的记录规格列示，未见实际录满计时。片尾说明技术测试另有一期。
 - [03:57](https://www.bilibili.com/video/BV1p94y1Q7mX/?t=237)　发布一年后才完整？索尼FX3 V2.0固件抢先解析！　FX3 V2.0 固件的使用演示与 EI 操作讲解。LUT 画面用于监看对照，未见机型的定量实测。

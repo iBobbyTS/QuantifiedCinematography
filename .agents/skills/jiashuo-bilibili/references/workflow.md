@@ -1,0 +1,119 @@
+# 固定操作流程
+
+从 QuantifiedCinematography 仓库根目录运行。以下以 GFX100 II 为复查例，处理新片时替换 BV 号、分类、检索词和时间段。仓库外安装 Skill 时将 `S` 设为该 Skill 目录的绝对路径，给校验脚本传 `--repo` 指向仓库。
+
+## 1. 环境和采集
+
+需要 Node.js 24（或 22.19+ 的 22.x）、Python 3.10+、ffmpeg 与 ffprobe。`npm ci` 安装站点依赖。Python 额外依赖只用于下载和转写。
+
+```sh
+S=.agents/skills/jiashuo-bilibili
+BV=BV1cj411x7hK
+D=.video-work/$BV
+python3 -m venv .video-work/venv
+. .video-work/venv/bin/activate
+python -m pip install -r "$S/scripts/requirements.txt"
+```
+
+两种入口选一个。已有授权素材时准备 B 站原片的 yt-dlp 元数据和同一时间轴的视频。元数据须有 `id`、`uploader_id`、`uploader`、`title`、`timestamp` 或北京时间 `date`、`duration`、`description`。推荐保留 `aid`。合并音视频省略 `--audio`。不传入剪辑版、拼接版或二次投稿。
+
+```sh
+python "$S/scripts/collect.py" local "$BV" --category camera \
+  --meta "/path/to/info.json" --video "/path/to/video.mp4" --audio "/path/to/audio.m4a"
+```
+
+需要从 B 站下载时，仅使用已获授权、当前有权访问的原片。
+
+```sh
+python "$S/scripts/collect.py" download "$BV" --category camera
+```
+
+- `camera` 包括电影机。其余为 `light`、`lens`、`phone`。可直接输入完整 B 站地址。当前只支持首 P。其他分 P 先独立登记，不能套用首 P 链接。
+- 署名联合投稿要人工核对简介、署名和分工，再传 `--collaboration 投稿者UID 起始秒 结束秒`。区间左闭右开。去除疑似转载、仅提名作者的片段。
+- 可把 `--work 目录` 放在子命令之前，所有同批采集使用同一工作目录。脚本按工作目录串行请求，起始间隔至少 105 秒，完成后至少冷却 48 秒，失败后退避至少 15 分钟。遇到明确风控停止网络采集，先处理已有素材。不要换账号、并发请求或强行重试。
+- `source.json` 存核对信息和本机路径，`candidate.json` 存候选。重新导入不覆盖候选。发布前确认日期、标题和路径均对应原片。
+
+## 2. 简介与置顶
+
+阅读全文，记录与器材相关的补充、解释及更正。仅在作者身份、视频、置顶状态均匹配时采用置顶正文。`aid` 缺失时先从 B 站原片页核实并补入 `source.json`。不要使用分 P 的 CID 代替 aid。
+
+```sh
+python "$S/scripts/collect.py" pin "$BV" --online
+```
+
+已有该视频的 B 站评论首屏 JSON 时改用 `--response 文件路径`，不重复请求。只采纳 `upper.top` 或 `top.upper` 的作者本人内容，其他评论即使被置顶也忽略。结果分为 `author`、`none`、`other`。没有访问到置顶区时保留 `unchecked`，在工作清单的 `pinUnavailable` 记录本次检查受限的原因。不要将未确认的内容写入候选。
+
+## 3. 转写、看图、复听
+
+```sh
+python "$S/scripts/evidence.py" transcribe "$BV" --model small --device cpu --threads 4 --beam 3
+python "$S/scripts/evidence.py" find "$BV" '读出|毫秒|勘误|更正|Premista'
+python "$S/scripts/evidence.py" boards "$BV" --step 8
+python "$S/scripts/evidence.py" boards "$BV" --start 8:24 --end 9:45 --step 1
+python "$S/scripts/evidence.py" frames "$BV" 8:33 8:39 --around 2 --step 0.5
+python "$S/scripts/evidence.py" listen "$BV" 8:28 8:38
+```
+
+- 已有模型可传 `--offline`。`whisper.json` 和 `whisper.srt` 为机器原稿。单段复听需要重转时使用 `transcribe "$BV" --start 8:24 --end 8:45`，保留原片绝对时间。检索该段用 `find "$BV" '毫秒' --track clip-504000-525000`。不同模型复核使用独立目录。
+- 检查 `overview-*/index.tsv` 和拼图，进入 `frames/` 打开全分辨率图片，播放 `audio/` 的片段。文件名用毫秒，生产 `at` 用落在有效画面内的整数秒。秒数向下取整后若图没出现，应核实下一整数秒。特别短的画面保留触发前一秒并在底稿记帧位置。
+- 有旁白和字幕不一致时，检查附近全部叠字与后续更正。作者的明确勘误字幕优先。对 [08:33 的实测](https://www.bilibili.com/video/BV1cj411x7hK/?t=513)，生产候选中该行只写以下内容。
+
+```json
+{
+  "at": 513,
+  "label": "5.4K 17:9",
+  "conditions": {"画幅": "Premista"},
+  "values": {"readout": 28.25},
+  "kind": "subtitle"
+}
+```
+
+每段读数按 [字段与示例](fields.md) 填入 `candidate.json`。纯口述的区间保留限制条件，参见 [ZV-E1 · 02:58](https://www.bilibili.com/video/BV1kX4y1R731/?t=178)。作者没有解释的现象不增加解释。任何核对记录另放 `review/source-checks.md`，按 BV 号、秒级链接、对象与工况、疑点、处理及依据记录。不要把核对记录放在 `public/`、`data/` 或网页构建输入目录。
+
+## 4. 逐项核对
+
+模式选好后，两次运行用相同模式。脚本只读站点，`--template` 仅在工作目录新建 `review.json`，拒绝覆盖。
+
+- **新片或追加独立批次**，不加模式选项。追加时只填新增批次，并使用未占用的批次编号。
+- **复查现有数据**，将完整的已入库 JSON 复制到一次性工作目录的 `candidate.json`，运行两次都加 `--existing`。须与站点一致。原始候选尚有工作内容时先另存，不能覆盖。
+- **校订已入库的整期**，将完整的修改版置于候选，运行两次都加 `--replace`。仅支持单一文件的整片替换校验，须额外比对整片差异。脚本不会覆盖仓库文件。
+
+```sh
+node --experimental-strip-types "$S/scripts/audit.mjs" --template "$D"
+```
+
+清单 `evidence` 按秒数和来源分组，`subjects` 列出来自该处的型号、批次、行号、条件、单位和读数。点开每个 `link`，核对同组每个数据和说明后才把该组 `checked` 改为 `true`。完成各项 `checks` 后逐项确认，禁止批量勾选。不要编辑清单里的版本号、来源链接或读数。
+
+未发现作者更正时设 `correctionStatus` 为 `none`，`corrections` 为空数组。有更正时设为 `present`，逐项记录最终采用的更正。以下为 GFX100 II 的**单个字段示例**，整片有多处时必须分别写。`row` 是该设备 `measurements` 的零起始序号。测点 `field` 用 `roi.1` 至 `roi.60`。
+
+```json
+{
+  "device": "fuji-gfx-100-ii",
+  "batch": 1,
+  "row": 1,
+  "field": "readout",
+  "at": 513,
+  "kind": "subtitle",
+  "value": 28.25
+}
+```
+
+```sh
+node --experimental-strip-types "$S/scripts/audit.mjs" "$D"
+```
+
+来源、置顶、数据或模式变更后，归档旧清单，重新生成并核对。校验失败先读错误、回片检查再修改。不能靠更改审核结果使错误读数通过。
+
+## 5. 入库检查
+
+检查 `git status`。若请求包含网站入库，把通过核对的文件写到 `data/videos/<BV号>.json`，追加独立批次另取文件名。保留历史工况和来源，复测只写新测到的字段。`cover` 可省略，使用时准备 `public/stills/<id>-<BV号>.webp` 并核实该秒。新片不需要修改 Svelte 页面或首页精选。
+
+```sh
+npm run data
+npm run build
+npm run test:skill
+npm run test:e2e
+git diff --check
+```
+
+在浏览器检查逐字段最新、历史批次、同型号跨片合并、新增字段、原片跳转与 CSV。新增 Worker 数据结构时补跑 `npm run worker:check` 与 `npm run test:worker`。浏览器测试需要 Chromium。检查文件列表，避免把视频、字幕、工作清单、热链接、密钥或整理者注解打入生产包。

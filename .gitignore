@@ -13,6 +13,7 @@ playwright-report/
 .dev.vars*
 .generated/
 .video-work/
+.ruff_cache/
 __pycache__/
 *.pyc
 .wrangler-state/

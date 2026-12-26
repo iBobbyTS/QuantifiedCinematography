@@ -110,6 +110,12 @@ docker compose -f docker-compose.prod.yml up -d --build
 | `server/start.mjs` | 静态服务与可选的共享追加接口 |
 | `tests/`、`e2e/` | 单元测试、全库校验与浏览器回归 |
 
+### 从新视频提取
+
+仓库内置 [家硕 B 站实测提取 Skill](.agents/skills/jiashuo-bilibili/SKILL.md)。在项目里使用 `$jiashuo-bilibili` 并提供 BV 号或原片链接。它覆盖相机及电影机、镜头、灯光、手机，提供限速采集、Whisper 转写、抽帧、复听、作者置顶核实和逐条审阅清单。可直接使用[操作手册](.agents/skills/jiashuo-bilibili/references/workflow.md)中的命令。清单由人逐条确认，脚本不会自动入库或推送。
+
+脚本仅在整理素材时使用。部署不需要 Python、FFmpeg 或 Whisper。在已执行 `npm ci` 且装有 Python 3.10+ 的环境下，可用 `npm run test:skill` 离线检查提取流程。
+
 ### 更新器材库
 
 用站内「录入测试」核对后可下载 JSON。把单条 JSON 放进 `data/videos/`，文件名建议写成 `BV号.json` 或 `BV号-批次名.json`，然后运行 `npm run data` 单独检查。更新内置数据后重新运行 `npm run dev` 或 `npm run build`。所有期次会合并到 `dist/data/catalog-<内容指纹>.json`，文件名随数据变化，旧缓存不会覆盖新读数。静态资源和 Worker 索引来自同一次构建，不要直接编辑 `.generated/` 或 `dist/`。

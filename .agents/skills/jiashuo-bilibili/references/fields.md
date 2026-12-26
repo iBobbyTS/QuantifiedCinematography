@@ -1,0 +1,36 @@
+# 实测字段与原片示例
+
+每次先读项目的 `data/metrics.json`。下列键是索引，不要求每期都具备。先确认具体型号、实测方法与单位，再选键。不存在同口径指标时，先扩展字典及相应测试，不复用含义不同的键。
+
+## 相机与电影机 · camera
+
+- 以机身、传感器窗口、画幅、分辨率、编码、Log、帧率、基准 ISO / EI、固件等区分条件。ISO、EI 和曝光档数不可互换。外录、内录、降噪及不同过热选项要分开。
+- 动态范围常见 `snr2`、`snr1`、`slope`。只抄对应列。宽容度测试按作者的基准和终点选 `pullplus`、`pullminus`、`highlight` 等，不能用动态范围代替。逐模式读出时间用 `readout`，单位 ms。感光度、散热、连拍、自动对焦、码率等也须有实际测试，区分报警、停机和复录。
+- [SIGMA FP2 · 05:25](https://www.bilibili.com/video/BV1UcUCz3EMc/?t=325) 的 4K L-Log H.265、ISO 1250、25p 图为 `snr2 = 12.6`、`snr1 = 13.8`、`slope = 15.9`。对应 `data/videos/BV1UcUCz3EMc.json`。
+- [FUJIFILM GFX100 II · 08:33](https://www.bilibili.com/video/BV1cj411x7hK/?t=513) 的 Premista 5.4K 17:9 采用画面勘误字幕的 `readout = 28.25`。不在展示页附冲突说明。
+
+## 镜头 · lens
+
+- 分开同系列的焦距、样本、倍率、机身、测试距离、焦点、画幅、F 值与 T 值。变焦镜头各焦段独立，标明矫正开关。核对横纵方向、中心与边缘、加权与单点、像高与线对及图中单位。
+- `mtf50` 为加权 MTF50（LW/PH），`center`、`edge` 与 `local50` 分别为中心、边缘、局部读数。`mtf10`、`mtf30` 等为对应频率下的 MTF，不能错填成分辨率。另有 `smia`、`caarea` 等，保留标明的符号与单位。没有明确读数的呼吸、眩光与焦外示例不估值。
+- [NiSi T1 Prime 50mm · 10:24](https://www.bilibili.com/video/BV1rDaw6ZEt6/?t=624) 在 Sony ILCE-1M2、50 mm、T1 的加权 `mtf50 = 1274`。不要填到单一画面位置。对应 `data/videos/BV1rDaw6ZEt6.json`。
+
+## 灯光 · light
+
+- 分栏核实每盏灯、光源模式、距离、设定色温、亮度、单灯或组合、附件、供电和环境。裸灯 `bare`、标准罩 `reflector`、一般照度 `lux`、调光 `dimlux` 按图分开，均为 lx。不能由距离推算另一点。
+- 设定值属于条件。实测色温 `cct`、偏移量 `cctoffset`、`duv`、`ra`、`r1` 至 `r15`、`tlci`、`ssi`、`tm30rf`、`tm30rg` 各自抄录。核实 SSI 参照光源。色相和饱和度区分目标与读数。供电、功耗、声压、续航以作者实测为限。
+- [STORM CS32 与 MG4KR · 03:16](https://www.bilibili.com/video/BV1Pvba66E5G/?t=196) 在 1800 K、3 m 裸灯条件下分别为 8120 和 2260 lx。两个设备独立建行，不能颠倒图例。对应 `data/videos/BV1Pvba66E5G.json`。
+
+## 手机 · phone
+
+- 以手机具体版本为设备，主摄、超广角、长焦、倍率或等效焦距为条件。另记 App、系统、格式、曝光模式、Log/HDR、ISO、分辨率和帧率等有证据的条件。同型号不同样机独立批次。
+- 逐摄像头核对 `snr2`、`snr1`、`slope`、`readout`、细节、宽容度等。屏幕色域、色度、灰阶和校准前后分开记录，不能把显示测量当成相机测量。像素数和厂商宣称不作实测。
+- [OPPO Find X10 Pro Max · 03:08](https://www.bilibili.com/video/BV1yVnm6hEhz/?t=188) 的 1×、ISO 500、O-Log 2 Open Gate、30p 图为 `snr2 = 13`。对应 `data/videos/BV1yVnm6hEhz.json`。
+
+## JSON 与多次测试
+
+- 顶层为 `bvid`、`title`、`date`、`duration`、主分类 `category`、`devices`。每台器材有稳定的 `id`、`brand`、`model`、`type`、`category`、`batch` 和 `measurements`。同片同器材新样机用不同正整数 `batch`，附可核实的 `batchName`。不同 BV 可再次从 1 开始。已有型号优先沿用库中写法。已知的 `measuredOn` 可写在器材或读数上，均为 YYYY-MM-DD。否则省略。
+- 每行有 `label`、`values`、`at` 和可选 `conditions`。条件值均为字符串。`kind` 在图表 `chart`、字幕 `subtitle`、口述 `voice`、简介 `description`、作者置顶 `pinned` 中选择。不同秒数或依据分行，0 为有效数值，缺项省略。作者明确说约值、上下限、范围时保留其口径，不能制造精度。
+- 分布图 `roi` 固定 60 项。3 行 5 列按阅读顺序，每格上、左、右、下。缺点用 `null`，不绘制估读点。只录测点时填 `values: {}`。MTF50 默认为 LW/PH。峰值型用 `roiMetric: "MTF50P"` 或 `"MTF20P"`。图示无单位用 `roiUnit: "图示值"`，色差面积用 `"%Ctr-Cor"`。不混合指标或单位。
+- 逐字段更新以器材、工况名、条件和指标（或同口径的测点位置）匹配。先看单条实测日，再看批次实测日，缺失才回退到发布日期。同条件沿用完全相同的键和值。不同条件不得为了合并而删减。仅当确认跨片复用相同图、同器材、同条件、同读数时才填 `original: {"bvid":"…","at":…}`。整批为旧测试汇编可设 `reprint: true`。保留本次出现的秒数。
+- 作者解释优先放在对应行 `note`、`noteAt` 和 `noteOrigin`。整组用 `notes: [{ "at": …, "text": "…", "origin": "video" }]`。`origin` 与 `noteOrigin` 可用 `video`、`description`、`pinned`。置顶另附同对象的 `rpid`。示例见 [EOS C400 的作者置顶说明](https://www.bilibili.com/video/BV1gb421p7kA/?t=514#reply226755476576) 与 [09:00 的读数](https://www.bilibili.com/video/BV1gb421p7kA/?t=540)。无须补述的字段留空。

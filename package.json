@@ -14,6 +14,7 @@
     "preview": "vite preview",
     "test": "npm run check",
     "test:e2e": "playwright test",
+    "test:skill": "python3 -m unittest discover -s .agents/skills/jiashuo-bilibili/tests -p 'test_*.py' && node --experimental-strip-types --test .agents/skills/jiashuo-bilibili/tests/*.test.mjs",
     "worker:dev": "wrangler dev --local",
     "worker:check": "wrangler deploy --dry-run",
     "test:worker": "node --experimental-strip-types scripts/test-worker.mjs",
