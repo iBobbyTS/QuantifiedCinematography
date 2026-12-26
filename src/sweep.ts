@@ -9,10 +9,18 @@ export function sweeps(tests: Test[]) {
   const groups = new Map<string, Map<string, Series>>()
   for (const t of tests) {
     const m = /^(F|T)(\d+(?:\.\d+)?)$/i.exec(t.label)
-    const k = /^(\d+(?:\.\d+)?)\s*(K|%)$/.exec(t.label)
+    const k = /^(\d+(?:\.\d+)?)\s*(K|%|m)$/.exec(t.label)
     const iso = /^(?:.*·\s*)?ISO\s+(\d+)$/i.exec(t.label)
     if (!m && !k && !iso) continue
-    const axis = m ? m[1].toUpperCase() + ' 值' : k ? (k[2] === 'K' ? '设定色温' : '亮度') : 'ISO'
+    const axis = m
+      ? m[1].toUpperCase() + ' 值'
+      : k
+        ? k[2] === 'K'
+          ? '设定色温'
+          : k[2] === 'm'
+            ? '距离'
+            : '亮度'
+        : 'ISO'
     const value = Number(m?.[2] ?? k?.[1] ?? iso?.[1])
     const label = iso ? 'ISO ' + iso[1] : t.label
     const conditions = Object.entries(t.conditions ?? {})

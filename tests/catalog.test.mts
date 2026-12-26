@@ -13,6 +13,8 @@ import {
   valueCount,
   metricIds,
   highlights,
+  searchItem,
+  searchVideo,
 } from '../src/library.ts'
 import { metrics } from '../src/metrics.ts'
 import { type Video } from '../src/schema.ts'
@@ -164,5 +166,48 @@ test('curve points are ordered and separated by accessory, mode and batch', () =
   assert.deepEqual(
     lens[0].ticks.map((x) => x[0]),
     [1, 1.4, 2, 2.8, 4, 5.6],
+  )
+})
+
+test('find items and videos by aliases, conditions and measurement name', () => {
+  const v = all.find((v) => v.bvid === 'BV1C31LBFEn4')!
+  const d = items.find((i) => i.id === 'aputure-storm-xt52')!
+  for (const q of ['PB70 XT52', '平行光 光流板 5m', 'parallel-beam70 反射照度', '爱图仕 80m']) {
+    assert.ok(searchItem(d, q))
+    assert.ok(searchVideo(v, q))
+  }
+  assert.equal(searchItem(d, '从未测量的型号'), false)
+  assert.equal(searchVideo(v, '未出现过的指标'), false)
+  const oppo = items.find((d) => d.id === 'oppo-find-x10-pro-max')!
+  assert.ok(searchItem(oppo, 'o-log2 3x SNR2'))
+})
+
+import { resolutionMaps, parseRegion, cellMean } from '../src/regions.ts'
+test('each sparse resolution reading inherits independently and exports its own source', () => {
+  const old = fixture('oldMap', '2025-03-02', { mtf50: 1500 }, 10)
+  old.devices[0].measurements[0].roi = Array(60).fill(1083)
+  const next = fixture('newMap', '2026-04-02', { mtf50: 1460 }, 15)
+  const t = next.devices[0].measurements[0]
+  t.values = {}
+  t.roi = parseRegion('29=0 31=2050')
+  const d = catalog(combine([next, old]))[0]
+  assert.equal(valueCount(d), 61)
+  assert.equal(valueCount(d.runs[0]), 2)
+  const map = resolutionMaps(d.tests)[0]
+  assert.equal(map.points[28]?.value, 0)
+  assert.equal(map.points[28]?.test.at, 15)
+  assert.equal(map.points[29]?.value, 1083)
+  assert.equal(map.points[29]?.test.at, 10)
+  assert.equal(cellMean(map.points.slice(28, 32)), 1054)
+  assert.equal(cellMean(resolutionMaps(d.runs[0].tests)[0].points.slice(28, 32)), undefined)
+  const rows = csv([d]).split('\r\n')
+  assert.equal(rows.length, 62)
+  assert.equal(rows.filter((r) => r.includes('newMap')).length, 2)
+  assert.throws(() => parseRegion('61=1234'))
+  assert.throws(() => parseRegion('1=0 1=25'))
+  assert.throws(() => parseRegion('1 2 3'))
+  assert.throws(() => validate({ ...next, devices: [{ ...next.devices[0], measurements: [t, t] }] }))
+  assert.throws(() =>
+    validate({ ...next, devices: [{ ...next.devices[0], measurements: [{ ...t, roi: undefined }] }] }),
   )
 })

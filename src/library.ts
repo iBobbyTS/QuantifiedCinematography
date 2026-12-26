@@ -4,6 +4,7 @@ import {
   categories,
   type Video,
   type Item,
+  type Device,
   type Run,
   type Test,
   type Measurement,
@@ -29,26 +30,56 @@ export const normalized = (s: string) =>
   s
     .normalize('NFKC')
     .toLowerCase()
-    .replace(/[\s·/._-]+/g, '')
-export function matches(q: string, haystack: string) {
-  const target = normalized(haystack)
+    .replace(/×/g, 'x')
+    .replace(/[\s·/._–—=-]+/g, '')
+// Catalog objects are rebuilt on writes. Cache their normalized terms by identity.
+const terms = new WeakMap<Item | Video, string>()
+function matchIndex(record: Item | Video, q: string, build: () => string[]) {
+  if (!q.trim()) return true
+  let target = terms.get(record)
+  if (target === undefined) {
+    target = [...new Set(build().map(normalized))].join(' ')
+    terms.set(record, target)
+  }
   return q
     .trim()
     .split(/\s+/)
     .every((word) => target.includes(normalized(word)))
 }
+function keywords(d: Run | Device, tests: Measurement[]) {
+  const labels = new Set<string>()
+  const fields = new Set<string>()
+  for (const t of tests) {
+    labels.add(t.label)
+    if (t.roi) labels.add('MTF50 画面分布 LW/PH')
+    for (const [key, value] of Object.entries(t.conditions ?? {})) {
+      labels.add(key + value)
+      labels.add(value)
+    }
+    for (const id of Object.keys(t.values)) fields.add(id)
+  }
+  return [
+    title(d),
+    d.id,
+    d.type,
+    categories[d.category],
+    d.batchName ?? '',
+    ...(d.aliases ?? []),
+    ...labels,
+    ...[...fields].flatMap((id) => [id, metrics[id].name, metrics[id].group, metrics[id].unit]),
+  ]
+}
 export function searchItem(d: Item, q: string) {
-  return matches(
-    q,
-    [
-      title(d),
-      d.type,
-      categories[d.category],
-      ...(d.aliases ?? []),
-      ...d.runs.map((r) => r.source.title + ' ' + r.source.bvid),
-      ...metricIds(d).map((k) => metrics[k].name + ' ' + metrics[k].group),
-    ].join(' '),
+  return matchIndex(d, q, () =>
+    d.runs.flatMap((r) => [r.source.bvid, r.source.title, ...keywords(r, r.tests)]),
   )
+}
+export function searchVideo(v: Video, q: string) {
+  return matchIndex(v, q, () => [
+    v.bvid,
+    v.title,
+    ...v.devices.flatMap((d) => keywords(d, d.measurements)),
+  ])
 }
 export function still(r: Run) {
   return r.cover === undefined ? undefined : './stills/' + r.id + '-' + r.source.bvid + '.webp'
@@ -86,7 +117,8 @@ function groupLatest(runs: Run[]) {
         return true
       }
       const values = Object.fromEntries(Object.entries(test.values).filter(([k]) => first(k)))
-      const roi = test.roi && first('roi') ? test.roi : undefined
+      const points = test.roi?.map((v, j) => (v !== null && first('roi/' + j) ? v : null))
+      const roi = points?.some((v) => v !== null) ? points : undefined
       if (roi || Object.keys(values).length) result.push({ ...test, values, roi })
     }
   return result
@@ -105,10 +137,12 @@ export function validate(input: unknown) {
           throw Error(d.model + ' ' + t.label + ' ' + id + ' 重复，请标记不同工况或分成多个批次。')
         seen.add(key + id)
       }
-      if (t.roi) {
-        if (seen.has(key + 'roi')) throw Error('同一工况重复的分布图')
-        seen.add(key + 'roi')
-      }
+      t.roi?.forEach((value, index) => {
+        if (value === null) return
+        const id = key + 'roi/' + index
+        if (seen.has(id)) throw Error('同一工况重复的分布图测点 ' + (index + 1))
+        seen.add(id)
+      })
     }
   }
   return v
@@ -189,7 +223,10 @@ export function selectRun(item: Item, runKey?: string): Run {
   return item.runs.find((r) => r.key === runKey) ?? item
 }
 export function valueCount(r: Run) {
-  return r.tests.reduce((n, t) => n + Object.keys(t.values).length + (t.roi?.length ?? 0), 0)
+  return r.tests.reduce(
+    (n, t) => n + Object.keys(t.values).length + (t.roi?.filter((n) => n !== null).length ?? 0),
+    0,
+  )
 }
 export function runLabel(r: Run) {
   return [
@@ -277,17 +314,19 @@ export function csv(data: Run[]) {
         ])
       }
       for (const [id, n] of Object.entries(t.values)) add(metrics[id].name, n, metrics[id].unit)
-      t.roi?.forEach((n, j) =>
-        add(
-          'MTF50 第' +
-            (Math.floor(j / 20) + 1) +
-            '行' +
-            ((Math.floor(j / 4) % 5) + 1) +
-            '列 ' +
-            ['上', '左', '右', '下'][j % 4],
-          n,
-          'LW/PH',
-        ),
+      t.roi?.forEach(
+        (n, j) =>
+          n !== null &&
+          add(
+            'MTF50 第' +
+              (Math.floor(j / 20) + 1) +
+              '行' +
+              ((Math.floor(j / 4) % 5) + 1) +
+              '列 ' +
+              ['上', '左', '右', '下'][j % 4],
+            n,
+            'LW/PH',
+          ),
       )
     }
   return (

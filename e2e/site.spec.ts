@@ -132,3 +132,38 @@ test('ZR keeps the autofocus reference and firmware 2.0 report independently tra
   await expect(value).toHaveAttribute('href', /BV1CNKD6YEJu\/\?t=1022$/)
   await expect(page.getByRole('button', { name: '动态范围', exact: true })).toHaveCount(0)
 })
+
+test('edit individual lens resolution points and open mixed sources', async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 800 })
+  await page.goto('/#/entry')
+  await page.locator('select').first().selectOption('lens')
+  await page.locator('select').nth(1).selectOption('nisi-t1-prime-50')
+  await page.locator('input[list=bv]').fill('BV1234567812')
+  await page.locator('input[name=title]').fill('补测示例')
+  await page.locator('input[name=published]').fill('2099-01-01')
+  await page.locator('input[name=duration]').fill('95')
+  await page.locator('fieldset select').first().selectOption('0')
+  await page.locator('fieldset select').nth(1).selectOption('roi')
+  await page.locator('fieldset textarea').fill('29=2450')
+  await page.locator('fieldset input[type=number]').last().fill('46')
+  await page.locator('textarea[name=summary]').fill('单点更新')
+  await page.getByText('检查并预览').click()
+  await page.getByText('保存到本机').click()
+  await page.getByText('查看器材 →').click()
+  await expect(page.locator('.region-details a')).toHaveCount(4)
+  await expect(page.locator('.region-details a').first()).toHaveAttribute(
+    'href',
+    /BV1234567812\/\?t=46$/,
+  )
+  await expect(page.locator('.region-details a').nth(1)).toHaveAttribute(
+    'href',
+    /BV1rDaw6ZEt6\/\?t=624$/,
+  )
+  await expect(page.locator('.map-grid sup')).toHaveCount(1)
+  expect(
+    await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth),
+  ).toBeTruthy()
+  await page.locator('.report-tools select').selectOption('BV1234567812-1')
+  await expect(page.locator('.region-cross a')).toHaveCount(1)
+  await expect(page.locator('.map-grid button[aria-pressed="true"]')).toHaveText('部分')
+})

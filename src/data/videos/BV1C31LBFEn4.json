@@ -1,0 +1,1698 @@
+{
+  "bvid": "BV1C31LBFEn4",
+  "title": "爱图仕 PB70 评测：新兴控光手段兴起，灯光御三家有何区别？",
+  "date": "2025-11-01",
+  "duration": 587.05,
+  "category": "light",
+  "devices": [
+    {
+      "id": "aputure-storm-xt52",
+      "brand": "Aputure",
+      "model": "STORM XT52",
+      "type": "双色温 LED 影视灯",
+      "cover": 2,
+      "summary": "搭配 Parallel Beam 70，直射 5 米处为 77,300 lx，80 米处为 540 lx。另列标准罩对照与光流板反射测试。",
+      "measurements": [
+        {
+          "at": 194,
+          "label": "5 m",
+          "values": {
+            "lux": 77300
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70"
+          }
+        },
+        {
+          "at": 194,
+          "label": "10 m",
+          "values": {
+            "lux": 30100
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70"
+          }
+        },
+        {
+          "at": 194,
+          "label": "15 m",
+          "values": {
+            "lux": 14500
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70"
+          }
+        },
+        {
+          "at": 194,
+          "label": "20 m",
+          "values": {
+            "lux": 8620
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70"
+          }
+        },
+        {
+          "at": 194,
+          "label": "25 m",
+          "values": {
+            "lux": 5730
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70"
+          }
+        },
+        {
+          "at": 194,
+          "label": "30 m",
+          "values": {
+            "lux": 4020
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70"
+          }
+        },
+        {
+          "at": 194,
+          "label": "35 m",
+          "values": {
+            "lux": 2940
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70"
+          }
+        },
+        {
+          "at": 194,
+          "label": "40 m",
+          "values": {
+            "lux": 2250
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70"
+          }
+        },
+        {
+          "at": 194,
+          "label": "45 m",
+          "values": {
+            "lux": 1760
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70"
+          }
+        },
+        {
+          "at": 194,
+          "label": "50 m",
+          "values": {
+            "lux": 1440
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70"
+          }
+        },
+        {
+          "at": 194,
+          "label": "60 m",
+          "values": {
+            "lux": 1000
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70"
+          }
+        },
+        {
+          "at": 194,
+          "label": "70 m",
+          "values": {
+            "lux": 728
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70"
+          }
+        },
+        {
+          "at": 194,
+          "label": "80 m",
+          "values": {
+            "lux": 540
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70"
+          }
+        },
+        {
+          "at": 234,
+          "label": "5 m",
+          "values": {
+            "reflector": 41700
+          },
+          "conditions": {
+            "附件": "标准罩"
+          }
+        },
+        {
+          "at": 234,
+          "label": "10 m",
+          "values": {
+            "reflector": 9920
+          },
+          "conditions": {
+            "附件": "标准罩"
+          }
+        },
+        {
+          "at": 234,
+          "label": "15 m",
+          "values": {
+            "reflector": 4350
+          },
+          "conditions": {
+            "附件": "标准罩"
+          }
+        },
+        {
+          "at": 234,
+          "label": "20 m",
+          "values": {
+            "reflector": 2440
+          },
+          "conditions": {
+            "附件": "标准罩"
+          }
+        },
+        {
+          "at": 234,
+          "label": "25 m",
+          "values": {
+            "reflector": 1550
+          },
+          "conditions": {
+            "附件": "标准罩"
+          }
+        },
+        {
+          "at": 234,
+          "label": "30 m",
+          "values": {
+            "reflector": 1070
+          },
+          "conditions": {
+            "附件": "标准罩"
+          }
+        },
+        {
+          "at": 242,
+          "label": "5 m",
+          "values": {
+            "gain": 1.85
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70"
+          }
+        },
+        {
+          "at": 242,
+          "label": "10 m",
+          "values": {
+            "gain": 3.03
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70"
+          }
+        },
+        {
+          "at": 242,
+          "label": "15 m",
+          "values": {
+            "gain": 3.33
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70"
+          }
+        },
+        {
+          "at": 242,
+          "label": "20 m",
+          "values": {
+            "gain": 3.53
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70"
+          }
+        },
+        {
+          "at": 242,
+          "label": "25 m",
+          "values": {
+            "gain": 3.69
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70"
+          }
+        },
+        {
+          "at": 242,
+          "label": "30 m",
+          "values": {
+            "gain": 3.75
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70"
+          }
+        },
+        {
+          "at": 338,
+          "label": "10 m / 5 m",
+          "values": {
+            "attenuation": 2.56
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70"
+          }
+        },
+        {
+          "at": 338,
+          "label": "20 m / 10 m",
+          "values": {
+            "attenuation": 2.77
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70"
+          }
+        },
+        {
+          "at": 338,
+          "label": "30 m / 15 m",
+          "values": {
+            "attenuation": 3.6
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70"
+          }
+        },
+        {
+          "at": 338,
+          "label": "40 m / 20 m",
+          "values": {
+            "attenuation": 3.83
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70"
+          }
+        },
+        {
+          "at": 338,
+          "label": "50 m / 25 m",
+          "values": {
+            "attenuation": 3.97
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70"
+          }
+        },
+        {
+          "at": 338,
+          "label": "60 m / 30 m",
+          "values": {
+            "attenuation": 4.02
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70"
+          }
+        },
+        {
+          "at": 338,
+          "label": "70 m / 35 m",
+          "values": {
+            "attenuation": 4.03
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70"
+          }
+        },
+        {
+          "at": 338,
+          "label": "80 m / 40 m",
+          "values": {
+            "attenuation": 4.16
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70"
+          }
+        },
+        {
+          "at": 470,
+          "label": "5 m",
+          "values": {
+            "bounce": 23100
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70",
+            "灯至光流板": "5 m"
+          }
+        },
+        {
+          "at": 470,
+          "label": "10 m",
+          "values": {
+            "bounce": 11200
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70",
+            "灯至光流板": "5 m"
+          }
+        },
+        {
+          "at": 470,
+          "label": "15 m",
+          "values": {
+            "bounce": 6590
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70",
+            "灯至光流板": "5 m"
+          }
+        },
+        {
+          "at": 470,
+          "label": "20 m",
+          "values": {
+            "bounce": 4050
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70",
+            "灯至光流板": "5 m"
+          }
+        },
+        {
+          "at": 470,
+          "label": "25 m",
+          "values": {
+            "bounce": 2610
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70",
+            "灯至光流板": "5 m"
+          }
+        },
+        {
+          "at": 470,
+          "label": "30 m",
+          "values": {
+            "bounce": 2080
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70",
+            "灯至光流板": "5 m"
+          }
+        },
+        {
+          "at": 470,
+          "label": "10 m / 5 m",
+          "values": {
+            "attenuation": 2.06
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70",
+            "灯至光流板": "5 m"
+          }
+        },
+        {
+          "at": 470,
+          "label": "20 m / 10 m",
+          "values": {
+            "attenuation": 2.76
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70",
+            "灯至光流板": "5 m"
+          }
+        },
+        {
+          "at": 470,
+          "label": "30 m / 15 m",
+          "values": {
+            "attenuation": 3.16
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70",
+            "灯至光流板": "5 m"
+          }
+        },
+        {
+          "at": 490,
+          "label": "5 m",
+          "values": {
+            "bounce": 8870
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70",
+            "灯至光流板": "10 m"
+          }
+        },
+        {
+          "at": 490,
+          "label": "10 m",
+          "values": {
+            "bounce": 4010
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70",
+            "灯至光流板": "10 m"
+          }
+        },
+        {
+          "at": 490,
+          "label": "15 m",
+          "values": {
+            "bounce": 2670
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70",
+            "灯至光流板": "10 m"
+          }
+        },
+        {
+          "at": 490,
+          "label": "20 m",
+          "values": {
+            "bounce": 1880
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70",
+            "灯至光流板": "10 m"
+          }
+        },
+        {
+          "at": 490,
+          "label": "25 m",
+          "values": {
+            "bounce": 1390
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70",
+            "灯至光流板": "10 m"
+          }
+        },
+        {
+          "at": 490,
+          "label": "30 m",
+          "values": {
+            "bounce": 1010
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70",
+            "灯至光流板": "10 m"
+          }
+        },
+        {
+          "at": 490,
+          "label": "10 m / 5 m",
+          "values": {
+            "attenuation": 2.2
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70",
+            "灯至光流板": "10 m"
+          }
+        },
+        {
+          "at": 490,
+          "label": "20 m / 10 m",
+          "values": {
+            "attenuation": 2.13
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70",
+            "灯至光流板": "10 m"
+          }
+        },
+        {
+          "at": 490,
+          "label": "30 m / 15 m",
+          "values": {
+            "attenuation": 2.64
+          },
+          "conditions": {
+            "附件": "Parallel Beam 70",
+            "灯至光流板": "10 m"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 210,
+          "text": "此处回顾此前的 5 米标准罩扫色温图。"
+        },
+        {
+          "at": 457,
+          "text": "反射照度分两组，灯具到光流板分别为 5 米、10 米。"
+        }
+      ],
+      "aliases": [
+        "爱图仕",
+        "PB70",
+        "Parallel Beam 70",
+        "平行光"
+      ],
+      "summaryAt": [
+        194,
+        234,
+        470,
+        490
+      ],
+      "batchName": "PB70 横评",
+      "category": "light"
+    },
+    {
+      "id": "nanlux-evoke-5000b",
+      "brand": "NANLUX",
+      "model": "EVOKE 5000B",
+      "type": "双色温 LED 影视灯",
+      "cover": 14,
+      "summary": "搭配 NL70 Parallel Beam，直射 5 米处为 92,500 lx，80 米处为 374 lx。另列标准罩对照与光流板反射测试。",
+      "measurements": [
+        {
+          "at": 194,
+          "label": "5 m",
+          "values": {
+            "lux": 92500
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam"
+          }
+        },
+        {
+          "at": 194,
+          "label": "10 m",
+          "values": {
+            "lux": 23900
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam"
+          }
+        },
+        {
+          "at": 194,
+          "label": "15 m",
+          "values": {
+            "lux": 10500
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam"
+          }
+        },
+        {
+          "at": 194,
+          "label": "20 m",
+          "values": {
+            "lux": 5930
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam"
+          }
+        },
+        {
+          "at": 194,
+          "label": "25 m",
+          "values": {
+            "lux": 3790
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam"
+          }
+        },
+        {
+          "at": 194,
+          "label": "30 m",
+          "values": {
+            "lux": 2650
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam"
+          }
+        },
+        {
+          "at": 194,
+          "label": "35 m",
+          "values": {
+            "lux": 1960
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam"
+          }
+        },
+        {
+          "at": 194,
+          "label": "40 m",
+          "values": {
+            "lux": 1500
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam"
+          }
+        },
+        {
+          "at": 194,
+          "label": "45 m",
+          "values": {
+            "lux": 1190
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam"
+          }
+        },
+        {
+          "at": 194,
+          "label": "50 m",
+          "values": {
+            "lux": 973
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam"
+          }
+        },
+        {
+          "at": 194,
+          "label": "60 m",
+          "values": {
+            "lux": 666
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam"
+          }
+        },
+        {
+          "at": 194,
+          "label": "70 m",
+          "values": {
+            "lux": 488
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam"
+          }
+        },
+        {
+          "at": 194,
+          "label": "80 m",
+          "values": {
+            "lux": 374
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam"
+          }
+        },
+        {
+          "at": 234,
+          "label": "5 m",
+          "values": {
+            "reflector": 17700
+          },
+          "conditions": {
+            "附件": "标准罩"
+          }
+        },
+        {
+          "at": 234,
+          "label": "10 m",
+          "values": {
+            "reflector": 4560
+          },
+          "conditions": {
+            "附件": "标准罩"
+          }
+        },
+        {
+          "at": 234,
+          "label": "15 m",
+          "values": {
+            "reflector": 2040
+          },
+          "conditions": {
+            "附件": "标准罩"
+          }
+        },
+        {
+          "at": 234,
+          "label": "20 m",
+          "values": {
+            "reflector": 1140
+          },
+          "conditions": {
+            "附件": "标准罩"
+          }
+        },
+        {
+          "at": 234,
+          "label": "25 m",
+          "values": {
+            "reflector": 722
+          },
+          "conditions": {
+            "附件": "标准罩"
+          }
+        },
+        {
+          "at": 234,
+          "label": "30 m",
+          "values": {
+            "reflector": 501
+          },
+          "conditions": {
+            "附件": "标准罩"
+          }
+        },
+        {
+          "at": 242,
+          "label": "5 m",
+          "values": {
+            "gain": 5.22
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam"
+          }
+        },
+        {
+          "at": 242,
+          "label": "10 m",
+          "values": {
+            "gain": 5.24
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam"
+          }
+        },
+        {
+          "at": 242,
+          "label": "15 m",
+          "values": {
+            "gain": 5.14
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam"
+          }
+        },
+        {
+          "at": 242,
+          "label": "20 m",
+          "values": {
+            "gain": 2.43
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam"
+          },
+          "note": "原片增益图在此距离的标值与两张照度表相除所得有明显差异，按原图保留。"
+        },
+        {
+          "at": 242,
+          "label": "25 m",
+          "values": {
+            "gain": 2.44
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam"
+          },
+          "note": "原片增益图在此距离的标值与两张照度表相除所得有明显差异，按原图保留。"
+        },
+        {
+          "at": 242,
+          "label": "30 m",
+          "values": {
+            "gain": 2.47
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam"
+          },
+          "note": "原片增益图在此距离的标值与两张照度表相除所得有明显差异，按原图保留。"
+        },
+        {
+          "at": 338,
+          "label": "10 m / 5 m",
+          "values": {
+            "attenuation": 3.87
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam"
+          }
+        },
+        {
+          "at": 338,
+          "label": "20 m / 10 m",
+          "values": {
+            "attenuation": 4.03
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam"
+          }
+        },
+        {
+          "at": 338,
+          "label": "30 m / 15 m",
+          "values": {
+            "attenuation": 3.96
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam"
+          }
+        },
+        {
+          "at": 338,
+          "label": "40 m / 20 m",
+          "values": {
+            "attenuation": 3.95
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam"
+          }
+        },
+        {
+          "at": 338,
+          "label": "50 m / 25 m",
+          "values": {
+            "attenuation": 3.89
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam"
+          }
+        },
+        {
+          "at": 338,
+          "label": "60 m / 30 m",
+          "values": {
+            "attenuation": 3.97
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam"
+          }
+        },
+        {
+          "at": 338,
+          "label": "70 m / 35 m",
+          "values": {
+            "attenuation": 4.01
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam"
+          }
+        },
+        {
+          "at": 338,
+          "label": "80 m / 40 m",
+          "values": {
+            "attenuation": 4.01
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam"
+          }
+        },
+        {
+          "at": 470,
+          "label": "5 m",
+          "values": {
+            "bounce": 18900
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam",
+            "灯至光流板": "5 m"
+          }
+        },
+        {
+          "at": 470,
+          "label": "10 m",
+          "values": {
+            "bounce": 9190
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam",
+            "灯至光流板": "5 m"
+          }
+        },
+        {
+          "at": 470,
+          "label": "15 m",
+          "values": {
+            "bounce": 4210
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam",
+            "灯至光流板": "5 m"
+          }
+        },
+        {
+          "at": 470,
+          "label": "20 m",
+          "values": {
+            "bounce": 2650
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam",
+            "灯至光流板": "5 m"
+          }
+        },
+        {
+          "at": 470,
+          "label": "25 m",
+          "values": {
+            "bounce": 1730
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam",
+            "灯至光流板": "5 m"
+          }
+        },
+        {
+          "at": 470,
+          "label": "30 m",
+          "values": {
+            "bounce": 1340
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam",
+            "灯至光流板": "5 m"
+          }
+        },
+        {
+          "at": 470,
+          "label": "10 m / 5 m",
+          "values": {
+            "attenuation": 2.05
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam",
+            "灯至光流板": "5 m"
+          }
+        },
+        {
+          "at": 470,
+          "label": "20 m / 10 m",
+          "values": {
+            "attenuation": 3.46
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam",
+            "灯至光流板": "5 m"
+          }
+        },
+        {
+          "at": 470,
+          "label": "30 m / 15 m",
+          "values": {
+            "attenuation": 3.14
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam",
+            "灯至光流板": "5 m"
+          }
+        },
+        {
+          "at": 490,
+          "label": "5 m",
+          "values": {
+            "bounce": 7610
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam",
+            "灯至光流板": "10 m"
+          }
+        },
+        {
+          "at": 490,
+          "label": "10 m",
+          "values": {
+            "bounce": 3510
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam",
+            "灯至光流板": "10 m"
+          }
+        },
+        {
+          "at": 490,
+          "label": "15 m",
+          "values": {
+            "bounce": 1560
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam",
+            "灯至光流板": "10 m"
+          }
+        },
+        {
+          "at": 490,
+          "label": "20 m",
+          "values": {
+            "bounce": 582
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam",
+            "灯至光流板": "10 m"
+          }
+        },
+        {
+          "at": 490,
+          "label": "25 m",
+          "values": {
+            "bounce": 305
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam",
+            "灯至光流板": "10 m"
+          }
+        },
+        {
+          "at": 490,
+          "label": "30 m",
+          "values": {
+            "bounce": 222
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam",
+            "灯至光流板": "10 m"
+          }
+        },
+        {
+          "at": 490,
+          "label": "10 m / 5 m",
+          "values": {
+            "attenuation": 2.16
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam",
+            "灯至光流板": "10 m"
+          }
+        },
+        {
+          "at": 490,
+          "label": "20 m / 10 m",
+          "values": {
+            "attenuation": 6.03
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam",
+            "灯至光流板": "10 m"
+          }
+        },
+        {
+          "at": 490,
+          "label": "30 m / 15 m",
+          "values": {
+            "attenuation": 7.02
+          },
+          "conditions": {
+            "附件": "NL70 Parallel Beam",
+            "灯至光流板": "10 m"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 210,
+          "text": "此处回顾此前的 5 米标准罩扫色温图。"
+        },
+        {
+          "at": 457,
+          "text": "反射照度分两组，灯具到光流板分别为 5 米、10 米。"
+        }
+      ],
+      "aliases": [
+        "南光",
+        "南冠",
+        "NL70",
+        "NL70 Parallel Beam",
+        "平行光"
+      ],
+      "summaryAt": [
+        194,
+        234,
+        470,
+        490
+      ],
+      "batchName": "PB70 横评",
+      "category": "light"
+    },
+    {
+      "id": "godox-mg6k",
+      "brand": "Godox",
+      "model": "MG6K",
+      "type": "双色温 LED 影视灯",
+      "summary": "搭配 BeamLight MAX60，直射 5 米处为 86,000 lx，80 米处为 545 lx。另列标准罩对照与光流板反射测试。",
+      "measurements": [
+        {
+          "at": 194,
+          "label": "5 m",
+          "values": {
+            "lux": 86000
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60"
+          }
+        },
+        {
+          "at": 194,
+          "label": "10 m",
+          "values": {
+            "lux": 26800
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60"
+          }
+        },
+        {
+          "at": 194,
+          "label": "15 m",
+          "values": {
+            "lux": 13200
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60"
+          }
+        },
+        {
+          "at": 194,
+          "label": "20 m",
+          "values": {
+            "lux": 7500
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60"
+          }
+        },
+        {
+          "at": 194,
+          "label": "25 m",
+          "values": {
+            "lux": 4860
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60"
+          }
+        },
+        {
+          "at": 194,
+          "label": "30 m",
+          "values": {
+            "lux": 3520
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60"
+          }
+        },
+        {
+          "at": 194,
+          "label": "35 m",
+          "values": {
+            "lux": 2650
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60"
+          }
+        },
+        {
+          "at": 194,
+          "label": "40 m",
+          "values": {
+            "lux": 2040
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60"
+          }
+        },
+        {
+          "at": 194,
+          "label": "45 m",
+          "values": {
+            "lux": 1640
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60"
+          }
+        },
+        {
+          "at": 194,
+          "label": "50 m",
+          "values": {
+            "lux": 1350
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60"
+          }
+        },
+        {
+          "at": 194,
+          "label": "60 m",
+          "values": {
+            "lux": 948
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60"
+          }
+        },
+        {
+          "at": 194,
+          "label": "70 m",
+          "values": {
+            "lux": 703
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60"
+          }
+        },
+        {
+          "at": 194,
+          "label": "80 m",
+          "values": {
+            "lux": 545
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60"
+          }
+        },
+        {
+          "at": 234,
+          "label": "5 m",
+          "values": {
+            "reflector": 36500
+          },
+          "conditions": {
+            "附件": "标准罩"
+          }
+        },
+        {
+          "at": 234,
+          "label": "10 m",
+          "values": {
+            "reflector": 9060
+          },
+          "conditions": {
+            "附件": "标准罩"
+          }
+        },
+        {
+          "at": 234,
+          "label": "15 m",
+          "values": {
+            "reflector": 4000
+          },
+          "conditions": {
+            "附件": "标准罩"
+          }
+        },
+        {
+          "at": 234,
+          "label": "20 m",
+          "values": {
+            "reflector": 2240
+          },
+          "conditions": {
+            "附件": "标准罩"
+          }
+        },
+        {
+          "at": 234,
+          "label": "25 m",
+          "values": {
+            "reflector": 1420
+          },
+          "conditions": {
+            "附件": "标准罩"
+          }
+        },
+        {
+          "at": 234,
+          "label": "30 m",
+          "values": {
+            "reflector": 983
+          },
+          "conditions": {
+            "附件": "标准罩"
+          }
+        },
+        {
+          "at": 242,
+          "label": "5 m",
+          "values": {
+            "gain": 2.35
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60"
+          }
+        },
+        {
+          "at": 242,
+          "label": "10 m",
+          "values": {
+            "gain": 2.95
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60"
+          }
+        },
+        {
+          "at": 242,
+          "label": "15 m",
+          "values": {
+            "gain": 3.3
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60"
+          }
+        },
+        {
+          "at": 242,
+          "label": "20 m",
+          "values": {
+            "gain": 3.34
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60"
+          }
+        },
+        {
+          "at": 242,
+          "label": "25 m",
+          "values": {
+            "gain": 3.42
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60"
+          }
+        },
+        {
+          "at": 242,
+          "label": "30 m",
+          "values": {
+            "gain": 3.58
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60"
+          }
+        },
+        {
+          "at": 338,
+          "label": "10 m / 5 m",
+          "values": {
+            "attenuation": 3.2
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60"
+          }
+        },
+        {
+          "at": 338,
+          "label": "20 m / 10 m",
+          "values": {
+            "attenuation": 3.57
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60"
+          }
+        },
+        {
+          "at": 338,
+          "label": "30 m / 15 m",
+          "values": {
+            "attenuation": 3.75
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60"
+          }
+        },
+        {
+          "at": 338,
+          "label": "40 m / 20 m",
+          "values": {
+            "attenuation": 3.67
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60"
+          }
+        },
+        {
+          "at": 338,
+          "label": "50 m / 25 m",
+          "values": {
+            "attenuation": 3.6
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60"
+          }
+        },
+        {
+          "at": 338,
+          "label": "60 m / 30 m",
+          "values": {
+            "attenuation": 3.71
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60"
+          }
+        },
+        {
+          "at": 338,
+          "label": "70 m / 35 m",
+          "values": {
+            "attenuation": 3.76
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60"
+          }
+        },
+        {
+          "at": 338,
+          "label": "80 m / 40 m",
+          "values": {
+            "attenuation": 3.74
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60"
+          }
+        },
+        {
+          "at": 470,
+          "label": "5 m",
+          "values": {
+            "bounce": 20500
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60",
+            "灯至光流板": "5 m"
+          }
+        },
+        {
+          "at": 470,
+          "label": "10 m",
+          "values": {
+            "bounce": 9280
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60",
+            "灯至光流板": "5 m"
+          }
+        },
+        {
+          "at": 470,
+          "label": "15 m",
+          "values": {
+            "bounce": 5090
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60",
+            "灯至光流板": "5 m"
+          }
+        },
+        {
+          "at": 470,
+          "label": "20 m",
+          "values": {
+            "bounce": 2990
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60",
+            "灯至光流板": "5 m"
+          }
+        },
+        {
+          "at": 470,
+          "label": "25 m",
+          "values": {
+            "bounce": 2020
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60",
+            "灯至光流板": "5 m"
+          }
+        },
+        {
+          "at": 470,
+          "label": "30 m",
+          "values": {
+            "bounce": 1680
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60",
+            "灯至光流板": "5 m"
+          }
+        },
+        {
+          "at": 470,
+          "label": "10 m / 5 m",
+          "values": {
+            "attenuation": 2.2
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60",
+            "灯至光流板": "5 m"
+          }
+        },
+        {
+          "at": 470,
+          "label": "20 m / 10 m",
+          "values": {
+            "attenuation": 3.1
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60",
+            "灯至光流板": "5 m"
+          }
+        },
+        {
+          "at": 470,
+          "label": "30 m / 15 m",
+          "values": {
+            "attenuation": 3.02
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60",
+            "灯至光流板": "5 m"
+          }
+        },
+        {
+          "at": 490,
+          "label": "5 m",
+          "values": {
+            "bounce": 9430
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60",
+            "灯至光流板": "10 m"
+          }
+        },
+        {
+          "at": 490,
+          "label": "10 m",
+          "values": {
+            "bounce": 4350
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60",
+            "灯至光流板": "10 m"
+          }
+        },
+        {
+          "at": 490,
+          "label": "15 m",
+          "values": {
+            "bounce": 3410
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60",
+            "灯至光流板": "10 m"
+          }
+        },
+        {
+          "at": 490,
+          "label": "20 m",
+          "values": {
+            "bounce": 2270
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60",
+            "灯至光流板": "10 m"
+          }
+        },
+        {
+          "at": 490,
+          "label": "25 m",
+          "values": {
+            "bounce": 1630
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60",
+            "灯至光流板": "10 m"
+          }
+        },
+        {
+          "at": 490,
+          "label": "30 m",
+          "values": {
+            "bounce": 1250
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60",
+            "灯至光流板": "10 m"
+          }
+        },
+        {
+          "at": 490,
+          "label": "10 m / 5 m",
+          "values": {
+            "attenuation": 2.16
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60",
+            "灯至光流板": "10 m"
+          }
+        },
+        {
+          "at": 490,
+          "label": "20 m / 10 m",
+          "values": {
+            "attenuation": 1.91
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60",
+            "灯至光流板": "10 m"
+          }
+        },
+        {
+          "at": 490,
+          "label": "30 m / 15 m",
+          "values": {
+            "attenuation": 2.72
+          },
+          "conditions": {
+            "附件": "BeamLight MAX60",
+            "灯至光流板": "10 m"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 210,
+          "text": "此处回顾此前的 5 米标准罩扫色温图。"
+        },
+        {
+          "at": 457,
+          "text": "反射照度分两组，灯具到光流板分别为 5 米、10 米。"
+        }
+      ],
+      "aliases": [
+        "神牛",
+        "MAX60",
+        "BeamLight MAX60",
+        "平行光"
+      ],
+      "summaryAt": [
+        194,
+        234,
+        470,
+        490
+      ],
+      "batchName": "PB70 横评",
+      "category": "light"
+    }
+  ]
+}

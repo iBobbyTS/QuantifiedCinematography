@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { ArrowUpRight, ChevronRight, Play } from 'lucide-react'
 import { type Video, type Category, categories } from '../schema'
-import { matches, timestamp } from '../library'
+import { searchVideo, timestamp } from '../library'
 import { CategoryTabs, NoResults, SearchField, Source } from './shared'
 
 export function Videos({ videos }: { videos: Video[] }) {
@@ -10,9 +10,9 @@ export function Videos({ videos }: { videos: Video[] }) {
   const [only, toggle] = useState(true)
   const results = videos.filter(
     (v) =>
-      (!category || v.category === category) &&
+      (!category || v.category === category || v.devices.some((d) => d.category === category)) &&
       (!only || v.devices.length > 0) &&
-      matches(q, v.title + v.bvid + v.devices.map((d) => d.model + d.brand).join(' ')),
+      searchVideo(v, q),
   )
   return (
     <>
@@ -24,7 +24,7 @@ export function Videos({ videos }: { videos: Video[] }) {
       </div>
       <div className="toolbar source-filters">
         <CategoryTabs category={category} setCategory={cat} />
-        <SearchField value={q} set={set} placeholder="搜索标题、型号或 BV 号" />
+        <SearchField value={q} set={set} placeholder="标题、型号、条件或 BV 号" />
       </div>
       <div className="between">
         <span className="muted">{results.length} 期</span>

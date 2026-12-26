@@ -6,15 +6,21 @@ export type Category = keyof typeof categories
 const text = z.string().trim().min(1)
 const slug = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/)
 const time = z.number().int().nonnegative()
-const measurement = z.strictObject({
-  at: time,
-  label: text,
-  conditions: z.record(text, text).optional(),
-  values: z.record(slug, z.number().finite()).refine((v) => Object.keys(v).length > 0),
-  roi: z.array(z.number().nonnegative()).length(60).optional(),
-  note: text.optional(),
-  kind: z.enum(['chart', 'voice', 'subtitle']).default('chart'),
-})
+const measurement = z
+  .strictObject({
+    at: time,
+    label: text,
+    conditions: z.record(text, text).optional(),
+    values: z.record(slug, z.number().finite()),
+    roi: z
+      .array(z.number().min(0).max(50000).nullable())
+      .length(60)
+      .refine((p) => p.some((v) => v !== null))
+      .optional(),
+    note: text.optional(),
+    kind: z.enum(['chart', 'voice', 'subtitle']).default('chart'),
+  })
+  .refine((m) => m.roi || Object.keys(m.values).length > 0, '测量至少需要一个有效读数')
 const clip = z.strictObject({ at: time, text })
 const equipment = z.strictObject({
   id: slug,

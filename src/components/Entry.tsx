@@ -1,3 +1,4 @@
+import { parseRegion } from '../regions'
 import { useState, useRef, type FormEvent } from 'react'
 import { ArrowLeft, Plus, Save, Trash2, Download, Copy, Check } from 'lucide-react'
 import { categories, type Category, type Item, type Video } from '../schema'
@@ -10,6 +11,7 @@ type Line = {
   conditions: string
   metric: string
   raw: string
+  note?: string
   at: string
   kind: 'chart' | 'subtitle' | 'voice'
 }
@@ -101,7 +103,9 @@ export function Entry({
         return {
           at: Number(l.at),
           label: l.label.trim(),
-          values: { [l.metric]: Number(l.raw) },
+          values: l.metric === 'roi' ? {} : { [l.metric]: Number(l.raw) },
+          roi: l.metric === 'roi' ? parseRegion(l.raw) : undefined,
+          note: l.note?.trim() || undefined,
           conditions,
           kind: l.kind,
         }
@@ -354,7 +358,8 @@ export function Entry({
                             conditions: Object.entries(t.conditions ?? {})
                               .map(([k, v]) => k + '=' + v)
                               .join('；'),
-                            metric: Object.keys(t.values)[0] ?? l.metric,
+                            metric: Object.keys(t.values)[0] ?? (t.roi ? 'roi' : l.metric),
+                            raw: '',
                           })
                       }}
                     >
@@ -388,7 +393,11 @@ export function Entry({
                 </label>
                 <label>
                   指标
-                  <select value={l.metric} onChange={(e) => patch(i, { metric: e.target.value })}>
+                  <select
+                    value={l.metric}
+                    onChange={(e) => patch(i, { metric: e.target.value, raw: '' })}
+                  >
+                    <option value="roi">分辨率 · 画面分布测点</option>
                     {Object.entries(metrics).map(([k, m]) => (
                       <option key={k} value={k}>
                         {m.group} · {m.name}
@@ -396,14 +405,38 @@ export function Entry({
                     ))}
                   </select>
                 </label>
+                {l.metric === 'roi' ? (
+                  <label className="full">
+                    画面分布测点 · LW/PH
+                    <textarea
+                      value={l.raw}
+                      required
+                      onChange={(e) => patch(i, { raw: e.target.value })}
+                      placeholder="29=1420 30=1566"
+                    />
+                    <small>
+                      按 3 行 5 列逐行填写，每格依次为上、左、右、下。整图用空格分隔 60 个值，缺测写
+                      -。也可以只填部分点，序号从 1 开始，例如 29=1420 为中心格上方。
+                    </small>
+                  </label>
+                ) : (
+                  <label>
+                    实测值 {metrics[l.metric].unit}
+                    <input
+                      type="number"
+                      step="any"
+                      value={l.raw}
+                      required
+                      onChange={(e) => patch(i, { raw: e.target.value })}
+                    />
+                  </label>
+                )}
                 <label>
-                  实测值 {metrics[l.metric].unit}
+                  读数备注（可选）
                   <input
-                    type="number"
-                    step="any"
-                    value={l.raw}
-                    required
-                    onChange={(e) => patch(i, { raw: e.target.value })}
+                    value={l.note ?? ''}
+                    onChange={(e) => patch(i, { note: e.target.value })}
+                    placeholder="注明读数限制或图表差异"
                   />
                 </label>
                 <label>
@@ -436,7 +469,7 @@ export function Entry({
                   className="link"
                   onClick={() => {
                     preview(null)
-                    update([...lines, { ...l, raw: '' }])
+                    update([...lines, { ...l, raw: '', note: '' }])
                   }}
                 >
                   <Copy size={14} />
@@ -485,8 +518,8 @@ export function Entry({
             <div className="note" key={i}>
               <Source at={t.at} source={result} />
               <span>
-                {t.label} · {condition(t)} · {metrics[lines[i].metric].name}　{lines[i].raw}{' '}
-                {metrics[lines[i].metric].unit}
+                {t.label} · {condition(t)} · {t.roi ? '画面分布测点' : metrics[lines[i].metric].name}　
+                {lines[i].raw} {t.roi ? 'LW/PH' : metrics[lines[i].metric].unit} {t.note}
               </span>
             </div>
           ))}

@@ -1,5 +1,6 @@
+import { ResolutionMap } from './ResolutionMap'
 import { SeriesPlot } from './SeriesPlot'
-import { useState, type CSSProperties } from 'react'
+import { useState } from 'react'
 import {
   ArrowLeft,
   ArrowUpRight,
@@ -8,7 +9,6 @@ import {
   ChartNoAxesColumn,
   Table2,
   History,
-  Grid3X3,
   Link2,
   Bookmark,
   Check,
@@ -145,72 +145,6 @@ function DataTable({ run, ids }: { run: Run; ids: string[] }) {
     </div>
   )
 }
-function ResolutionMap({ run }: { run: Run }) {
-  const rows = run.tests.filter((t) => t.roi)
-  const [index, pick] = useState(0)
-  const [position, change] = useState(7)
-  const current = rows[index] ?? rows[0]
-  const pixels = rows.flatMap((t) => t.roi!)
-  const min = Math.min(...pixels),
-    max = Math.max(...pixels)
-  const cell = (j: number) => current.roi!.slice(j * 4, j * 4 + 4)
-  const avg = (j: number) => Math.round(cell(j).reduce((s, n) => s + n, 0) / 4)
-  return (
-    <section className="panel map">
-      <div className="section-head">
-        <h2>
-          <Grid3X3 />
-          画面分布
-        </h2>
-        <Origin test={current} />
-      </div>
-      <p>
-        每格显示该位置上、左、右、下四处 MTF50
-        的算术平均值（LW/PH，取整）。点选格子查看原始读数。各档共用色阶。
-      </p>
-      <div className="tabs">
-        {rows.map((r, i) => (
-          <button type="button" key={i} onClick={() => pick(i)} aria-pressed={i === index}>
-            {r.label}
-          </button>
-        ))}
-      </div>
-      <div className="map-body">
-        <div className="map-grid">
-          {Array.from({ length: 15 }, (_, j) => {
-            const v = avg(j)
-            return (
-              <button
-                key={j}
-                type="button"
-                style={{ '--intensity': (v - min) / (max - min || 1) } as CSSProperties}
-                onClick={() => change(j)}
-                aria-label={'第' + (Math.floor(j / 5) + 1) + '行第' + ((j % 5) + 1) + '列 ' + v}
-                aria-pressed={j === position}
-              >
-                {v}
-              </button>
-            )
-          })}
-        </div>
-        <div className="region">
-          <h3>
-            {current.label} · 第 {Math.floor(position / 5) + 1} 行，第 {(position % 5) + 1} 列
-          </h3>
-          <div className="region-cross">
-            {cell(position).map((n, j) => (
-              <Source key={j} at={current.at} source={current.source}>
-                <small>{['上', '左', '右', '下'][j]}</small>
-                {n}
-              </Source>
-            ))}
-          </div>
-          <small>MTF50 · LW/PH</small>
-        </div>
-      </div>
-    </section>
-  )
-}
 function Results({
   run,
   metric,
@@ -285,6 +219,7 @@ function ReportData({ run }: { run: Run }) {
   const [chosen, change] = useState(ids[0])
   const [table, showTable] = useState(false)
   const metric = ids.includes(chosen) ? chosen : ids[0]
+  if (!metric) return <ResolutionMap run={run} />
   const m = metrics[metric]
   const keys = ids.filter((k) => metrics[k].group === m.group)
   return (

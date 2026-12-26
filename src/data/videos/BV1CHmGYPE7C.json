@@ -1,0 +1,145 @@
+{
+  "bvid": "BV1CHmGYPE7C",
+  "title": "vivo X200 Pro首发评测：安卓视频性能里程碑，超大杯优势不再？",
+  "date": "2024-10-14",
+  "duration": 1589.76,
+  "category": "phone",
+  "devices": [
+    {
+      "id": "vivo-x200-pro",
+      "brand": "vivo",
+      "model": "X200 Pro",
+      "type": "影像手机",
+      "cover": 2,
+      "summary": "1× 主摄在专业模式 vivo Log、ISO 800、关闭降噪时，SNR=2 为 14.4 档。另有 +5 EV 高光恢复的实拍对照。",
+      "measurements": [
+        {
+          "at": 1280,
+          "label": "1× · vivo Log",
+          "values": {
+            "snr2": 14.4,
+            "snr1": 15.7,
+            "slope": 15.7,
+            "drhigh": 9.95,
+            "drmedhigh": 13.1
+          },
+          "conditions": {
+            "ISO": "800",
+            "标板": "DSC Labs Xyla 21",
+            "降噪": "关",
+            "模式": "专业"
+          }
+        },
+        {
+          "at": 1306,
+          "label": "vivo Log · 过曝",
+          "values": {
+            "highlightmin": 5,
+            "highlightmax": 6
+          },
+          "conditions": {
+            "ISO": "800"
+          },
+          "note": "口述为 5 至 6 档，ISO 条件在随后对照 iPhone 时补充。",
+          "kind": "voice"
+        }
+      ],
+      "notes": [
+        {
+          "at": 1276,
+          "text": "主摄动态范围测试使用 DSC Labs Xyla 21 标板。"
+        },
+        {
+          "at": 1284,
+          "text": "同屏对比两台手机的主摄与软件输出。"
+        },
+        {
+          "at": 1294,
+          "text": "同样过曝 5 档，左侧为 vivo Log 还原，右侧为 Rec.709。"
+        },
+        {
+          "at": 1316,
+          "text": "讲解补充同为 ISO 800 时的高光保护对照。"
+        }
+      ],
+      "aliases": [
+        "维沃",
+        "X200Pro",
+        "vivoLog"
+      ],
+      "summaryAt": [
+        1280,
+        1294
+      ],
+      "category": "phone"
+    },
+    {
+      "id": "apple-iphone-15-pro-max",
+      "brand": "Apple",
+      "model": "iPhone 15 Pro Max",
+      "type": "影像手机",
+      "summary": "1× 主摄在 Apple Log、ISO 800 下的 SNR=2 为 14.5 档。过曝测试中，作者分别说明了 ISO 800 与 1600 下的高光保护能力。",
+      "measurements": [
+        {
+          "at": 1284,
+          "label": "1× · Apple Log",
+          "values": {
+            "snr2": 14.5,
+            "snr1": 14.6,
+            "slope": 14.6,
+            "drhigh": 11.8,
+            "drmedhigh": 13.7
+          },
+          "conditions": {
+            "ISO": "800",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "note": "原片同图对照，软件输出标示日期为 2023 年 10 月 21 日。"
+        },
+        {
+          "at": 1320,
+          "label": "Apple Log · 过曝",
+          "values": {
+            "highlight": 3
+          },
+          "conditions": {
+            "ISO": "800"
+          },
+          "kind": "voice"
+        },
+        {
+          "at": 1324,
+          "label": "Apple Log · 过曝",
+          "values": {
+            "highlight": 4
+          },
+          "conditions": {
+            "ISO": "1600"
+          },
+          "kind": "voice"
+        }
+      ],
+      "notes": [
+        {
+          "at": 1312,
+          "text": "作者在此明确说明对照机型为 iPhone 15 Pro Max。"
+        },
+        {
+          "at": 1316,
+          "text": "第一档比较的感光度为 ISO 800。"
+        }
+      ],
+      "aliases": [
+        "苹果",
+        "15PM"
+      ],
+      "batchName": "X200 Pro 同图对照",
+      "summaryAt": [
+        1284,
+        1320,
+        1324
+      ],
+      "category": "phone"
+    }
+  ]
+}

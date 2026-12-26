@@ -15,7 +15,16 @@ import {
 } from 'lucide-react'
 import type { Category, Item, Video, Test, Run } from '../schema'
 import { categories } from '../schema'
-import { timestamp, sourceURL, highlights, title, condition, still, runLabel } from '../library'
+import {
+  timestamp,
+  sourceURL,
+  highlights,
+  title,
+  condition,
+  still,
+  runLabel,
+  valueCount,
+} from '../library'
 import { metrics, formatValue } from '../metrics'
 
 export const icons = { camera: Camera, lens: Aperture, light: Lightbulb, phone: Smartphone }
@@ -207,6 +216,9 @@ export function Card({ item, selection, index }: { item: Item; selection: Select
           <a href={'#/device/' + item.id}>{title(item)}</a>
         </h3>
         <div className="metrics">
+          {!item.tests.some((t) => Object.keys(t.values).length) && (
+            <a href={'#/device/' + item.id}>画面分布 · {valueCount(item)} 个测点</a>
+          )}
           {highlights(item).map((x) => (
             <MetaValue key={x.id} latest={item.key} {...x} />
           ))}

@@ -24,6 +24,29 @@ const resolution = (name: string, detail: string) =>
 const lux = (name: string, detail: string) => spec(name, 'lx', '照度', detail, name, [0, 1e9])
 const color = (name: string, detail: string) => spec(name, '', '光色表现', detail, name, [-200, 100])
 export const metrics: Record<string, Metric> = {
+  extreme: resolution(
+    '极限分辨率',
+    '以视频在测试图下方列出的极限分辨率为准。一般对应单个测点的高值，和全画面加权均值分开记录。',
+  ),
+  extremelp: spec(
+    '极限分辨率约值',
+    'LP/mm',
+    '分辨率',
+    '作者在柱状图给出的约数。单位为每毫米线对数，保留原图取整。',
+  ),
+  drhigh: dr('Imatest High', '动态范围图例 High 一栏，沿用软件给出的质量档位。'),
+  drmedhigh: dr('Imatest M-H', '动态范围图例 M-H 一栏，沿用软件给出的质量档位。'),
+  highlightmin: dr('高光保护下限', '过曝测试中作者报告的高光保护区间下限，属于口述估计。'),
+  highlightmax: dr('高光保护上限', '过曝测试中作者报告的高光保护区间上限，属于口述估计。'),
+  highlight: dr('高光保护约值', '在过曝测试中作者报告的高光保护约数。和标板总动态范围分列。'),
+  attenuation: spec(
+    '距离加倍衰减',
+    '倍',
+    '照度',
+    '距离加倍前后的照度之比。横轴照原图写作远处 / 近处，衰减倍数按近处照度除以远处照度理解。',
+  ),
+  gain: spec('平行光附件增益', '倍', '照度', '平行光附件与同距离标准罩的照度比。保留原图比值。'),
+  bounce: lux('反射照度', '光流板反射后的照度。条件记录灯具与板之间的距离，测点距离见行标签。'),
   mtf20res: resolution(
     '加权 MTF20',
     '对比度下降至 20% 时的空间频率。按图中中心、过渡区和边角的权重汇总。',
