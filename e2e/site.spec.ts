@@ -1,0 +1,114 @@
+import { test, expect } from '@playwright/test'
+test('filter, search, switch batches, verify sources, compare and export', async ({ page }) => {
+  await page.goto('/')
+  const hero = page.locator('.hero')
+  await expect(hero.locator('h1')).toHaveText('SIGMA FP2')
+  await expect(hero.locator('.readout').first()).toHaveAttribute(
+    'href',
+    'https://www.bilibili.com/video/BV1UcUCz3EMc/?t=325',
+  )
+  await page.getByLabel('下一条精选').click()
+  await expect(hero.locator('h1')).toContainText('NiSi')
+  await page.getByRole('button', { name: '镜头', exact: true }).click()
+  await expect(page.locator('.card h3').filter({ hasText: 'SIGMA FP2' })).toHaveCount(0)
+  await page.getByRole('button', { name: '筛选器材' }).click()
+  await page.getByRole('combobox', { name: '品牌', exact: true }).selectOption('NiSi')
+  await page.getByRole('button', { name: /显示 .* 款/ }).click()
+  await page.locator('.card h3 a').filter({ hasText: 'NiSi T1 Prime 50mm' }).first().click()
+  await page.locator('.map').getByRole('button', { name: 'T2', exact: true }).click()
+  await expect(page.locator('.region-cross a').first()).toHaveAttribute('href', /\?t=634$/)
+  await page.getByRole('button', { name: '收藏', exact: true }).click()
+  await page.getByRole('link', { name: '我的收藏' }).click()
+  await expect(page.locator('.card')).toHaveCount(1)
+  await page.keyboard.press('/')
+  await page.locator('dialog input').fill('fp2')
+  await page.locator('dialog .picker-list button').first().click()
+  await expect(page.locator('h1')).toHaveText('SIGMA FP2')
+  await page.getByLabel('数据表', { exact: true }).click()
+  await expect(page.locator('table td a').first()).toHaveAttribute('href', /\?t=325$/)
+  await page.locator('.detail-intro .button').click()
+  await page.locator('nav a[href="#/compare"]').click()
+  await page.getByRole('button', { name: '添加器材', exact: true }).click()
+  await page.locator('dialog input').fill('nikon zr')
+  await page.locator('dialog .picker-list button').first().click()
+  await expect(page.locator('.compare-row').first().locator('.cell')).toHaveCount(2)
+  const selector = page.locator('.compare-row').first().locator('.cell select').first()
+  await selector.selectOption({ index: 2 })
+  await expect(page.locator('.cell .value').first()).toHaveAttribute('href', /t=406$/)
+  const ev = page.waitForEvent('download')
+  await page.getByText('导出批次').click()
+  expect((await ev).suggestedFilename()).toBe('comparison.csv')
+})
+test('add partial retest locally, latest and historical times remain independent', async ({ page }) => {
+  await page.goto('/#/entry')
+  await page.locator('select').nth(1).selectOption('sigma-fp2')
+  await page.locator('input[list=bv]').fill('BV1234567890')
+  await page.locator('input[name=title]').fill('测试示例')
+  await page.locator('input[name=published]').fill('2099-01-01')
+  await page.locator('input[name=duration]').fill('90')
+  await page.locator('fieldset select').first().selectOption('0')
+  await page.locator('fieldset input[type=number]').first().fill('10.7')
+  await page.locator('fieldset input[type=number]').last().fill('17')
+  await page.locator('textarea').fill('演示')
+  await page.getByText('检查并预览').click()
+  await page.getByText('保存到本机').click()
+  await page.getByText('查看器材 →').click()
+  await page.reload()
+  await expect(page.locator('.plot-value').first()).toHaveAttribute('href', /BV1234567890\/\?t=17$/)
+  await page.getByRole('button', { name: 'SNR = 1', exact: true }).click()
+  await expect(page.locator('.plot-value').first()).toHaveAttribute('href', /BV1UcUCz3EMc\/\?t=325$/)
+  await page.locator('.report-tools select').selectOption('BV1234567890-1')
+  await expect(page.locator('.plot-value')).toHaveCount(1)
+  await page.locator('.report-tools select').selectOption('BV1UcUCz3EMc-1')
+  await expect(page.locator('.plot-value')).toHaveCount(3)
+})
+
+test('filter a lighting sweep and retain its timecoded values on mobile', async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 812 })
+  await page.goto('/#/device/arri-omnibar')
+  await page.getByRole('combobox', { name: '附件', exact: true }).selectOption('弧形附件')
+  await expect(page.locator('.plots .plot')).toHaveCount(9)
+  await page.getByLabel('曲线测点', { exact: true }).selectOption({ label: '5500 K' })
+  await expect(page.locator('.series-read .source')).toContainText('903')
+  await expect(page.locator('.series-read .source')).toHaveAttribute('href', /t=172$/)
+  await page.getByRole('button', { name: '数据表', exact: true }).click()
+  await expect(page.locator('.table-source').first()).toHaveAttribute('href', /t=172$/)
+  expect(
+    await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth),
+  ).toBeTruthy()
+})
+test('restores a validated local backup and rejects its duplicate', async ({ page }) => {
+  await page.goto('/#/entry')
+  await page.getByText('从 JSON 恢复本机记录').click()
+  const v = {
+    bvid: 'BV1234567876',
+    title: '测试',
+    duration: 100,
+    date: '2024-01-01',
+    category: 'lens',
+    devices: [
+      {
+        id: 'import-lens',
+        brand: 'Test',
+        model: 'Lens',
+        type: 'prime',
+        category: 'lens',
+        summary: 'Sample',
+        measurements: [{ at: 7, label: 'F2', values: { mtf50: 2000 } }],
+      },
+    ],
+  }
+  const backup = {
+    name: 'file.json',
+    mimeType: 'application/json',
+    buffer: Buffer.from(JSON.stringify([v])),
+  }
+  await page.getByLabel('选择备份').setInputFiles(backup)
+  await page.getByText('导入 1 条记录').click()
+  await expect(page.locator('.backup [role=status]')).toContainText('保存到本机')
+  await page.getByLabel('选择备份').setInputFiles(backup)
+  await expect(page.locator('.backup [role=status]')).toContainText('未能导入')
+  await page.goto('/#/device/import-lens')
+  await page.reload()
+  await expect(page.locator('.plot-value')).toHaveAttribute('href', /BV1234567876\/\?t=7$/)
+})

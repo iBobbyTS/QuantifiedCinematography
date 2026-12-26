@@ -1,0 +1,101 @@
+{
+  "bvid": "BV1UcUCz3EMc",
+  "title": "SIGMA FP2 ：克制的偏执",
+  "date": "2026-12-22",
+  "duration": 1007.28,
+  "category": "camera",
+  "devices": [
+    {
+      "id": "sigma-fp2",
+      "brand": "SIGMA",
+      "model": "FP2",
+      "type": "全画幅无反相机",
+      "cover": 70,
+      "summary": "同为 ISO 1250，6K L-Log 内录在 SNR=2 下达到 12.5 档，6K ProRes RAW 外录为 11.1 档。编码与降噪会改变图表读数。",
+      "measurements": [
+        {
+          "at": 325,
+          "label": "4K L-Log · H.265",
+          "values": {
+            "snr2": 12.6,
+            "snr1": 13.8,
+            "slope": 15.9
+          },
+          "conditions": {
+            "基准 ISO": "1250",
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 325,
+          "label": "6K L-Log · H.265",
+          "values": {
+            "snr2": 12.5,
+            "snr1": 13.7,
+            "slope": 15.9
+          },
+          "conditions": {
+            "基准 ISO": "1250",
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 406,
+          "label": "6K ProRes RAW",
+          "values": {
+            "snr2": 11.1,
+            "snr1": 12.5,
+            "slope": 15.7
+          },
+          "conditions": {
+            "基准 ISO": "1250",
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 254,
+          "label": "6K / 4K / ProRes RAW · 全帧率",
+          "values": {
+            "readout": 11.36
+          }
+        },
+        {
+          "at": 254,
+          "label": "照片 · 单张",
+          "values": {
+            "readout": 14.17
+          }
+        },
+        {
+          "at": 254,
+          "label": "照片 · 20 fps 连拍",
+          "values": {
+            "readout": 11.14
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 344,
+          "text": "欠曝拉回的画面可用来检查压缩与降噪对暗部纹理的影响。"
+        },
+        {
+          "at": 434,
+          "text": "左右对照两种编码下的暗部噪声。动态范围数值不能单独代表后期调整空间。"
+        }
+      ],
+      "aliases": [
+        "适马",
+        "fp 2"
+      ],
+      "category": "camera",
+      "summaryAt": [
+        325,
+        406
+      ]
+    }
+  ]
+}

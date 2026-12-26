@@ -1,0 +1,259 @@
+{
+  "bvid": "BV1yVnm6hEhz",
+  "title": "OPPO Find X10 Pro Max：不需要 Lofic，依然影像旗舰",
+  "date": "2026-10-22",
+  "duration": 1100.096,
+  "category": "phone",
+  "devices": [
+    {
+      "id": "oppo-find-x10-pro-max",
+      "brand": "OPPO",
+      "model": "Find X10 Pro Max",
+      "type": "影像手机",
+      "cover": 26,
+      "summary": "1× 主摄在 O-Log 2 Open Gate 30p、基准 ISO 500 下，SNR=2 为 13 档。3× 长焦和 0.5× 超广角在 60p 下的读数均低于 30p。",
+      "measurements": [
+        {
+          "at": 188,
+          "label": "1× · ISO 500",
+          "values": {
+            "snr2": 13,
+            "snr1": 15.9,
+            "slope": 15.9
+          },
+          "conditions": {
+            "摄像头": "1×",
+            "模式": "O-Log 2 · Open Gate",
+            "帧率": "30p",
+            "ISO": "500",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 194,
+          "label": "1× · ISO 1600",
+          "values": {
+            "snr2": 14.9,
+            "snr1": 15.7,
+            "slope": 16.3
+          },
+          "conditions": {
+            "摄像头": "1×",
+            "模式": "O-Log 2 · Open Gate",
+            "帧率": "30p",
+            "ISO": "1600",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 181,
+          "label": "1× · ISO 160",
+          "values": {
+            "snr2": 13.4,
+            "snr1": 15.1,
+            "slope": 15.1
+          },
+          "conditions": {
+            "摄像头": "1×",
+            "模式": "O-Log 2 · Open Gate",
+            "帧率": "30p",
+            "ISO": "160",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 181,
+          "label": "1× · ISO 200",
+          "values": {
+            "snr2": 13.1,
+            "snr1": 15.5,
+            "slope": 15.5
+          },
+          "conditions": {
+            "摄像头": "1×",
+            "模式": "O-Log 2 · Open Gate",
+            "帧率": "30p",
+            "ISO": "200",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 181,
+          "label": "1× · ISO 400",
+          "values": {
+            "snr2": 13.1,
+            "snr1": 15.9,
+            "slope": 15.9
+          },
+          "conditions": {
+            "摄像头": "1×",
+            "模式": "O-Log 2 · Open Gate",
+            "帧率": "30p",
+            "ISO": "400",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 181,
+          "label": "1× · ISO 800",
+          "values": {
+            "snr2": 13.6,
+            "snr1": 15.5,
+            "slope": 15.5
+          },
+          "conditions": {
+            "摄像头": "1×",
+            "模式": "O-Log 2 · Open Gate",
+            "帧率": "30p",
+            "ISO": "800",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 181,
+          "label": "1× · ISO 3200",
+          "values": {
+            "snr2": 14.5,
+            "snr1": 15.3,
+            "slope": 15.5
+          },
+          "conditions": {
+            "摄像头": "1×",
+            "模式": "O-Log 2 · Open Gate",
+            "帧率": "30p",
+            "ISO": "3200",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 181,
+          "label": "1× · ISO 6400",
+          "values": {
+            "snr2": 13.9,
+            "snr1": 14.8,
+            "slope": 15.1
+          },
+          "conditions": {
+            "摄像头": "1×",
+            "模式": "O-Log 2 · Open Gate",
+            "帧率": "30p",
+            "ISO": "6400",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 526,
+          "label": "3× · 30p",
+          "values": {
+            "snr2": 15.4,
+            "snr1": 16,
+            "slope": 16.1
+          },
+          "conditions": {
+            "摄像头": "3×",
+            "模式": "O-Log 2 · Open Gate",
+            "帧率": "30p",
+            "ISO": "1600",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 526,
+          "label": "3× · 60p",
+          "values": {
+            "snr2": 13.2,
+            "snr1": 14.3,
+            "slope": 14.4
+          },
+          "conditions": {
+            "摄像头": "3×",
+            "模式": "O-Log 2 · Open Gate",
+            "帧率": "60p",
+            "ISO": "1600",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 530,
+          "label": "0.5× · 30p",
+          "values": {
+            "snr2": 15.6,
+            "snr1": 15.7,
+            "slope": 15.7
+          },
+          "conditions": {
+            "摄像头": "0.5×",
+            "模式": "O-Log 2 · Open Gate",
+            "帧率": "30p",
+            "ISO": "1600",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 530,
+          "label": "0.5× · 60p",
+          "values": {
+            "snr2": 13.7,
+            "snr1": 14.2,
+            "slope": 14.4
+          },
+          "conditions": {
+            "摄像头": "0.5×",
+            "模式": "O-Log 2 · Open Gate",
+            "帧率": "60p",
+            "ISO": "1600",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 508,
+          "label": "1× · 4K 30p",
+          "values": {
+            "readout": 16.03
+          }
+        },
+        {
+          "at": 508,
+          "label": "1× · 4K 60p",
+          "values": {
+            "readout": 16.02
+          }
+        },
+        {
+          "at": 508,
+          "label": "0.5× · 4K 30p",
+          "values": {
+            "readout": 31.45
+          }
+        },
+        {
+          "at": 508,
+          "label": "0.5× · 4K 60p",
+          "values": {
+            "readout": 9.55
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 508,
+          "text": "原片将两列 3× 读出时间都标为 4K 30p，分别为 32.52 和 9.96 ms。帧率对应关系不明确，两项暂不参与对比。"
+        },
+        {
+          "at": 650,
+          "text": "可对照不同照度下的标板，观察明暗细节保留。"
+        }
+      ],
+      "aliases": [
+        "欧珀",
+        "Find X10PM"
+      ],
+      "category": "phone",
+      "summaryAt": [
+        188,
+        526,
+        530
+      ]
+    }
+  ]
+}

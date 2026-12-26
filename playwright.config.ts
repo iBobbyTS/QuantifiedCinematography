@@ -1,18 +1,21 @@
-/**
- * Playwright 端到端测试配置文件
- * 
- * 这个文件配置了 Playwright 自动化测试工具，包括：
- * - 测试目录设置
- * - 开发服务器配置（用于测试前启动应用）
- * - 浏览器和测试环境设置
- */
-
-import { defineConfig } from '@playwright/test';
-
+import { defineConfig } from '@playwright/test'
 export default defineConfig({
-	webServer: {
-		command: 'bun run build && bun run preview',
-		port: 4173
-	},
-	testDir: 'e2e'
-});
+  testDir: 'e2e',
+  workers: 1,
+  retries: 0,
+  timeout: 45000,
+  expect: { timeout: 10000 },
+  use: {
+    actionTimeout: 12000,
+    baseURL: 'http://127.0.0.1:4175',
+    launchOptions: process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : undefined,
+    locale: 'zh-CN',
+    reducedMotion: 'reduce',
+  },
+  webServer: {
+    command: 'node --experimental-strip-types server/start.mjs',
+    env: { PORT: '4175', HOST: '127.0.0.1', QC_ADMIN_TOKEN: '', QC_DATA_DIR: 'test-results/storage' },
+    url: 'http://127.0.0.1:4175',
+    reuseExistingServer: false,
+  },
+})

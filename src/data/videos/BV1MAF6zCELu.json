@@ -1,0 +1,157 @@
+{
+  "bvid": "BV1MAF6zCELu",
+  "title": "唯卓仕 50mm 1.4 Pro 评测：适合入门新手的“Pro”级别镜头",
+  "date": "2026-02-06",
+  "duration": 648.725,
+  "category": "lens",
+  "devices": [
+    {
+      "id": "viltrox-pro-50",
+      "brand": "Viltrox",
+      "model": "AF 50mm F1.4 Pro",
+      "type": "定焦镜头",
+      "cover": 50,
+      "summary": "在 Nikon Z9 上，中心分辨率由 F1.4 的 3284 LW/PH 提高至 F2.8 的 3835 LW/PH，此后逐档下降。原片还给出了全开时六个空间频率的水平与垂直 MTF 加权值。",
+      "measurements": [
+        {
+          "at": 70,
+          "label": "F1.4",
+          "values": {
+            "rescenter": 3284
+          },
+          "conditions": {
+            "机身": "Nikon Z9",
+            "标板": "ISO 12233:2017 eSFR",
+            "软件": "Imatest 2025"
+          }
+        },
+        {
+          "at": 70,
+          "label": "F2",
+          "values": {
+            "rescenter": 3465
+          },
+          "conditions": {
+            "机身": "Nikon Z9",
+            "标板": "ISO 12233:2017 eSFR",
+            "软件": "Imatest 2025"
+          }
+        },
+        {
+          "at": 70,
+          "label": "F2.8",
+          "values": {
+            "rescenter": 3835
+          },
+          "conditions": {
+            "机身": "Nikon Z9",
+            "标板": "ISO 12233:2017 eSFR",
+            "软件": "Imatest 2025"
+          }
+        },
+        {
+          "at": 70,
+          "label": "F4",
+          "values": {
+            "rescenter": 3762
+          },
+          "conditions": {
+            "机身": "Nikon Z9",
+            "标板": "ISO 12233:2017 eSFR",
+            "软件": "Imatest 2025"
+          }
+        },
+        {
+          "at": 70,
+          "label": "F5.6",
+          "values": {
+            "rescenter": 3492
+          },
+          "conditions": {
+            "机身": "Nikon Z9",
+            "标板": "ISO 12233:2017 eSFR",
+            "软件": "Imatest 2025"
+          }
+        },
+        {
+          "at": 70,
+          "label": "F8",
+          "values": {
+            "rescenter": 3052
+          },
+          "conditions": {
+            "机身": "Nikon Z9",
+            "标板": "ISO 12233:2017 eSFR",
+            "软件": "Imatest 2025"
+          }
+        },
+        {
+          "at": 70,
+          "label": "F11",
+          "values": {
+            "rescenter": 2520
+          },
+          "conditions": {
+            "机身": "Nikon Z9",
+            "标板": "ISO 12233:2017 eSFR",
+            "软件": "Imatest 2025"
+          }
+        },
+        {
+          "at": 70,
+          "label": "F16",
+          "values": {
+            "rescenter": 2003
+          },
+          "conditions": {
+            "机身": "Nikon Z9",
+            "标板": "ISO 12233:2017 eSFR",
+            "软件": "Imatest 2025"
+          }
+        },
+        {
+          "at": 78,
+          "label": "F1.4",
+          "values": {
+            "v10": 0.916,
+            "v30": 0.593,
+            "v50": 0.355,
+            "h10": 0.925,
+            "h30": 0.644,
+            "h50": 0.429,
+            "v20": 0.76,
+            "v40": 0.454,
+            "v60": 0.278,
+            "h20": 0.787,
+            "h40": 0.523,
+            "h60": 0.353
+          },
+          "conditions": {
+            "机身": "Nikon Z9",
+            "标板": "ISO 12233:2017 eSFR",
+            "软件": "Imatest 2025"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 106,
+          "text": "中心和边角的局部标板与实景对照。"
+        },
+        {
+          "at": 286,
+          "text": "分别搭配 Sony α7R V、Nikon Z9 和 Sony α7 V，比对边缘色散。"
+        },
+        {
+          "at": 482,
+          "text": "对焦呼吸的棋盘格演示。"
+        }
+      ],
+      "aliases": [
+        "唯卓仕",
+        "50 Pro"
+      ],
+      "category": "lens"
+    }
+  ]
+}

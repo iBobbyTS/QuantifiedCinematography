@@ -1,0 +1,93 @@
+// One definition per physical quantity. Variants with different units or definitions
+// deliberately get separate keys, even when the source uses the same display name.
+export type Metric = {
+  name: string
+  unit: string
+  group: string
+  detail: string
+  short: string
+  range?: [number, number]
+}
+const spec = (
+  name: string,
+  unit: string,
+  group: string,
+  detail: string,
+  short = name,
+  range?: [number, number],
+): Metric => ({ name, unit, group, detail, short, range })
+const dr = (name: string, description: string) =>
+  spec(name, '档', '动态范围', description, name, [0, 36])
+const mtf = (name: string, detail: string) => spec(name, '', '调制传递', detail, name, [0, 2])
+const resolution = (name: string, detail: string) =>
+  spec(name, 'LW/PH', '分辨率', detail, name, [0, 50000])
+const lux = (name: string, detail: string) => spec(name, 'lx', '照度', detail, name, [0, 1e9])
+const color = (name: string, detail: string) => spec(name, '', '光色表现', detail, name, [-200, 100])
+export const metrics: Record<string, Metric> = {
+  snr2: dr('SNR = 2', '以信噪比 2 为阈值测得的动态范围。对噪声的要求比 SNR = 1 更严格。'),
+  snr1: dr('SNR = 1', '信号与噪声相等时划定的动态范围。受降噪、压缩与测试链路影响。'),
+  slope: dr('Slope-based DR', '根据响应曲线斜率判定的动态范围，和信噪比阈值法分开列出。'),
+  readout: spec(
+    '传感器读出时间',
+    'ms',
+    '传感器读出',
+    '读完整幅所需的时间。画幅、裁切和帧率都会影响读数。',
+    '读出时间',
+    [0, 2000],
+  ),
+  mtf50: resolution(
+    '加权 MTF50',
+    '对比度降至 50% 时的空间频率，按原图的区域权重汇总。包含机身、采样与解码链路的影响。',
+  ),
+  rescenter: resolution('中心分辨率', '保留原图所列中心区域分辨率，图中未明确 MTF 阈值。'),
+  resedge: resolution('边缘分辨率', '保留原图所列边缘分辨率，图中未明确 MTF 阈值。'),
+  center: resolution('中心 MTF50', '原片报告的中心区域读数，不能等同于整幅加权平均。'),
+  edge: resolution('边缘 MTF50', '按视频中标示的边缘区域记录，不自行折算到中心或整幅。'),
+  mtf10: mtf('加权 MTF 10', '原图加权摘要中 10 cycles/mm 的对比度传递比。'),
+  mtf30: mtf('加权 MTF 30', '原图加权摘要中 30 cycles/mm 的对比度传递比。'),
+  ...Object.fromEntries(
+    ['v', 'h'].flatMap((d) =>
+      [10, 20, 30, 40, 50, 60].map((f) => [
+        d + f,
+        mtf(
+          'MTF ' + f + ' · ' + d.toUpperCase(),
+          f + ' cycles/mm，' + (d === 'v' ? '垂直' : '水平') + '方向，取分布图图例中的加权均值 WtM。',
+        ),
+      ]),
+    ),
+  ),
+  bare: lux('裸灯照度', '无附加灯罩时测试面接收的光照。比较时请保持测试距离与色温相同。'),
+  reflector: lux(
+    '标准罩照度',
+    '装上指定反光罩后的照度。光束角越窄，中心照度可能越高，不等同于总光通量。',
+  ),
+  lux: lux('照度', '按视频标注的配件、色温与距离记录测试面上的照度。'),
+  ssi: color('SSI', '光谱相似性指数。参照光源不同的读数需分开看。'),
+  ra: color('CRI Ra', '一般显色指数，取 R1 到 R8 的平均。饱和红色表现请另看 R9。'),
+  ...Object.fromEntries(
+    Array.from({ length: 15 }, (_, j) => [
+      'r' + (j + 1),
+      color(
+        'CRI R' + (j + 1),
+        '第 ' + (j + 1) + ' 号标准色样的特殊显色指数。' + (j === 8 ? '该色样为饱和红色。' : ''),
+      ),
+    ]),
+  ),
+  tm30rf: color('TM-30 Rf', '色彩保真度指数，比较被测光源与参照光源对测试色样的还原。'),
+  tm30rg: spec('TM-30 Rg', '', '光色表现', '色域指数，100 对应参照光源的色域面积。'),
+  duv: spec('D’uv', '', '光色表现', '色偏指标，按原图的符号与精度保留，零点两侧的方向不同。'),
+  cctoffset: spec('色温偏移', 'K', '光色表现', '实测色温相对设定值的有符号偏差。'),
+  dimlux: lux('调光照度', '在指定亮度百分比、色温和附件下测得的照度，和扫色温测试分开记录。'),
+  cct: spec('实测色温', 'K', '光色表现', '仪器测得的相关色温，与灯具面板的设定值区别记录。'),
+  mass: spec(
+    '实测重量',
+    'kg',
+    '重量',
+    '依据视频中的称量结果。注意是否带灯弓或其他附件。',
+    '重量',
+    [0, 2000],
+  ),
+}
+export function formatValue(v: number) {
+  return v.toLocaleString('en-US', { maximumFractionDigits: 7, useGrouping: v >= 10000 })
+}

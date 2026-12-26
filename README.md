@@ -1,24 +1,82 @@
 # Quantified Cinematography
 
-## Setup
+面向摄影与电影制作的器材实测库。内置内容只取自 [家硕_JiashuoMedia 的 B 站投稿](https://space.bilibili.com/228311343/video)。涵盖相机及电影机、镜头、灯光、手机。站内读数、测试备注、曲线测点、表格单元格与导出文件均可跳回原片对应秒数。
 
-### Start Docker Containers
-```bash
-docker compose up -d
+## 使用
+
+- 在器材库按类别、品牌和指标筛选。按 `/`、`Ctrl+K` 或 `⌘K` 搜索型号、别名、指标或 BV 号。
+- 打开器材详情，在条形图与数据表之间切换。部分实测提供光圈、ISO、亮度或色温曲线。横轴按测点等距排列，连线只帮助阅读趋势，不产生中间读数。
+- 镜头的画面分布按 3 行 5 列呈现。每格显示上下左右四个 MTF50 读数的均值，选中后可查看四个原始值。只有完整读出 60 个测点才生成该图。
+- 同时比较最多四款器材，可按指标分别选择工况。先加入一款有多次测试的器材，可在历史对比中并排选择两次测试。
+- 详情页导出所选视图的 CSV。对比页导出所选器材与批次的完整读数。页脚导出全库所有批次，包含 BV 号、原始秒数、可点击地址、条件和单位。
+- 通过页脚的「录入测试」创建新器材或追加一组实测。可沿用历史工况，填入本次更新的指标与秒数。默认只保存在当前浏览器。通过「数据说明」备份本机 JSON，在「录入测试」中恢复。可选的共享写入见下文。
+
+## 收录口径
+
+每个数值均须有具体器材、工况、单位与原片位置。先用音频识别和画面索引定位，再核对图表、画面字幕或口播。Whisper 转写只作检索辅助。纯方法说明、标称规格、无法确定型号或单位的图表不作为可比较读数。未录入的候选片可在原片索引取消勾选「仅有实测数据」后查看原因。
+
+不同阈值的动态范围、不同权重的分辨率和不同测试距离的照度不能直接互换。部分原图未注明完整条件，或不同图存在矛盾，按可确认的内容分别记录并注明限制。请以原片为准。未发现读数时留空。站点没有综合评分。
+
+**逐项最新**以器材 ID、工况名、测试条件和指标 ID 定位一条实测。按实测日期从新到旧取第一个有值的读数。原片未说明实测日期时，采用原片的北京时间发布日期。同日优先日期较新的原片、较大的批次号，其余平局按 BV 号稳定排序。零是有效读数。每项保留原始日期、批次和秒数。不同条件独立显示，未复测的指标自动保留历史值。选择具体批次后只看该次实测。热图以完整的 60 个读数为一组。
+
+## 本地开发
+
+建议 Node.js 24 和 npm。用 Node.js 22 时请使用近期的 22.x 版本。
+
+```shell
+npm ci
+npm run dev
 ```
 
-### Update Database schema
-```bash
-docker compose exec app bun run db:push
+构建会运行 TypeScript 检查、数据校验与单元测试。浏览器测试需 Chromium，已有可执行文件时可设置 `CHROMIUM_PATH`。
+
+```shell
+npm run build
+npx playwright install chromium
+npm run test:e2e
+npm start
 ```
 
-### Insert Seed Data
-```bash
-docker compose exec app bun run db:seed
+默认监听 `127.0.0.1:5173`。也可将 `dist/` 直接发布到静态服务器或子目录。使用哈希路由，无需服务端重写。字体和缩略图本地提供。浏览器不会自动向 B 站请求媒体。
+
+## 可选的共享录入
+
+`npm start` 运行 Node 单进程服务。未设置 `QC_ADMIN_TOKEN` 时共享接口只读。本机录入始终可用。配置至少 24 字节的随机管理密钥后，管理员可在核对读数后选择「共享库」并输入密钥。共享记录对访问者公开，请勿写入私密内容。密钥只用于本次提交，不写入浏览器存储或前端构建产物。公网部署请在 HTTPS 反向代理后使用。
+
+| 配置 | 默认值 | 用途 |
+| --- | --- | --- |
+| `HOST` / `PORT` | `127.0.0.1` / `5173` | Node 监听地址 |
+| `QC_DATA_DIR` | `.records` | 共享记录目录，每次新增写入独立 JSON 文件 |
+| `QC_ADMIN_TOKEN` | 空 | 仅服务端设置，开启追加写入 |
+| `APP_PORT` | `5173` | Docker Compose 主机端口 |
+
+```shell
+docker compose -f docker-compose.prod.yml up -d --build
 ```
 
-## Default Admin User
-Username: admin
-Password: admin123
-You can create a new admin user, log into the new admin user, and then delete the default admin.
+容器以非特权用户运行。卷 `qc_records` 挂载到 `/data`，重建镜像前请备份共享记录。使用自有证书的构建环境可通过 BuildKit 的可选 `npm_ca` secret 传入 CA 文件。
 
+`GET /api/records` 只返回共享追加记录与是否启用共享写入。`POST /api/records` 要求 Bearer 密钥和单条 JSON，限制 256 KiB。写入前会把内置与共享记录一起校验，拒绝重复批次、未定义指标、越界时间码以及外部封面。使用同目录临时文件与重命名写入。多个实例不应共用同一写入目录。需要更正共享记录时，先备份、停服、校验变更并重启。共享库与版本库合并时请避免同一批次重复加载。
+
+## 结构与扩展
+
+| 位置 | 责任 |
+| --- | --- |
+| `src/data/videos/*.json` | 每期原片或独立追加批次 |
+| `src/schema.ts` | 结构、类型、日期、BV 号、时间码与批次校验 |
+| `src/metrics.ts` | 指标标识、单位、中文名称、口径与取值范围 |
+| `src/library.ts` | 版本合并、工况、来源地址、CSV、搜索与摘要读数 |
+| `src/sweep.ts` | 同一批次内的测点与曲线分组 |
+| `src/components/` | 器材、报告、对比、原片与录入界面 |
+| `public/stills/` | 取自原片的展示缩略图 |
+| `server/start.mjs` | 静态服务与可选的共享追加接口 |
+| `tests/`、`e2e/` | 单元测试、全库校验与浏览器回归 |
+
+添加器材时可参考 [SIGMA FP2 的记录](src/data/videos/BV1UcUCz3EMc.json) 和 [该片第 325 秒](https://www.bilibili.com/video/BV1UcUCz3EMc/?t=325)。内置数据使用以下约定。
+
+1. 原片以 `bvid` 为键，`date` 为发布日期，`duration` 为总秒数。一个视频的 `devices` 可包含不同器材，也可包含同一器材的不同批次。纯方法不写入实测库。
+2. 同一型号复用 `id`、`brand`、`model` 与 `category`。同片多次测量使用递增的 `batch`。可用 `batchName` 区分样本与固件，用 `measuredOn` 填写已知实测日。录入未知日期时请省略该字段。
+3. `measurements` 每行包含工况 `label`、条件字典 `conditions`、数值字典 `values` 与整数秒 `at`。同一工况中来源秒数不同的读数分行保存。缺失字段省略。单位由指标 ID 决定。同一批次同一工况不能重复录入相同指标。
+4. `kind` 可选 `chart`、`subtitle` 或 `voice`。每条 `notes` 也含独立的 `at`。使用 `summaryAt` 指明摘要涉及的原片秒数，缺省时提供该批次的全部测量时间。若有封面，填入 `cover` 秒数并提供 `public/stills/{id}-{bvid}.webp`。录入表单导出的无封面 JSON 同样可用。
+5. 新增物理量时在 `src/metrics.ts` 注册新 ID，选择独立单位与合理范围。口径不同请使用不同 ID。新增或修改数据后运行 `npm run build`。
+6. 版本库仅包含站点、测试、读数和展示缩略图。完整视频、音轨、转写及本机私有配置不随站点分发。

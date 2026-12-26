@@ -1,57 +1,19 @@
 services:
-  db:
-    image: postgres:16-alpine
-    restart: always
-    ports:
-      - "5432:5432"
-    environment:
-      POSTGRES_USER: ${POSTGRES_USER:-root}
-      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
-      POSTGRES_DB: ${POSTGRES_DB:-local}
-    volumes:
-      - pgdata:/var/lib/postgresql/data
-    healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-root} -d ${POSTGRES_DB:-local}"]
-      interval: 10s
-      timeout: 5s
-      retries: 5
-    networks:
-      - app-network
-
   app:
     build:
       context: .
-      dockerfile: Dockerfile
       target: production
-      args:
-        # Needed during image build (bun run build) because SSR compilation imports server DB module.
-        DATABASE_URL: postgres://${POSTGRES_USER:-root}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB:-local}
-    restart: always
+    restart: unless-stopped
+    environment:
+      QC_ADMIN_TOKEN: ${QC_ADMIN_TOKEN:-}
+    volumes:
+      - qc_records:/data
     ports:
       - "${APP_PORT:-5173}:5173"
-    depends_on:
-      db:
-        condition: service_healthy
-    environment:
-      DATABASE_URL: postgres://${POSTGRES_USER:-root}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB:-local}
-      # Required for SvelteKit CSRF/origin checks in adapter-node.
-      # Set this to your real public URL in deployment (e.g. https://yourdomain.com).
-      ORIGIN: ${ORIGIN:-http://localhost:5173}
-      NODE_ENV: production
-      PORT: 5173
-    networks:
-      - app-network
     healthcheck:
-      test: ["CMD", "curl", "-f", "http://localhost:5173"]
+      test: ["CMD", "node", "-e", "fetch('http://localhost:5173/api/records').then(r=>process.exit(r.ok?0:1))"]
       interval: 30s
-      timeout: 10s
+      timeout: 6s
       retries: 3
-      start_period: 40s
-
 volumes:
-  pgdata:
-    driver: local
-
-networks:
-  app-network:
-    driver: bridge
+  qc_records:

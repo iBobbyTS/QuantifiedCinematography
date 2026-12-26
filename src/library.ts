@@ -1,0 +1,307 @@
+import { metrics } from './metrics.ts'
+import {
+  videoSchema,
+  categories,
+  type Video,
+  type Item,
+  type Run,
+  type Test,
+  type Measurement,
+} from './schema.ts'
+
+export const channel = 'https://space.bilibili.com/228311343/video'
+export function sourceURL(v: Pick<Video, 'bvid' | 'duration'>, at: number) {
+  if (!Number.isInteger(at) || at < 0 || at >= v.duration) throw Error('时间码超出视频范围')
+  return 'https://www.bilibili.com/video/' + v.bvid + '/?t=' + at
+}
+export function timestamp(at: number) {
+  return [Math.floor(at / 60), Math.floor(at % 60)].map((x) => String(x).padStart(2, '0')).join(':')
+}
+export function title(d: Pick<Run, 'brand' | 'model'>) {
+  return d.brand + ' ' + d.model
+}
+export function condition(t: Measurement) {
+  return Object.entries(t.conditions ?? {})
+    .map(([k, v]) => k + ' ' + v)
+    .join(' · ')
+}
+export const normalized = (s: string) =>
+  s
+    .normalize('NFKC')
+    .toLowerCase()
+    .replace(/[\s·/._-]+/g, '')
+export function matches(q: string, haystack: string) {
+  const target = normalized(haystack)
+  return q
+    .trim()
+    .split(/\s+/)
+    .every((word) => target.includes(normalized(word)))
+}
+export function searchItem(d: Item, q: string) {
+  return matches(
+    q,
+    [
+      title(d),
+      d.type,
+      categories[d.category],
+      ...(d.aliases ?? []),
+      ...d.runs.map((r) => r.source.title + ' ' + r.source.bvid),
+      ...metricIds(d).map((k) => metrics[k].name + ' ' + metrics[k].group),
+    ].join(' '),
+  )
+}
+export function still(r: Run) {
+  return r.cover === undefined ? undefined : './stills/' + r.id + '-' + r.source.bvid + '.webp'
+}
+export function conditionId(t: Measurement) {
+  return JSON.stringify([
+    t.label.trim().normalize('NFKC'),
+    Object.entries(t.conditions ?? {}).sort(([a], [b]) => a.localeCompare(b)),
+  ])
+}
+export function measurementsByCondition(rows: Test[], ids: string[]) {
+  const map = new Map<string, { main: Test; fields: Record<string, Test>; notes: Set<string> }>()
+  for (const t of rows) {
+    const keys = ids.filter((k) => Object.hasOwn(t.values, k))
+    if (!keys.length) continue
+    const id = conditionId(t)
+    if (!map.has(id)) map.set(id, { main: t, fields: {}, notes: new Set() })
+    const line = map.get(id)!
+    for (const k of keys) line.fields[k] = t
+    if (t.note) line.notes.add(t.note)
+  }
+  return [...map.values()]
+}
+function groupLatest(runs: Run[]) {
+  // Runs must be newest-first. Never move a value onto a different date or source.
+  const seen = new Set<string>()
+  const result: Test[] = []
+  for (const run of runs)
+    for (const test of run.tests) {
+      const key = conditionId(test)
+      const first = (field: string) => {
+        const identity = key + '|' + field
+        if (seen.has(identity)) return false
+        seen.add(identity)
+        return true
+      }
+      const values = Object.fromEntries(Object.entries(test.values).filter(([k]) => first(k)))
+      const roi = test.roi && first('roi') ? test.roi : undefined
+      if (roi || Object.keys(values).length) result.push({ ...test, values, roi })
+    }
+  return result
+}
+export function validate(input: unknown) {
+  const v = videoSchema.parse(input)
+  for (const d of v.devices) {
+    const seen = new Set<string>()
+    for (const t of d.measurements) {
+      const key = conditionId(t)
+      for (const [id, value] of Object.entries(t.values)) {
+        if (!Object.hasOwn(metrics, id)) throw Error('未定义的指标 ' + id)
+        const range = metrics[id].range
+        if (range && (value < range[0] || value > range[1])) throw Error(id + ' 数值超出范围')
+        if (seen.has(key + id))
+          throw Error(d.model + ' ' + t.label + ' ' + id + ' 重复，请标记不同工况或分成多个批次。')
+        seen.add(key + id)
+      }
+      if (t.roi) {
+        if (seen.has(key + 'roi')) throw Error('同一工况重复的分布图')
+        seen.add(key + 'roi')
+      }
+    }
+  }
+  return v
+}
+export function combine(input: unknown[]): Video[] {
+  const videos = new Map<string, Video>()
+  for (const raw of input) {
+    const v = validate(raw)
+    const same = videos.get(v.bvid)
+    if (!same) {
+      videos.set(v.bvid, v)
+      continue
+    }
+    if (same.date !== v.date || same.title !== v.title || same.duration !== v.duration)
+      throw Error('同一 BV 号的视频信息应保持一致')
+    videos.set(
+      v.bvid,
+      validate({
+        ...same,
+        excluded: undefined,
+        excludedAt: undefined,
+        devices: [...same.devices, ...v.devices],
+      }),
+    )
+  }
+  return [...videos.values()].sort(
+    (a, b) => b.date.localeCompare(a.date) || a.bvid.localeCompare(b.bvid),
+  )
+}
+export function catalog(videos: Video[]): Item[] {
+  const perId = new Map<string, Run[]>()
+  for (const source of videos) {
+    for (const { measurements, notes, ...device } of source.devices) {
+      const key = source.bvid + '-' + device.batch
+      const date = device.measuredOn ?? source.date
+      const tests = measurements.map((t) => ({
+        ...t,
+        source,
+        date,
+        runKey: key,
+        batchName: device.batchName,
+      }))
+      const remarks = notes.map((n) => ({ ...n, source }))
+      const list = perId.get(device.id) ?? []
+      if (list.length && (list[0].category !== device.category || title(list[0]) !== title(device)))
+        throw Error('同一器材 ID 对应不同型号或类别：' + device.id)
+      list.push({ ...device, key, date, source, tests, remarks })
+      perId.set(device.id, list)
+    }
+  }
+  return [...perId.values()]
+    .map((runs) => {
+      runs.sort(
+        (a, b) =>
+          b.date.localeCompare(a.date) ||
+          b.source.date.localeCompare(a.source.date) ||
+          b.batch - a.batch ||
+          b.key.localeCompare(a.key),
+      )
+      const current = runs[0]
+      return {
+        ...current,
+        aliases: [...new Set(runs.flatMap((r) => r.aliases ?? []))],
+        tests: groupLatest(runs),
+        remarks: runs.flatMap((r) => r.remarks),
+        runs,
+      }
+    })
+    .sort((a, b) => b.date.localeCompare(a.date))
+}
+export function metricIds(r: Run) {
+  return [...new Set(r.tests.flatMap((t) => Object.keys(t.values)))]
+}
+export function byMetric(r: Run, id: string) {
+  return r.tests.filter((t) => Object.hasOwn(t.values, id))
+}
+export function selectRun(item: Item, runKey?: string): Run {
+  return item.runs.find((r) => r.key === runKey) ?? item
+}
+export function valueCount(r: Run) {
+  return r.tests.reduce((n, t) => n + Object.keys(t.values).length + (t.roi?.length ?? 0), 0)
+}
+export function runLabel(r: Run) {
+  return [
+    r.date,
+    r.batchName ?? (r.batch > 1 ? '第 ' + r.batch + ' 组' : ''),
+    r.measuredOn ? '实测' : '发布',
+  ]
+    .filter(Boolean)
+    .join(' · ')
+}
+export function highlights(r: Run) {
+  const priorities = [
+    'snr2',
+    'readout',
+    'mtf50',
+    'center',
+    'rescenter',
+    'bare',
+    'lux',
+    'ssi',
+    'reflector',
+    'mtf30',
+    'ra',
+    'slope',
+  ]
+  const ids = metricIds(r)
+  const fields = [...new Set([...priorities.filter((k) => ids.includes(k)), ...ids])].sort((a, b) => {
+    const latest = (k: string) => byMetric(r, k)[0].date
+    return latest(b).localeCompare(latest(a))
+  })
+  return fields.slice(0, 2).map((id) => {
+    const candidates = byMetric(r, id)
+    const test =
+      candidates.find((t) => t.date === candidates[0].date && ['5600 K', '5500 K'].includes(t.label)) ??
+      candidates[0]
+    return { id, test }
+  })
+}
+export function csv(data: Run[]) {
+  const lines: (number | string)[][] = [
+    [
+      '型号',
+      '器材 ID',
+      '类别',
+      '日期',
+      '日期类型',
+      '批次',
+      '批次名',
+      '工况',
+      '参数',
+      '指标',
+      '值',
+      '单位',
+      '出处',
+      'BV',
+      '时间（秒）',
+      '原片链接',
+      '注释',
+    ],
+  ]
+  for (const r of data)
+    for (const t of r.tests) {
+      function add(name: string, n: number, unit: string) {
+        const d = t.source.devices.find(
+          (d) => d.id === r.id && t.runKey === t.source.bvid + '-' + d.batch,
+        )!
+        lines.push([
+          title(r),
+          r.id,
+          categories[r.category],
+          t.date,
+          d.measuredOn ? '实测' : '发布',
+          d.batch,
+          d.batchName ?? '',
+          t.label,
+          condition(t),
+          name,
+          n,
+          unit,
+          t.kind,
+          t.source.bvid,
+          t.at,
+          sourceURL(t.source, t.at),
+          t.note ?? '',
+        ])
+      }
+      for (const [id, n] of Object.entries(t.values)) add(metrics[id].name, n, metrics[id].unit)
+      t.roi?.forEach((n, j) =>
+        add(
+          'MTF50 第' +
+            (Math.floor(j / 20) + 1) +
+            '行' +
+            ((Math.floor(j / 4) % 5) + 1) +
+            '列 ' +
+            ['上', '左', '右', '下'][j % 4],
+          n,
+          'LW/PH',
+        ),
+      )
+    }
+  return (
+    '\ufeff' +
+    lines
+      .map((row) =>
+        row
+          .map((value) => {
+            let s = String(value)
+            if (typeof value === 'string' && /^\s*[=+@-]/.test(s)) s = "'" + s
+            return '"' + s.replaceAll('"', '""') + '"'
+          })
+          .join(','),
+      )
+      .join('\r\n')
+  )
+}

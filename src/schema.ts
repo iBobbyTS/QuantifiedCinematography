@@ -1,0 +1,77 @@
+import { z } from 'zod'
+
+export const categories = { camera: '相机与电影机', lens: '镜头', light: '灯光', phone: '手机' }
+export type Category = keyof typeof categories
+
+const text = z.string().trim().min(1)
+const slug = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/)
+const time = z.number().int().nonnegative()
+const measurement = z.strictObject({
+  at: time,
+  label: text,
+  conditions: z.record(text, text).optional(),
+  values: z.record(slug, z.number().finite()).refine((v) => Object.keys(v).length > 0),
+  roi: z.array(z.number().nonnegative()).length(60).optional(),
+  note: text.optional(),
+  kind: z.enum(['chart', 'voice', 'subtitle']).default('chart'),
+})
+const clip = z.strictObject({ at: time, text })
+const equipment = z.strictObject({
+  id: slug,
+  brand: text,
+  model: text,
+  category: z.enum(['camera', 'lens', 'light', 'phone']),
+  batch: z.number().int().positive().default(1),
+  measuredOn: z.iso.date().optional(),
+  batchName: text.optional(),
+  type: text,
+  aliases: z.array(text).optional(),
+  cover: time.optional(),
+  summary: text,
+  summaryAt: z.array(time).min(1).optional(),
+  measurements: z.array(measurement).min(1),
+  notes: z.array(clip).default([]),
+})
+export const videoSchema = z
+  .strictObject({
+    bvid: z.string().regex(/^BV[A-Za-z0-9]{10}$/),
+    title: text,
+    date: z.iso.date(),
+    duration: z.number().positive(),
+    category: z.enum(['camera', 'lens', 'light', 'phone']),
+    devices: z.array(equipment),
+    excluded: text.optional(),
+    excludedAt: time.optional(),
+  })
+  .superRefine((v, ctx) => {
+    const error = (message: string) => ctx.addIssue({ code: 'custom', message })
+    if (Boolean(v.excluded) !== (v.devices.length === 0))
+      error('Only videos without data need an exclusion reason')
+    if (v.excludedAt !== undefined && (!v.excluded || v.excludedAt >= v.duration))
+      error('Invalid exclusion timestamp')
+    const ids = new Set<string>()
+    for (const d of v.devices) {
+      if (ids.has(d.id + ':' + d.batch)) error('Duplicate device in video: ' + d.id)
+      ids.add(d.id + ':' + d.batch)
+      for (const t of [
+        d.cover,
+        ...(d.summaryAt ?? []),
+        ...d.measurements.map((x) => x.at),
+        ...d.notes.map((x) => x.at),
+      ]) {
+        if (t !== undefined && t >= v.duration) error('Time outside video: ' + t)
+      }
+    }
+  })
+export type Video = z.infer<typeof videoSchema>
+export type Device = z.infer<typeof equipment>
+export type Measurement = z.infer<typeof measurement>
+export type Test = Measurement & { source: Video; date: string; runKey: string; batchName?: string }
+export type Run = Omit<Device, 'measurements' | 'notes'> & {
+  source: Video
+  key: string
+  date: string
+  tests: Test[]
+  remarks: (z.infer<typeof clip> & { source: Video })[]
+}
+export type Item = Run & { runs: Run[] }

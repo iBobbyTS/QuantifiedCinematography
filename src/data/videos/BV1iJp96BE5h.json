@@ -1,0 +1,113 @@
+{
+  "bvid": "BV1iJp96BE5h",
+  "title": "小米 18 Pro Max ：传奇一瞬，它究竟能否让你回归影像初心？",
+  "date": "2026-10-12",
+  "duration": 1001.813,
+  "category": "phone",
+  "devices": [
+    {
+      "id": "xiaomi-18-pro-max",
+      "brand": "Xiaomi",
+      "model": "18 Pro Max",
+      "type": "影像手机",
+      "cover": 194,
+      "summary": "UltraRAW 的五组 ISO 中，ISO 400 的 SNR=2 读数最高，为 14 档。Mi-Log 视频在自动 ISO、自动快门且开启 LOFIC 的条件下为 12 档。",
+      "measurements": [
+        {
+          "at": 862,
+          "label": "ISO 50",
+          "values": {
+            "snr2": 13.1,
+            "snr1": 13.9,
+            "slope": 14
+          },
+          "conditions": {
+            "模式": "UltraRAW",
+            "ISO": "50"
+          }
+        },
+        {
+          "at": 862,
+          "label": "ISO 100",
+          "values": {
+            "snr2": 13.3,
+            "snr1": 14.1,
+            "slope": 14.7
+          },
+          "conditions": {
+            "模式": "UltraRAW",
+            "ISO": "100"
+          }
+        },
+        {
+          "at": 862,
+          "label": "ISO 200",
+          "values": {
+            "snr2": 13.7,
+            "snr1": 14.4,
+            "slope": 15.9
+          },
+          "conditions": {
+            "模式": "UltraRAW",
+            "ISO": "200"
+          }
+        },
+        {
+          "at": 862,
+          "label": "ISO 400",
+          "values": {
+            "snr2": 14,
+            "snr1": 14.5,
+            "slope": 15.3
+          },
+          "conditions": {
+            "模式": "UltraRAW",
+            "ISO": "400"
+          }
+        },
+        {
+          "at": 862,
+          "label": "ISO 800",
+          "values": {
+            "snr2": 13.6,
+            "snr1": 14.5,
+            "slope": 17.5
+          },
+          "conditions": {
+            "模式": "UltraRAW",
+            "ISO": "800"
+          }
+        },
+        {
+          "at": 862,
+          "label": "Mi-Log 视频",
+          "values": {
+            "snr2": 12,
+            "snr1": 13.6,
+            "slope": 15.1
+          },
+          "conditions": {
+            "ISO": "自动",
+            "快门": "自动",
+            "LOFIC": "开启"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 534,
+          "text": "相同照度的标板用于比较「传奇一瞬」两套处理流程的画面差异。"
+        },
+        {
+          "at": 782,
+          "text": "原片展示 1000 lx 下两档像素模式的线条细节。未从目视标板推算 MTF50。"
+        }
+      ],
+      "aliases": [
+        "小米",
+        "小米18ProMax"
+      ],
+      "category": "phone"
+    }
+  ]
+}

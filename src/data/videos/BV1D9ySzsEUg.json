@@ -1,0 +1,372 @@
+{
+  "bvid": "BV1D9ySzsEUg",
+  "title": "H.265 终于翻身？Nikon ZR 2.0 固件实测",
+  "date": "2026-11-23",
+  "duration": 746.816,
+  "category": "camera",
+  "devices": [
+    {
+      "id": "nikon-zr",
+      "brand": "Nikon",
+      "model": "ZR",
+      "type": "全画幅电影机",
+      "cover": 614,
+      "summary": "固件 2.0 测试覆盖多种编码与降噪等级。建议先选择相同基准 ISO 和分辨率，再对比不同处理方式的读数。",
+      "measurements": [
+        {
+          "at": 158,
+          "label": "4K H.265 Red Log3G10 · 关",
+          "values": {
+            "snr2": 12.1,
+            "snr1": 13.5,
+            "slope": 15.1
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "降噪": "关"
+          }
+        },
+        {
+          "at": 158,
+          "label": "4K R3D NE · 关",
+          "values": {
+            "snr2": 12.7,
+            "snr1": 13.8,
+            "slope": 14.9
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "降噪": "关"
+          }
+        },
+        {
+          "at": 146,
+          "label": "5.3K H.265 Red Log3G10 · 关",
+          "values": {
+            "snr2": 11.7,
+            "snr1": 13.1,
+            "slope": 15.5
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "降噪": "关"
+          }
+        },
+        {
+          "at": 146,
+          "label": "6K R3D NE · 关",
+          "values": {
+            "snr2": 11.7,
+            "snr1": 12.8,
+            "slope": 14.7
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "降噪": "关"
+          }
+        },
+        {
+          "at": 98,
+          "label": "5.3K H.265 N-Log · 关",
+          "values": {
+            "snr2": 11.4,
+            "snr1": 13,
+            "slope": 14.2
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "降噪": "关"
+          }
+        },
+        {
+          "at": 98,
+          "label": "6K NRAW N-Log",
+          "values": {
+            "snr2": 9.87,
+            "snr1": 11.1,
+            "slope": 13.4
+          },
+          "conditions": {
+            "基准 ISO": "800"
+          }
+        },
+        {
+          "at": 107,
+          "label": "4K H.265 N-Log · 关",
+          "values": {
+            "snr2": 12,
+            "snr1": 13.6,
+            "slope": 14.6
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "降噪": "关"
+          }
+        },
+        {
+          "at": 107,
+          "label": "4K NRAW N-Log",
+          "values": {
+            "snr2": 11.2,
+            "snr1": 12.5,
+            "slope": 14
+          },
+          "conditions": {
+            "基准 ISO": "800"
+          }
+        },
+        {
+          "at": 230,
+          "label": "4K H.265 Red Log3G10 · 低",
+          "values": {
+            "snr2": 12.3,
+            "snr1": 13.6,
+            "slope": 14.9
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "降噪": "低"
+          }
+        },
+        {
+          "at": 230,
+          "label": "4K H.265 Red Log3G10 · 标准",
+          "values": {
+            "snr2": 12.5,
+            "snr1": 13.7,
+            "slope": 15.1
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "降噪": "标准"
+          }
+        },
+        {
+          "at": 230,
+          "label": "4K H.265 Red Log3G10 · 高",
+          "values": {
+            "snr2": 12.6,
+            "snr1": 13.8,
+            "slope": 15.3
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "降噪": "高"
+          }
+        },
+        {
+          "at": 254,
+          "label": "4K H.265 Red Log3G10 · 低",
+          "values": {
+            "snr2": 11.8,
+            "snr1": 13.2,
+            "slope": 15.1
+          },
+          "conditions": {
+            "基准 ISO": "6400",
+            "降噪": "低"
+          }
+        },
+        {
+          "at": 254,
+          "label": "4K H.265 Red Log3G10 · 标准",
+          "values": {
+            "snr2": 12.4,
+            "snr1": 13.8,
+            "slope": 15.1
+          },
+          "conditions": {
+            "基准 ISO": "6400",
+            "降噪": "标准"
+          }
+        },
+        {
+          "at": 254,
+          "label": "4K H.265 Red Log3G10 · 高",
+          "values": {
+            "snr2": 12.8,
+            "snr1": 13.8,
+            "slope": 15.3
+          },
+          "conditions": {
+            "基准 ISO": "6400",
+            "降噪": "高"
+          }
+        },
+        {
+          "at": 299,
+          "label": "5.3K H.265 N-Log · 低",
+          "values": {
+            "snr2": 12.3,
+            "snr1": 13.6,
+            "slope": 14.7
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "降噪": "低"
+          }
+        },
+        {
+          "at": 299,
+          "label": "5.3K H.265 N-Log · 标准",
+          "values": {
+            "snr2": 12.9,
+            "snr1": 14.1,
+            "slope": 15.3
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "降噪": "标准"
+          }
+        },
+        {
+          "at": 299,
+          "label": "5.3K H.265 N-Log · 高",
+          "values": {
+            "snr2": 13,
+            "snr1": 14.2,
+            "slope": 15.1
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "降噪": "高"
+          }
+        },
+        {
+          "at": 306,
+          "label": "4K H.265 N-Log · 低",
+          "values": {
+            "snr2": 12.8,
+            "snr1": 14,
+            "slope": 15.1
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "降噪": "低"
+          }
+        },
+        {
+          "at": 306,
+          "label": "4K H.265 N-Log · 标准",
+          "values": {
+            "snr2": 13.8,
+            "snr1": 14.8,
+            "slope": 15.3
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "降噪": "标准"
+          }
+        },
+        {
+          "at": 306,
+          "label": "4K H.265 N-Log · 高",
+          "values": {
+            "snr2": 13.9,
+            "snr1": 14.9,
+            "slope": 15.1
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "降噪": "高"
+          }
+        },
+        {
+          "at": 310,
+          "label": "5.3K H.265 N-Log · 低",
+          "values": {
+            "snr2": 12,
+            "snr1": 13.4,
+            "slope": 14.6
+          },
+          "conditions": {
+            "基准 ISO": "6400",
+            "降噪": "低"
+          }
+        },
+        {
+          "at": 310,
+          "label": "5.3K H.265 N-Log · 标准",
+          "values": {
+            "snr2": 12.4,
+            "snr1": 13.9,
+            "slope": 15.3
+          },
+          "conditions": {
+            "基准 ISO": "6400",
+            "降噪": "标准"
+          }
+        },
+        {
+          "at": 310,
+          "label": "5.3K H.265 N-Log · 高",
+          "values": {
+            "snr2": 12.7,
+            "snr1": 14.1,
+            "slope": 15.7
+          },
+          "conditions": {
+            "基准 ISO": "6400",
+            "降噪": "高"
+          }
+        },
+        {
+          "at": 314,
+          "label": "4K H.265 N-Log · 低",
+          "values": {
+            "snr2": 12.2,
+            "snr1": 13.5,
+            "slope": 15.5
+          },
+          "conditions": {
+            "基准 ISO": "6400",
+            "降噪": "低"
+          }
+        },
+        {
+          "at": 314,
+          "label": "4K H.265 N-Log · 标准",
+          "values": {
+            "snr2": 13.4,
+            "snr1": 14.4,
+            "slope": 15.1
+          },
+          "conditions": {
+            "基准 ISO": "6400",
+            "降噪": "标准"
+          }
+        },
+        {
+          "at": 314,
+          "label": "4K H.265 N-Log · 高",
+          "values": {
+            "snr2": 13.8,
+            "snr1": 14.8,
+            "slope": 15.1
+          },
+          "conditions": {
+            "基准 ISO": "6400",
+            "降噪": "高"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 482,
+          "text": "可回看欠曝拉回后的画面，检查降噪对纹理的影响。"
+        }
+      ],
+      "aliases": [
+        "尼康",
+        "ZR 2.0"
+      ],
+      "batchName": "固件 2.0",
+      "category": "camera",
+      "summaryAt": [
+        158,
+        230,
+        254
+      ]
+    }
+  ]
+}

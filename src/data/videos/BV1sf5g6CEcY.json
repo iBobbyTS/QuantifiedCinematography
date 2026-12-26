@@ -1,0 +1,5469 @@
+{
+  "bvid": "BV1sf5g6CEcY",
+  "title": "ARRI Omnibar 评测：百年大厂+中国制造=版本答案？",
+  "date": "2026-05-13",
+  "duration": 983.082,
+  "category": "light",
+  "devices": [
+    {
+      "id": "arri-omnibar",
+      "brand": "ARRI",
+      "model": "Omnibar",
+      "type": "全彩 LED 棒灯",
+      "cover": 18,
+      "summary": "在 5500 K 设定下，无附件、弧形、平板和增亮附件的照度分别为 1510、903、811 和 1380 lx。原片照度图未标注距离，建议只比较同一张图中的附件。",
+      "measurements": [
+        {
+          "at": 172,
+          "label": "1700 K",
+          "values": {
+            "lux": 642
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 172,
+          "label": "1700 K",
+          "values": {
+            "lux": 388
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 172,
+          "label": "1700 K",
+          "values": {
+            "lux": 347
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 172,
+          "label": "1700 K",
+          "values": {
+            "lux": 587
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 172,
+          "label": "2500 K",
+          "values": {
+            "lux": 1220
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 172,
+          "label": "2500 K",
+          "values": {
+            "lux": 729
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 172,
+          "label": "2500 K",
+          "values": {
+            "lux": 652
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 172,
+          "label": "2500 K",
+          "values": {
+            "lux": 1100
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 172,
+          "label": "3200 K",
+          "values": {
+            "lux": 1380
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 172,
+          "label": "3200 K",
+          "values": {
+            "lux": 826
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 172,
+          "label": "3200 K",
+          "values": {
+            "lux": 740
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 172,
+          "label": "3200 K",
+          "values": {
+            "lux": 1250
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 172,
+          "label": "4300 K",
+          "values": {
+            "lux": 1480
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 172,
+          "label": "4300 K",
+          "values": {
+            "lux": 887
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 172,
+          "label": "4300 K",
+          "values": {
+            "lux": 796
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 172,
+          "label": "4300 K",
+          "values": {
+            "lux": 1350
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 172,
+          "label": "5500 K",
+          "values": {
+            "lux": 1510
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 172,
+          "label": "5500 K",
+          "values": {
+            "lux": 903
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 172,
+          "label": "5500 K",
+          "values": {
+            "lux": 811
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 172,
+          "label": "5500 K",
+          "values": {
+            "lux": 1380
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 172,
+          "label": "6500 K",
+          "values": {
+            "lux": 1510
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 172,
+          "label": "6500 K",
+          "values": {
+            "lux": 906
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 172,
+          "label": "6500 K",
+          "values": {
+            "lux": 815
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 172,
+          "label": "6500 K",
+          "values": {
+            "lux": 1390
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 172,
+          "label": "7500 K",
+          "values": {
+            "lux": 1500
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 172,
+          "label": "7500 K",
+          "values": {
+            "lux": 903
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 172,
+          "label": "7500 K",
+          "values": {
+            "lux": 813
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 172,
+          "label": "7500 K",
+          "values": {
+            "lux": 1390
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 172,
+          "label": "10000 K",
+          "values": {
+            "lux": 1470
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 172,
+          "label": "10000 K",
+          "values": {
+            "lux": 887
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 172,
+          "label": "10000 K",
+          "values": {
+            "lux": 800
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 172,
+          "label": "10000 K",
+          "values": {
+            "lux": 1370
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 172,
+          "label": "20000 K",
+          "values": {
+            "lux": 1380
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 172,
+          "label": "20000 K",
+          "values": {
+            "lux": 845
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 172,
+          "label": "20000 K",
+          "values": {
+            "lux": 763
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 172,
+          "label": "20000 K",
+          "values": {
+            "lux": 1300
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 174,
+          "label": "1700 / 2000 K",
+          "values": {
+            "lux": 347
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "模式": "Boost"
+          },
+          "note": "横轴首组标为 1700 / 2000，按原片保留双标注。"
+        },
+        {
+          "at": 174,
+          "label": "2500 K",
+          "values": {
+            "lux": 664
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "模式": "Boost"
+          }
+        },
+        {
+          "at": 174,
+          "label": "3200 K",
+          "values": {
+            "lux": 921
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "模式": "Boost"
+          }
+        },
+        {
+          "at": 174,
+          "label": "4300 K",
+          "values": {
+            "lux": 888
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "模式": "Boost"
+          }
+        },
+        {
+          "at": 174,
+          "label": "5500 K",
+          "values": {
+            "lux": 829
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "模式": "Boost"
+          }
+        },
+        {
+          "at": 174,
+          "label": "6500 K",
+          "values": {
+            "lux": 835
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "模式": "Boost"
+          }
+        },
+        {
+          "at": 174,
+          "label": "7500 K",
+          "values": {
+            "lux": 876
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "模式": "Boost"
+          }
+        },
+        {
+          "at": 174,
+          "label": "10000 K",
+          "values": {
+            "lux": 975
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "模式": "Boost"
+          }
+        },
+        {
+          "at": 174,
+          "label": "20000 K",
+          "values": {
+            "lux": 950
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "模式": "Boost"
+          }
+        },
+        {
+          "at": 296,
+          "label": "1700 K",
+          "values": {
+            "ra": 90.6
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 296,
+          "label": "1700 K",
+          "values": {
+            "ra": 89.9
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 296,
+          "label": "1700 K",
+          "values": {
+            "ra": 89.2
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 296,
+          "label": "1700 K",
+          "values": {
+            "ra": 89.8
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 296,
+          "label": "2500 K",
+          "values": {
+            "ra": 95.7
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 296,
+          "label": "2500 K",
+          "values": {
+            "ra": 95.3
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 296,
+          "label": "2500 K",
+          "values": {
+            "ra": 94.6
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 296,
+          "label": "2500 K",
+          "values": {
+            "ra": 95.2
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 296,
+          "label": "3200 K",
+          "values": {
+            "ra": 97.4
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 296,
+          "label": "3200 K",
+          "values": {
+            "ra": 97.1
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 296,
+          "label": "3200 K",
+          "values": {
+            "ra": 96.3
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 296,
+          "label": "3200 K",
+          "values": {
+            "ra": 96.9
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 296,
+          "label": "4300 K",
+          "values": {
+            "ra": 98
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 296,
+          "label": "4300 K",
+          "values": {
+            "ra": 97.7
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 296,
+          "label": "4300 K",
+          "values": {
+            "ra": 97.2
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 296,
+          "label": "4300 K",
+          "values": {
+            "ra": 97.6
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 296,
+          "label": "5500 K",
+          "values": {
+            "ra": 97.4
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 296,
+          "label": "5500 K",
+          "values": {
+            "ra": 97.2
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 296,
+          "label": "5500 K",
+          "values": {
+            "ra": 96.8
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 296,
+          "label": "5500 K",
+          "values": {
+            "ra": 97.2
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 296,
+          "label": "6500 K",
+          "values": {
+            "ra": 96.8
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 296,
+          "label": "6500 K",
+          "values": {
+            "ra": 96.7
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 296,
+          "label": "6500 K",
+          "values": {
+            "ra": 96.3
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 296,
+          "label": "6500 K",
+          "values": {
+            "ra": 96.6
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 296,
+          "label": "7500 K",
+          "values": {
+            "ra": 96.3
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 296,
+          "label": "7500 K",
+          "values": {
+            "ra": 96.1
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 296,
+          "label": "7500 K",
+          "values": {
+            "ra": 95.8
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 296,
+          "label": "7500 K",
+          "values": {
+            "ra": 96.1
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 296,
+          "label": "10000 K",
+          "values": {
+            "ra": 95.2
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 296,
+          "label": "10000 K",
+          "values": {
+            "ra": 95.1
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 296,
+          "label": "10000 K",
+          "values": {
+            "ra": 95
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 296,
+          "label": "10000 K",
+          "values": {
+            "ra": 95.1
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 296,
+          "label": "20000 K",
+          "values": {
+            "ra": 93.3
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 296,
+          "label": "20000 K",
+          "values": {
+            "ra": 93.2
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 296,
+          "label": "20000 K",
+          "values": {
+            "ra": 93.2
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 296,
+          "label": "20000 K",
+          "values": {
+            "ra": 93.3
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 300,
+          "label": "1700 K",
+          "values": {
+            "r9": 88.5
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 300,
+          "label": "1700 K",
+          "values": {
+            "r9": 93.5
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 300,
+          "label": "1700 K",
+          "values": {
+            "r9": 96.4
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 300,
+          "label": "1700 K",
+          "values": {
+            "r9": 94.3
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 300,
+          "label": "2500 K",
+          "values": {
+            "r9": 94.8
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 300,
+          "label": "2500 K",
+          "values": {
+            "r9": 97.6
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 300,
+          "label": "2500 K",
+          "values": {
+            "r9": 97
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 300,
+          "label": "2500 K",
+          "values": {
+            "r9": 98.2
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 300,
+          "label": "3200 K",
+          "values": {
+            "r9": 94.9
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 300,
+          "label": "3200 K",
+          "values": {
+            "r9": 98.3
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 300,
+          "label": "3200 K",
+          "values": {
+            "r9": 96.1
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 300,
+          "label": "3200 K",
+          "values": {
+            "r9": 98.6
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 300,
+          "label": "4300 K",
+          "values": {
+            "r9": 94.5
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 300,
+          "label": "4300 K",
+          "values": {
+            "r9": 98.2
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 300,
+          "label": "4300 K",
+          "values": {
+            "r9": 94.3
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 300,
+          "label": "4300 K",
+          "values": {
+            "r9": 97.5
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 300,
+          "label": "5500 K",
+          "values": {
+            "r9": 95.5
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 300,
+          "label": "5500 K",
+          "values": {
+            "r9": 96.3
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 300,
+          "label": "5500 K",
+          "values": {
+            "r9": 91.4
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 300,
+          "label": "5500 K",
+          "values": {
+            "r9": 95.1
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 300,
+          "label": "6500 K",
+          "values": {
+            "r9": 95.7
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 300,
+          "label": "6500 K",
+          "values": {
+            "r9": 95.1
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 300,
+          "label": "6500 K",
+          "values": {
+            "r9": 90.5
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 300,
+          "label": "6500 K",
+          "values": {
+            "r9": 93.2
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 300,
+          "label": "7500 K",
+          "values": {
+            "r9": 95.5
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 300,
+          "label": "7500 K",
+          "values": {
+            "r9": 94.6
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 300,
+          "label": "7500 K",
+          "values": {
+            "r9": 90.3
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 300,
+          "label": "7500 K",
+          "values": {
+            "r9": 92.6
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 300,
+          "label": "10000 K",
+          "values": {
+            "r9": 94.9
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 300,
+          "label": "10000 K",
+          "values": {
+            "r9": 93.8
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 300,
+          "label": "10000 K",
+          "values": {
+            "r9": 90.4
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 300,
+          "label": "10000 K",
+          "values": {
+            "r9": 91.3
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 300,
+          "label": "20000 K",
+          "values": {
+            "r9": 93.1
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 300,
+          "label": "20000 K",
+          "values": {
+            "r9": 91.7
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 300,
+          "label": "20000 K",
+          "values": {
+            "r9": 89.1
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 300,
+          "label": "20000 K",
+          "values": {
+            "r9": 88.4
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 322,
+          "label": "1700 K",
+          "values": {
+            "tm30rf": 89
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 322,
+          "label": "1700 K",
+          "values": {
+            "tm30rf": 89
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 322,
+          "label": "1700 K",
+          "values": {
+            "tm30rf": 88
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 322,
+          "label": "1700 K",
+          "values": {
+            "tm30rf": 88
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 322,
+          "label": "2500 K",
+          "values": {
+            "tm30rf": 95
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 322,
+          "label": "2500 K",
+          "values": {
+            "tm30rf": 95
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 322,
+          "label": "2500 K",
+          "values": {
+            "tm30rf": 94
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 322,
+          "label": "2500 K",
+          "values": {
+            "tm30rf": 94
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 322,
+          "label": "3200 K",
+          "values": {
+            "tm30rf": 95
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 322,
+          "label": "3200 K",
+          "values": {
+            "tm30rf": 95
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 322,
+          "label": "3200 K",
+          "values": {
+            "tm30rf": 95
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 322,
+          "label": "3200 K",
+          "values": {
+            "tm30rf": 95
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 322,
+          "label": "4300 K",
+          "values": {
+            "tm30rf": 93
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 322,
+          "label": "4300 K",
+          "values": {
+            "tm30rf": 93
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 322,
+          "label": "4300 K",
+          "values": {
+            "tm30rf": 94
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 322,
+          "label": "4300 K",
+          "values": {
+            "tm30rf": 93
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 322,
+          "label": "5500 K",
+          "values": {
+            "tm30rf": 92
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 322,
+          "label": "5500 K",
+          "values": {
+            "tm30rf": 93
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 322,
+          "label": "5500 K",
+          "values": {
+            "tm30rf": 93
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 322,
+          "label": "5500 K",
+          "values": {
+            "tm30rf": 93
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 322,
+          "label": "6500 K",
+          "values": {
+            "tm30rf": 91
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 322,
+          "label": "6500 K",
+          "values": {
+            "tm30rf": 91
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 322,
+          "label": "6500 K",
+          "values": {
+            "tm30rf": 91
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 322,
+          "label": "6500 K",
+          "values": {
+            "tm30rf": 92
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 322,
+          "label": "7500 K",
+          "values": {
+            "tm30rf": 90
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 322,
+          "label": "7500 K",
+          "values": {
+            "tm30rf": 89
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 322,
+          "label": "7500 K",
+          "values": {
+            "tm30rf": 90
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 322,
+          "label": "7500 K",
+          "values": {
+            "tm30rf": 91
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 322,
+          "label": "10000 K",
+          "values": {
+            "tm30rf": 89
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 322,
+          "label": "10000 K",
+          "values": {
+            "tm30rf": 89
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 322,
+          "label": "10000 K",
+          "values": {
+            "tm30rf": 89
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 322,
+          "label": "10000 K",
+          "values": {
+            "tm30rf": 89
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 322,
+          "label": "20000 K",
+          "values": {
+            "tm30rf": 86
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 322,
+          "label": "20000 K",
+          "values": {
+            "tm30rf": 87
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 328,
+          "label": "1700 K",
+          "values": {
+            "tm30rg": 103
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 328,
+          "label": "1700 K",
+          "values": {
+            "tm30rg": 101
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 328,
+          "label": "1700 K",
+          "values": {
+            "tm30rg": 102
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 328,
+          "label": "1700 K",
+          "values": {
+            "tm30rg": 99
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 328,
+          "label": "2500 K",
+          "values": {
+            "tm30rg": 103
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 328,
+          "label": "2500 K",
+          "values": {
+            "tm30rg": 103
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 328,
+          "label": "2500 K",
+          "values": {
+            "tm30rg": 103
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 328,
+          "label": "2500 K",
+          "values": {
+            "tm30rg": 102
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 328,
+          "label": "3200 K",
+          "values": {
+            "tm30rg": 102
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 328,
+          "label": "3200 K",
+          "values": {
+            "tm30rg": 102
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 328,
+          "label": "3200 K",
+          "values": {
+            "tm30rg": 102
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 328,
+          "label": "3200 K",
+          "values": {
+            "tm30rg": 102
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 328,
+          "label": "4300 K",
+          "values": {
+            "tm30rg": 101
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 328,
+          "label": "4300 K",
+          "values": {
+            "tm30rg": 101
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 328,
+          "label": "4300 K",
+          "values": {
+            "tm30rg": 102
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 328,
+          "label": "4300 K",
+          "values": {
+            "tm30rg": 101
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 328,
+          "label": "5500 K",
+          "values": {
+            "tm30rg": 101
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 328,
+          "label": "5500 K",
+          "values": {
+            "tm30rg": 101
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 328,
+          "label": "5500 K",
+          "values": {
+            "tm30rg": 101
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 328,
+          "label": "5500 K",
+          "values": {
+            "tm30rg": 101
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 328,
+          "label": "6500 K",
+          "values": {
+            "tm30rg": 100
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 328,
+          "label": "6500 K",
+          "values": {
+            "tm30rg": 100
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 328,
+          "label": "6500 K",
+          "values": {
+            "tm30rg": 100
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 328,
+          "label": "6500 K",
+          "values": {
+            "tm30rg": 100
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 328,
+          "label": "7500 K",
+          "values": {
+            "tm30rg": 99
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 328,
+          "label": "7500 K",
+          "values": {
+            "tm30rg": 100
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 328,
+          "label": "7500 K",
+          "values": {
+            "tm30rg": 100
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 328,
+          "label": "7500 K",
+          "values": {
+            "tm30rg": 100
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 328,
+          "label": "10000 K",
+          "values": {
+            "tm30rg": 98
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 328,
+          "label": "10000 K",
+          "values": {
+            "tm30rg": 98
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 328,
+          "label": "10000 K",
+          "values": {
+            "tm30rg": 98
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 328,
+          "label": "10000 K",
+          "values": {
+            "tm30rg": 99
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 328,
+          "label": "20000 K",
+          "values": {
+            "tm30rg": 97
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 328,
+          "label": "20000 K",
+          "values": {
+            "tm30rg": 98
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 349,
+          "label": "1700 K",
+          "values": {
+            "cctoffset": 19
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 349,
+          "label": "1700 K",
+          "values": {
+            "cctoffset": 21
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 349,
+          "label": "1700 K",
+          "values": {
+            "cctoffset": 24
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 349,
+          "label": "1700 K",
+          "values": {
+            "cctoffset": 18
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 349,
+          "label": "2500 K",
+          "values": {
+            "cctoffset": 50
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 349,
+          "label": "2500 K",
+          "values": {
+            "cctoffset": 19
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 349,
+          "label": "2500 K",
+          "values": {
+            "cctoffset": 27
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 349,
+          "label": "2500 K",
+          "values": {
+            "cctoffset": 8
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 349,
+          "label": "3200 K",
+          "values": {
+            "cctoffset": 79
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 349,
+          "label": "3200 K",
+          "values": {
+            "cctoffset": 43
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 349,
+          "label": "3200 K",
+          "values": {
+            "cctoffset": 66
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 349,
+          "label": "3200 K",
+          "values": {
+            "cctoffset": 25
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 349,
+          "label": "4300 K",
+          "values": {
+            "cctoffset": 104
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 349,
+          "label": "4300 K",
+          "values": {
+            "cctoffset": 83
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 349,
+          "label": "4300 K",
+          "values": {
+            "cctoffset": 135
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 349,
+          "label": "4300 K",
+          "values": {
+            "cctoffset": 27
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 349,
+          "label": "5500 K",
+          "values": {
+            "cctoffset": 79
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 349,
+          "label": "5500 K",
+          "values": {
+            "cctoffset": 93
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 349,
+          "label": "5500 K",
+          "values": {
+            "cctoffset": 187
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 349,
+          "label": "5500 K",
+          "values": {
+            "cctoffset": -21
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 349,
+          "label": "6500 K",
+          "values": {
+            "cctoffset": -1
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 349,
+          "label": "6500 K",
+          "values": {
+            "cctoffset": 64
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 349,
+          "label": "6500 K",
+          "values": {
+            "cctoffset": 201
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 349,
+          "label": "6500 K",
+          "values": {
+            "cctoffset": -101
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 349,
+          "label": "7500 K",
+          "values": {
+            "cctoffset": -85
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 349,
+          "label": "7500 K",
+          "values": {
+            "cctoffset": 52
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 349,
+          "label": "7500 K",
+          "values": {
+            "cctoffset": 230
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 349,
+          "label": "7500 K",
+          "values": {
+            "cctoffset": -186
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 349,
+          "label": "10000 K",
+          "values": {
+            "cctoffset": -330
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 349,
+          "label": "10000 K",
+          "values": {
+            "cctoffset": 10
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 349,
+          "label": "10000 K",
+          "values": {
+            "cctoffset": 354
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 349,
+          "label": "10000 K",
+          "values": {
+            "cctoffset": -452
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 349,
+          "label": "20000 K",
+          "values": {
+            "cctoffset": -351
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 349,
+          "label": "20000 K",
+          "values": {
+            "cctoffset": 1505
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 349,
+          "label": "20000 K",
+          "values": {
+            "cctoffset": 3416
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 349,
+          "label": "20000 K",
+          "values": {
+            "cctoffset": -1176
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 362,
+          "label": "2500 K",
+          "values": {
+            "duv": -0.001
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 362,
+          "label": "2500 K",
+          "values": {
+            "duv": -0.0007
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 362,
+          "label": "2500 K",
+          "values": {
+            "duv": -0.0008
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 362,
+          "label": "2500 K",
+          "values": {
+            "duv": -0.0005
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 362,
+          "label": "3200 K",
+          "values": {
+            "duv": -0.0006
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 362,
+          "label": "3200 K",
+          "values": {
+            "duv": -0.0008
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 362,
+          "label": "3200 K",
+          "values": {
+            "duv": -0.001
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 362,
+          "label": "3200 K",
+          "values": {
+            "duv": -0.0004
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 362,
+          "label": "4300 K",
+          "values": {
+            "duv": -0.0001
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 362,
+          "label": "4300 K",
+          "values": {
+            "duv": -0.0008
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 362,
+          "label": "4300 K",
+          "values": {
+            "duv": -0.0009
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 362,
+          "label": "4300 K",
+          "values": {
+            "duv": -0.0006
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 362,
+          "label": "5500 K",
+          "values": {
+            "duv": 0.0001
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 362,
+          "label": "5500 K",
+          "values": {
+            "duv": -0.0007
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 362,
+          "label": "5500 K",
+          "values": {
+            "duv": -0.0008
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 362,
+          "label": "5500 K",
+          "values": {
+            "duv": -0.0006
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 362,
+          "label": "6500 K",
+          "values": {
+            "duv": 0.0002
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 362,
+          "label": "6500 K",
+          "values": {
+            "duv": -0.0005
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 362,
+          "label": "6500 K",
+          "values": {
+            "duv": -0.0006
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 362,
+          "label": "6500 K",
+          "values": {
+            "duv": -0.0005
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 444,
+          "label": "3200 K",
+          "values": {
+            "ssi": 82
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 444,
+          "label": "3200 K",
+          "values": {
+            "ssi": 83
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 444,
+          "label": "3200 K",
+          "values": {
+            "ssi": 83
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 444,
+          "label": "3200 K",
+          "values": {
+            "ssi": 83
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 444,
+          "label": "5500 K",
+          "values": {
+            "ssi": 70
+          },
+          "conditions": {
+            "附件": "无附件"
+          }
+        },
+        {
+          "at": 444,
+          "label": "5500 K",
+          "values": {
+            "ssi": 70
+          },
+          "conditions": {
+            "附件": "弧形附件"
+          }
+        },
+        {
+          "at": 444,
+          "label": "5500 K",
+          "values": {
+            "ssi": 70
+          },
+          "conditions": {
+            "附件": "平板附件"
+          }
+        },
+        {
+          "at": 444,
+          "label": "5500 K",
+          "values": {
+            "ssi": 71
+          },
+          "conditions": {
+            "附件": "增亮附件"
+          }
+        },
+        {
+          "at": 604,
+          "label": "10%",
+          "values": {
+            "dimlux": 14.7
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 604,
+          "label": "10%",
+          "values": {
+            "dimlux": 8.8
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 604,
+          "label": "10%",
+          "values": {
+            "dimlux": 7.8
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 604,
+          "label": "10%",
+          "values": {
+            "dimlux": 13.3
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 604,
+          "label": "20%",
+          "values": {
+            "dimlux": 51.2
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 604,
+          "label": "20%",
+          "values": {
+            "dimlux": 30.6
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 604,
+          "label": "20%",
+          "values": {
+            "dimlux": 27.5
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 604,
+          "label": "20%",
+          "values": {
+            "dimlux": 46.5
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 604,
+          "label": "30%",
+          "values": {
+            "dimlux": 113
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 604,
+          "label": "30%",
+          "values": {
+            "dimlux": 67.1
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 604,
+          "label": "30%",
+          "values": {
+            "dimlux": 60.2
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 604,
+          "label": "30%",
+          "values": {
+            "dimlux": 102
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 604,
+          "label": "40%",
+          "values": {
+            "dimlux": 208
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 604,
+          "label": "40%",
+          "values": {
+            "dimlux": 124
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 604,
+          "label": "40%",
+          "values": {
+            "dimlux": 111
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 604,
+          "label": "40%",
+          "values": {
+            "dimlux": 189
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 604,
+          "label": "50%",
+          "values": {
+            "dimlux": 341
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 604,
+          "label": "50%",
+          "values": {
+            "dimlux": 203
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 604,
+          "label": "50%",
+          "values": {
+            "dimlux": 182
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 604,
+          "label": "50%",
+          "values": {
+            "dimlux": 309
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 604,
+          "label": "60%",
+          "values": {
+            "dimlux": 522
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 604,
+          "label": "60%",
+          "values": {
+            "dimlux": 312
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 604,
+          "label": "60%",
+          "values": {
+            "dimlux": 279
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 604,
+          "label": "60%",
+          "values": {
+            "dimlux": 474
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 604,
+          "label": "70%",
+          "values": {
+            "dimlux": 758
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 604,
+          "label": "70%",
+          "values": {
+            "dimlux": 453
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 604,
+          "label": "70%",
+          "values": {
+            "dimlux": 406
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 604,
+          "label": "70%",
+          "values": {
+            "dimlux": 687
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 604,
+          "label": "80%",
+          "values": {
+            "dimlux": 1050
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 604,
+          "label": "80%",
+          "values": {
+            "dimlux": 628
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 604,
+          "label": "80%",
+          "values": {
+            "dimlux": 563
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 604,
+          "label": "80%",
+          "values": {
+            "dimlux": 956
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 604,
+          "label": "90%",
+          "values": {
+            "dimlux": 1390
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 604,
+          "label": "90%",
+          "values": {
+            "dimlux": 828
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 604,
+          "label": "90%",
+          "values": {
+            "dimlux": 742
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 604,
+          "label": "90%",
+          "values": {
+            "dimlux": 1250
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 604,
+          "label": "100%",
+          "values": {
+            "dimlux": 1380
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 604,
+          "label": "100%",
+          "values": {
+            "dimlux": 828
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 604,
+          "label": "100%",
+          "values": {
+            "dimlux": 742
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 604,
+          "label": "100%",
+          "values": {
+            "dimlux": 1250
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "10%",
+          "values": {
+            "dimlux": 12.7
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "10%",
+          "values": {
+            "dimlux": 7.6
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "10%",
+          "values": {
+            "dimlux": 6.8
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "10%",
+          "values": {
+            "dimlux": 11.6
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "20%",
+          "values": {
+            "dimlux": 42.8
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "20%",
+          "values": {
+            "dimlux": 25.7
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "20%",
+          "values": {
+            "dimlux": 23
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "20%",
+          "values": {
+            "dimlux": 39.3
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "30%",
+          "values": {
+            "dimlux": 93.4
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "30%",
+          "values": {
+            "dimlux": 56
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "30%",
+          "values": {
+            "dimlux": 50.3
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "30%",
+          "values": {
+            "dimlux": 85.5
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "40%",
+          "values": {
+            "dimlux": 172
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "40%",
+          "values": {
+            "dimlux": 103
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "40%",
+          "values": {
+            "dimlux": 92.9
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "40%",
+          "values": {
+            "dimlux": 158
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "50%",
+          "values": {
+            "dimlux": 284
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "50%",
+          "values": {
+            "dimlux": 170
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "50%",
+          "values": {
+            "dimlux": 153
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "50%",
+          "values": {
+            "dimlux": 260
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "60%",
+          "values": {
+            "dimlux": 436
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "60%",
+          "values": {
+            "dimlux": 261
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "60%",
+          "values": {
+            "dimlux": 235
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "60%",
+          "values": {
+            "dimlux": 400
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "70%",
+          "values": {
+            "dimlux": 634
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "70%",
+          "values": {
+            "dimlux": 380
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "70%",
+          "values": {
+            "dimlux": 341
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "70%",
+          "values": {
+            "dimlux": 581
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "80%",
+          "values": {
+            "dimlux": 880
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "80%",
+          "values": {
+            "dimlux": 529
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "80%",
+          "values": {
+            "dimlux": 475
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "80%",
+          "values": {
+            "dimlux": 806
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "90%",
+          "values": {
+            "dimlux": 1190
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "90%",
+          "values": {
+            "dimlux": 709
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "90%",
+          "values": {
+            "dimlux": 639
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "90%",
+          "values": {
+            "dimlux": 1090
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "100%",
+          "values": {
+            "dimlux": 1510
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "100%",
+          "values": {
+            "dimlux": 906
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "100%",
+          "values": {
+            "dimlux": 813
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 616,
+          "label": "100%",
+          "values": {
+            "dimlux": 1390
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 607,
+          "label": "4%",
+          "values": {
+            "dimlux": 1.8
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 607,
+          "label": "5%",
+          "values": {
+            "dimlux": 2.5
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 607,
+          "label": "6%",
+          "values": {
+            "dimlux": 3.5
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 607,
+          "label": "7%",
+          "values": {
+            "dimlux": 4.6
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 607,
+          "label": "8%",
+          "values": {
+            "dimlux": 5.8
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 607,
+          "label": "9%",
+          "values": {
+            "dimlux": 7.1
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 607,
+          "label": "10%",
+          "values": {
+            "dimlux": 8.8
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 610,
+          "label": "4%",
+          "values": {
+            "dimlux": 1.6
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 610,
+          "label": "5%",
+          "values": {
+            "dimlux": 2.3
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 610,
+          "label": "6%",
+          "values": {
+            "dimlux": 3.1
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 610,
+          "label": "7%",
+          "values": {
+            "dimlux": 4.1
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 610,
+          "label": "8%",
+          "values": {
+            "dimlux": 5.1
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 610,
+          "label": "9%",
+          "values": {
+            "dimlux": 6.2
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 610,
+          "label": "10%",
+          "values": {
+            "dimlux": 7.6
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 731,
+          "label": "8%",
+          "values": {
+            "cctoffset": 38
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 731,
+          "label": "8%",
+          "values": {
+            "cctoffset": 22
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "3200 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 731,
+          "label": "9%",
+          "values": {
+            "cctoffset": 44
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 731,
+          "label": "9%",
+          "values": {
+            "cctoffset": 27
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "3200 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 731,
+          "label": "10%",
+          "values": {
+            "cctoffset": 64
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 731,
+          "label": "10%",
+          "values": {
+            "cctoffset": 45
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "3200 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 734,
+          "label": "6%",
+          "values": {
+            "duv": 0.0023
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "3200 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 734,
+          "label": "6%",
+          "values": {
+            "duv": 0.0018
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "3200 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 734,
+          "label": "7%",
+          "values": {
+            "duv": 0.0007
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "3200 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 734,
+          "label": "7%",
+          "values": {
+            "duv": 0.0005
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "3200 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 734,
+          "label": "8%",
+          "values": {
+            "duv": 0.0007
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "3200 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 734,
+          "label": "8%",
+          "values": {
+            "duv": 0.0003
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 734,
+          "label": "8%",
+          "values": {
+            "duv": 0.0011
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "3200 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 734,
+          "label": "8%",
+          "values": {
+            "duv": 0.0006
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "3200 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 734,
+          "label": "9%",
+          "values": {
+            "duv": -0.0012
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "3200 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 734,
+          "label": "9%",
+          "values": {
+            "duv": -0.002
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 734,
+          "label": "9%",
+          "values": {
+            "duv": -0.0011
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "3200 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 734,
+          "label": "9%",
+          "values": {
+            "duv": -0.0014
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "3200 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 734,
+          "label": "10%",
+          "values": {
+            "duv": -0.0011
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "3200 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 734,
+          "label": "10%",
+          "values": {
+            "duv": -0.0013
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 734,
+          "label": "10%",
+          "values": {
+            "duv": -0.0007
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "3200 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 734,
+          "label": "10%",
+          "values": {
+            "duv": -0.001
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "3200 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 738,
+          "label": "6%",
+          "values": {
+            "cctoffset": 70
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "5500 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 738,
+          "label": "7%",
+          "values": {
+            "cctoffset": -6
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "5500 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 738,
+          "label": "7%",
+          "values": {
+            "cctoffset": -34
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "5500 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 738,
+          "label": "8%",
+          "values": {
+            "cctoffset": 15
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "5500 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 738,
+          "label": "8%",
+          "values": {
+            "cctoffset": 40
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 738,
+          "label": "8%",
+          "values": {
+            "cctoffset": -55
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "5500 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 738,
+          "label": "9%",
+          "values": {
+            "cctoffset": -95
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "5500 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 738,
+          "label": "9%",
+          "values": {
+            "cctoffset": -71
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 738,
+          "label": "9%",
+          "values": {
+            "cctoffset": -60
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "5500 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 738,
+          "label": "9%",
+          "values": {
+            "cctoffset": -160
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "5500 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 738,
+          "label": "10%",
+          "values": {
+            "cctoffset": 87
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "5500 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 738,
+          "label": "10%",
+          "values": {
+            "cctoffset": 127
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 738,
+          "label": "10%",
+          "values": {
+            "cctoffset": 134
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "5500 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 738,
+          "label": "10%",
+          "values": {
+            "cctoffset": 8
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "5500 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 744,
+          "label": "6%",
+          "values": {
+            "duv": -0.0007
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "5500 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 744,
+          "label": "7%",
+          "values": {
+            "duv": -0.0011
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "5500 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 744,
+          "label": "7%",
+          "values": {
+            "duv": -0.0016
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "5500 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 744,
+          "label": "8%",
+          "values": {
+            "duv": -0.0016
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "5500 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 744,
+          "label": "8%",
+          "values": {
+            "duv": -0.0027
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 744,
+          "label": "8%",
+          "values": {
+            "duv": -0.0024
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "5500 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 744,
+          "label": "9%",
+          "values": {
+            "duv": -0.0005
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "5500 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 744,
+          "label": "9%",
+          "values": {
+            "duv": -0.0012
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 744,
+          "label": "9%",
+          "values": {
+            "duv": -0.0009
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "5500 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 744,
+          "label": "9%",
+          "values": {
+            "duv": -0.0011
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "5500 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 744,
+          "label": "10%",
+          "values": {
+            "duv": 0.0001
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "5500 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 744,
+          "label": "10%",
+          "values": {
+            "duv": -0.0007
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 744,
+          "label": "10%",
+          "values": {
+            "duv": -0.0006
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "5500 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 744,
+          "label": "10%",
+          "values": {
+            "duv": -0.0006
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "5500 K",
+            "区间": "低亮度"
+          }
+        },
+        {
+          "at": 750,
+          "label": "10%",
+          "values": {
+            "cctoffset": 54
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 750,
+          "label": "10%",
+          "values": {
+            "cctoffset": 48
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 750,
+          "label": "20%",
+          "values": {
+            "cctoffset": 79
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 750,
+          "label": "20%",
+          "values": {
+            "cctoffset": 105
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 750,
+          "label": "30%",
+          "values": {
+            "cctoffset": 61
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 750,
+          "label": "30%",
+          "values": {
+            "cctoffset": 77
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 750,
+          "label": "40%",
+          "values": {
+            "cctoffset": 67
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 750,
+          "label": "40%",
+          "values": {
+            "cctoffset": 84
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 750,
+          "label": "50%",
+          "values": {
+            "cctoffset": 54
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 750,
+          "label": "50%",
+          "values": {
+            "cctoffset": 73
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 750,
+          "label": "60%",
+          "values": {
+            "cctoffset": 57
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 750,
+          "label": "60%",
+          "values": {
+            "cctoffset": 78
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 750,
+          "label": "70%",
+          "values": {
+            "cctoffset": 51
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 750,
+          "label": "70%",
+          "values": {
+            "cctoffset": 73
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 750,
+          "label": "80%",
+          "values": {
+            "cctoffset": 53
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 750,
+          "label": "80%",
+          "values": {
+            "cctoffset": 74
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 750,
+          "label": "90%",
+          "values": {
+            "cctoffset": 46
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 750,
+          "label": "90%",
+          "values": {
+            "cctoffset": 71
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 750,
+          "label": "100%",
+          "values": {
+            "cctoffset": 44
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 750,
+          "label": "100%",
+          "values": {
+            "cctoffset": 68
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "10%",
+          "values": {
+            "duv": -0.0008
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "10%",
+          "values": {
+            "duv": -0.0015
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "10%",
+          "values": {
+            "duv": -0.0008
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "10%",
+          "values": {
+            "duv": -0.0013
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "20%",
+          "values": {
+            "duv": -0.0019
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "20%",
+          "values": {
+            "duv": -0.0027
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "20%",
+          "values": {
+            "duv": -0.003
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "20%",
+          "values": {
+            "duv": -0.0018
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "30%",
+          "values": {
+            "duv": -0.0017
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "30%",
+          "values": {
+            "duv": -0.0017
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "30%",
+          "values": {
+            "duv": -0.0017
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "30%",
+          "values": {
+            "duv": -0.0016
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "40%",
+          "values": {
+            "duv": -0.0013
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "40%",
+          "values": {
+            "duv": -0.0014
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "40%",
+          "values": {
+            "duv": -0.0015
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "40%",
+          "values": {
+            "duv": -0.0011
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "50%",
+          "values": {
+            "duv": -0.0007
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "50%",
+          "values": {
+            "duv": -0.0008
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "50%",
+          "values": {
+            "duv": -0.0009
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "50%",
+          "values": {
+            "duv": -0.0006
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "60%",
+          "values": {
+            "duv": -0.0006
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "60%",
+          "values": {
+            "duv": -0.0009
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "60%",
+          "values": {
+            "duv": -0.001
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "60%",
+          "values": {
+            "duv": -0.0007
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "70%",
+          "values": {
+            "duv": -0.0007
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "70%",
+          "values": {
+            "duv": -0.001
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "70%",
+          "values": {
+            "duv": -0.0012
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "70%",
+          "values": {
+            "duv": -0.0007
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "80%",
+          "values": {
+            "duv": -0.0008
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "80%",
+          "values": {
+            "duv": -0.0009
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "80%",
+          "values": {
+            "duv": -0.001
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "80%",
+          "values": {
+            "duv": -0.0008
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "90%",
+          "values": {
+            "duv": -0.0008
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "90%",
+          "values": {
+            "duv": -0.0009
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "90%",
+          "values": {
+            "duv": -0.0011
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "90%",
+          "values": {
+            "duv": -0.0005
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "100%",
+          "values": {
+            "duv": -0.0006
+          },
+          "conditions": {
+            "附件": "无附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "100%",
+          "values": {
+            "duv": -0.0009
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "100%",
+          "values": {
+            "duv": -0.001
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 754,
+          "label": "100%",
+          "values": {
+            "duv": -0.0004
+          },
+          "conditions": {
+            "附件": "增亮附件",
+            "色温": "3200 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 758,
+          "label": "10%",
+          "values": {
+            "cctoffset": 132
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 758,
+          "label": "10%",
+          "values": {
+            "cctoffset": 165
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 758,
+          "label": "20%",
+          "values": {
+            "cctoffset": 172
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 758,
+          "label": "20%",
+          "values": {
+            "cctoffset": 269
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 758,
+          "label": "30%",
+          "values": {
+            "cctoffset": 88
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 758,
+          "label": "30%",
+          "values": {
+            "cctoffset": 194
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 758,
+          "label": "40%",
+          "values": {
+            "cctoffset": 96
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 758,
+          "label": "40%",
+          "values": {
+            "cctoffset": 182
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 758,
+          "label": "50%",
+          "values": {
+            "cctoffset": 99
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 758,
+          "label": "50%",
+          "values": {
+            "cctoffset": 183
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 758,
+          "label": "60%",
+          "values": {
+            "cctoffset": 108
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 758,
+          "label": "60%",
+          "values": {
+            "cctoffset": 195
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 758,
+          "label": "70%",
+          "values": {
+            "cctoffset": 109
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 758,
+          "label": "70%",
+          "values": {
+            "cctoffset": 203
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 758,
+          "label": "80%",
+          "values": {
+            "cctoffset": 93
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 758,
+          "label": "80%",
+          "values": {
+            "cctoffset": 185
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 758,
+          "label": "90%",
+          "values": {
+            "cctoffset": 101
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 758,
+          "label": "90%",
+          "values": {
+            "cctoffset": 179
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 758,
+          "label": "100%",
+          "values": {
+            "cctoffset": 93
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 758,
+          "label": "100%",
+          "values": {
+            "cctoffset": 188
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 762,
+          "label": "10%",
+          "values": {
+            "duv": -0.0006
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 762,
+          "label": "10%",
+          "values": {
+            "duv": -0.0007
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 762,
+          "label": "20%",
+          "values": {
+            "duv": -0.003
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 762,
+          "label": "20%",
+          "values": {
+            "duv": -0.0031
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 762,
+          "label": "30%",
+          "values": {
+            "duv": -0.0008
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 762,
+          "label": "30%",
+          "values": {
+            "duv": -0.0015
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 762,
+          "label": "40%",
+          "values": {
+            "duv": -0.0009
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 762,
+          "label": "40%",
+          "values": {
+            "duv": -0.001
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 762,
+          "label": "50%",
+          "values": {
+            "duv": -0.0005
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 762,
+          "label": "50%",
+          "values": {
+            "duv": -0.0007
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 762,
+          "label": "60%",
+          "values": {
+            "duv": -0.0007
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 762,
+          "label": "60%",
+          "values": {
+            "duv": -0.0008
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 762,
+          "label": "70%",
+          "values": {
+            "duv": -0.0007
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 762,
+          "label": "70%",
+          "values": {
+            "duv": -0.0009
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 762,
+          "label": "80%",
+          "values": {
+            "duv": -0.0008
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 762,
+          "label": "80%",
+          "values": {
+            "duv": -0.0009
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 762,
+          "label": "90%",
+          "values": {
+            "duv": -0.0006
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 762,
+          "label": "90%",
+          "values": {
+            "duv": -0.0009
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 762,
+          "label": "100%",
+          "values": {
+            "duv": -0.0007
+          },
+          "conditions": {
+            "附件": "弧形附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        },
+        {
+          "at": 762,
+          "label": "100%",
+          "values": {
+            "duv": -0.0008
+          },
+          "conditions": {
+            "附件": "平板附件",
+            "色温": "5500 K",
+            "区间": "常规调光"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 172,
+          "text": "色温扫描与亮度扫描各自保留。即使设定相同，两张图的读数也可能有差异。"
+        },
+        {
+          "at": 174,
+          "text": "平板附件在 3200 K 下开启 Boost，照度从 740 lx 提高到 921 lx。"
+        },
+        {
+          "at": 604,
+          "text": "默认指数调光下，3200 K 无附件在 90% 和 100% 时的照度为 1390 lx 与 1380 lx。"
+        }
+      ],
+      "aliases": [
+        "阿莱",
+        "Omni bar"
+      ],
+      "category": "light",
+      "summaryAt": [
+        172
+      ]
+    }
+  ]
+}

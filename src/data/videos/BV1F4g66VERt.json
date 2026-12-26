@@ -1,0 +1,416 @@
+{
+  "bvid": "BV1F4g66VERt",
+  "title": "SONY FX 5 评测：下一个五年的开始",
+  "date": "2026-07-22",
+  "duration": 1482.68,
+  "category": "camera",
+  "devices": [
+    {
+      "id": "sony-fx5",
+      "brand": "Sony",
+      "model": "FX5",
+      "type": "全画幅电影机",
+      "cover": 198,
+      "summary": "5K Open Gate、ISO 800、关闭机内降噪时，开启 DCG 后，SNR=2 从 12 档升到 14 档。同一开画幅下，X-OCN LT / C1 和 C2 的读出时间也有差异。",
+      "measurements": [
+        {
+          "at": 970,
+          "label": "全画幅 5K 3:2 Open Gate · X-OCN LT",
+          "values": {
+            "snr2": 12,
+            "snr1": 13,
+            "slope": 14.4
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "关",
+            "降噪": "关"
+          }
+        },
+        {
+          "at": 970,
+          "label": "全画幅 5K 3:2 Open Gate · X-OCN LT",
+          "values": {
+            "snr2": 12.1,
+            "snr1": 13.1,
+            "slope": 14.4
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "关",
+            "降噪": "低"
+          }
+        },
+        {
+          "at": 970,
+          "label": "全画幅 5K 3:2 Open Gate · X-OCN LT",
+          "values": {
+            "snr2": 12.2,
+            "snr1": 13.1,
+            "slope": 14.2
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "关",
+            "降噪": "中"
+          }
+        },
+        {
+          "at": 970,
+          "label": "全画幅 5K 3:2 Open Gate · X-OCN LT",
+          "values": {
+            "snr2": 12.4,
+            "snr1": 13.4,
+            "slope": 14.6
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "关",
+            "降噪": "高"
+          }
+        },
+        {
+          "at": 970,
+          "label": "全画幅 5K 3:2 Open Gate · X-OCN LT",
+          "values": {
+            "snr2": 14,
+            "snr1": 14.7,
+            "slope": 14.7
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "开",
+            "降噪": "关"
+          }
+        },
+        {
+          "at": 970,
+          "label": "全画幅 5K 3:2 Open Gate · X-OCN LT",
+          "values": {
+            "snr2": 14.6,
+            "snr1": 15.3,
+            "slope": 15.3
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "开",
+            "降噪": "低"
+          }
+        },
+        {
+          "at": 970,
+          "label": "全画幅 5K 3:2 Open Gate · X-OCN LT",
+          "values": {
+            "snr2": 14.3,
+            "snr1": 15.4,
+            "slope": 15.5
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "开",
+            "降噪": "中"
+          }
+        },
+        {
+          "at": 970,
+          "label": "全画幅 5K 3:2 Open Gate · X-OCN LT",
+          "values": {
+            "snr2": 14.3,
+            "snr1": 15.3,
+            "slope": 15.7
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "开",
+            "降噪": "高"
+          }
+        },
+        {
+          "at": 918,
+          "label": "全画幅 5K 3:2 Open Gate · X-OCN LT",
+          "values": {
+            "snr2": 12.7,
+            "snr1": 13.6,
+            "slope": 14.6
+          },
+          "conditions": {
+            "后期降噪": "20"
+          }
+        },
+        {
+          "at": 918,
+          "label": "全画幅 5K 3:2 Open Gate · X-OCN LT",
+          "values": {
+            "snr2": 12.9,
+            "snr1": 13.9,
+            "slope": 14.6
+          },
+          "conditions": {
+            "后期降噪": "30"
+          }
+        },
+        {
+          "at": 1040,
+          "label": "全画幅 5K 16:9 · X-OCN LT",
+          "values": {
+            "snr2": 11.9,
+            "snr1": 13,
+            "slope": 14.4
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "关",
+            "降噪": "关"
+          }
+        },
+        {
+          "at": 1040,
+          "label": "全画幅 5K 16:9 · X-OCN LT",
+          "values": {
+            "snr2": 12.1,
+            "snr1": 13,
+            "slope": 14.4
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "关",
+            "降噪": "低"
+          }
+        },
+        {
+          "at": 1040,
+          "label": "全画幅 5K 16:9 · X-OCN LT",
+          "values": {
+            "snr2": 12.2,
+            "snr1": 13.2,
+            "slope": 14.4
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "关",
+            "降噪": "中"
+          }
+        },
+        {
+          "at": 1040,
+          "label": "全画幅 5K 16:9 · X-OCN LT",
+          "values": {
+            "snr2": 12.4,
+            "snr1": 13.3,
+            "slope": 14.4
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "关",
+            "降噪": "高"
+          }
+        },
+        {
+          "at": 1040,
+          "label": "全画幅 5K 16:9 · 4K XAVC S-I",
+          "values": {
+            "snr2": 12.3,
+            "snr1": 13.3,
+            "slope": 14.9
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "关",
+            "降噪": "关"
+          }
+        },
+        {
+          "at": 1040,
+          "label": "全画幅 5K 16:9 · 4K XAVC S-I",
+          "values": {
+            "snr2": 12.5,
+            "snr1": 13.5,
+            "slope": 15.1
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "关",
+            "降噪": "低"
+          }
+        },
+        {
+          "at": 1040,
+          "label": "全画幅 5K 16:9 · 4K XAVC S-I",
+          "values": {
+            "snr2": 12.6,
+            "snr1": 13.7,
+            "slope": 15.1
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "关",
+            "降噪": "中"
+          }
+        },
+        {
+          "at": 1040,
+          "label": "全画幅 5K 16:9 · 4K XAVC S-I",
+          "values": {
+            "snr2": 12.6,
+            "snr1": 13.8,
+            "slope": 15.1
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "关",
+            "降噪": "高"
+          }
+        },
+        {
+          "at": 1046,
+          "label": "全画幅 5K 16:9 · X-OCN LT",
+          "values": {
+            "snr2": 14,
+            "snr1": 14.9,
+            "slope": 14.9
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "开",
+            "降噪": "关"
+          }
+        },
+        {
+          "at": 1046,
+          "label": "全画幅 5K 16:9 · X-OCN LT",
+          "values": {
+            "snr2": 14.6,
+            "snr1": 15.3,
+            "slope": 15.9
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "开",
+            "降噪": "低"
+          }
+        },
+        {
+          "at": 1046,
+          "label": "全画幅 5K 16:9 · X-OCN LT",
+          "values": {
+            "snr2": 14.4,
+            "snr1": 15.3,
+            "slope": 15.5
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "开",
+            "降噪": "中"
+          }
+        },
+        {
+          "at": 1046,
+          "label": "全画幅 5K 16:9 · X-OCN LT",
+          "values": {
+            "snr2": 14.3,
+            "snr1": 15.2,
+            "slope": 15.9
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "开",
+            "降噪": "高"
+          }
+        },
+        {
+          "at": 1046,
+          "label": "全画幅 5K 16:9 · 4K XAVC S-I",
+          "values": {
+            "snr2": 13.9,
+            "snr1": 15,
+            "slope": 16.9
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "开",
+            "降噪": "关"
+          }
+        },
+        {
+          "at": 1046,
+          "label": "全画幅 5K 16:9 · 4K XAVC S-I",
+          "values": {
+            "snr2": 14,
+            "snr1": 15,
+            "slope": 16.3
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "开",
+            "降噪": "低"
+          }
+        },
+        {
+          "at": 1046,
+          "label": "全画幅 5K 16:9 · 4K XAVC S-I",
+          "values": {
+            "snr2": 14,
+            "snr1": 15,
+            "slope": 16.7
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "开",
+            "降噪": "中"
+          }
+        },
+        {
+          "at": 1046,
+          "label": "全画幅 5K 16:9 · 4K XAVC S-I",
+          "values": {
+            "snr2": 14,
+            "snr1": 15,
+            "slope": 16.9
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "开",
+            "降噪": "高"
+          }
+        },
+        {
+          "at": 534,
+          "label": "5K Open Gate · X-OCN LT / C1",
+          "values": {
+            "readout": 8.5
+          }
+        },
+        {
+          "at": 534,
+          "label": "5K Open Gate · X-OCN C2",
+          "values": {
+            "readout": 5.97
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 903,
+          "text": "同图列出 CineAlta B 和 CineAlta V2 的 8K 3:2 Open Gate、X-OCN HQ 参照结果，SNR=2 分别为 11.8 和 12.1 档。"
+        },
+        {
+          "at": 1026,
+          "text": "5K 16:9、X-OCN LT 关闭降噪时，单张对照图的 Slope-based DR 为 14.7 档，与后续汇总图的 14.4 档有出入。对比表统一采用汇总图。"
+        },
+        {
+          "at": 1106,
+          "text": "标准测试场景可对照关闭降噪和中等降噪的细节差异。"
+        }
+      ],
+      "aliases": [
+        "索尼",
+        "FX 5"
+      ],
+      "summaryAt": [
+        970,
+        534
+      ],
+      "category": "camera"
+    }
+  ]
+}
