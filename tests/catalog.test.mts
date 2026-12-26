@@ -516,3 +516,34 @@ test('Canon C80 has two base-ISO sweeps, three threshold types and a direct spok
   assert.ok(esfr.every((d) => byMetric(selectRun(d, 'BV1dZ421a7or-1'), 'esfredgeraw').length === 6))
   assert.equal(metrics.esfrcenterraw.unit, '图示值')
 })
+
+test('unscaled chart points have independent histories, labels, units and source links', () => {
+  const old = fixture('oldMap', '2025-03-02', { mtf50: 1100 }, 10)
+  old.devices[0].measurements[0].roi = Array(60).fill(1000)
+  const next = fixture('newMap', '2026-04-02', { mtf50: 1200 }, 15)
+  const t = next.devices[0].measurements[0]
+  t.values = {}
+  t.roi = parseRegion('29=1050')
+  t.roiUnit = '图示值'
+  const d = catalog(combine([next, old]))[0]
+  const maps = resolutionMaps(d.tests)
+  assert.equal(maps.length, 2)
+  assert.equal(maps[0].points[28]?.value, 1050)
+  assert.equal(maps[0].points[29], null)
+  assert.equal(maps[1].points[28]?.value, 1000)
+  assert.equal(valueCount(d), 62)
+  assert.match(csv([d]), /1050.*图示值.*newMap/)
+  const c400 = items.find((i) => i.id === 'canon-c400')!
+  const grid = resolutionMaps(c400.tests).find((r) => r.main.source.bvid === 'BV1gb421p7kA')!
+  assert.equal(grid.points.filter(Boolean).length, 56)
+  assert.equal(grid.main.at, 740)
+  assert.equal(cellMean(grid.points.slice(28, 32)), 1138)
+  assert.equal(cellMean(grid.points.slice(8, 12)), undefined)
+  assert.equal(searchItem(c400, 'MTF50 图示值'), true)
+  assert.throws(() =>
+    validate({
+      ...next,
+      devices: [{ ...next.devices[0], measurements: [{ ...t, roi: undefined, values: { asymx: 2 } }] }],
+    }),
+  )
+})

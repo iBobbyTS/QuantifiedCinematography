@@ -24,6 +24,62 @@ const resolution = (name: string, detail: string) =>
 const lux = (name: string, detail: string) => spec(name, 'lx', '照度', detail, name, [0, 1e9])
 const color = (name: string, detail: string) => spec(name, '', '光色表现', detail, name, [-200, 100])
 export const metrics: Record<string, Metric> = {
+  shadowgrain: spec(
+    '暗部明显噪声起点',
+    'EV',
+    '实拍宽容度',
+    '本次欠曝拉回时，作者开始指出噪声明显的档位。 拍摄条件和观看方式会影响判断。',
+    '明显噪声',
+    [-30, 0],
+  ),
+  shadowchroma: spec(
+    '暗部明显彩噪起点',
+    'EV',
+    '实拍宽容度',
+    '作者开始观察到彩色噪声明显浸染画面的欠曝档位。 拍摄条件和观看方式会影响判断。',
+    '明显彩噪',
+    [-30, 0],
+  ),
+  shadowfixed: spec(
+    '暗部固定噪声起点',
+    'EV',
+    '实拍宽容度',
+    '作者在欠曝拉回时开始指出固定噪声的档位。 拍摄条件和观看方式会影响判断。',
+    '固定噪声',
+    [-30, 0],
+  ),
+  shadowgreen: spec(
+    '出现暗部偏绿的欠曝量',
+    'EV',
+    '实拍宽容度',
+    '作者在欠曝拉回时观察到偏绿的档位。 拍摄条件和观看方式会影响判断。',
+    '暗部偏绿',
+    [-30, 0],
+  ),
+  usableiso: spec(
+    '作者建议可用感光度',
+    'ISO',
+    '低照度',
+    '原片依据实拍噪声、色彩和细节给出的可用感光度，属于作者的判断，受曝光和观看方式影响。',
+    '建议可用 ISO',
+    [1, 1e7],
+  ),
+  colorlossiso: spec(
+    '色彩损失起点',
+    'ISO',
+    '低照度',
+    '作者在该次低照度测试中首次观察到色彩损失的感光度。',
+    '色彩损失 ISO',
+    [1, 1e7],
+  ),
+  thermalmins: spec(
+    '过热测试录制时长',
+    'min',
+    '持续录制',
+    '按原片过热测试表的实际录制分钟数记录，结果会随环境温度、预热、帧率和散热附件变化。未给出具体终点的一项列在备注。',
+    '过热测试',
+    [0, 1e5],
+  ),
   esfrcenterraw: spec(
     '中心分辨率（图示值）',
     '图示值',

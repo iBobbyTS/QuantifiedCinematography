@@ -1,5 +1,5 @@
 import type { Test } from './schema.ts'
-import { conditionId } from './library.ts'
+import { regionId } from './library.ts'
 
 // Measurements keep their original timestamp. Each grid point can reference a different row.
 export type RegionPoint = { value: number; test: Test }
@@ -9,7 +9,7 @@ export function resolutionMaps(tests: Test[]) {
   const rows = new Map<string, MapRow>()
   for (const test of tests) {
     if (!test.roi) continue
-    const key = conditionId(test)
+    const key = regionId(test)
     if (!rows.has(key)) rows.set(key, { main: test, points: Array(60).fill(null), sources: [] })
     const row = rows.get(key)!
     row.sources.push(test)

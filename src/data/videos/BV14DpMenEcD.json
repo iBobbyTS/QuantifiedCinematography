@@ -1,0 +1,575 @@
+{
+  "bvid": "BV14DpMenEcD",
+  "title": "佳能R5 II评测：重现5系荣光？只靠它，还不够！",
+  "date": "2024-09-05",
+  "duration": 1733.64,
+  "category": "camera",
+  "devices": [
+    {
+      "id": "canon-r5-ii",
+      "brand": "Canon",
+      "model": "EOS R5 Mark II",
+      "type": "全画幅无反相机",
+      "cover": 20,
+      "summary": "基准 ISO 800、25p 下，8K RAW 开降噪时的 SNR=2 为 12 档，下变换 4K 后为 12.6 档。4K Fine 的 XF-AVC S 录制为 13.9 档。",
+      "measurements": [
+        {
+          "at": 550,
+          "label": "8K RAW",
+          "values": {
+            "snr2": 12,
+            "snr1": 13.3,
+            "slope": 16.3,
+            "drhigh": 4.8,
+            "drmedhigh": 10.2
+          },
+          "conditions": {
+            "帧率": "25p",
+            "基准 ISO": "800",
+            "曲线": "C-Log2",
+            "标板": "DSC Labs Xyla 21",
+            "降噪": "开"
+          },
+          "measuredOn": "2024-08-26"
+        },
+        {
+          "at": 553,
+          "label": "8K RAW Light",
+          "values": {
+            "snr2": 11.9,
+            "snr1": 13.3,
+            "slope": 16.5,
+            "drhigh": 4.42,
+            "drmedhigh": 10.1
+          },
+          "conditions": {
+            "帧率": "50p",
+            "基准 ISO": "800",
+            "曲线": "C-Log2",
+            "标板": "DSC Labs Xyla 21",
+            "降噪": "开"
+          },
+          "note": "画面左侧简写为 RAW，软件文件名包含 RAW Light。",
+          "measuredOn": "2024-08-26"
+        },
+        {
+          "at": 582,
+          "label": "8K RAW",
+          "values": {
+            "snr2": 11.9,
+            "snr1": 13.3,
+            "slope": 16.3,
+            "drhigh": 5.11,
+            "drmedhigh": 10.2
+          },
+          "conditions": {
+            "帧率": "25p",
+            "基准 ISO": "800",
+            "曲线": "C-Log2",
+            "标板": "DSC Labs Xyla 21",
+            "降噪": "关"
+          },
+          "measuredOn": "2024-08-26"
+        },
+        {
+          "at": 598,
+          "label": "8K RAW",
+          "values": {
+            "snr2": 13.2,
+            "snr1": 14.5,
+            "slope": 16.1,
+            "drhigh": 6.28,
+            "drmedhigh": 11.6
+          },
+          "conditions": {
+            "帧率": "25p",
+            "基准 ISO": "800",
+            "曲线": "C-Log2",
+            "标板": "DSC Labs Xyla 21",
+            "降噪": "关（图注）",
+            "后期降噪": "DaVinci Resolve 10"
+          },
+          "note": "左侧图注写「降噪关」，右侧文件名同时包含 denoise_on 和 denoise10，无法确认机内设置。",
+          "measuredOn": "2024-08-26"
+        },
+        {
+          "at": 625,
+          "label": "8K RAW · 下变换 4K",
+          "values": {
+            "snr2": 12.6,
+            "snr1": 14,
+            "slope": 16.3,
+            "drhigh": 6.87,
+            "drmedhigh": 11.2
+          },
+          "conditions": {
+            "帧率": "25p",
+            "基准 ISO": "800",
+            "曲线": "C-Log2",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "measuredOn": "2024-08-26"
+        },
+        {
+          "at": 695,
+          "label": "4K SRAW",
+          "values": {
+            "snr2": 12.8,
+            "snr1": 14.1,
+            "slope": 16.1,
+            "drhigh": 7.81,
+            "drmedhigh": 11.4
+          },
+          "conditions": {
+            "帧率": "25p",
+            "基准 ISO": "800",
+            "曲线": "C-Log2",
+            "标板": "DSC Labs Xyla 21",
+            "降噪": "开"
+          },
+          "measuredOn": "2024-08-26"
+        },
+        {
+          "at": 715,
+          "label": "4K XF-AVC S · Fine",
+          "values": {
+            "snr2": 13.9,
+            "snr1": 15,
+            "slope": 16.1,
+            "drhigh": 9.33,
+            "drmedhigh": 12.1
+          },
+          "conditions": {
+            "帧率": "25p",
+            "基准 ISO": "800",
+            "曲线": "C-Log2",
+            "标板": "DSC Labs Xyla 21",
+            "降噪": "开"
+          },
+          "measuredOn": "2024-08-26"
+        },
+        {
+          "at": 820,
+          "label": "8K RAW",
+          "values": {
+            "snr2": 11,
+            "snr1": 12.5,
+            "slope": 16.1,
+            "drhigh": 4.34,
+            "drmedhigh": 8.78
+          },
+          "conditions": {
+            "帧率": "25p",
+            "基准 ISO": "4000",
+            "曲线": "C-Log2",
+            "标板": "DSC Labs Xyla 21",
+            "降噪": "开"
+          },
+          "measuredOn": "2024-08-26"
+        },
+        {
+          "at": 948,
+          "label": "8K RAW",
+          "values": {
+            "readout": 16.29
+          },
+          "conditions": {
+            "帧率": "25p"
+          }
+        },
+        {
+          "at": 948,
+          "label": "4K SRAW",
+          "values": {
+            "readout": 16.29
+          },
+          "conditions": {
+            "帧率": "25p"
+          },
+          "note": "画面统一标为 RAW，前面的字幕将 4K 模式称作 SRAW。",
+          "noteAt": 945
+        },
+        {
+          "at": 965,
+          "label": "8K RAW",
+          "values": {
+            "readout": 12.07
+          },
+          "conditions": {
+            "帧率": "50p"
+          }
+        },
+        {
+          "at": 965,
+          "label": "4K SRAW",
+          "values": {
+            "readout": 12.07
+          },
+          "conditions": {
+            "帧率": "50p"
+          },
+          "note": "图中 4K 简写作 RAW，口播明确为 SRAW。",
+          "noteAt": 957
+        },
+        {
+          "at": 965,
+          "label": "4K XF-AVC S · Fine",
+          "values": {
+            "readout": 12.07
+          },
+          "conditions": {
+            "帧率": "25p"
+          }
+        },
+        {
+          "at": 970,
+          "label": "4K XF-AVC S · 普通",
+          "values": {
+            "readout": 7.16
+          },
+          "conditions": {
+            "帧率": "25p / 50p / 100p"
+          }
+        },
+        {
+          "at": 858,
+          "label": "低照度实拍",
+          "values": {
+            "usableiso": 6400
+          },
+          "note": "原片认为这个感光度仍可用。",
+          "kind": "subtitle"
+        },
+        {
+          "at": 862,
+          "label": "低照度实拍",
+          "values": {
+            "colorlossiso": 12800
+          },
+          "note": "作者口述 ISO 12800 开始出现轻微色彩损失。",
+          "kind": "subtitle"
+        },
+        {
+          "at": 745,
+          "label": "8K RAW · 人像高光拉回",
+          "values": {
+            "pullplus": 5
+          },
+          "conditions": {
+            "基准": "脸颊反射式测光",
+            "ISO": "800",
+            "曲线": "C-Log2"
+          },
+          "note": "以脸颊测光为零点，作者认为 +5 EV 可安全拉回。",
+          "kind": "subtitle",
+          "noteAt": 739
+        },
+        {
+          "at": 759,
+          "label": "高光保护估计",
+          "values": {
+            "highlight": 6
+          },
+          "note": "作者认为接近 +6 EV，+6 EV 下仍有轻微细节损失。此处画面切回一代 R5，口播讨论的是 Mark II。",
+          "kind": "subtitle",
+          "noteAt": 747
+        },
+        {
+          "at": 445,
+          "label": "8K 30p / 4K SRAW 30p / 4K Fine",
+          "values": {
+            "thermalmins": 25
+          },
+          "conditions": {
+            "散热": "裸机",
+            "环境": "室外 30 ℃ 以上",
+            "预备": "冷机翻屏后静置 15 分钟"
+          },
+          "note": "按同一行合列的录制模式保留，未拆成多次测试。功耗为原片引用值，未计入器材实测。"
+        },
+        {
+          "at": 445,
+          "label": "8K 30p / 4K SRAW 30p / 4K Fine",
+          "values": {
+            "thermalmins": 30
+          },
+          "conditions": {
+            "散热": "铁头散热套件（工程样机）",
+            "环境": "室外 30 ℃ 以上",
+            "预备": "冷机翻屏后静置 15 分钟"
+          },
+          "note": "按同一行合列的录制模式保留，未拆成多次测试。功耗为原片引用值，未计入器材实测。"
+        },
+        {
+          "at": 445,
+          "label": "8K 60p / 4K SRAW 60p",
+          "values": {
+            "thermalmins": 17
+          },
+          "conditions": {
+            "散热": "裸机",
+            "环境": "室外 30 ℃ 以上",
+            "预备": "冷机翻屏后静置 15 分钟"
+          },
+          "note": "按同一行合列的录制模式保留，未拆成多次测试。功耗为原片引用值，未计入器材实测。"
+        },
+        {
+          "at": 445,
+          "label": "8K 60p / 4K SRAW 60p",
+          "values": {
+            "thermalmins": 18
+          },
+          "conditions": {
+            "散热": "散热手柄",
+            "环境": "室外 30 ℃ 以上",
+            "预备": "冷机翻屏后静置 15 分钟"
+          },
+          "note": "按同一行合列的录制模式保留，未拆成多次测试。功耗为原片引用值，未计入器材实测。"
+        },
+        {
+          "at": 445,
+          "label": "8K 60p / 4K SRAW 60p",
+          "values": {
+            "thermalmins": 18
+          },
+          "conditions": {
+            "散热": "铁头散热套件（工程样机）",
+            "环境": "室外 30 ℃ 以上",
+            "预备": "冷机翻屏后静置 15 分钟"
+          },
+          "note": "按同一行合列的录制模式保留，未拆成多次测试。功耗为原片引用值，未计入器材实测。"
+        },
+        {
+          "at": 345,
+          "label": "4K XF-AVC · 普通",
+          "values": {},
+          "conditions": {
+            "标板": "ISO 12233",
+            "帧率": "25p",
+            "ISO": "800",
+            "降噪": "开",
+            "曲线": "C-Log2"
+          },
+          "note": "文件名与口播指向普通 4K，分析图左下显示 8192 × 4320。原图仅含中心四点。",
+          "measuredOn": "2024-08-26",
+          "roi": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            801,
+            1028,
+            1040,
+            809,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "roiUnit": "图示值"
+        }
+      ],
+      "notes": [
+        {
+          "at": 340,
+          "text": "用 ISO 12233 测试普通 4K 采样。"
+        },
+        {
+          "at": 431,
+          "text": "冷机翻出屏幕后在户外静置 15 分钟，再开始录制。"
+        },
+        {
+          "at": 445,
+          "text": "8K 30p / 4K SRAW 30p / 4K Fine 一行，散热手柄列标「无间断」，没有给出具体分钟数。"
+        },
+        {
+          "at": 553,
+          "text": "50p 图表为 11.9 档，字幕仍在概述 25p 的 12 档。"
+        },
+        {
+          "at": 585,
+          "text": "对比 25p 开关降噪后，SNR High 的变化约为 0.3 档。"
+        },
+        {
+          "at": 745,
+          "text": "画面右下手写板标明 8K 25p RAW、C-Log2、ISO 800、+5 EV。"
+        },
+        {
+          "at": 770,
+          "text": "比较 R5 与 R5 Mark II 从 −2 EV 开始的欠曝拉回。"
+        },
+        {
+          "at": 810,
+          "text": "第二档基础感光度为 ISO 4000。"
+        },
+        {
+          "at": 1376,
+          "text": "原片放大比较 4K SRAW、8K RAW 及 4K Fine 的高频细节，指出 4K SRAW 有混叠和伪色。"
+        },
+        {
+          "at": 1494,
+          "text": "以 F11、ISO 100、10 秒曝光拍摄时，发现暗部有彩色亮点。"
+        },
+        {
+          "at": 1516,
+          "text": "随后进行了四机黑场对照，作者认为 R5 Mark II 的暗部彩色亮点更明显。"
+        }
+      ],
+      "aliases": [
+        "佳能",
+        "R5 II",
+        "R52",
+        "R5M2"
+      ],
+      "summaryAt": [
+        550,
+        625,
+        715
+      ],
+      "category": "camera"
+    },
+    {
+      "id": "canon-r5",
+      "brand": "Canon",
+      "model": "EOS R5",
+      "type": "全画幅无反相机",
+      "cover": 80,
+      "summary": "同为 8K RAW 25p，C-Log2 与 C-Log3 的 SNR=2 分别为 11.1 和 10.6 档。该模式下读出时间为 15.55 ms。",
+      "measurements": [
+        {
+          "at": 525,
+          "label": "8K RAW",
+          "values": {
+            "snr2": 11.1,
+            "snr1": 12.2,
+            "slope": 16.9,
+            "drhigh": 5.1,
+            "drmedhigh": 9.58
+          },
+          "conditions": {
+            "帧率": "25p",
+            "基准 ISO": "800",
+            "曲线": "C-Log2",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "measuredOn": "2024-08-26"
+        },
+        {
+          "at": 522,
+          "label": "8K RAW",
+          "values": {
+            "snr2": 10.6,
+            "snr1": 11.8,
+            "slope": 12.8,
+            "drhigh": 4.1,
+            "drmedhigh": 8.89
+          },
+          "conditions": {
+            "帧率": "25p",
+            "基准 ISO": "800",
+            "曲线": "C-Log3",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "measuredOn": "2024-08-26"
+        },
+        {
+          "at": 529,
+          "label": "4K Intra",
+          "values": {
+            "snr2": 11.3,
+            "snr1": 12.4,
+            "slope": 12.4,
+            "drhigh": 7.91,
+            "drmedhigh": 9.89
+          },
+          "conditions": {
+            "帧率": "25p",
+            "基准 ISO": "800",
+            "曲线": "C-Log3",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "note": "Low 一栏带星号，读数受到斜率阈值限制。",
+          "measuredOn": "2024-08-26"
+        },
+        {
+          "at": 950,
+          "label": "8K RAW",
+          "values": {
+            "readout": 15.55
+          },
+          "conditions": {
+            "帧率": "25p"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 759,
+          "text": "原片用第一代 EOS R5 的 8K RAW、C-Log3 样片演示过曝后拉回。"
+        },
+        {
+          "at": 770,
+          "text": "与 Mark II 做人像欠曝与拉回对照。"
+        }
+      ],
+      "aliases": [
+        "佳能",
+        "EOS R5 一代"
+      ],
+      "summaryAt": [
+        525,
+        522,
+        950
+      ],
+      "category": "camera"
+    }
+  ]
+}

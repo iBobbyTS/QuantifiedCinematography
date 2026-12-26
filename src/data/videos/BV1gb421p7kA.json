@@ -1,0 +1,505 @@
+{
+  "bvid": "BV1gb421p7kA",
+  "title": "佳能C400首发评测：后来者居上的“完美”摄影机？",
+  "date": "2024-06-16",
+  "duration": 1231.914,
+  "category": "camera",
+  "devices": [
+    {
+      "id": "canon-c400",
+      "brand": "Canon",
+      "model": "EOS C400",
+      "type": "全画幅电影机",
+      "cover": 20,
+      "summary": "基准 ISO 800 的 6K RAW HQ 实测 SNR=2 为 12.5 档，加入达芬奇降噪后为 13.8 档。4K XF-AVC 关、开机内降噪分别为 13.9 和 14.7 档。",
+      "measurements": [
+        {
+          "at": 200,
+          "label": "6K RAW HQ",
+          "values": {
+            "snr2": 12.5,
+            "snr1": 13.7,
+            "slope": 16.5,
+            "drhigh": 7.53,
+            "drmedhigh": 11.2
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "measuredOn": "2024-06-09"
+        },
+        {
+          "at": 230,
+          "label": "6K RAW HQ",
+          "values": {
+            "snr2": 13.8,
+            "snr1": 15,
+            "slope": 16.5,
+            "drhigh": 11,
+            "drmedhigh": 12.5
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "后期降噪": "DaVinci Resolve 10"
+          },
+          "measuredOn": "2024-06-09"
+        },
+        {
+          "at": 244,
+          "label": "6K RAW HQ",
+          "values": {
+            "snr2": 11.5,
+            "snr1": 12.7,
+            "slope": 16.3,
+            "drhigh": 7.41,
+            "drmedhigh": 10.2
+          },
+          "conditions": {
+            "基准 ISO": "3200",
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "measuredOn": "2024-06-09"
+        },
+        {
+          "at": 255,
+          "label": "6K RAW HQ",
+          "values": {
+            "snr2": 10.4,
+            "snr1": 11.8,
+            "slope": 16.1,
+            "drhigh": 5.88,
+            "drmedhigh": 8.66
+          },
+          "conditions": {
+            "基准 ISO": "12800",
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "measuredOn": "2024-06-09",
+          "note": "软件读数、左侧图注及字幕均为 10.4 档。后续柱状图写作 10.5 档，保留分析图读数。",
+          "noteAt": 300
+        },
+        {
+          "at": 340,
+          "label": "4K XF-AVC",
+          "values": {
+            "snr2": 13.9,
+            "snr1": 15,
+            "slope": 16.1,
+            "drhigh": 10.5,
+            "drmedhigh": 12.3
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "机内降噪": "关"
+          },
+          "measuredOn": "2024-06-09"
+        },
+        {
+          "at": 353,
+          "label": "4K XF-AVC",
+          "values": {
+            "snr2": 14.7,
+            "snr1": 15.6,
+            "slope": 16.3,
+            "drhigh": 10.2,
+            "drmedhigh": 12.8
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "机内降噪": "开"
+          },
+          "measuredOn": "2024-06-09"
+        },
+        {
+          "at": 360,
+          "label": "4K XF-AVC",
+          "values": {
+            "snr2": 12.6,
+            "snr1": 14,
+            "slope": 15.9,
+            "drhigh": 9.52,
+            "drmedhigh": 11.3
+          },
+          "conditions": {
+            "基准 ISO": "3200",
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "机内降噪": "关"
+          },
+          "measuredOn": "2024-06-09"
+        },
+        {
+          "at": 367,
+          "label": "4K XF-AVC",
+          "values": {
+            "snr2": 13,
+            "snr1": 14.3,
+            "slope": 16.3,
+            "drhigh": 9.36,
+            "drmedhigh": 11.3
+          },
+          "conditions": {
+            "基准 ISO": "3200",
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "机内降噪": "开"
+          },
+          "measuredOn": "2024-06-09"
+        },
+        {
+          "at": 373,
+          "label": "4K XF-AVC",
+          "values": {
+            "snr2": 11.5,
+            "snr1": 13,
+            "slope": 15.7,
+            "drhigh": 8.59,
+            "drmedhigh": 10.2
+          },
+          "conditions": {
+            "基准 ISO": "12800",
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "机内降噪": "关"
+          },
+          "measuredOn": "2024-06-09"
+        },
+        {
+          "at": 380,
+          "label": "4K XF-AVC",
+          "values": {
+            "snr2": 12.1,
+            "snr1": 13.5,
+            "slope": 16.9,
+            "drhigh": 8.6,
+            "drmedhigh": 10.5
+          },
+          "conditions": {
+            "基准 ISO": "12800",
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "机内降噪": "开"
+          },
+          "measuredOn": "2024-06-09"
+        },
+        {
+          "at": 540,
+          "label": "人像高光拉回",
+          "values": {
+            "highlight": 6
+          },
+          "conditions": {
+            "基准": "右侧脸颊反射式测光"
+          },
+          "note": "测光点的细节仍在，左脸颊及鼻翼已有部分损失。+7 EV 下明显损失更多。",
+          "kind": "subtitle",
+          "noteAt": 526
+        },
+        {
+          "at": 586,
+          "label": "人像欠曝拉回",
+          "values": {
+            "shadowgrain": -2
+          },
+          "kind": "subtitle"
+        },
+        {
+          "at": 590,
+          "label": "人像欠曝拉回",
+          "values": {
+            "shadowchroma": -3
+          },
+          "kind": "subtitle"
+        },
+        {
+          "at": 594,
+          "label": "人像欠曝拉回",
+          "values": {
+            "shadowfixed": -4
+          },
+          "kind": "subtitle"
+        },
+        {
+          "at": 753,
+          "label": "6K RAW / 4K XF-AVC",
+          "values": {
+            "readout": 9.53
+          },
+          "conditions": {
+            "帧率": "60p（图注） / 25p（口述）"
+          },
+          "note": "图中标 60P，口播和字幕说 25 帧。此处只有一组测试条纹。",
+          "noteAt": 752
+        },
+        {
+          "at": 760,
+          "label": "4K XF-AVC",
+          "values": {
+            "readout": 7.44
+          },
+          "conditions": {
+            "帧率": "120p（图注） / 100p（口述）"
+          },
+          "note": "图中标 120P，口播和字幕说 100 帧。两者无法进一步区分。",
+          "noteAt": 759
+        },
+        {
+          "at": 740,
+          "label": "4K XF-AVC",
+          "values": {
+            "asymx": 1.9,
+            "asymy": -4.4
+          },
+          "conditions": {
+            "帧率": "100p",
+            "标板": "ISO 12233:2017 eSFR",
+            "分析尺寸": "4096 × 2160"
+          },
+          "note": "原图含 60 个测点，四处标签重叠遮住末位，缺读处保留空白。",
+          "measuredOn": "2024-06-09",
+          "roi": [
+            1078,
+            944,
+            1012,
+            1106,
+            1144,
+            1120,
+            1151,
+            1142,
+            1155,
+            null,
+            1166,
+            1152,
+            1166,
+            1173,
+            1174,
+            1144,
+            1131,
+            null,
+            1127,
+            1131,
+            1140,
+            1067,
+            1110,
+            1116,
+            1137,
+            1160,
+            1158,
+            1119,
+            1152,
+            1147,
+            1141,
+            1112,
+            1131,
+            1140,
+            1141,
+            1105,
+            1108,
+            1138,
+            1138,
+            1084,
+            1060,
+            952,
+            1043,
+            1005,
+            1087,
+            1115,
+            1114,
+            1050,
+            1088,
+            null,
+            1057,
+            1068,
+            1063,
+            1059,
+            1075,
+            1065,
+            1046,
+            null,
+            1060,
+            1015
+          ],
+          "roiUnit": "图示值"
+        }
+      ],
+      "notes": [
+        {
+          "at": 240,
+          "text": "6K RAW HQ 的基准 ISO 800 和 3200 波形对照。"
+        },
+        {
+          "at": 300,
+          "text": "对照图将 C400 基准 ISO 12800 的 SNR=2 标为 10.5 档，前一张分析图为 10.4 档。"
+        },
+        {
+          "at": 330,
+          "text": "本段展示了降噪开关所在菜单与关闭状态。"
+        },
+        {
+          "at": 405,
+          "text": "对照基准 ISO 12800 下的机内降噪开关。"
+        },
+        {
+          "at": 465,
+          "text": "放大同一画面，比较 RAW HQ、ST、LT 的文字细节。"
+        },
+        {
+          "at": 514,
+          "text": "采用人物右侧脸颊反射式测光作基准，向上测七档、向下测五档。"
+        },
+        {
+          "at": 622,
+          "text": "并排展示 6K RAW 和 4K XF-AVC 的 −3 EV 拉回。"
+        },
+        {
+          "at": 676,
+          "text": "比较基准 ISO 800 下模拟 ISO 3200 与切到基准 ISO 3200 的噪声。"
+        },
+        {
+          "at": 691,
+          "text": "比较 ISO 12800 在两档不同基准下的暗部表现。"
+        },
+        {
+          "at": 735,
+          "text": "原片标明 ISO 12233:2017 测试卡与 4K XF-AVC 100P 模式。"
+        },
+        {
+          "at": 747,
+          "text": "作者通过横纵分辨率的一致性判断升格时采用像素合并。"
+        }
+      ],
+      "aliases": [
+        "佳能",
+        "Cinema EOS"
+      ],
+      "summaryAt": [
+        200,
+        230,
+        340,
+        353
+      ],
+      "category": "camera"
+    },
+    {
+      "id": "sony-fx6",
+      "brand": "Sony",
+      "model": "FX6",
+      "type": "全画幅电影机",
+      "summary": "4K XAVC-I 25p 的 SNR=2 在基准 ISO 800 与 12800 下分别为 13.1、12.4 档。",
+      "measurements": [
+        {
+          "at": 282,
+          "label": "4K XAVC-I",
+          "values": {
+            "snr2": 13.1,
+            "snr1": 14.1,
+            "slope": 15.7,
+            "drhigh": 10,
+            "drmedhigh": 11.8
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 290,
+          "label": "4K XAVC-I",
+          "values": {
+            "snr2": 12.4,
+            "snr1": 13.7,
+            "slope": 16.5,
+            "drhigh": 7.86,
+            "drmedhigh": 10.4
+          },
+          "conditions": {
+            "基准 ISO": "12800",
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "note": "左侧文案沿用了 ISO 800，文件名、切换画面与汇总图均为 ISO 12800。",
+          "noteAt": 300
+        }
+      ],
+      "notes": [
+        {
+          "at": 287,
+          "text": "切换至基准 ISO 12800 的色阶卡。"
+        },
+        {
+          "at": 300,
+          "text": "同图比较 FX6 的两档和 C400 的三档基准感光度。"
+        }
+      ],
+      "aliases": [
+        "索尼",
+        "ILME-FX6"
+      ],
+      "measuredOn": "2023-02-03",
+      "summaryAt": [
+        282,
+        290,
+        300
+      ],
+      "batchName": "C400 片中对照",
+      "category": "camera"
+    },
+    {
+      "id": "canon-c300-iii",
+      "brand": "Canon",
+      "model": "EOS C300 Mark III",
+      "type": "Super 35 电影机",
+      "summary": "本期对照中，C300 Mark III 的人像高光保护为 +5 EV，欠曝拉回在 −2 EV 开始偏绿。",
+      "measurements": [
+        {
+          "at": 565,
+          "label": "人像高光拉回",
+          "values": {
+            "highlight": 5
+          },
+          "note": "在 +6 EV 下已出现明显细节损失。",
+          "kind": "subtitle",
+          "noteAt": 558
+        },
+        {
+          "at": 603,
+          "label": "人像欠曝拉回",
+          "values": {
+            "shadowgreen": -2
+          },
+          "note": "作者认为此时的噪声比 C400 更低。",
+          "kind": "subtitle",
+          "noteAt": 608
+        }
+      ],
+      "notes": [
+        {
+          "at": 558,
+          "text": "人像 +6 EV 实拍对照。"
+        }
+      ],
+      "aliases": [
+        "佳能",
+        "C300 III",
+        "C300 Mark 3",
+        "Cinema EOS"
+      ],
+      "summaryAt": [
+        565,
+        603
+      ],
+      "category": "camera"
+    }
+  ]
+}

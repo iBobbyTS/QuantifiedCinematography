@@ -3,7 +3,7 @@ import { useState, useRef, type FormEvent } from 'react'
 import { ArrowLeft, Plus, Save, Trash2, Download, Copy, Check } from 'lucide-react'
 import { categories, type Category, type Item, type Video } from '../schema'
 import { metrics } from '../metrics'
-import { title, validate, combine, catalog, condition } from '../library'
+import { title, validate, combine, catalog, condition, regionUnit } from '../library'
 import { Collaboration, Source, download } from './shared'
 
 type Line = {
@@ -17,6 +17,7 @@ type Line = {
   at: string
   kind: 'chart' | 'subtitle' | 'voice'
 }
+const isMap = (metric: string) => metric === 'roi' || metric === 'roi-unscaled'
 const blank: Line = { label: '', conditions: '', metric: 'snr2', raw: '', at: '', kind: 'chart' }
 const starter = { camera: 'snr2', phone: 'snr2', light: 'bare', lens: 'mtf50' }
 export function Entry({
@@ -108,8 +109,9 @@ export function Entry({
           at: Number(l.at),
           measuredOn: l.measuredOn || undefined,
           label: l.label.trim(),
-          values: l.metric === 'roi' ? {} : { [l.metric]: Number(l.raw) },
-          roi: l.metric === 'roi' ? parseRegion(l.raw) : undefined,
+          values: isMap(l.metric) ? {} : { [l.metric]: Number(l.raw) },
+          roiUnit: l.metric === 'roi-unscaled' ? '图示值' : undefined,
+          roi: isMap(l.metric) ? parseRegion(l.raw) : undefined,
           note: l.note?.trim() || undefined,
           noteAt: l.note?.trim() && l.noteAt?.trim() ? Number(l.noteAt) : undefined,
           conditions,
@@ -366,7 +368,9 @@ export function Entry({
                             conditions: Object.entries(t.conditions ?? {})
                               .map(([k, v]) => k + '=' + v)
                               .join('；'),
-                            metric: Object.keys(t.values)[0] ?? (t.roi ? 'roi' : l.metric),
+                            metric:
+                              Object.keys(t.values)[0] ??
+                              (t.roi ? (regionUnit(t) === '图示值' ? 'roi-unscaled' : 'roi') : l.metric),
                             raw: '',
                           })
                       }}
@@ -405,7 +409,8 @@ export function Entry({
                     value={l.metric}
                     onChange={(e) => patch(i, { metric: e.target.value, raw: '' })}
                   >
-                    <option value="roi">分辨率 · 画面分布测点</option>
+                    <option value="roi">分辨率 · 画面分布测点（LW/PH）</option>
+                    <option value="roi-unscaled">分辨率 · 画面分布测点（图示值）</option>
                     {Object.entries(metrics).map(([k, m]) => (
                       <option key={k} value={k}>
                         {m.group} · {m.name}
@@ -413,9 +418,9 @@ export function Entry({
                     ))}
                   </select>
                 </label>
-                {l.metric === 'roi' ? (
+                {isMap(l.metric) ? (
                   <label className="full">
-                    画面分布测点 · LW/PH
+                    画面分布测点 · {l.metric === 'roi-unscaled' ? '图示值' : 'LW/PH'}
                     <textarea
                       value={l.raw}
                       required
@@ -551,7 +556,7 @@ export function Entry({
               <span>
                 {t.measuredOn && t.measuredOn + ' 实测 · '}
                 {t.label} · {condition(t)} · {t.roi ? '画面分布测点' : metrics[lines[i].metric].name}　
-                {lines[i].raw} {t.roi ? 'LW/PH' : metrics[lines[i].metric].unit} {t.note}{' '}
+                {lines[i].raw} {t.roi ? regionUnit(t) : metrics[lines[i].metric].unit} {t.note}{' '}
                 {t.noteAt !== undefined && <Source at={t.noteAt} source={result} desc="读数备注" />}
               </span>
             </div>

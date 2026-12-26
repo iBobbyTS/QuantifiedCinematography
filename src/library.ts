@@ -51,7 +51,7 @@ function keywords(d: Run | Device, tests: Measurement[]) {
   const fields = new Set<string>()
   for (const t of tests) {
     labels.add(t.label)
-    if (t.roi) labels.add('MTF50 画面分布 LW/PH')
+    if (t.roi) labels.add('MTF50 画面分布 ' + regionUnit(t))
     for (const [key, value] of Object.entries(t.conditions ?? {})) {
       labels.add(key + value)
       labels.add(value)
@@ -91,6 +91,13 @@ export function conditionId(t: Measurement) {
     t.label.trim().normalize('NFKC'),
     Object.entries(t.conditions ?? {}).sort(([a], [b]) => a.localeCompare(b)),
   ])
+}
+export function regionUnit(t: Measurement) {
+  return t.roiUnit ?? 'LW/PH'
+}
+export function regionId(t: Measurement) {
+  // Older shared links used just the condition for LW/PH.
+  return conditionId(t) + (regionUnit(t) === 'LW/PH' ? '' : '|' + regionUnit(t))
 }
 export function measurementsByCondition(rows: Test[], ids: string[]) {
   const map = new Map<string, { main: Test; fields: Record<string, Test>; notes: Map<string, Test> }>()
@@ -132,7 +139,9 @@ function groupLatest(runs: Run[]) {
       return true
     }
     const values = Object.fromEntries(Object.entries(test.values).filter(([k]) => first(k)))
-    const points = test.roi?.map((v, j) => (v !== null && first('roi/' + j) ? v : null))
+    const points = test.roi?.map((v, j) =>
+      v !== null && first('roi/' + regionUnit(test) + '/' + j) ? v : null,
+    )
     const roi = points?.some((v) => v !== null) ? points : undefined
     if (roi || Object.keys(values).length) result.push({ ...test, values, roi })
   }
@@ -154,7 +163,7 @@ export function validate(input: unknown) {
       }
       t.roi?.forEach((value, index) => {
         if (value === null) return
-        const id = key + 'roi/' + index
+        const id = regionId(t) + 'roi/' + index
         if (seen.has(id)) throw Error('同一工况重复的分布图测点 ' + (index + 1))
         seen.add(id)
       })
@@ -213,7 +222,9 @@ export function catalog(videos: Video[]): Item[] {
             conditionId(m) === conditionId(t) &&
             (m.measuredOn ?? d.measuredOn ?? v.date) === date &&
             Object.entries(t.values).every(([k, n]) => m.values[k] === n) &&
-            (!t.roi || t.roi.every((n, j) => n === null || n === m.roi?.[j])),
+            (!t.roi ||
+              (regionUnit(t) === regionUnit(m) &&
+                t.roi.every((n, j) => n === null || n === m.roi?.[j]))),
         ),
     )
     if (!found) throw Error('同图引用与原图的秒数、器材、条件、日期或读数不一致：' + bvid + ' @ ' + at)
@@ -416,7 +427,7 @@ export function csv(data: Run[]) {
               '列 ' +
               ['上', '左', '右', '下'][j % 4],
             n,
-            'LW/PH',
+            regionUnit(t),
           ),
       )
     }

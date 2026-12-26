@@ -1,0 +1,321 @@
+{
+  "bvid": "BV1bz421q7NX",
+  "title": "松下GH7首发评测：当性能不是问题之后，你会选择M43吗？",
+  "date": "2024-07-04",
+  "duration": 1077.93,
+  "category": "camera",
+  "devices": [
+    {
+      "id": "panasonic-gh7",
+      "brand": "Panasonic",
+      "model": "GH7",
+      "type": "M4/3 无反相机",
+      "cover": 15,
+      "summary": "5.8K Open Gate 25p 下，V-Log 基准 ISO 500 的 SNR=2 为 13.3 档，LogC3 基准 ISO 320 为 13.1 档。C4K 100p 的读出为 7.04 ms。",
+      "measurements": [
+        {
+          "at": 248,
+          "label": "5.8K Open Gate",
+          "values": {
+            "snr2": 13.3,
+            "snr1": 14.4,
+            "slope": 14.7,
+            "drhigh": 8.09,
+            "drmedhigh": 11.7
+          },
+          "conditions": {
+            "曲线": "V-Log",
+            "帧率": "25p",
+            "基准 ISO": "500",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "measuredOn": "2024-06-17"
+        },
+        {
+          "at": 435,
+          "label": "5.8K Open Gate",
+          "values": {
+            "snr2": 13.1,
+            "snr1": 14.3,
+            "slope": 14.7
+          },
+          "conditions": {
+            "曲线": "V-Log",
+            "帧率": "25p",
+            "ISO": "800",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "note": "取自汇总图，未给出 High 和 M-H。"
+        },
+        {
+          "at": 410,
+          "label": "5.8K Open Gate",
+          "values": {
+            "snr2": 13.1,
+            "snr1": 14.3,
+            "slope": 14.7,
+            "drhigh": 7.98,
+            "drmedhigh": 11.3
+          },
+          "conditions": {
+            "曲线": "LogC3",
+            "帧率": "25p",
+            "基准 ISO": "320",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "measuredOn": "2024-06-17"
+        },
+        {
+          "at": 420,
+          "label": "5.8K Open Gate",
+          "values": {
+            "snr2": 12.9,
+            "snr1": 14.2,
+            "slope": 14.8,
+            "drhigh": 7.73,
+            "drmedhigh": 11.1
+          },
+          "conditions": {
+            "曲线": "LogC3",
+            "帧率": "25p",
+            "ISO": "500",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "measuredOn": "2024-06-17"
+        },
+        {
+          "at": 428,
+          "label": "5.8K Open Gate",
+          "values": {
+            "snr2": 12.9,
+            "snr1": 14.1,
+            "slope": 14.7,
+            "drhigh": 7.48,
+            "drmedhigh": 10.8
+          },
+          "conditions": {
+            "曲线": "LogC3",
+            "帧率": "25p",
+            "ISO": "800",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "measuredOn": "2024-06-17"
+        },
+        {
+          "at": 290,
+          "label": "C4K 17:9",
+          "values": {
+            "snr2": 11.1,
+            "snr1": 12.3,
+            "slope": 13.4,
+            "drhigh": 6.3,
+            "drmedhigh": 9.28
+          },
+          "conditions": {
+            "曲线": "V-Log",
+            "帧率": "100p",
+            "基准 ISO": "500",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 600,
+          "label": "4.4K 4:3",
+          "values": {
+            "snr2": 13,
+            "snr1": 14.1,
+            "slope": 14.9,
+            "drhigh": 6.66,
+            "drmedhigh": 11.3
+          },
+          "conditions": {
+            "曲线": "V-Log",
+            "帧率": "50p（图注） / 25P（文件名）",
+            "基准 ISO": "500",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "note": "左侧图注标 50P，右侧软件文件名包含 25P，帧率存疑。"
+        },
+        {
+          "at": 550,
+          "label": "5.8K Open Gate",
+          "values": {
+            "readout": 20.64
+          },
+          "conditions": {
+            "帧率": "25p"
+          }
+        },
+        {
+          "at": 559,
+          "label": "5.7K 17:9",
+          "values": {
+            "readout": 13.13
+          },
+          "conditions": {
+            "帧率": "25p"
+          }
+        },
+        {
+          "at": 564,
+          "label": "C4K 17:9",
+          "values": {
+            "readout": 13.13
+          },
+          "conditions": {
+            "帧率": "25p"
+          }
+        },
+        {
+          "at": 575,
+          "label": "C4K 17:9",
+          "values": {
+            "readout": 7.04
+          },
+          "conditions": {
+            "帧率": "100p"
+          }
+        },
+        {
+          "at": 592,
+          "label": "4.4K 4:3",
+          "values": {
+            "readout": 14.16
+          },
+          "conditions": {
+            "帧率": "50p"
+          }
+        },
+        {
+          "at": 498,
+          "label": "人像高光拉回",
+          "values": {
+            "highlight": 5,
+            "pullplus": 4
+          },
+          "conditions": {
+            "曲线": "V-Log",
+            "基准": "脸颊反射式测光"
+          },
+          "note": "作者以右脸颊的测光区域为准，+5 EV 有极轻微的细节损失，+4 EV 可完整恢复。",
+          "kind": "subtitle"
+        },
+        {
+          "at": 514,
+          "label": "人像高光拉回",
+          "values": {
+            "highlight": 4,
+            "pullplus": 4
+          },
+          "conditions": {
+            "曲线": "LogC3",
+            "基准": "脸颊反射式测光"
+          },
+          "note": "作者判断 +5 EV 的人像细节损失严重，取 +4 EV 为高光档位。",
+          "kind": "subtitle"
+        }
+      ],
+      "notes": [
+        {
+          "at": 270,
+          "text": "同图比较 GH7 和 GH6 的 V-Log 结果。"
+        },
+        {
+          "at": 435,
+          "text": "两条曲线均在 ISO 800 时，V-Log 和 LogC3 的 SNR=2 相差 0.2 档。"
+        },
+        {
+          "at": 456,
+          "text": "ISO 1600 色卡对照中，V-Log 经 CST 转至 LogC3 并补偿 +0.94 EV。"
+        },
+        {
+          "at": 487,
+          "text": "展示 V-Log 的 +5 EV 人像拉回。"
+        },
+        {
+          "at": 506,
+          "text": "展示 LogC3 的 +5 EV 人像拉回。"
+        },
+        {
+          "at": 564,
+          "text": "常速 C4K 由 5.7K 超采。"
+        },
+        {
+          "at": 720,
+          "text": "原片对照 GH7 与 ALEXA Mini LF 的光谱响应。"
+        }
+      ],
+      "aliases": [
+        "松下",
+        "Lumix"
+      ],
+      "summaryAt": [
+        248,
+        410,
+        575
+      ],
+      "category": "camera"
+    },
+    {
+      "id": "panasonic-gh6",
+      "brand": "Panasonic",
+      "model": "GH6",
+      "type": "M4/3 无反相机",
+      "summary": "5.8K Open Gate 25p、V-Log 下，基准 ISO 2000 的 SNR=2 为 13 档，ISO 500 时为 11 档。",
+      "measurements": [
+        {
+          "at": 256,
+          "label": "5.8K Open Gate",
+          "values": {
+            "snr2": 13,
+            "snr1": 14.1,
+            "slope": 15.1,
+            "drhigh": 8.11,
+            "drmedhigh": 11.3
+          },
+          "conditions": {
+            "曲线": "V-Log",
+            "帧率": "25p",
+            "基准 ISO": "2000",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "measuredOn": "2024-06-17"
+        },
+        {
+          "at": 265,
+          "label": "5.8K Open Gate",
+          "values": {
+            "snr2": 11,
+            "snr1": 12.1,
+            "slope": 13.6,
+            "drhigh": 8.13,
+            "drmedhigh": 9.6
+          },
+          "conditions": {
+            "曲线": "V-Log",
+            "帧率": "25p",
+            "ISO": "500",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "note": "本组 ISO 500 为扩展感光度。",
+          "measuredOn": "2024-06-17"
+        }
+      ],
+      "notes": [
+        {
+          "at": 270,
+          "text": "与 GH7 在同一张汇总图上对照。"
+        }
+      ],
+      "aliases": [
+        "松下",
+        "Lumix"
+      ],
+      "summaryAt": [
+        256,
+        265
+      ],
+      "category": "camera"
+    }
+  ]
+}

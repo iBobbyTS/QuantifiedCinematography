@@ -348,3 +348,22 @@ test('HSI comparisons align six samples and cite independent values on a small s
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy()
   if (process.env.CAPTURE) await swatches.screenshot({ path: testInfo.outputPath('sample.png') })
 })
+
+test('camera MTF50 chart labels unscaled values and links partial regions', async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 780 })
+  await page.goto('/#/device/canon-c400')
+  const chart = page.locator('.map')
+  await expect(chart.locator('.region')).toContainText('MTF50 · 图示值')
+  await expect(chart.locator('.region-cross a')).toHaveCount(4)
+  await expect(chart.locator('.region-cross a').first()).toHaveAttribute(
+    'href',
+    /BV1gb421p7kA\/\?t=740$/,
+  )
+  await chart.locator('.map-grid button').nth(2).click()
+  await expect(chart.locator('.region-cross a')).toHaveCount(3)
+  await expect(chart.locator('.region-cross')).toContainText('左 —')
+  await page.reload()
+  await expect(chart.locator('.map-grid button').nth(2)).toHaveAttribute('aria-pressed', 'true')
+  await expect(chart.locator('.region-cross a')).toHaveCount(3)
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(360)
+})

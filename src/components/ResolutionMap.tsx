@@ -2,7 +2,7 @@ import type { ReportView } from '../reportView'
 import { type CSSProperties } from 'react'
 import { Grid3X3 } from 'lucide-react'
 import { type Run } from '../schema'
-import { condition, conditionId, timestamp } from '../library'
+import { condition, regionId, regionUnit, timestamp } from '../library'
 import { cellMean, resolutionMaps } from '../regions'
 import { Source, ReadingNote } from './shared'
 
@@ -10,15 +10,18 @@ export function ResolutionMap({ run, view }: { run: Run; view: ReportView }) {
   const rows = resolutionMaps(run.tests)
   const index = Math.max(
     0,
-    rows.findIndex((r) => conditionId(r.main) === view.params.get('map')),
+    rows.findIndex((r) => regionId(r.main) === view.params.get('map')),
   )
   const cellNumber = Number(view.params.get('cell'))
   const position =
     Number.isInteger(cellNumber) && cellNumber >= 1 && cellNumber <= 15 ? cellNumber - 1 : 7
-  const pick = (n: number) => view.update({ map: conditionId(rows[n].main) })
-  const change = (n: number) => view.update({ map: conditionId(rows[index].main), cell: String(n + 1) })
+  const pick = (n: number) => view.update({ map: regionId(rows[n].main) })
+  const change = (n: number) => view.update({ map: regionId(rows[index].main), cell: String(n + 1) })
   const current = rows[index] ?? rows[0]
-  const pixels = rows.flatMap((r) => r.points.flatMap((p) => (p ? [p.value] : [])))
+  const unit = regionUnit(current.main)
+  const pixels = (
+    unit === '图示值' ? [current] : rows.filter((r) => regionUnit(r.main) === unit)
+  ).flatMap((r) => r.points.flatMap((p) => (p ? [p.value] : [])))
   const min = Math.min(...pixels),
     max = Math.max(...pixels)
   const cell = (j: number) => current.points.slice(j * 4, j * 4 + 4)
@@ -41,8 +44,9 @@ export function ResolutionMap({ run, view }: { run: Run; view: ReportView }) {
         )}
       </div>
       <p>
-        每格显示上、左、右、下四个 MTF50
-        读数的均值（LW/PH，取整）。点选格子查看原始读数。缺少测点时不计算均值。各档共用色阶。
+        每格显示上、左、右、下四个 MTF50 读数的均值（{unit}
+        ，取整）。点选格子查看原始读数。缺少测点时不计算均值。
+        {unit === '图示值' ? '原图未标单位，只供同图对照。' : '同单位各档共用色阶。'}
       </p>
       <div className="tabs">
         {rows.map((r, i) => (
@@ -126,7 +130,7 @@ export function ResolutionMap({ run, view }: { run: Run; view: ReportView }) {
               )
             })}
           </div>
-          <small>MTF50 · LW/PH</small>
+          <small>MTF50 · {unit}</small>
         </div>
       </div>
       {current.sources
