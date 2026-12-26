@@ -1,0 +1,616 @@
+{
+  "bvid": "BV1jE421G7dj",
+  "title": "小米14Ultra品控翻车？！三台样本光轴全歪！之前的测试都白做了？！",
+  "date": "2024-05-17",
+  "duration": 584.362,
+  "category": "phone",
+  "devices": [
+    {
+      "id": "xiaomi-14-ultra",
+      "brand": "Xiaomi",
+      "model": "14 Ultra",
+      "type": "影像手机",
+      "cover": 255,
+      "summary": "新样机在 1000 lx 默认模式下，主摄中心 MTF50 为 2577.2 LW/PH。可切到旧样机，对照相同照度、模式及光圈。",
+      "measurements": [
+        {
+          "at": 211,
+          "label": "1× · 默认模式",
+          "values": {
+            "center": 2577.2,
+            "edge": 1629.8
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx"
+          }
+        },
+        {
+          "at": 220,
+          "label": "1× · 默认模式",
+          "values": {
+            "center": 2382.4,
+            "edge": 1536.4
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx"
+          }
+        },
+        {
+          "at": 199,
+          "label": "F1.63",
+          "values": {
+            "center": 2730,
+            "edge": 1780
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx",
+            "摄像头": "1×",
+            "模式": "专业模式"
+          }
+        },
+        {
+          "at": 199,
+          "label": "F2",
+          "values": {
+            "center": 2628,
+            "edge": 1694
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx",
+            "摄像头": "1×",
+            "模式": "专业模式"
+          }
+        },
+        {
+          "at": 199,
+          "label": "F4",
+          "values": {
+            "center": 2746,
+            "edge": 1985
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx",
+            "摄像头": "1×",
+            "模式": "专业模式"
+          }
+        },
+        {
+          "at": 206,
+          "label": "F1.63",
+          "values": {
+            "center": 2039,
+            "edge": 1244
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx",
+            "摄像头": "1×",
+            "模式": "UltraRAW"
+          }
+        },
+        {
+          "at": 206,
+          "label": "F4",
+          "values": {
+            "center": 2020,
+            "edge": 1395
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx",
+            "摄像头": "1×",
+            "模式": "UltraRAW"
+          }
+        },
+        {
+          "at": 206,
+          "label": "F1.63",
+          "values": {
+            "center": 2127,
+            "edge": 1735
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx",
+            "摄像头": "1×",
+            "模式": "UltraRAW 50 MP"
+          }
+        },
+        {
+          "at": 206,
+          "label": "F4",
+          "values": {
+            "center": 2295,
+            "edge": 1914
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx",
+            "摄像头": "1×",
+            "模式": "UltraRAW 50 MP"
+          }
+        },
+        {
+          "at": 202,
+          "label": "F1.63",
+          "values": {
+            "center": 2390,
+            "edge": 1484
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx",
+            "摄像头": "1×",
+            "模式": "专业模式"
+          }
+        },
+        {
+          "at": 202,
+          "label": "F4",
+          "values": {
+            "center": 2504,
+            "edge": 1846
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx",
+            "摄像头": "1×",
+            "模式": "专业模式"
+          }
+        },
+        {
+          "at": 209,
+          "label": "F1.63",
+          "values": {
+            "center": 1705,
+            "edge": 1090
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx",
+            "摄像头": "1×",
+            "模式": "UltraRAW"
+          }
+        },
+        {
+          "at": 209,
+          "label": "F4",
+          "values": {
+            "center": 1890,
+            "edge": 1306
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx",
+            "摄像头": "1×",
+            "模式": "UltraRAW"
+          }
+        },
+        {
+          "at": 209,
+          "label": "F1.63",
+          "values": {
+            "center": 1940,
+            "edge": 1067
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx",
+            "摄像头": "1×",
+            "模式": "UltraRAW 50 MP"
+          }
+        },
+        {
+          "at": 209,
+          "label": "F4",
+          "values": {
+            "center": 2352,
+            "edge": 1367
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx",
+            "摄像头": "1×",
+            "模式": "UltraRAW 50 MP"
+          }
+        },
+        {
+          "at": 134,
+          "label": "1× · 默认模式",
+          "values": {
+            "autoiso": 2000
+          },
+          "conditions": {
+            "照度": "10 lx",
+            "标板": "主观测试卡",
+            "快门": "1/20 s",
+            "尺寸": "4096 × 3072"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 138,
+          "text": "两次拍摄之间存在系统固件版本差异，自动测光结果也不同。"
+        },
+        {
+          "at": 437,
+          "text": "后段 A、B、C 三台的对照以样张呈现，无法据此把新旧两组数字对应到具体字母。"
+        },
+        {
+          "at": 194,
+          "text": "新旧样机对照图给出的新机默认模式整数为中心 2577、边缘 1629 LW/PH。数值表采用同片三机横评图中的小数。"
+        },
+        {
+          "at": 197,
+          "text": "10 lx 新旧样机图给出的新机读数为中心 2382、边缘 1536 LW/PH。数值表采用横评图中的小数。"
+        }
+      ],
+      "aliases": [
+        "小米",
+        "小米14Ultra"
+      ],
+      "batch": 2,
+      "batchName": "品控复测 · 新样机",
+      "summaryAt": [
+        211,
+        194
+      ],
+      "category": "phone"
+    },
+    {
+      "id": "xiaomi-14-ultra",
+      "brand": "Xiaomi",
+      "model": "14 Ultra",
+      "type": "影像手机",
+      "cover": 255,
+      "summary": "旧样机在 1000 lx 默认模式下，主摄中心 MTF50 为 1726 LW/PH，边缘为 1621 LW/PH。",
+      "measurements": [
+        {
+          "at": 194,
+          "label": "1× · 默认模式",
+          "values": {
+            "center": 1726,
+            "edge": 1621
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx"
+          }
+        },
+        {
+          "at": 197,
+          "label": "1× · 默认模式",
+          "values": {
+            "center": 1192,
+            "edge": 1009
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx"
+          }
+        },
+        {
+          "at": 199,
+          "label": "F1.63",
+          "values": {
+            "center": 1718,
+            "edge": 1535
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx",
+            "摄像头": "1×",
+            "模式": "专业模式"
+          }
+        },
+        {
+          "at": 199,
+          "label": "F2",
+          "values": {
+            "center": 1662,
+            "edge": 1562
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx",
+            "摄像头": "1×",
+            "模式": "专业模式"
+          }
+        },
+        {
+          "at": 199,
+          "label": "F4",
+          "values": {
+            "center": 2780,
+            "edge": 1829
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx",
+            "摄像头": "1×",
+            "模式": "专业模式"
+          }
+        },
+        {
+          "at": 206,
+          "label": "F1.63",
+          "values": {
+            "center": 1216,
+            "edge": 1341
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx",
+            "摄像头": "1×",
+            "模式": "UltraRAW"
+          }
+        },
+        {
+          "at": 206,
+          "label": "F4",
+          "values": {
+            "center": 1486,
+            "edge": 1330
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx",
+            "摄像头": "1×",
+            "模式": "UltraRAW"
+          }
+        },
+        {
+          "at": 206,
+          "label": "F1.63",
+          "values": {
+            "center": 1166,
+            "edge": 1325
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx",
+            "摄像头": "1×",
+            "模式": "UltraRAW 50 MP"
+          }
+        },
+        {
+          "at": 206,
+          "label": "F4",
+          "values": {
+            "center": 2155,
+            "edge": 1670
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx",
+            "摄像头": "1×",
+            "模式": "UltraRAW 50 MP"
+          }
+        },
+        {
+          "at": 202,
+          "label": "F1.63",
+          "values": {
+            "center": 1336,
+            "edge": 1286
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx",
+            "摄像头": "1×",
+            "模式": "专业模式"
+          }
+        },
+        {
+          "at": 202,
+          "label": "F4",
+          "values": {
+            "center": 2373,
+            "edge": 1706
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx",
+            "摄像头": "1×",
+            "模式": "专业模式"
+          }
+        },
+        {
+          "at": 209,
+          "label": "F1.63",
+          "values": {
+            "center": 663.312,
+            "edge": 643.185
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx",
+            "摄像头": "1×",
+            "模式": "UltraRAW"
+          }
+        },
+        {
+          "at": 209,
+          "label": "F4",
+          "values": {
+            "center": 1186.69,
+            "edge": 853.291
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx",
+            "摄像头": "1×",
+            "模式": "UltraRAW"
+          }
+        },
+        {
+          "at": 209,
+          "label": "F1.63",
+          "values": {
+            "center": 717.584,
+            "edge": 692.478
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx",
+            "摄像头": "1×",
+            "模式": "UltraRAW 50 MP"
+          }
+        },
+        {
+          "at": 209,
+          "label": "F4",
+          "values": {
+            "center": 1057.975,
+            "edge": 842.695
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx",
+            "摄像头": "1×",
+            "模式": "UltraRAW 50 MP"
+          }
+        },
+        {
+          "at": 129,
+          "label": "1× · 默认模式",
+          "values": {
+            "autoiso": 5000
+          },
+          "conditions": {
+            "照度": "10 lx",
+            "标板": "主观测试卡",
+            "快门": "1/20 s",
+            "尺寸": "4096 × 3072"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 138,
+          "text": "两次拍摄之间存在系统固件版本差异，自动测光结果也不同。"
+        },
+        {
+          "at": 437,
+          "text": "后段 A、B、C 三台的对照以样张呈现，无法据此把新旧两组数字对应到具体字母。"
+        }
+      ],
+      "aliases": [
+        "小米",
+        "小米14Ultra"
+      ],
+      "batch": 1,
+      "batchName": "品控复测 · 旧样机",
+      "summaryAt": [
+        194
+      ],
+      "category": "phone"
+    },
+    {
+      "id": "huawei-pura-70-ultra",
+      "brand": "HUAWEI",
+      "model": "Pura 70 Ultra",
+      "type": "影像手机",
+      "summary": "1× 默认模式，主摄中心 MTF50 在 1000 lx 下为 2463 LW/PH，10 lx 下为 2356 LW/PH。",
+      "measurements": [
+        {
+          "at": 211,
+          "label": "1× · 默认模式",
+          "values": {
+            "center": 2463,
+            "edge": 2535
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx"
+          }
+        },
+        {
+          "at": 220,
+          "label": "1× · 默认模式",
+          "values": {
+            "center": 2356,
+            "edge": 2372
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 230,
+          "text": "同片展示高反差区域的枯叶图对比，锐化处理影响分辨率成绩。"
+        },
+        {
+          "at": 222,
+          "text": "作者补充，图表中标为 1× 的画面以 0.8× 的光学成像为基础裁切。"
+        }
+      ],
+      "aliases": [
+        "华为"
+      ],
+      "batchName": "小米 14 Ultra 复测同图对照",
+      "summaryAt": [
+        211,
+        220
+      ],
+      "category": "phone"
+    },
+    {
+      "id": "oppo-find-x7-ultra",
+      "brand": "OPPO",
+      "model": "Find X7 Ultra",
+      "type": "影像手机",
+      "summary": "1× 默认模式，主摄中心 MTF50 在 1000 lx 下为 2036 LW/PH，10 lx 下为 2029 LW/PH。",
+      "measurements": [
+        {
+          "at": 211,
+          "label": "1× · 默认模式",
+          "values": {
+            "center": 2036,
+            "edge": 1630
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx"
+          }
+        },
+        {
+          "at": 220,
+          "label": "1× · 默认模式",
+          "values": {
+            "center": 2029,
+            "edge": 1509
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 230,
+          "text": "同片展示高反差区域的枯叶图对比，锐化处理影响分辨率成绩。"
+        }
+      ],
+      "aliases": [
+        "欧珀"
+      ],
+      "batchName": "小米 14 Ultra 复测同图对照",
+      "summaryAt": [
+        211,
+        220
+      ],
+      "category": "phone"
+    }
+  ]
+}

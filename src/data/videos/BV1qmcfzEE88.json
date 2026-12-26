@@ -1,0 +1,238 @@
+{
+  "bvid": "BV1qmcfzEE88",
+  "title": "松下 S1 II 评测：用户体验一马当先，公版传感器的调教范本",
+  "date": "2026-03-11",
+  "duration": 1016.767,
+  "category": "camera",
+  "devices": [
+    {
+      "id": "panasonic-s1-ii",
+      "brand": "Panasonic",
+      "model": "S1 II",
+      "type": "全画幅无反相机",
+      "cover": 26,
+      "summary": "4K UHD H.264 25p 下，普通模式 ISO 640 的 SNR=2 为 12.6 档。开启动态范围增强并使用 ISO 1000 后为 13.5 档。",
+      "measurements": [
+        {
+          "at": 408,
+          "label": "5.8K ProRes RAW",
+          "values": {
+            "snr2": 11.8,
+            "snr1": 13,
+            "slope": 14.6,
+            "drhigh": 6.09,
+            "drmedhigh": 9.75
+          },
+          "conditions": {
+            "基准 ISO": "640",
+            "曲线": "V-Log",
+            "帧率": "25p"
+          }
+        },
+        {
+          "at": 414,
+          "label": "5.8K ProRes 422 HQ",
+          "values": {
+            "snr2": 12,
+            "snr1": 13.1,
+            "slope": 14.2,
+            "drhigh": 7.58,
+            "drmedhigh": 10.1
+          },
+          "conditions": {
+            "基准 ISO": "640",
+            "曲线": "V-Log",
+            "帧率": "25p"
+          }
+        },
+        {
+          "at": 434,
+          "label": "6K H.265 Open Gate",
+          "values": {
+            "snr2": 12.4,
+            "snr1": 13.4,
+            "slope": 15.5,
+            "drhigh": 9.28,
+            "drmedhigh": 10.9
+          },
+          "conditions": {
+            "基准 ISO": "640",
+            "曲线": "V-Log",
+            "帧率": "25p"
+          }
+        },
+        {
+          "at": 460,
+          "label": "5.1K H.265 Open Gate",
+          "values": {
+            "snr2": 12.6,
+            "snr1": 13.6,
+            "slope": 15.5,
+            "drhigh": 9.48,
+            "drmedhigh": 11.3
+          },
+          "conditions": {
+            "基准 ISO": "640",
+            "曲线": "V-Log",
+            "帧率": "25p"
+          }
+        },
+        {
+          "at": 474,
+          "label": "4K UHD H.264",
+          "values": {
+            "snr2": 12.6,
+            "snr1": 13.7,
+            "slope": 14.9,
+            "drhigh": 9.46,
+            "drmedhigh": 11.4
+          },
+          "conditions": {
+            "基准 ISO": "640",
+            "曲线": "V-Log",
+            "帧率": "25p",
+            "DR Boost": "关"
+          }
+        },
+        {
+          "at": 727,
+          "label": "4K UHD H.264",
+          "values": {
+            "snr2": 13.5,
+            "snr1": 14.8,
+            "slope": 15.9,
+            "drhigh": 10,
+            "drmedhigh": 12.3
+          },
+          "conditions": {
+            "基准 ISO": "1000",
+            "曲线": "V-Log",
+            "帧率": "25p",
+            "DR Boost": "开"
+          }
+        },
+        {
+          "at": 868,
+          "label": "4K UHD H.264",
+          "values": {
+            "snr2": 10.8,
+            "snr1": 12.2,
+            "slope": 14.6,
+            "drhigh": 8.88,
+            "drmedhigh": 9.72
+          },
+          "conditions": {
+            "基准 ISO": "640",
+            "曲线": "V-Log",
+            "帧率": "100p",
+            "模式": "全画幅"
+          },
+          "note": "口播讨论 120 帧，这张实测图与文件名均为 100p。"
+        },
+        {
+          "at": 872,
+          "label": "4K UHD H.264",
+          "values": {
+            "snr2": 11.6,
+            "snr1": 12.9,
+            "slope": 14.9,
+            "drhigh": 8.87,
+            "drmedhigh": 10.1
+          },
+          "conditions": {
+            "基准 ISO": "640",
+            "曲线": "V-Log",
+            "帧率": "100p",
+            "模式": "APS-C"
+          },
+          "note": "口播讨论 120 帧，这张实测图与文件名均为 100p。"
+        },
+        {
+          "at": 306,
+          "label": "6K 3:2 Open Gate",
+          "values": {
+            "readout": 15.99
+          }
+        },
+        {
+          "at": 308,
+          "label": "5.1K 3:2 Open Gate",
+          "values": {
+            "readout": 15.99
+          }
+        },
+        {
+          "at": 478,
+          "label": "4K UHD H.264",
+          "values": {
+            "readout": 13.46
+          }
+        },
+        {
+          "at": 512,
+          "label": "人像 · 拉回",
+          "values": {
+            "pullplus": 5
+          },
+          "conditions": {
+            "基准 ISO": "640",
+            "规格": "5.8K ProRes 422 HQ",
+            "快门": "1/50 s",
+            "参考": "脸颊为 0 EV"
+          },
+          "note": "按作者对肤色细节恢复的判断记录。",
+          "kind": "subtitle"
+        },
+        {
+          "at": 524,
+          "label": "人像 · 拉回",
+          "values": {
+            "pullminus": -3
+          },
+          "conditions": {
+            "基准 ISO": "640",
+            "规格": "5.8K ProRes 422 HQ",
+            "快门": "1/50 s",
+            "参考": "脸颊为 0 EV"
+          },
+          "note": "作者认为降噪后仍可用，也指出暗部有明显偏绿。",
+          "kind": "subtitle"
+        }
+      ],
+      "notes": [
+        {
+          "at": 478,
+          "text": "读出时间对照图将 6K 和 5.1K 标为 H.265，4K UHD 为 H.264。"
+        },
+        {
+          "at": 506,
+          "text": "拉回测试以人物脸颊为曝光基准，拍摄场记板可核对编码和快门。"
+        },
+        {
+          "at": 528,
+          "text": "拉回暗部出现偏绿。"
+        },
+        {
+          "at": 780,
+          "text": "增强模式的基准感光度从 ISO 640 变为 ISO 1000。"
+        },
+        {
+          "at": 853,
+          "text": "口述全画幅模式下 120 帧的裁切约为 1.24 倍。此处实拍角标为 APS-C 100p，不能据此认定两者裁切相同。"
+        }
+      ],
+      "aliases": [
+        "松下",
+        "LUMIX",
+        "S1M2",
+        "S1II",
+        "S1 Mark II"
+      ],
+      "summaryAt": [
+        474,
+        727
+      ],
+      "category": "camera"
+    }
+  ]
+}

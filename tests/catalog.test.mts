@@ -211,3 +211,22 @@ test('each sparse resolution reading inherits independently and exports its own 
     validate({ ...next, devices: [{ ...next.devices[0], measurements: [{ ...t, roi: undefined }] }] }),
   )
 })
+
+import { historyPair } from '../src/library.ts'
+test('same video samples are distinct and latest values retain the later citation', () => {
+  const device = items.find((i) => i.id === 'xiaomi-14-ultra')!
+  const pair = historyPair(device)
+  assert.deepEqual(
+    pair.map((r) => r.batchName),
+    ['品控复测 · 新样机', '品控复测 · 旧样机'],
+  )
+  const standard = byMetric(device, 'center').find(
+    (t) => t.label === '1× · 默认模式' && t.conditions?.['照度'] === '1000 lx',
+  )!
+  assert.equal(standard.values.center, 2577.2)
+  assert.equal(standard.at, 211)
+  assert.equal(standard.runKey, 'BV1jE421G7dj-2')
+  assert.equal(byMetric(pair[1], 'center')[0].values.center, 1726)
+  assert.equal(byMetric(device, 'snr2').find((t) => t.source.bvid === 'BV1ZkrdBxEen')?.at, 287)
+  assert.equal(device.remarks.filter((r) => r.source.bvid === 'BV1jE421G7dj' && r.at === 437).length, 1)
+})

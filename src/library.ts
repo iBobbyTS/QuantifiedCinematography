@@ -207,11 +207,38 @@ export function catalog(videos: Video[]): Item[] {
         ...current,
         aliases: [...new Set(runs.flatMap((r) => r.aliases ?? []))],
         tests: groupLatest(runs),
-        remarks: runs.flatMap((r) => r.remarks),
+        remarks: [
+          ...new Map(
+            runs
+              .flatMap((r) => r.remarks)
+              .map((x) => [JSON.stringify([x.source.bvid, x.at, x.text]), x]),
+          ).values(),
+        ],
         runs,
       }
     })
     .sort((a, b) => b.date.localeCompare(a.date))
+}
+// Each pair is considered by recency. Prefer two runs with at least one
+// measurement in exactly the same conditions, then a common metric.
+export function historyPair(item: Item): Run[] {
+  const candidates = item.runs.map((r) => ({
+    run: r,
+    metrics: new Set(metricIds(r)),
+    fields: new Set(
+      r.tests.flatMap((t) => Object.keys(t.values).map((id) => conditionId(t) + '|' + id)),
+    ),
+  }))
+  let fallback: Run[] | undefined
+  for (let i = 0; i < candidates.length; i++) {
+    const a = candidates[i]
+    for (const b of candidates.slice(i + 1)) {
+      const pair = [a.run, b.run]
+      if ([...b.fields].some((field) => a.fields.has(field))) return pair
+      if (!fallback && [...b.metrics].some((id) => a.metrics.has(id))) fallback = pair
+    }
+  }
+  return fallback ?? item.runs.slice(0, 2)
 }
 export function metricIds(r: Run) {
   return [...new Set(r.tests.flatMap((t) => Object.keys(t.values)))]

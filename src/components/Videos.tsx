@@ -55,8 +55,14 @@ export function Videos({ videos }: { videos: Video[] }) {
                 ) : (
                   <div className="device-links">
                     {v.devices.map((d) => (
-                      <a key={d.id + d.batch} href={'#/device/' + d.id + '/' + v.bvid + '-' + d.batch}>
-                        {d.brand} {d.model} <ChevronRight size={13} />
+                      <a
+                        key={d.id + ':' + d.batch}
+                        href={'#/device/' + d.id + '/' + v.bvid + '-' + d.batch}
+                      >
+                        {d.brand} {d.model}
+                        {v.devices.some((other) => other.id === d.id && other.batch !== d.batch) &&
+                          ' · ' + (d.batchName ?? '第 ' + d.batch + ' 组')}
+                        <ChevronRight size={13} />
                       </a>
                     ))}
                   </div>

@@ -9,7 +9,18 @@ import {
   Columns2,
   GitCompareArrows,
 } from 'lucide-react'
-import { byMetric, metricIds, title, searchItem, selectRun, condition, timestamp, csv } from '../library'
+import {
+  historyPair,
+  conditionId,
+  byMetric,
+  metricIds,
+  title,
+  searchItem,
+  selectRun,
+  condition,
+  timestamp,
+  csv,
+} from '../library'
 import { metrics, formatValue } from '../metrics'
 import { categories, type Item, type Run, type Test } from '../schema'
 import { Photo, Source, RunPicker, Modal, SearchField, download, type Selection } from './shared'
@@ -109,10 +120,14 @@ function CompareRows({ runs, all }: { runs: Run[]; all: boolean }) {
       {keys.map((id) => {
         const m = metrics[id]
         const tests = runs.map((r) => byMetric(r, id))
+        const matched = tests[0]
+          .map(conditionId)
+          .find((c) => tests.every((rows) => rows.some((t) => conditionId(t) === c)))
         const options = tests.map((choices, i) => {
           const r = runs[i]
           const key = id + ':' + r.id + ':' + r.key + ':' + i
-          return { key, choices, index: settings[key] ?? 0 }
+          const common = matched ? choices.findIndex((t) => conditionId(t) === matched) : 0
+          return { key, choices, index: settings[key] ?? common }
         })
         const lookup = (opt: (typeof options)[number]): Test | undefined =>
           opt.choices[opt.index] ?? opt.choices[0]
@@ -187,7 +202,8 @@ export function Compare({
   const pair = history && chosen[0]?.runs.length > 1
   const entries = pair ? [chosen[0], chosen[0]] : chosen
   const key = (d: Item, i: number) => (pair ? d.id + '-' + i : d.id)
-  const runs = entries.map((d, i) => selectRun(d, versions[key(d, i)] ?? (pair ? d.runs[i].key : '')))
+  const defaults = pair ? historyPair(chosen[0]) : []
+  const runs = entries.map((d, i) => selectRun(d, versions[key(d, i)] ?? (pair ? defaults[i].key : '')))
   return (
     <>
       <div className="crumbs">
@@ -232,6 +248,11 @@ export function Compare({
             {title(chosen[0])} · 历史对比
           </button>
         </div>
+      )}
+      {pair && (
+        <p className="report-explain">
+          历史对比优先选择近期有相同工况和指标的两组记录。可分别切换批次，核对各行的测试条件。
+        </p>
       )}
       <div className="compare-top">
         {entries.map((d, i) => (
@@ -283,7 +304,7 @@ export function Compare({
             </div>
           </div>
           <CompareRows
-            key={runs.map((r) => r.id + r.key + (r === chosen[0] ? 'default' : '')).join('/')}
+            key={runs.map((r) => r.id + r.key + ('runs' in r ? 'default' : '')).join('/')}
             runs={runs}
             all={all}
           />

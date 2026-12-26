@@ -18,7 +18,10 @@
           "label": "1× · UltraRAW",
           "values": {
             "snr2": 14.2,
-            "snr1": 15.1
+            "snr1": 15.1,
+            "slope": 15.9,
+            "drhigh": 11.8,
+            "drmedhigh": 13.2
           },
           "conditions": {
             "ISO": "50",
@@ -30,7 +33,10 @@
           "label": "0.6× · UltraRAW",
           "values": {
             "snr2": 12.7,
-            "snr1": 13.5
+            "snr1": 13.5,
+            "slope": 17.1,
+            "drhigh": 9.89,
+            "drmedhigh": 11.5
           },
           "conditions": {
             "ISO": "50",
@@ -42,7 +48,10 @@
           "label": "3.2× · UltraRAW",
           "values": {
             "snr2": 11.7,
-            "snr1": 13
+            "snr1": 13,
+            "slope": 16.7,
+            "drhigh": 9.05,
+            "drmedhigh": 10.5
           },
           "conditions": {
             "ISO": "50",
@@ -54,13 +63,17 @@
           "label": "1× · Mi-Log",
           "values": {
             "snr2": 12.7,
-            "snr1": 13.7
+            "snr1": 13.7,
+            "slope": 15.1,
+            "drhigh": 10.4,
+            "drmedhigh": 12
           },
           "conditions": {
             "曝光": "手动",
             "ISO": "800",
             "EI": "800",
-            "标板": "DSC Labs Xyla 21"
+            "标板": "DSC Labs Xyla 21",
+            "规格": "4K 30p"
           }
         },
         {
@@ -68,13 +81,17 @@
           "label": "1× · Mi-Log",
           "values": {
             "snr2": 14.3,
-            "snr1": 14.6
+            "snr1": 14.6,
+            "slope": 14.6,
+            "drhigh": 12.4,
+            "drmedhigh": 13.6
           },
           "conditions": {
             "曝光": "自动",
             "EI": "手动 1250",
             "标板": "DSC Labs Xyla 21"
-          }
+          },
+          "note": "图例 Low 14.6 带星号，按图示保留。"
         },
         {
           "at": 582,
@@ -142,6 +159,41 @@
         282,
         402,
         413
+      ],
+      "category": "phone"
+    },
+    {
+      "id": "xiaomi-14-ultra",
+      "brand": "Xiaomi",
+      "model": "14 Ultra",
+      "type": "影像手机",
+      "summary": "ISO 50 的 1× DNG 对照图中，SNR=1 为 11.3 档，SNR=2 为 10.3 档。切换至品控复测可比较新旧样机分辨率。",
+      "measurements": [
+        {
+          "at": 287,
+          "label": "1× · DNG",
+          "values": {
+            "snr2": 10.3,
+            "snr1": 11.3,
+            "slope": 16.9,
+            "drhigh": 7.77,
+            "drmedhigh": 9.33
+          },
+          "conditions": {
+            "ISO": "50",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "note": "原图文件名标注 Xiaomi 14 Ultra、1×、ISO 50。图表未说明具体样机。"
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "小米",
+        "小米14Ultra"
+      ],
+      "batchName": "17 Ultra 同图对照",
+      "summaryAt": [
+        287
       ],
       "category": "phone"
     }

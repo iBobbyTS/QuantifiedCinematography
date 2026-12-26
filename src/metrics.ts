@@ -24,6 +24,54 @@ const resolution = (name: string, detail: string) =>
 const lux = (name: string, detail: string) => spec(name, 'lx', '照度', detail, name, [0, 1e9])
 const color = (name: string, detail: string) => spec(name, '', '光色表现', detail, name, [-200, 100])
 export const metrics: Record<string, Metric> = {
+  smia: spec(
+    'SMIA TV 畸变',
+    '%',
+    '畸变',
+    '保留 Imatest 输出的正负号。负数表示桶形，正数表示枕形。原片画面下方有时只标幅度。',
+  ),
+  dist3: spec(
+    '三阶 k₁',
+    '',
+    '畸变',
+    'Imatest 中 3rd ord 的径向畸变系数 k₁，需要保留相同坐标归一化与模型。',
+  ),
+  dist51: spec('五阶 k₁', '', '畸变', 'Imatest 第五阶模型中列出的第一个径向系数。与五阶 k₂ 配套使用。'),
+  dist52: spec('五阶 k₂', '', '畸变', 'Imatest 第五阶模型中列出的第二个径向系数。与五阶 k₁ 配套使用。'),
+  atan: spec(
+    'atan/tan',
+    '',
+    '畸变',
+    '原图中反正切与正切模型对应的参数。保留原软件定义，不作百分比换算。',
+  ),
+  pullplus: spec(
+    '过曝拉回',
+    'EV',
+    '实拍宽容度',
+    '作者展示并评价为能恢复指定细节的过曝幅度。依据画面判断，和标板动态范围分开。',
+  ),
+  pullminus: spec(
+    '欠曝拉回',
+    'EV',
+    '实拍宽容度',
+    '作者展示并评价为可用的欠曝幅度，以负数表示。可用程度受偏色和降噪影响。',
+  ),
+  autoiso: spec(
+    '自动感光度',
+    'ISO',
+    '曝光',
+    '默认模式自动选择的 ISO，取自测试照片元数据。光线、算法和固件均会影响曝光选择。',
+    '自动 ISO',
+    [1, 1e7],
+  ),
+  wave: spec(
+    '峰值波长',
+    'nm',
+    '光谱',
+    '光谱图下方列出的相对辐射强度峰值所在波长。',
+    '峰值波长',
+    [100, 2000],
+  ),
   extreme: resolution(
     '极限分辨率',
     '以视频在测试图下方列出的极限分辨率为准。一般对应单个测点的高值，和全画面加权均值分开记录。',
