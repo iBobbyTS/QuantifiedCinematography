@@ -1,0 +1,2910 @@
+{
+  "bvid": "BV1J9ybYvEs7",
+  "title": "ARRI SkyPanelX 深度评测：无敌，是多么寂寞......",
+  "date": "2024-10-20",
+  "duration": 1743.84,
+  "category": "light",
+  "devices": [
+    {
+      "id": "arri-skypanel-x",
+      "brand": "ARRI",
+      "model": "SkyPanel X",
+      "type": "全彩 LED 平板灯",
+      "cover": 2,
+      "summary": "3 米柔光、5500 K，高输出模式的照度为 1820 lx，Ra 为 91.6。切至 High CRI Vari Fan 后 Ra 为 98。",
+      "measurements": [
+        {
+          "at": 306,
+          "label": "2500 K",
+          "values": {
+            "lux": 1150
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "Standard"
+          },
+          "noteAt": 326,
+          "note": "作者说明先看标准模式，再切换为高输出。"
+        },
+        {
+          "at": 306,
+          "label": "3200 K",
+          "values": {
+            "lux": 1260
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "Standard"
+          },
+          "noteAt": 326,
+          "note": "作者说明先看标准模式，再切换为高输出。"
+        },
+        {
+          "at": 306,
+          "label": "4300 K",
+          "values": {
+            "lux": 1330
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "Standard"
+          },
+          "noteAt": 326,
+          "note": "作者说明先看标准模式，再切换为高输出。"
+        },
+        {
+          "at": 306,
+          "label": "5500 K",
+          "values": {
+            "lux": 1340
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "Standard"
+          },
+          "noteAt": 326,
+          "note": "作者说明先看标准模式，再切换为高输出。"
+        },
+        {
+          "at": 306,
+          "label": "6500 K",
+          "values": {
+            "lux": 1340
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "Standard"
+          },
+          "noteAt": 326,
+          "note": "作者说明先看标准模式，再切换为高输出。"
+        },
+        {
+          "at": 306,
+          "label": "10000 K",
+          "values": {
+            "lux": 1320
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "Standard"
+          },
+          "noteAt": 326,
+          "note": "作者说明先看标准模式，再切换为高输出。"
+        },
+        {
+          "at": 354,
+          "label": "2500 K",
+          "values": {
+            "lux": 1490
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "High Output"
+          }
+        },
+        {
+          "at": 354,
+          "label": "3200 K",
+          "values": {
+            "lux": 1690
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "High Output"
+          }
+        },
+        {
+          "at": 354,
+          "label": "4300 K",
+          "values": {
+            "lux": 1780
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "High Output"
+          }
+        },
+        {
+          "at": 354,
+          "label": "5500 K",
+          "values": {
+            "lux": 1820
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "High Output"
+          }
+        },
+        {
+          "at": 354,
+          "label": "6500 K",
+          "values": {
+            "lux": 1810
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "High Output"
+          }
+        },
+        {
+          "at": 354,
+          "label": "10000 K",
+          "values": {
+            "lux": 1760
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "High Output"
+          }
+        },
+        {
+          "at": 388,
+          "label": "2500 K",
+          "values": {
+            "ra": 90.1
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "High Output"
+          },
+          "noteAt": 1224,
+          "note": "后段四灯横评也列出这组高输出模式的显色读数。"
+        },
+        {
+          "at": 388,
+          "label": "3200 K",
+          "values": {
+            "ra": 91.2
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "High Output"
+          },
+          "noteAt": 1224,
+          "note": "后段四灯横评也列出这组高输出模式的显色读数。"
+        },
+        {
+          "at": 388,
+          "label": "4300 K",
+          "values": {
+            "ra": 91.8
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "High Output"
+          },
+          "noteAt": 1224,
+          "note": "后段四灯横评也列出这组高输出模式的显色读数。"
+        },
+        {
+          "at": 388,
+          "label": "5500 K",
+          "values": {
+            "ra": 91.6
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "High Output"
+          },
+          "noteAt": 1224,
+          "note": "后段四灯横评也列出这组高输出模式的显色读数。"
+        },
+        {
+          "at": 388,
+          "label": "6500 K",
+          "values": {
+            "ra": 91.8
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "High Output"
+          },
+          "noteAt": 1224,
+          "note": "后段四灯横评也列出这组高输出模式的显色读数。"
+        },
+        {
+          "at": 388,
+          "label": "10000 K",
+          "values": {
+            "ra": 91.7
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "High Output"
+          },
+          "noteAt": 1224,
+          "note": "后段四灯横评也列出这组高输出模式的显色读数。"
+        },
+        {
+          "at": 388,
+          "label": "2500 K",
+          "values": {
+            "ra": 94.5
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "Standard"
+          }
+        },
+        {
+          "at": 388,
+          "label": "3200 K",
+          "values": {
+            "ra": 95.3
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "Standard"
+          }
+        },
+        {
+          "at": 388,
+          "label": "4300 K",
+          "values": {
+            "ra": 95.9
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "Standard"
+          }
+        },
+        {
+          "at": 388,
+          "label": "5500 K",
+          "values": {
+            "ra": 95.7
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "Standard"
+          }
+        },
+        {
+          "at": 388,
+          "label": "6500 K",
+          "values": {
+            "ra": 96.3
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "Standard"
+          }
+        },
+        {
+          "at": 388,
+          "label": "10000 K",
+          "values": {
+            "ra": 95.3
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "Standard"
+          }
+        },
+        {
+          "at": 408,
+          "label": "2500 K",
+          "values": {
+            "ra": 96.9
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI Vari Fan"
+          }
+        },
+        {
+          "at": 408,
+          "label": "3200 K",
+          "values": {
+            "ra": 97.6
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI Vari Fan"
+          }
+        },
+        {
+          "at": 408,
+          "label": "4300 K",
+          "values": {
+            "ra": 98.2
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI Vari Fan"
+          }
+        },
+        {
+          "at": 408,
+          "label": "5500 K",
+          "values": {
+            "ra": 98
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI Vari Fan"
+          }
+        },
+        {
+          "at": 408,
+          "label": "6500 K",
+          "values": {
+            "ra": 98
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI Vari Fan"
+          }
+        },
+        {
+          "at": 408,
+          "label": "10000 K",
+          "values": {
+            "ra": 98.3
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI Vari Fan"
+          }
+        },
+        {
+          "at": 1231,
+          "label": "2500 K",
+          "values": {
+            "r9": 58.4
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1231,
+          "label": "3200 K",
+          "values": {
+            "r9": 56.7
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1231,
+          "label": "4300 K",
+          "values": {
+            "r9": 58.8
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1231,
+          "label": "5500 K",
+          "values": {
+            "r9": 50.8
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1231,
+          "label": "6500 K",
+          "values": {
+            "r9": 48.3
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1231,
+          "label": "10000 K",
+          "values": {
+            "r9": 39
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1237,
+          "label": "2500 K",
+          "values": {
+            "duv": 0.0002
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          },
+          "noteAt": 1634,
+          "note": "四灯对照列出的 SkyPanel X 读数，和后段标为高输出模式的六个数值一致。"
+        },
+        {
+          "at": 1237,
+          "label": "3200 K",
+          "values": {
+            "duv": 0.0001
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          },
+          "noteAt": 1634,
+          "note": "四灯对照列出的 SkyPanel X 读数，和后段标为高输出模式的六个数值一致。"
+        },
+        {
+          "at": 1237,
+          "label": "4300 K",
+          "values": {
+            "duv": 0.001
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          },
+          "noteAt": 1634,
+          "note": "四灯对照列出的 SkyPanel X 读数，和后段标为高输出模式的六个数值一致。"
+        },
+        {
+          "at": 1237,
+          "label": "5500 K",
+          "values": {
+            "duv": 0.0041
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          },
+          "noteAt": 1634,
+          "note": "四灯对照列出的 SkyPanel X 读数，和后段标为高输出模式的六个数值一致。"
+        },
+        {
+          "at": 1237,
+          "label": "6500 K",
+          "values": {
+            "duv": 0.0044
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          },
+          "noteAt": 1634,
+          "note": "四灯对照列出的 SkyPanel X 读数，和后段标为高输出模式的六个数值一致。"
+        },
+        {
+          "at": 1237,
+          "label": "10000 K",
+          "values": {
+            "duv": 0.0054
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          },
+          "noteAt": 1634,
+          "note": "四灯对照列出的 SkyPanel X 读数，和后段标为高输出模式的六个数值一致。"
+        },
+        {
+          "at": 1242,
+          "label": "3200 K",
+          "values": {
+            "ssi": 73
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1242,
+          "label": "5500 K",
+          "values": {
+            "ssi": 67
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1326,
+          "label": "日光对照光谱",
+          "values": {
+            "cct": 5523
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1470,
+          "label": "钨丝灯对照光谱",
+          "values": {
+            "cct": 3192
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1634,
+          "label": "2500 K",
+          "values": {
+            "duv": 0.0004
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI Vari Fan"
+          }
+        },
+        {
+          "at": 1634,
+          "label": "3200 K",
+          "values": {
+            "duv": 0.0004
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI Vari Fan"
+          }
+        },
+        {
+          "at": 1634,
+          "label": "4300 K",
+          "values": {
+            "duv": 0.0012
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI Vari Fan"
+          }
+        },
+        {
+          "at": 1634,
+          "label": "5500 K",
+          "values": {
+            "duv": 0.0039
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI Vari Fan"
+          }
+        },
+        {
+          "at": 1634,
+          "label": "6500 K",
+          "values": {
+            "duv": 0.004
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI Vari Fan"
+          }
+        },
+        {
+          "at": 1634,
+          "label": "10000 K",
+          "values": {
+            "duv": 0.0047
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI Vari Fan"
+          }
+        },
+        {
+          "at": 1634,
+          "label": "2500 K",
+          "values": {
+            "duv": 0.0002
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "Standard"
+          }
+        },
+        {
+          "at": 1634,
+          "label": "3200 K",
+          "values": {
+            "duv": 0.0002
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "Standard"
+          }
+        },
+        {
+          "at": 1634,
+          "label": "4300 K",
+          "values": {
+            "duv": 0.0012
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "Standard"
+          }
+        },
+        {
+          "at": 1634,
+          "label": "5500 K",
+          "values": {
+            "duv": 0.0042
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "Standard"
+          }
+        },
+        {
+          "at": 1634,
+          "label": "6500 K",
+          "values": {
+            "duv": 0.0045
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "Standard"
+          }
+        },
+        {
+          "at": 1634,
+          "label": "10000 K",
+          "values": {
+            "duv": 0.0051
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "Standard"
+          }
+        },
+        {
+          "at": 1634,
+          "label": "2500 K",
+          "values": {
+            "duv": -0.0007
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "ARRI ALEXA High Output"
+          }
+        },
+        {
+          "at": 1634,
+          "label": "3200 K",
+          "values": {
+            "duv": -0.0019
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "ARRI ALEXA High Output"
+          }
+        },
+        {
+          "at": 1634,
+          "label": "4300 K",
+          "values": {
+            "duv": -0.0046
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "ARRI ALEXA High Output"
+          }
+        },
+        {
+          "at": 1634,
+          "label": "5500 K",
+          "values": {
+            "duv": -0.0027
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "ARRI ALEXA High Output"
+          }
+        },
+        {
+          "at": 1634,
+          "label": "6500 K",
+          "values": {
+            "duv": -0.0028
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "ARRI ALEXA High Output"
+          }
+        },
+        {
+          "at": 1634,
+          "label": "10000 K",
+          "values": {
+            "duv": -0.0023
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "ARRI ALEXA High Output"
+          }
+        },
+        {
+          "at": 1634,
+          "label": "2500 K",
+          "values": {
+            "duv": -0.001
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "ARRI ALEXA Standard"
+          }
+        },
+        {
+          "at": 1634,
+          "label": "3200 K",
+          "values": {
+            "duv": -0.002
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "ARRI ALEXA Standard"
+          }
+        },
+        {
+          "at": 1634,
+          "label": "4300 K",
+          "values": {
+            "duv": -0.005
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "ARRI ALEXA Standard"
+          }
+        },
+        {
+          "at": 1634,
+          "label": "5500 K",
+          "values": {
+            "duv": -0.002
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "ARRI ALEXA Standard"
+          }
+        },
+        {
+          "at": 1634,
+          "label": "6500 K",
+          "values": {
+            "duv": -0.003
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "ARRI ALEXA Standard"
+          }
+        },
+        {
+          "at": 1634,
+          "label": "10000 K",
+          "values": {
+            "duv": -0.002
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800",
+            "模式": "ARRI ALEXA Standard"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 542,
+          "text": "三灯从 0% 调到 10% 的人像对照，画面标注 EI 3200 和半速播放。"
+        },
+        {
+          "at": 626,
+          "text": "打开和关闭钨丝灯模拟时，分别由满功率渐暗。"
+        },
+        {
+          "at": 1462,
+          "text": "光谱对照所用钨丝灯图上标注 2786 K。"
+        },
+        {
+          "at": 1538,
+          "text": "自然日光对照图标注 5260 K。"
+        },
+        {
+          "at": 1618,
+          "text": "后段五种模式中的 ARRI ALEXA 指灯具的相机适配选项。"
+        }
+      ],
+      "aliases": [
+        "阿莱"
+      ],
+      "summaryAt": [
+        354,
+        388,
+        408
+      ],
+      "batchName": "SkyPanel X 专测",
+      "category": "light"
+    },
+    {
+      "id": "arri-skypanel-s60-c",
+      "brand": "ARRI",
+      "model": "SkyPanel S60-C",
+      "type": "全彩 LED 平板灯",
+      "cover": 98,
+      "summary": "3 米柔光、5500 K 时照度 1450 lx，Ra 为 95.9，R9 为 75.6。",
+      "measurements": [
+        {
+          "at": 306,
+          "label": "2500 K",
+          "values": {
+            "lux": 1360
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 306,
+          "label": "3200 K",
+          "values": {
+            "lux": 1360
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 306,
+          "label": "4300 K",
+          "values": {
+            "lux": 1460
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 306,
+          "label": "5500 K",
+          "values": {
+            "lux": 1450
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 306,
+          "label": "6500 K",
+          "values": {
+            "lux": 1370
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 306,
+          "label": "10000 K",
+          "values": {
+            "lux": 1300
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1224,
+          "label": "3200 K",
+          "values": {
+            "ra": 96
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1224,
+          "label": "4300 K",
+          "values": {
+            "ra": 96.2
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1224,
+          "label": "5500 K",
+          "values": {
+            "ra": 95.9
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1224,
+          "label": "6500 K",
+          "values": {
+            "ra": 96.1
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1224,
+          "label": "10000 K",
+          "values": {
+            "ra": 95.9
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1231,
+          "label": "3200 K",
+          "values": {
+            "r9": 66.7
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1231,
+          "label": "4300 K",
+          "values": {
+            "r9": 73
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1231,
+          "label": "5500 K",
+          "values": {
+            "r9": 75.6
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1231,
+          "label": "6500 K",
+          "values": {
+            "r9": 89.2
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1231,
+          "label": "10000 K",
+          "values": {
+            "r9": 93.1
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1237,
+          "label": "3200 K",
+          "values": {
+            "duv": 0.0017
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1237,
+          "label": "4300 K",
+          "values": {
+            "duv": 0.0026
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1237,
+          "label": "5500 K",
+          "values": {
+            "duv": 0.0031
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1237,
+          "label": "6500 K",
+          "values": {
+            "duv": 0.0034
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1237,
+          "label": "10000 K",
+          "values": {
+            "duv": 0.0039
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1242,
+          "label": "3200 K",
+          "values": {
+            "ssi": 74
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1242,
+          "label": "5500 K",
+          "values": {
+            "ssi": 64
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1286,
+          "label": "日光对照光谱",
+          "values": {
+            "cct": 5316
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "阿莱"
+      ],
+      "summaryAt": [
+        306,
+        1224,
+        1231
+      ],
+      "batchName": "SkyPanel X 同场对照",
+      "category": "light"
+    },
+    {
+      "id": "creamsource-v8",
+      "brand": "Creamsource",
+      "model": "Vortex8",
+      "type": "全彩 LED 平板灯",
+      "cover": 156,
+      "summary": "3 米柔光、5500 K 时照度 1230 lx，Ra 为 97，R9 为 76.5。",
+      "measurements": [
+        {
+          "at": 306,
+          "label": "2500 K",
+          "values": {
+            "lux": 1210
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 306,
+          "label": "3200 K",
+          "values": {
+            "lux": 1170
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 306,
+          "label": "4300 K",
+          "values": {
+            "lux": 1190
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 306,
+          "label": "5500 K",
+          "values": {
+            "lux": 1230
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 306,
+          "label": "6500 K",
+          "values": {
+            "lux": 1220
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 306,
+          "label": "10000 K",
+          "values": {
+            "lux": 1180
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1224,
+          "label": "2500 K",
+          "values": {
+            "ra": 73
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1224,
+          "label": "3200 K",
+          "values": {
+            "ra": 97.2
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1224,
+          "label": "4300 K",
+          "values": {
+            "ra": 95.6
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1224,
+          "label": "5500 K",
+          "values": {
+            "ra": 97
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1224,
+          "label": "6500 K",
+          "values": {
+            "ra": 96.6
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1224,
+          "label": "10000 K",
+          "values": {
+            "ra": 94.5
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1231,
+          "label": "2500 K",
+          "values": {
+            "r9": 9
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1231,
+          "label": "3200 K",
+          "values": {
+            "r9": 99
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1231,
+          "label": "4300 K",
+          "values": {
+            "r9": 65.6
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1231,
+          "label": "5500 K",
+          "values": {
+            "r9": 76.5
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1231,
+          "label": "6500 K",
+          "values": {
+            "r9": 88.9
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1231,
+          "label": "10000 K",
+          "values": {
+            "r9": 90.5
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1237,
+          "label": "2500 K",
+          "values": {
+            "duv": 0.0016
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1237,
+          "label": "3200 K",
+          "values": {
+            "duv": 0.002
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1237,
+          "label": "4300 K",
+          "values": {
+            "duv": 0.0025
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1237,
+          "label": "5500 K",
+          "values": {
+            "duv": 0.0028
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1237,
+          "label": "6500 K",
+          "values": {
+            "duv": 0.003
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1237,
+          "label": "10000 K",
+          "values": {
+            "duv": 0.0033
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1242,
+          "label": "3200 K",
+          "values": {
+            "ssi": 85
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1242,
+          "label": "5500 K",
+          "values": {
+            "ssi": 73
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1286,
+          "label": "日光对照光谱",
+          "values": {
+            "cct": 5341
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 1254,
+          "text": "与 P600c 的 5500 K 对照图中两灯的 Ra 均为 97。"
+        },
+        {
+          "at": 1286,
+          "text": "对照 S60-C 的光谱分布，可回看两灯在长波段的响应。"
+        }
+      ],
+      "aliases": [
+        "Cream Source",
+        "V8"
+      ],
+      "summaryAt": [
+        306,
+        1224,
+        1231
+      ],
+      "batchName": "SkyPanel X 同场对照",
+      "category": "light"
+    },
+    {
+      "id": "aputure-nova-p600c",
+      "brand": "Aputure",
+      "model": "NOVA P600c",
+      "type": "全彩 LED 平板灯",
+      "summary": "3 米柔光、5500 K 时照度 2150 lx，Ra 为 97，R9 为 95。",
+      "measurements": [
+        {
+          "at": 306,
+          "label": "2500 K",
+          "values": {
+            "lux": 1750
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 306,
+          "label": "3200 K",
+          "values": {
+            "lux": 1960
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 306,
+          "label": "4300 K",
+          "values": {
+            "lux": 2020
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 306,
+          "label": "5500 K",
+          "values": {
+            "lux": 2150
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 306,
+          "label": "6500 K",
+          "values": {
+            "lux": 2220
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 306,
+          "label": "10000 K",
+          "values": {
+            "lux": 2030
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1224,
+          "label": "2500 K",
+          "values": {
+            "ra": 97.8
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1224,
+          "label": "3200 K",
+          "values": {
+            "ra": 95.7
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1224,
+          "label": "4300 K",
+          "values": {
+            "ra": 96
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1224,
+          "label": "5500 K",
+          "values": {
+            "ra": 97
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1224,
+          "label": "6500 K",
+          "values": {
+            "ra": 97.8
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1224,
+          "label": "10000 K",
+          "values": {
+            "ra": 96.4
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1231,
+          "label": "2500 K",
+          "values": {
+            "r9": 91
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1231,
+          "label": "3200 K",
+          "values": {
+            "r9": 92.2
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1231,
+          "label": "4300 K",
+          "values": {
+            "r9": 88.1
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1231,
+          "label": "5500 K",
+          "values": {
+            "r9": 95
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1231,
+          "label": "6500 K",
+          "values": {
+            "r9": 97.3
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1231,
+          "label": "10000 K",
+          "values": {
+            "r9": 89.6
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1237,
+          "label": "2500 K",
+          "values": {
+            "duv": 0.0008
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1237,
+          "label": "3200 K",
+          "values": {
+            "duv": 0.0013
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1237,
+          "label": "4300 K",
+          "values": {
+            "duv": 0.0004
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1237,
+          "label": "5500 K",
+          "values": {
+            "duv": 0.0005
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1237,
+          "label": "6500 K",
+          "values": {
+            "duv": 0.0
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1237,
+          "label": "10000 K",
+          "values": {
+            "duv": 0.0001
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1242,
+          "label": "3200 K",
+          "values": {
+            "ssi": 84
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1242,
+          "label": "5500 K",
+          "values": {
+            "ssi": 73
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1334,
+          "label": "日光对照光谱",
+          "values": {
+            "cct": 5582
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1462,
+          "label": "钨丝灯对照光谱",
+          "values": {
+            "cct": 3288
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "Soft Diffusion",
+            "仪器": "Sekonic C-800"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 110,
+          "text": "5600 K 人像对照中，NOVA P600c 一侧特别标出 EI 500。"
+        },
+        {
+          "at": 1254,
+          "text": "5500 K 时与 Vortex8 的 Ra 同为 97，后段另有两灯肤色还原的对比。"
+        }
+      ],
+      "aliases": [
+        "爱图仕"
+      ],
+      "summaryAt": [
+        306,
+        1224,
+        1231
+      ],
+      "batchName": "SkyPanel X 同场对照",
+      "category": "light"
+    },
+    {
+      "id": "aputure-storm-1200x",
+      "brand": "Aputure",
+      "model": "STORM 1200x",
+      "type": "双色温 LED 影视灯",
+      "cover": 454,
+      "summary": "本片引用低亮度调光曲线。3 米裸灯、0.1% 档，3200 K 和 5600 K 的照度分别为 9.7 和 9.3 lx。",
+      "measurements": [
+        {
+          "at": 446,
+          "label": "0.1%",
+          "values": {
+            "dimlux": 9.7
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 446,
+          "label": "0.2%",
+          "values": {
+            "dimlux": 18.3
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 446,
+          "label": "0.3%",
+          "values": {
+            "dimlux": 27.8
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 446,
+          "label": "0.4%",
+          "values": {
+            "dimlux": 37.2
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 446,
+          "label": "0.5%",
+          "values": {
+            "dimlux": 46.1
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 446,
+          "label": "0.6%",
+          "values": {
+            "dimlux": 54.5
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 446,
+          "label": "0.7%",
+          "values": {
+            "dimlux": 63.4
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 446,
+          "label": "0.8%",
+          "values": {
+            "dimlux": 72.4
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 446,
+          "label": "0.9%",
+          "values": {
+            "dimlux": 82
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 446,
+          "label": "1%",
+          "values": {
+            "dimlux": 90.7
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 450,
+          "label": "0.1%",
+          "values": {
+            "dimlux": 9.3
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 450,
+          "label": "0.2%",
+          "values": {
+            "dimlux": 18.2
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 450,
+          "label": "0.3%",
+          "values": {
+            "dimlux": 25.9
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 450,
+          "label": "0.4%",
+          "values": {
+            "dimlux": 35.3
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 450,
+          "label": "0.5%",
+          "values": {
+            "dimlux": 44
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 450,
+          "label": "0.6%",
+          "values": {
+            "dimlux": 52.6
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 450,
+          "label": "0.7%",
+          "values": {
+            "dimlux": 62.5
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 450,
+          "label": "0.8%",
+          "values": {
+            "dimlux": 70.9
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 450,
+          "label": "0.9%",
+          "values": {
+            "dimlux": 79
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 450,
+          "label": "1%",
+          "values": {
+            "dimlux": 86.8
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "区间": "0.1%–1%"
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "爱图仕"
+      ],
+      "summaryAt": [
+        446,
+        450
+      ],
+      "batchName": "SkyPanel X 调光引用",
+      "category": "light"
+    },
+    {
+      "id": "nanlux-evoke-1200b",
+      "brand": "NANLUX",
+      "model": "EVOKE 1200B",
+      "type": "双色温 LED 影视灯",
+      "summary": "本片引用低亮度调光曲线。3 米裸灯、0.1% 档，3200 K 和 5600 K 的照度分别为 38 和 42 lx。",
+      "measurements": [
+        {
+          "at": 446,
+          "label": "0.1%",
+          "values": {
+            "dimlux": 38
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 446,
+          "label": "0.2%",
+          "values": {
+            "dimlux": 43
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 446,
+          "label": "0.3%",
+          "values": {
+            "dimlux": 49
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 446,
+          "label": "0.4%",
+          "values": {
+            "dimlux": 56
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 446,
+          "label": "0.5%",
+          "values": {
+            "dimlux": 62
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 446,
+          "label": "0.6%",
+          "values": {
+            "dimlux": 68
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 446,
+          "label": "0.7%",
+          "values": {
+            "dimlux": 73
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 446,
+          "label": "0.8%",
+          "values": {
+            "dimlux": 78
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 446,
+          "label": "0.9%",
+          "values": {
+            "dimlux": 83
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 446,
+          "label": "1%",
+          "values": {
+            "dimlux": 88
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 450,
+          "label": "0.1%",
+          "values": {
+            "dimlux": 42
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 450,
+          "label": "0.2%",
+          "values": {
+            "dimlux": 47
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 450,
+          "label": "0.3%",
+          "values": {
+            "dimlux": 53
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 450,
+          "label": "0.4%",
+          "values": {
+            "dimlux": 58
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 450,
+          "label": "0.5%",
+          "values": {
+            "dimlux": 65
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 450,
+          "label": "0.6%",
+          "values": {
+            "dimlux": 70
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 450,
+          "label": "0.7%",
+          "values": {
+            "dimlux": 76
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 450,
+          "label": "0.8%",
+          "values": {
+            "dimlux": 81
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 450,
+          "label": "0.9%",
+          "values": {
+            "dimlux": 87
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 450,
+          "label": "1%",
+          "values": {
+            "dimlux": 93
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "区间": "0.1%–1%"
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "南光",
+        "南冠"
+      ],
+      "summaryAt": [
+        446,
+        450
+      ],
+      "batchName": "SkyPanel X 调光引用",
+      "category": "light"
+    },
+    {
+      "id": "godox-mg1200bi",
+      "brand": "Godox",
+      "model": "MG1200Bi",
+      "type": "双色温 LED 影视灯",
+      "summary": "本片引用低亮度调光曲线。3 米裸灯、0.1% 档，3200 K 和 5600 K 的照度分别为 20.2 和 44.9 lx。",
+      "measurements": [
+        {
+          "at": 446,
+          "label": "0.1%",
+          "values": {
+            "dimlux": 20.2
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 446,
+          "label": "0.2%",
+          "values": {
+            "dimlux": 26.8
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 446,
+          "label": "0.3%",
+          "values": {
+            "dimlux": 30.2
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 446,
+          "label": "0.4%",
+          "values": {
+            "dimlux": 35.3
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 446,
+          "label": "0.5%",
+          "values": {
+            "dimlux": 40.6
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 446,
+          "label": "0.6%",
+          "values": {
+            "dimlux": 48
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 446,
+          "label": "0.7%",
+          "values": {
+            "dimlux": 68.2
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 446,
+          "label": "0.8%",
+          "values": {
+            "dimlux": 75.6
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 446,
+          "label": "0.9%",
+          "values": {
+            "dimlux": 81.6
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 446,
+          "label": "1%",
+          "values": {
+            "dimlux": 86
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "3200 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 450,
+          "label": "0.1%",
+          "values": {
+            "dimlux": 44.9
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 450,
+          "label": "0.2%",
+          "values": {
+            "dimlux": 50.5
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 450,
+          "label": "0.3%",
+          "values": {
+            "dimlux": 53.8
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 450,
+          "label": "0.4%",
+          "values": {
+            "dimlux": 58.1
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 450,
+          "label": "0.5%",
+          "values": {
+            "dimlux": 62.8
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 450,
+          "label": "0.6%",
+          "values": {
+            "dimlux": 74.6
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 450,
+          "label": "0.7%",
+          "values": {
+            "dimlux": 80.2
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 450,
+          "label": "0.8%",
+          "values": {
+            "dimlux": 87.5
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 450,
+          "label": "0.9%",
+          "values": {
+            "dimlux": 90.2
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 450,
+          "label": "1%",
+          "values": {
+            "dimlux": 99.2
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "区间": "0.1%–1%"
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "神牛",
+        "KNOWLED 1200Bi"
+      ],
+      "summaryAt": [
+        446,
+        450
+      ],
+      "batchName": "SkyPanel X 调光引用",
+      "category": "light"
+    }
+  ]
+}

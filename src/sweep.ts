@@ -11,28 +11,42 @@ export function sweeps(tests: Test[]) {
     const m = /^(F|T)(\d+(?:\.\d+)?)$/i.exec(t.label)
     const k = /^(\d+(?:\.\d+)?)\s*(K|%|m)$/.exec(t.label)
     const iso = /^(?:.*·\s*)?ISO\s+(\d+)$/i.exec(t.label)
-    if (!m && !k && !iso) continue
-    const axis = m
-      ? m[1].toUpperCase() + ' 值'
-      : k
-        ? k[2] === 'K'
-          ? '设定色温'
-          : k[2] === 'm'
-            ? '距离'
-            : '亮度'
-        : 'ISO'
-    const value = Number(m?.[2] ?? k?.[1] ?? iso?.[1])
-    const label = iso ? 'ISO ' + iso[1] : t.label
-    const conditions = Object.entries(t.conditions ?? {})
-      .filter(([key]) => !(m && key === '快门') && !(iso && key === 'ISO'))
-      .sort(([a], [b]) => a.localeCompare(b))
-    const name = conditions.map(([key, v]) => key + ' ' + v).join(' · ')
-    const fingerprint = JSON.stringify([conditions, t.runKey, iso ? t.label.split('ISO')[0] : ''])
-    if (!groups.has(axis)) groups.set(axis, new Map())
-    const series = groups.get(axis)!
-    if (!series.has(fingerprint)) series.set(fingerprint, { caption: name || '实测', points: [] })
-    const line = series.get(fingerprint)!
-    line.points.push({ n: value, label, test: t })
+    function add(axis: string, n: number, label: string, fixed: string, omit: string[]) {
+      if (!Number.isFinite(n)) return
+      const conditions = Object.entries(t.conditions ?? {})
+        .filter(([key]) => !omit.includes(key))
+        .sort(([a], [b]) => a.localeCompare(b))
+      const name = [fixed, ...conditions.map(([key, v]) => key + ' ' + v)].filter(Boolean).join(' · ')
+      const fingerprint = JSON.stringify([conditions, t.runKey, fixed])
+      if (!groups.has(axis)) groups.set(axis, new Map())
+      const series = groups.get(axis)!
+      if (!series.has(fingerprint)) series.set(fingerprint, { caption: name || '实测', points: [] })
+      series.get(fingerprint)!.points.push({ n, label, test: t })
+    }
+    if (m) add(m[1].toUpperCase() + ' 值', Number(m[2]), t.label, '', ['快门'])
+    if (k) add(k[2] === 'K' ? '设定色温' : k[2] === 'm' ? '距离' : '亮度', Number(k[1]), t.label, '', [])
+    if (iso)
+      add('ISO', Number(iso[1]), 'ISO ' + iso[1], t.label.split(/ISO/i)[0].replace(/\s*·\s*$/, ''), [
+        'ISO',
+      ])
+    // A series can also vary a single numeric condition, with a fixed capture mode as its label.
+    for (const [field, raw] of Object.entries(t.conditions ?? {})) {
+      const v = raw.normalize('NFKC').trim()
+      const sensitivity = /^(?:ISO\s*)?(\d+)$/i.exec(v)
+      if (!iso && field === 'ISO' && sensitivity)
+        add('ISO', Number(sensitivity[1]), 'ISO ' + sensitivity[1], t.label, [field])
+      const where = /^(\d+(?:\.\d+)?)\s*(lx|mm|m|K|%)$/.exec(v)
+      if (!where) continue
+      const axes: Record<string, string> = {
+        照度: 'lx',
+        焦距: 'mm',
+        距离: 'm',
+        设定色温: 'K',
+        亮度: '%',
+      }
+      if (axes[field] !== where[2] || k?.[2] === where[2]) continue
+      add(field, Number(where[1]), where[1] + (where[2] === '%' ? '' : ' ') + where[2], t.label, [field])
+    }
   }
   return [...groups].flatMap(([axis, lines]) => {
     const list = [...lines.values()].filter(

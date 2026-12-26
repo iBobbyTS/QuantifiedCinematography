@@ -1,0 +1,922 @@
+{
+  "bvid": "BV1uf421f7yE",
+  "title": "所谓的“影像旗舰”有多强？小米14Ultra影像系统全解析",
+  "date": "2024-03-31",
+  "duration": 1233.748,
+  "category": "phone",
+  "devices": [
+    {
+      "id": "xiaomi-14-ultra",
+      "brand": "Xiaomi",
+      "model": "14 Ultra",
+      "type": "影像手机",
+      "cover": 474,
+      "summary": "1× UltraRAW 的 SNR=2 为 12.1 档。Mi-Log 从 ISO 50 到 800 的五组读数均为 11.6 档。1× 的分辨率按更正后的图表记录。",
+      "measurements": [
+        {
+          "at": 74,
+          "label": "1× · 默认模式",
+          "values": {
+            "center": 2577,
+            "edge": 1629
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx"
+          },
+          "note": "作者已更换 1× 的配图，口播未能同步修改。这组读数取自更正图。",
+          "noteAt": 50
+        },
+        {
+          "at": 98,
+          "label": "F1.63",
+          "values": {
+            "center": 2730,
+            "edge": 1780
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx",
+            "摄像头": "1×",
+            "模式": "专业模式"
+          },
+          "note": "作者已更换 1× 的配图，口播未能同步修改。这组读数取自更正图。",
+          "noteAt": 50
+        },
+        {
+          "at": 98,
+          "label": "F2",
+          "values": {
+            "center": 2628,
+            "edge": 1694
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx",
+            "摄像头": "1×",
+            "模式": "专业模式"
+          },
+          "note": "作者已更换 1× 的配图，口播未能同步修改。这组读数取自更正图。",
+          "noteAt": 50
+        },
+        {
+          "at": 98,
+          "label": "F4",
+          "values": {
+            "center": 2746,
+            "edge": 1985
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx",
+            "摄像头": "1×",
+            "模式": "专业模式"
+          },
+          "note": "作者已更换 1× 的配图，口播未能同步修改。这组读数取自更正图。",
+          "noteAt": 50
+        },
+        {
+          "at": 302,
+          "label": "F1.63",
+          "values": {
+            "center": 2039,
+            "edge": 1244
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx",
+            "摄像头": "1×",
+            "模式": "UltraRAW"
+          },
+          "note": "作者已更换 1× 的配图，口播未能同步修改。这组读数取自更正图。",
+          "noteAt": 50
+        },
+        {
+          "at": 302,
+          "label": "F4",
+          "values": {
+            "center": 2020,
+            "edge": 1395
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx",
+            "摄像头": "1×",
+            "模式": "UltraRAW"
+          },
+          "note": "作者已更换 1× 的配图，口播未能同步修改。这组读数取自更正图。",
+          "noteAt": 50
+        },
+        {
+          "at": 302,
+          "label": "F1.63",
+          "values": {
+            "center": 2127,
+            "edge": 1735
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx",
+            "摄像头": "1×",
+            "模式": "UltraRAW 50 MP"
+          },
+          "note": "作者已更换 1× 的配图，口播未能同步修改。这组读数取自更正图。",
+          "noteAt": 50
+        },
+        {
+          "at": 302,
+          "label": "F4",
+          "values": {
+            "center": 2295,
+            "edge": 1914
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx",
+            "摄像头": "1×",
+            "模式": "UltraRAW 50 MP"
+          },
+          "note": "作者已更换 1× 的配图，口播未能同步修改。这组读数取自更正图。",
+          "noteAt": 50
+        },
+        {
+          "at": 134,
+          "label": "1× · 默认模式",
+          "values": {
+            "center": 2382,
+            "edge": 1536
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx"
+          },
+          "note": "作者已更换 1× 的配图，口播未能同步修改。这组读数取自更正图。",
+          "noteAt": 50
+        },
+        {
+          "at": 346,
+          "label": "F1.63",
+          "values": {
+            "center": 2390,
+            "edge": 1484
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx",
+            "摄像头": "1×",
+            "模式": "专业模式"
+          },
+          "note": "作者已更换 1× 的配图，口播未能同步修改。这组读数取自更正图。",
+          "noteAt": 50
+        },
+        {
+          "at": 346,
+          "label": "F4",
+          "values": {
+            "center": 2504,
+            "edge": 1846
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx",
+            "摄像头": "1×",
+            "模式": "专业模式"
+          },
+          "note": "作者已更换 1× 的配图，口播未能同步修改。这组读数取自更正图。",
+          "noteAt": 50
+        },
+        {
+          "at": 350,
+          "label": "F1.63",
+          "values": {
+            "center": 1705,
+            "edge": 1090
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx",
+            "摄像头": "1×",
+            "模式": "UltraRAW"
+          },
+          "note": "作者已更换 1× 的配图，口播未能同步修改。这组读数取自更正图。",
+          "noteAt": 50
+        },
+        {
+          "at": 350,
+          "label": "F4",
+          "values": {
+            "center": 1890,
+            "edge": 1306
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx",
+            "摄像头": "1×",
+            "模式": "UltraRAW"
+          },
+          "note": "作者已更换 1× 的配图，口播未能同步修改。这组读数取自更正图。",
+          "noteAt": 50
+        },
+        {
+          "at": 350,
+          "label": "F1.63",
+          "values": {
+            "center": 1940,
+            "edge": 1067
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx",
+            "摄像头": "1×",
+            "模式": "UltraRAW 50 MP"
+          },
+          "note": "作者已更换 1× 的配图，口播未能同步修改。这组读数取自更正图。",
+          "noteAt": 50
+        },
+        {
+          "at": 350,
+          "label": "F4",
+          "values": {
+            "center": 2352,
+            "edge": 1367
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx",
+            "摄像头": "1×",
+            "模式": "UltraRAW 50 MP"
+          },
+          "note": "作者已更换 1× 的配图，口播未能同步修改。这组读数取自更正图。",
+          "noteAt": 50
+        },
+        {
+          "at": 390,
+          "label": "0.5× · 默认模式",
+          "values": {
+            "center": 1390,
+            "edge": 824
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx"
+          }
+        },
+        {
+          "at": 390,
+          "label": "0.5× · 专业模式",
+          "values": {
+            "center": 1294,
+            "edge": 871
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx"
+          }
+        },
+        {
+          "at": 390,
+          "label": "0.5× · UltraRAW",
+          "values": {
+            "center": 1255,
+            "edge": 781
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx"
+          }
+        },
+        {
+          "at": 390,
+          "label": "0.5× · 50 MP",
+          "values": {
+            "center": 1269,
+            "edge": 804
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx"
+          }
+        },
+        {
+          "at": 394,
+          "label": "0.5× · 默认模式",
+          "values": {
+            "center": 2446,
+            "edge": 927
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx"
+          },
+          "note": "本图边缘标为 927 LW/PH。其他场次的图表读数在历史记录中单列。"
+        },
+        {
+          "at": 394,
+          "label": "0.5× · 专业模式",
+          "values": {
+            "center": 2398,
+            "edge": 905
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx"
+          }
+        },
+        {
+          "at": 394,
+          "label": "0.5× · UltraRAW",
+          "values": {
+            "center": 1528,
+            "edge": 1266
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx"
+          }
+        },
+        {
+          "at": 394,
+          "label": "0.5× · 50 MP",
+          "values": {
+            "center": 2629,
+            "edge": 1591
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx"
+          }
+        },
+        {
+          "at": 482,
+          "label": "5× · 默认模式",
+          "values": {
+            "center": 1736,
+            "edge": 1229
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx"
+          }
+        },
+        {
+          "at": 482,
+          "label": "5× · 专业模式",
+          "values": {
+            "center": 1890,
+            "edge": 1336
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx"
+          }
+        },
+        {
+          "at": 482,
+          "label": "5× · UltraRAW",
+          "values": {
+            "center": 1276,
+            "edge": 1008
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx"
+          }
+        },
+        {
+          "at": 482,
+          "label": "5× · 50 MP",
+          "values": {
+            "center": 2473,
+            "edge": 1947
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx"
+          }
+        },
+        {
+          "at": 490,
+          "label": "5× · 默认模式",
+          "values": {
+            "center": 1083,
+            "edge": 896
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx"
+          }
+        },
+        {
+          "at": 490,
+          "label": "5× · 专业模式",
+          "values": {
+            "center": 1076,
+            "edge": 752
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx"
+          }
+        },
+        {
+          "at": 490,
+          "label": "5× · UltraRAW",
+          "values": {
+            "center": 1232,
+            "edge": 945
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx"
+          }
+        },
+        {
+          "at": 490,
+          "label": "5× · 50 MP",
+          "values": {
+            "center": 1552,
+            "edge": 1159
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx"
+          }
+        },
+        {
+          "at": 584,
+          "label": "3.2× · 默认模式",
+          "values": {
+            "center": 1397,
+            "edge": 973
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx"
+          }
+        },
+        {
+          "at": 584,
+          "label": "3.2× · 专业模式",
+          "values": {
+            "center": 1603,
+            "edge": 1246
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx"
+          }
+        },
+        {
+          "at": 584,
+          "label": "3.2× · UltraRAW",
+          "values": {
+            "center": 1345,
+            "edge": 1042
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx"
+          }
+        },
+        {
+          "at": 584,
+          "label": "3.2× · 50 MP",
+          "values": {
+            "center": 2042,
+            "edge": 1702
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx"
+          }
+        },
+        {
+          "at": 587,
+          "label": "3.2× · 默认模式",
+          "values": {
+            "center": 1682,
+            "edge": 1215
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx"
+          },
+          "note": "按图表标题记录 10 lx，画面下方的旁白字幕仍在讨论 1000 lx。"
+        },
+        {
+          "at": 587,
+          "label": "3.2× · 专业模式",
+          "values": {
+            "center": 1162,
+            "edge": 721
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx"
+          },
+          "note": "按图表标题记录 10 lx，画面下方的旁白字幕仍在讨论 1000 lx。"
+        },
+        {
+          "at": 587,
+          "label": "3.2× · UltraRAW",
+          "values": {
+            "center": 1220,
+            "edge": 996
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx"
+          },
+          "note": "按图表标题记录 10 lx，画面下方的旁白字幕仍在讨论 1000 lx。"
+        },
+        {
+          "at": 587,
+          "label": "3.2× · 50 MP",
+          "values": {
+            "center": 1444,
+            "edge": 918
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx"
+          },
+          "note": "按图表标题记录 10 lx，画面下方的旁白字幕仍在讨论 1000 lx。"
+        },
+        {
+          "at": 678,
+          "label": "1× · UltraRAW",
+          "values": {
+            "snr2": 12.1,
+            "snr1": 13.3,
+            "slope": 18.1,
+            "drhigh": 9.33,
+            "drmedhigh": 10.9
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 710,
+          "label": "1× · 专业模式",
+          "values": {
+            "snr2": 10.1,
+            "snr1": 11.1,
+            "slope": 15.9,
+            "drhigh": 6.65,
+            "drmedhigh": 2.36
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21"
+          },
+          "note": "采用右侧 Imatest 图例。左侧大字的 SNR=1 为 11.3 档。原始图例 M-H 为 2.36 档，低于 High，需谨慎解读。"
+        },
+        {
+          "at": 714,
+          "label": "1× · 专业模式 50 MP",
+          "values": {
+            "snr2": 9.61,
+            "snr1": 10.9,
+            "slope": 15.1,
+            "drhigh": 7.23,
+            "drmedhigh": 8.5
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21"
+          },
+          "note": "采用右侧 Imatest 图例的 Med 读数。左侧大字标为 9.81 档。"
+        },
+        {
+          "at": 1090,
+          "label": "1× · Mi-Log",
+          "values": {
+            "snr2": 11.6,
+            "snr1": 11.6,
+            "slope": 11.6,
+            "drhigh": 10.6,
+            "drmedhigh": 11.6
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21",
+            "ISO": "50",
+            "模式": "专业"
+          },
+          "note": "软件在达到斜率法上限的数值后标有星号。"
+        },
+        {
+          "at": 1093,
+          "label": "1× · Mi-Log",
+          "values": {
+            "snr2": 11.6,
+            "snr1": 11.6,
+            "slope": 11.6,
+            "drhigh": 11.6,
+            "drmedhigh": 11.6
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21",
+            "ISO": "100",
+            "模式": "专业"
+          },
+          "note": "软件在达到斜率法上限的数值后标有星号。"
+        },
+        {
+          "at": 1096,
+          "label": "1× · Mi-Log",
+          "values": {
+            "snr2": 11.6,
+            "snr1": 11.6,
+            "slope": 11.6,
+            "drhigh": 10.7,
+            "drmedhigh": 11.6
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21",
+            "ISO": "200",
+            "模式": "专业"
+          },
+          "note": "软件在达到斜率法上限的数值后标有星号。该图未单列 Low，SNR=1 取左侧标注。"
+        },
+        {
+          "at": 1098,
+          "label": "1× · Mi-Log",
+          "values": {
+            "snr2": 11.6,
+            "snr1": 11.6,
+            "slope": 11.6,
+            "drhigh": 10.3,
+            "drmedhigh": 11.6
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21",
+            "ISO": "400",
+            "模式": "专业"
+          },
+          "note": "软件在达到斜率法上限的数值后标有星号。"
+        },
+        {
+          "at": 1102,
+          "label": "1× · Mi-Log",
+          "values": {
+            "snr2": 11.6,
+            "snr1": 11.6,
+            "slope": 11.6,
+            "drhigh": 10.3,
+            "drmedhigh": 11.6
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21",
+            "ISO": "800",
+            "模式": "专业"
+          },
+          "note": "软件在达到斜率法上限的数值后标有星号。"
+        }
+      ],
+      "notes": [
+        {
+          "at": 50,
+          "text": "勘误说明明确指出，1× 主观测试卡及 TE42-LL 2AR 的相关图片已更换，声音未更改。"
+        },
+        {
+          "at": 74,
+          "text": "这一秒的口述是中心 1726 LW/PH，替换后的图上是 2577 LW/PH，旧样机另见后续品控复测。"
+        },
+        {
+          "at": 190,
+          "text": "这里的单图标注与随后 10 lx、1000 lx 的对照表冲突，UltraRAW 一律按区分光圈、像素与照度的完整图表记录。"
+        }
+      ],
+      "aliases": [
+        "小米",
+        "小米14Ultra",
+        "Mi-Log"
+      ],
+      "summaryAt": [
+        678,
+        1090,
+        1102,
+        50
+      ],
+      "batchName": "小米 14 Ultra 专测 · 配图已更正",
+      "category": "phone"
+    },
+    {
+      "id": "apple-iphone-15-pro-max",
+      "brand": "Apple",
+      "model": "iPhone 15 Pro Max",
+      "type": "影像手机",
+      "cover": 38,
+      "summary": "主摄 RAW MAX 在 SNR=2 时为 12.7 档。片中还引用了 Protake、ISO 1600 下的 Apple Log 测试，SNR=2 为 14.8 档。",
+      "measurements": [
+        {
+          "at": 294,
+          "label": "1× · 默认模式",
+          "values": {
+            "center": 2459,
+            "edge": 2366
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx"
+          },
+          "note": "图中这一行仅标出型号，同一段另有 RAW MAX 对照。",
+          "noteAt": 302
+        },
+        {
+          "at": 302,
+          "label": "1× · RAW MAX",
+          "values": {
+            "center": 1850,
+            "edge": 1670
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx"
+          }
+        },
+        {
+          "at": 346,
+          "label": "1× · 默认模式",
+          "values": {
+            "center": 1637,
+            "edge": 1162
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx"
+          },
+          "note": "图中这一行仅标出型号，同一段另有 RAW MAX 对照。",
+          "noteAt": 350
+        },
+        {
+          "at": 350,
+          "label": "1× · RAW MAX",
+          "values": {
+            "center": 2211,
+            "edge": 1298
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx"
+          }
+        },
+        {
+          "at": 390,
+          "label": "0.5× · 默认模式",
+          "values": {
+            "center": 1161,
+            "edge": 680
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx"
+          },
+          "note": "柱下方把默认模式简写为 iPhone 15 Pro，图题和同段样张均为 iPhone 15 Pro Max。",
+          "noteAt": 440
+        },
+        {
+          "at": 390,
+          "label": "0.5× · RAW MAX",
+          "values": {
+            "center": 1370,
+            "edge": 737
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx"
+          }
+        },
+        {
+          "at": 394,
+          "label": "0.5× · 默认模式",
+          "values": {
+            "center": 2170,
+            "edge": 1230
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx"
+          },
+          "note": "柱下方把默认模式简写为 iPhone 15 Pro，图题和同段样张均为 iPhone 15 Pro Max。",
+          "noteAt": 440
+        },
+        {
+          "at": 394,
+          "label": "0.5× · RAW MAX",
+          "values": {
+            "center": 1785,
+            "edge": 819
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx"
+          }
+        },
+        {
+          "at": 482,
+          "label": "5× · 默认模式",
+          "values": {
+            "center": 1742,
+            "edge": 1292
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx"
+          },
+          "note": "柱下方把默认模式简写为 iPhone 15 Pro，图题和同段样张均为 iPhone 15 Pro Max。",
+          "noteAt": 498
+        },
+        {
+          "at": 482,
+          "label": "5× · RAW MAX",
+          "values": {
+            "center": 1335,
+            "edge": 1292
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "1000 lx"
+          }
+        },
+        {
+          "at": 490,
+          "label": "5× · 默认模式",
+          "values": {
+            "center": 698
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx"
+          },
+          "note": "柱下方把默认模式简写为 iPhone 15 Pro，图题和同段样张均为 iPhone 15 Pro Max。 图中的边缘值标为 0，未说明是否检出，不作为有效读数。",
+          "noteAt": 498
+        },
+        {
+          "at": 490,
+          "label": "5× · RAW MAX",
+          "values": {
+            "center": 1075,
+            "edge": 765
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx"
+          }
+        },
+        {
+          "at": 674,
+          "label": "1× · RAW MAX",
+          "values": {
+            "snr2": 12.7,
+            "snr1": 13.5,
+            "slope": 16.1,
+            "drhigh": 8.53,
+            "drmedhigh": 11.2
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 1058,
+          "label": "1× · Apple Log",
+          "values": {
+            "snr2": 14.8,
+            "snr1": 15.1,
+            "slope": 15.1,
+            "drhigh": 11.5,
+            "drmedhigh": 13.7
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21",
+            "ISO": "1600",
+            "帧率": "25p",
+            "软件": "Protake",
+            "编码": "ProRes 4444"
+          },
+          "note": "原片嵌入先前 Apple Log 实测的片段。图上 SNR=1 标有星号。"
+        }
+      ],
+      "notes": [
+        {
+          "at": 38,
+          "text": "原片说明本次对照使用 iPhone 15 Pro Max。"
+        },
+        {
+          "at": 498,
+          "text": "5× 默认模式的实景测试卡上明确标注 Pro Max。"
+        }
+      ],
+      "aliases": [
+        "苹果",
+        "15PM"
+      ],
+      "summaryAt": [
+        674,
+        1058
+      ],
+      "batchName": "小米 14 Ultra 同图对照",
+      "category": "phone"
+    }
+  ]
+}

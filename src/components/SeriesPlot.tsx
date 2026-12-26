@@ -85,7 +85,7 @@ export function SeriesPlot({ rows, metric }: { rows: Test[]; metric: string }) {
                 strokeDasharray="3 4"
               />
               <text x="55" y={y(v) + 4} textAnchor="end">
-                {formatValue(Number(v.toFixed(digits)))}
+                {formatValue(high === low ? v : Number(v.toFixed(digits)))}
               </text>
             </g>
           ))}

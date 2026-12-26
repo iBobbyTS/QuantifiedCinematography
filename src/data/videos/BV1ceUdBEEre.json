@@ -1,0 +1,615 @@
+{
+  "bvid": "BV1ceUdBEEre",
+  "title": "佳能 EOS R6III 评测：下一个五年的开始，佳能 6 系这次能否让你满意？",
+  "date": "2025-11-29",
+  "duration": 1397.525,
+  "category": "camera",
+  "devices": [
+    {
+      "id": "canon-r6-iii",
+      "brand": "Canon",
+      "model": "EOS R6 Mark III",
+      "type": "全画幅无反相机",
+      "cover": 26,
+      "summary": "ISO 800 下，7K RAW 的 SNR=2 为 10.3 档。后期下变换至 4K 并使用 20 级降噪后为 13.1 档。4K Fine 和 Normal 的加权 MTF50 分别为 1601 和 776.7 LW/PH。",
+      "measurements": [
+        {
+          "at": 74,
+          "label": "7K RAW",
+          "values": {
+            "snr2": 10.3,
+            "snr1": 11.6,
+            "slope": 15.1,
+            "drhigh": 7.47,
+            "drmedhigh": 9.13
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "ISO": "800",
+            "帧率": "25p"
+          },
+          "note": "Open Gate，DSC Labs Xyla 21。"
+        },
+        {
+          "at": 107,
+          "label": "7K RAW",
+          "values": {
+            "snr2": 11.6,
+            "snr1": 12.8,
+            "slope": 14.9,
+            "drhigh": 9.35,
+            "drmedhigh": 10.6
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "ISO": "800",
+            "帧率": "25p",
+            "后期降噪": "10"
+          }
+        },
+        {
+          "at": 114,
+          "label": "7K RAW · 下变换 4K",
+          "values": {
+            "snr2": 10.8,
+            "snr1": 12,
+            "slope": 14.9,
+            "drhigh": 8.04,
+            "drmedhigh": 9.7
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "ISO": "800",
+            "帧率": "25p",
+            "后期降噪": "关"
+          }
+        },
+        {
+          "at": 119,
+          "label": "7K RAW · 下变换 4K",
+          "values": {
+            "snr2": 13.1,
+            "snr1": 14.1,
+            "slope": 14.9,
+            "drhigh": 10.6,
+            "drmedhigh": 12
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "ISO": "800",
+            "帧率": "25p",
+            "后期降噪": "20"
+          }
+        },
+        {
+          "at": 194,
+          "label": "4K XF-AVC",
+          "values": {
+            "snr2": 12,
+            "snr1": 13.3,
+            "slope": 15.3,
+            "drhigh": 8.97,
+            "drmedhigh": 10.3
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "ISO": "800",
+            "帧率": "25p",
+            "降噪": "关"
+          },
+          "note": "本片标为 XF-AVC S、4K Fine。CP 降噪状态由作者随后说明。",
+          "noteAt": 397
+        },
+        {
+          "at": 1078,
+          "label": "4K XF-AVC",
+          "values": {
+            "snr2": 12.7,
+            "snr1": 13.8,
+            "slope": 15.7,
+            "drhigh": 9.56,
+            "drmedhigh": 11.2
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "ISO": "800",
+            "帧率": "50p"
+          },
+          "note": "右图为 XF-AVC S 4K Fine 50p，左图为 25p。"
+        },
+        {
+          "at": 274,
+          "label": "7K RAW",
+          "values": {
+            "snr2": 8.94,
+            "snr1": 10.7,
+            "slope": 15.1,
+            "drhigh": 3.37,
+            "drmedhigh": 6.67
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "ISO": "6400",
+            "帧率": "25p"
+          },
+          "note": "主测试的 Open Gate 25p 文件。后段多档 ISO 横评另给出 9.34 档的 SNR=2。",
+          "noteAt": 890
+        },
+        {
+          "at": 286,
+          "label": "4K XF-AVC",
+          "values": {
+            "snr2": 10.8,
+            "snr1": 12.2,
+            "slope": 15.3,
+            "drhigh": 8.05,
+            "drmedhigh": 9.46
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "ISO": "6400",
+            "帧率": "25p",
+            "降噪": "关"
+          },
+          "note": "4K Fine、XF-AVC S，CP 降噪关闭。",
+          "noteAt": 397
+        },
+        {
+          "at": 742,
+          "label": "7K RAW",
+          "values": {
+            "snr2": 9.69,
+            "snr1": 10.9,
+            "slope": 15.1,
+            "drhigh": 6.9,
+            "drmedhigh": 8.57
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "ISO": "1250",
+            "降噪": "关",
+            "格式": "Open Gate"
+          }
+        },
+        {
+          "at": 742,
+          "label": "7K RAW",
+          "values": {
+            "snr2": 9.76,
+            "snr1": 11,
+            "slope": 14.7,
+            "drhigh": 6.89,
+            "drmedhigh": 8.6
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "ISO": "1600",
+            "降噪": "关",
+            "格式": "Open Gate"
+          }
+        },
+        {
+          "at": 734,
+          "label": "7K RAW",
+          "values": {
+            "snr2": 9.01,
+            "snr1": 10.2,
+            "slope": 15.3,
+            "drhigh": 6.17,
+            "drmedhigh": 7.93
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "ISO": "2500",
+            "降噪": "关",
+            "格式": "Open Gate"
+          }
+        },
+        {
+          "at": 734,
+          "label": "7K RAW",
+          "values": {
+            "snr2": 8.95,
+            "snr1": 10.2,
+            "slope": 15.1,
+            "drhigh": 5.99,
+            "drmedhigh": 7.83
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "ISO": "3200",
+            "降噪": "关",
+            "格式": "Open Gate"
+          }
+        },
+        {
+          "at": 890,
+          "label": "7K RAW",
+          "values": {
+            "snr2": 9.34,
+            "snr1": 10.8,
+            "slope": 15.1,
+            "drhigh": 5.52,
+            "drmedhigh": 7.9
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "ISO": "6400",
+            "降噪": "关",
+            "格式": "Open Gate"
+          },
+          "note": "多档感光度对照。软件报告日期为 11 月 24 日，前段基准 ISO 测试的报告日期为 11 月 17 日。",
+          "noteAt": 274
+        },
+        {
+          "at": 738,
+          "label": "7K RAW",
+          "values": {
+            "snr2": 8.68,
+            "snr1": 10,
+            "slope": 14.7,
+            "drhigh": 4.85,
+            "drmedhigh": 7.14
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "ISO": "10000",
+            "降噪": "关",
+            "格式": "Open Gate"
+          }
+        },
+        {
+          "at": 738,
+          "label": "7K RAW",
+          "values": {
+            "snr2": 8.46,
+            "snr1": 9.91,
+            "slope": 14.7,
+            "drhigh": 4.41,
+            "drmedhigh": 6.89
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "ISO": "12800",
+            "降噪": "关",
+            "格式": "Open Gate"
+          }
+        },
+        {
+          "at": 366,
+          "label": "7K RAW",
+          "values": {
+            "readout": 14
+          },
+          "conditions": {
+            "帧率": "60p"
+          },
+          "note": "口述约 14 ms，录制格式和帧率见前面的字幕。",
+          "kind": "subtitle",
+          "noteAt": 362
+        },
+        {
+          "at": 953,
+          "label": "7K RAW · Open Gate",
+          "values": {
+            "readout": 18.08
+          },
+          "conditions": {
+            "帧率": "25p / 50p"
+          }
+        },
+        {
+          "at": 953,
+          "label": "7K RAW · DCI 4K",
+          "values": {
+            "readout": 14.3
+          },
+          "conditions": {
+            "帧率": "25p / 50p"
+          },
+          "note": "原片在 7K RAW 标题下将第二项标为 DCI 4K。"
+        },
+        {
+          "at": 957,
+          "label": "4K XF-AVC S · Fine",
+          "values": {
+            "readout": 14.3
+          },
+          "conditions": {
+            "帧率": "25p"
+          }
+        },
+        {
+          "at": 961,
+          "label": "4K XF-AVC S · Fine",
+          "values": {
+            "readout": 14.31
+          },
+          "conditions": {
+            "帧率": "50p"
+          }
+        },
+        {
+          "at": 978,
+          "label": "4K XF-AVC S · Normal",
+          "values": {
+            "readout": 7.16
+          },
+          "conditions": {
+            "帧率": "25p / 50p / 100p"
+          }
+        },
+        {
+          "at": 1034,
+          "label": "4K XF-AVC S · Fine",
+          "values": {
+            "mtf50": 1601,
+            "mtf20res": 2177,
+            "caarea": 0.0055
+          },
+          "conditions": {
+            "帧率": "25p",
+            "ISO": "800",
+            "标板": "eSFR"
+          },
+          "note": "条件按图表上方 R6III 文件名与片中标注。右侧 EXIF 显示 ILCE-7RM5、ISO 100，与文件名不符。",
+          "roi": [
+            1602,
+            1548,
+            1566,
+            1631,
+            1624,
+            1573,
+            1599,
+            1680,
+            1700,
+            1635,
+            1642,
+            1698,
+            1551,
+            1621,
+            1592,
+            1594,
+            1390,
+            1479,
+            1486,
+            1393,
+            1654,
+            1499,
+            1506,
+            1700,
+            1698,
+            1496,
+            1524,
+            1713,
+            1674,
+            1580,
+            1621,
+            1650,
+            1694,
+            1629,
+            1632,
+            1704,
+            1460,
+            1629,
+            1603,
+            1529,
+            1658,
+            1383,
+            1402,
+            1620,
+            1668,
+            1470,
+            1496,
+            1619,
+            1574,
+            1624,
+            1642,
+            1557,
+            1661,
+            1620,
+            1606,
+            1660,
+            1568,
+            1557,
+            1537,
+            1604
+          ]
+        },
+        {
+          "at": 1034,
+          "label": "4K XF-AVC S · Normal",
+          "values": {
+            "mtf50": 776.7,
+            "mtf20res": 1175,
+            "caarea": 0.0057
+          },
+          "conditions": {
+            "帧率": "25p",
+            "ISO": "800",
+            "标板": "eSFR"
+          },
+          "note": "条件按图表上方 R6III 文件名与片中标注。右侧 EXIF 显示 ILCE-7RM5、ISO 100，与文件名不符。",
+          "roi": [
+            672,
+            875,
+            882,
+            672,
+            686,
+            881,
+            888,
+            691,
+            690,
+            888,
+            895,
+            701,
+            664,
+            885,
+            887,
+            674,
+            646,
+            853,
+            845,
+            645,
+            678,
+            862,
+            849,
+            678,
+            688,
+            860,
+            858,
+            680,
+            693,
+            875,
+            879,
+            678,
+            692,
+            879,
+            889,
+            696,
+            660,
+            879,
+            870,
+            658,
+            684,
+            831,
+            838,
+            674,
+            688,
+            850,
+            865,
+            672,
+            685,
+            871,
+            885,
+            666,
+            691,
+            875,
+            874,
+            680,
+            672,
+            859,
+            866,
+            672
+          ]
+        },
+        {
+          "at": 490,
+          "label": "7K RAW · 人像",
+          "values": {
+            "pullplus": 5
+          },
+          "conditions": {
+            "ISO": "800",
+            "快门": "1/50 s",
+            "光圈": "T5.6"
+          },
+          "note": "脸颊反射式测光为零点。作者认为 +5 EV 可恢复，+6 EV 已有色彩损失。",
+          "kind": "subtitle",
+          "noteAt": 500
+        },
+        {
+          "at": 511,
+          "label": "高光保护估计",
+          "values": {
+            "highlightmin": 5,
+            "highlightmax": 6
+          },
+          "note": "作者对过曝拉回表现的综合估计。",
+          "kind": "subtitle"
+        },
+        {
+          "at": 558,
+          "label": "7K RAW · 人像",
+          "values": {
+            "rednoise": -2
+          },
+          "conditions": {
+            "ISO": "800",
+            "快门": "1/50 s",
+            "光圈": "T4"
+          },
+          "note": "画面标注 −2 EV，随后说明暗部开始微微泛红。",
+          "kind": "subtitle",
+          "noteAt": 560
+        },
+        {
+          "at": 1226,
+          "label": "RAW",
+          "values": {
+            "recordseen": 1849
+          },
+          "conditions": {
+            "帧率": "50p",
+            "环境": "空调房，约 25–27 ℃",
+            "存储卡": "512 GB CFB"
+          },
+          "note": "画面快放，此秒的机内计时为 30 分 49 秒。作者表示没有触发过热关机，此处仅记录观察下限。",
+          "noteAt": 1216
+        },
+        {
+          "at": 1242,
+          "label": "4K XF-AVC S · Fine",
+          "values": {
+            "recordseen": 1839
+          },
+          "conditions": {
+            "帧率": "50p",
+            "环境": "空调房，约 25–27 ℃",
+            "存储卡": "512 GB CFB"
+          },
+          "note": "画面快放，此秒的机内计时为 30 分 39 秒。作者表示没有触发过热关机，此处仅记录观察下限。",
+          "noteAt": 1216
+        }
+      ],
+      "notes": [
+        {
+          "at": 126,
+          "text": "对照原始 RAW、后期降噪、下变换及两者叠加四种情况。"
+        },
+        {
+          "at": 366,
+          "text": "7K RAW 60 帧的读出速度口述为约 14 ms，后段的图表单列 25 与 50 帧。"
+        },
+        {
+          "at": 397,
+          "text": "原片说明前段动态范围测试在关闭 CP 降噪时进行。"
+        },
+        {
+          "at": 485,
+          "text": "人像拉回测试以脸颊反射式测光为 0 EV。"
+        },
+        {
+          "at": 566,
+          "text": "欠曝 3 档后拉回并放大三倍，可检查红色噪声。"
+        },
+        {
+          "at": 1038,
+          "text": "放大中心测区，检查 4K Normal 模式下横、纵两个方向的差异。"
+        },
+        {
+          "at": 1196,
+          "text": "录制测试室温约 25–27 ℃。"
+        },
+        {
+          "at": 1208,
+          "text": "两种编码均使用 50 帧，后续注明存储卡为 512 GB CFB。"
+        }
+      ],
+      "aliases": [
+        "佳能",
+        "R6 III",
+        "R6M3",
+        "R6 3",
+        "R63"
+      ],
+      "batchName": "EOS R6 III 专测",
+      "summaryAt": [
+        74,
+        119,
+        1034
+      ],
+      "category": "camera"
+    }
+  ]
+}

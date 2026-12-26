@@ -269,3 +269,24 @@ test('co-authored tests keep credits and exclude other chapters', () => {
   assert.throws(() => validate({ ...input, collaboration: { ...collaboration, end: 120 } }))
   assert.throws(() => combine([input, { ...two, collaboration: { ...collaboration, start: 23 } }]))
 })
+
+test('numeric condition sweeps stay in the same camera mode and preserve Bilibili timestamps', () => {
+  const d = items.find((i) => i.id === 'xiaomi-14-ultra')!
+  const lines = sweeps(byMetric(d, 'snr2')).find((v) => v.axis === 'ISO')!.list
+  const mi = lines.find((x) => x.caption.includes('Mi-Log'))!
+  assert.deepEqual(
+    mi.points.map((p) => p.n),
+    [50, 100, 200, 400, 800],
+  )
+  assert.deepEqual(
+    mi.points.map((p) => p.test.at),
+    [1090, 1093, 1096, 1098, 1102],
+  )
+  const sample = mi.points[0].test
+  const split = [
+    { ...sample, label: 'A', conditions: { ISO: '50' } },
+    { ...sample, label: 'A', conditions: { ISO: '100' } },
+    { ...sample, label: 'B', conditions: { ISO: '200' } },
+  ]
+  assert.deepEqual(sweeps(split), [])
+})

@@ -24,6 +24,22 @@ const resolution = (name: string, detail: string) =>
 const lux = (name: string, detail: string) => spec(name, 'lx', '照度', detail, name, [0, 1e9])
 const color = (name: string, detail: string) => spec(name, '', '光色表现', detail, name, [-200, 100])
 export const metrics: Record<string, Metric> = {
+  recordseen: spec(
+    '已观察录制时长',
+    's',
+    '持续录制',
+    '在给定时间码读到的机内连续录制计时，表示至少录到了这一刻。记录点不是过热关机时间，也不代表最长可录时长。',
+    '已录时长',
+    [0, 1e6],
+  ),
+  rednoise: spec(
+    '出现暗部泛红的欠曝量',
+    'EV',
+    '实拍宽容度',
+    '以作者在欠曝提亮后指出暗部明显泛红的实拍档位记录，不能据此断定可用动态范围的下限。',
+    '暗部泛红',
+    [-30, 0],
+  ),
   waitmin: spec(
     '拍摄等待下限',
     's',
