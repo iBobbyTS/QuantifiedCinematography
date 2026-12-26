@@ -101,15 +101,18 @@ export function measurementsByCondition(rows: Test[], ids: string[]) {
     if (!map.has(id)) map.set(id, { main: t, fields: {}, notes: new Map() })
     const line = map.get(id)!
     for (const k of keys) line.fields[k] = t
-    if (t.note || t.reprint) line.notes.set(JSON.stringify([t.source.bvid, t.noteAt, t.note]), t)
+    if (t.note || t.reprint || t.original)
+      line.notes.set(JSON.stringify([t.source.bvid, t.noteAt, t.note, t.original]), t)
   }
   return [...map.values()]
 }
 function groupLatest(runs: Run[]) {
   // A recent episode may quote older footage alongside its own tests.
   // Resolve dates before looking at any value, including individual grid points.
+  // A verified, exact copy belongs in the quoted episode’s history, not as another measurement.
   const ordered = runs
     .flatMap((r) => r.tests)
+    .filter((t) => !t.original)
     .sort(
       (a, b) =>
         b.date.localeCompare(a.date) ||
@@ -193,6 +196,29 @@ export function combine(input: unknown[]): Video[] {
 }
 export function catalog(videos: Video[]): Item[] {
   const perId = new Map<string, Run[]>()
+  const byBV = new Map(videos.map((v) => [v.bvid, v]))
+  function verifyOriginal(t: Measurement, deviceId: string, source: Video, date: string) {
+    if (!t.original) return
+    const { bvid, at } = t.original
+    const v = byBV.get(bvid)
+    if (!v || bvid === source.bvid || v.date > source.date)
+      throw Error('同图引用需要指定已收录且不晚于本片的原片')
+    const found = v.devices.some(
+      (d) =>
+        d.id === deviceId &&
+        d.measurements.some(
+          (m) =>
+            m.at === at &&
+            !m.original &&
+            conditionId(m) === conditionId(t) &&
+            (m.measuredOn ?? d.measuredOn ?? v.date) === date &&
+            Object.entries(t.values).every(([k, n]) => m.values[k] === n) &&
+            (!t.roi || t.roi.every((n, j) => n === null || n === m.roi?.[j])),
+        ),
+    )
+    if (!found) throw Error('同图引用与原图的秒数、器材、条件、日期或读数不一致：' + bvid + ' @ ' + at)
+    return v
+  }
   for (const source of videos) {
     for (const { measurements, notes, ...device } of source.devices) {
       const key = source.bvid + '-' + device.batch
@@ -201,6 +227,7 @@ export function catalog(videos: Video[]): Item[] {
         ...t,
         source,
         date: t.measuredOn ?? date,
+        originalSource: verifyOriginal(t, device.id, source, t.measuredOn ?? date),
         measuredOn: t.measuredOn ?? device.measuredOn,
         batch: device.batch,
         reprint: device.reprint,
@@ -253,7 +280,9 @@ export function historyPair(item: Item): Run[] {
     run: r,
     metrics: new Set(metricIds(r)),
     fields: new Set(
-      r.tests.flatMap((t) => Object.keys(t.values).map((id) => conditionId(t) + '|' + id)),
+      r.tests
+        .filter((t) => !t.original)
+        .flatMap((t) => Object.keys(t.values).map((id) => conditionId(t) + '|' + id)),
     ),
   }))
   let fallback: Run[] | undefined
@@ -329,6 +358,7 @@ export function csv(data: Run[]) {
       '日期类型',
       '批次',
       '批次名',
+      '记录类型',
       '工况',
       '参数',
       '指标',
@@ -340,6 +370,7 @@ export function csv(data: Run[]) {
       '原片链接',
       '注释',
       '补充出处',
+      '同图首发片段',
       'B 站发布者',
     ],
   ]
@@ -357,7 +388,7 @@ export function csv(data: Run[]) {
           t.measuredOn ? '实测' : t.reprint ? '汇总发布' : '发布',
           d.batch,
           d.batchName ?? '',
-          d.reprint ? '历史汇总 引用' : '',
+          t.original ? '同图引用' : d.reprint ? '历史汇总' : '实测或对照',
           t.label,
           condition(t),
           name,
@@ -369,6 +400,7 @@ export function csv(data: Run[]) {
           sourceURL(t.source, t.at),
           t.note ?? '',
           t.noteAt === undefined ? '' : sourceURL(t.source, t.noteAt),
+          t.original && t.originalSource ? sourceURL(t.originalSource, t.original.at) : '',
           t.source.collaboration?.uploader ?? '家硕_JiashuoMedia',
         ])
       }

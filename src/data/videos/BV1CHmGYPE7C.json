@@ -92,9 +92,17 @@
           },
           "conditions": {
             "ISO": "800",
-            "标板": "DSC Labs Xyla 21"
+            "标板": "DSC Labs Xyla 21",
+            "帧率": "25p",
+            "软件": "Protake",
+            "编码": "ProRes 4444"
           },
-          "note": "原片同图对照，软件输出标示日期为 2023 年 10 月 21 日。"
+          "note": "同一张 Apple Log 图，时间、文件名与图例相符。ProRes 4444 与 25p 的完整条件见 Apple Log 专测。",
+          "measuredOn": "2023-10-21",
+          "original": {
+            "bvid": "BV1HM411X7sE",
+            "at": 135
+          }
         },
         {
           "at": 1320,

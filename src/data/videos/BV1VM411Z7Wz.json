@@ -217,7 +217,11 @@
             "编码": "ProRes 4444"
           },
           "note": "Apple Log 评测中的同一张图，拍摄时间与原文件名一致。Low 一栏带星号，表示结果受斜率限制。",
-          "measuredOn": "2023-10-21"
+          "measuredOn": "2023-10-21",
+          "original": {
+            "bvid": "BV1HM411X7sE",
+            "at": 161
+          }
         },
         {
           "at": 322,

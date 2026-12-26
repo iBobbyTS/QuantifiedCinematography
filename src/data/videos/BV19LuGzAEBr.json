@@ -1,0 +1,224 @@
+{
+  "bvid": "BV19LuGzAEBr",
+  "title": "BMD URSA Cine 17K 65首发评测：电影摄影迎来大幅面普及时代的开端",
+  "date": "2025-07-12",
+  "duration": 1275.327,
+  "category": "camera",
+  "devices": [
+    {
+      "id": "bmd-ursa-cine-17k",
+      "brand": "Blackmagic",
+      "model": "URSA Cine 17K 65",
+      "type": "数字电影机",
+      "cover": 34,
+      "summary": "17K 素材放入 8K、4K 时间线时，SNR=2 分别为 14.6 和 15.6 档。机内直接录制 8K 时为 13.8 档。Open Gate 读出从 17K 的 16.4 ms 降至 8K 和 4K 的 9 ms。",
+      "measurements": [
+        {
+          "at": 494,
+          "label": "17K · 8K 时间线",
+          "values": {
+            "snr2": 14.6,
+            "snr1": 16.1,
+            "slope": 16.7,
+            "drhigh": 6.7,
+            "drmedhigh": 11.9
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21",
+            "软件": "Imatest 2025 Master",
+            "画幅": "2.2:1 Open Gate",
+            "压缩": "Q0",
+            "高光恢复": "开",
+            "分析尺寸": "11680 × 5360"
+          },
+          "note": "本片大字将图例 M-H、High 的数值分别标为 SNR=10、SNR=40，按软件图例分列，避免与其他影片的信噪比标注混用。",
+          "measuredOn": "2025-07-11"
+        },
+        {
+          "at": 506,
+          "label": "17K · 4K 时间线",
+          "values": {
+            "snr2": 15.6,
+            "snr1": 16.6,
+            "slope": 16.7,
+            "drhigh": 10.4,
+            "drmedhigh": 13.4
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21",
+            "软件": "Imatest 2025 Master",
+            "画幅": "2.2:1 Open Gate",
+            "压缩": "Q0",
+            "高光恢复": "开",
+            "分析尺寸": "3840 × 1745"
+          },
+          "note": "本片大字将图例 M-H、High 的数值分别标为 SNR=10、SNR=40，按软件图例分列，避免与其他影片的信噪比标注混用。",
+          "measuredOn": "2025-07-11"
+        },
+        {
+          "at": 530,
+          "label": "8K · 机内录制",
+          "values": {
+            "snr2": 13.8,
+            "snr1": 15.4,
+            "slope": 16.3,
+            "drhigh": 6.02,
+            "drmedhigh": 9.41
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21",
+            "软件": "Imatest 2025 Master",
+            "画幅": "2.2:1 Open Gate",
+            "压缩": "Q0",
+            "高光恢复": "开",
+            "分析尺寸": "11680 × 5360"
+          },
+          "note": "本片大字将图例 M-H、High 的数值分别标为 SNR=10、SNR=40，按软件图例分列，避免与其他影片的信噪比标注混用。",
+          "measuredOn": "2025-07-11"
+        },
+        {
+          "at": 778,
+          "label": "17K Open Gate",
+          "values": {
+            "readout": 16.4
+          }
+        },
+        {
+          "at": 793,
+          "label": "8K Open Gate",
+          "values": {
+            "readout": 9
+          }
+        },
+        {
+          "at": 793,
+          "label": "4K Open Gate",
+          "values": {
+            "readout": 9
+          }
+        },
+        {
+          "at": 634,
+          "label": "实拍 · 高光",
+          "values": {
+            "pullplus": 6
+          },
+          "conditions": {
+            "高光恢复": "开",
+            "软件": "DaVinci Resolve",
+            "基准": "右侧脸颊反射式测光"
+          },
+          "note": "开启高光恢复时作者给出 +6 EV，关闭后同一档位拉回失败。",
+          "kind": "subtitle",
+          "noteAt": 648
+        },
+        {
+          "at": 656,
+          "label": "实拍 · 暗部",
+          "values": {
+            "pullminus": -4
+          },
+          "conditions": {
+            "基准": "右侧脸颊反射式测光"
+          },
+          "note": "字幕给出约 −4 EV 的边界，此时画面仍为 −3 EV。下一段标注 −4 EV、提亮 2 EV。",
+          "kind": "subtitle",
+          "noteAt": 658
+        }
+      ],
+      "notes": [
+        {
+          "at": 485,
+          "text": "受时间线分辨率限制，本次 17K 测试使用降采样后的素材。"
+        },
+        {
+          "at": 494,
+          "text": "原片将 11680 × 5360 对应的时间线写为 8K，保留原标注与具体尺寸。"
+        },
+        {
+          "at": 498,
+          "text": "同屏比较的是 17K 素材放入 8K 时间线和 ALEXA 65 的读数。"
+        },
+        {
+          "at": 514,
+          "text": "这里对比同一 17K 素材在两种输出尺寸下的测试结果。"
+        },
+        {
+          "at": 538,
+          "text": "另一组对照将 17K 降采样与 8K 机内录制分开。"
+        },
+        {
+          "at": 550,
+          "text": "此处是厂商给出的曝光分配图，与前段标板实测分列，未作为实测值收录。"
+        },
+        {
+          "at": 626,
+          "text": "实拍使用右侧脸颊反射式测光，作为 0 EV 基准。"
+        },
+        {
+          "at": 630,
+          "text": "演示开启 DaVinci Resolve 高光恢复。"
+        },
+        {
+          "at": 898,
+          "text": "蓝色光源下，作者对照 ALEXA Mini LF 和 URSA Cine 17K 色域压缩开关的效果。"
+        }
+      ],
+      "aliases": [
+        "BMD",
+        "Blackmagic Design"
+      ],
+      "summaryAt": [
+        494,
+        506,
+        530,
+        778,
+        793
+      ],
+      "batchName": "17K 与 8K Open Gate",
+      "category": "camera"
+    },
+    {
+      "id": "arri-alexa-65",
+      "brand": "ARRI",
+      "model": "ALEXA 65",
+      "type": "数字电影机",
+      "summary": "在 URSA Cine 17K 同图对照中，ALEXA 65 的 EI 800 图例显示 SNR=2 为 14 档，斜率法为 16.9 档。",
+      "measurements": [
+        {
+          "at": 498,
+          "label": "EI 800",
+          "values": {
+            "snr2": 14,
+            "snr1": 15.2,
+            "slope": 16.9,
+            "drhigh": 8.51,
+            "drmedhigh": 11.6
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21",
+            "分析尺寸": "6560 × 3100",
+            "软件": "Imatest 24.2.2 Master"
+          },
+          "note": "本片大字将图例 M-H、High 的数值分别标为 SNR=10、SNR=40，按软件图例分列，避免与其他影片的信噪比标注混用。"
+        }
+      ],
+      "notes": [
+        {
+          "at": 498,
+          "text": "右侧图题 65 EI 800_1.5.1，EXIF 中的拍摄时间是 2025 年 4 月 9 日。"
+        }
+      ],
+      "aliases": [
+        "阿莱",
+        "Alexa65"
+      ],
+      "summaryAt": [
+        498
+      ],
+      "measuredOn": "2025-04-09",
+      "batchName": "URSA Cine 17K 片中对照",
+      "category": "camera"
+    }
+  ]
+}

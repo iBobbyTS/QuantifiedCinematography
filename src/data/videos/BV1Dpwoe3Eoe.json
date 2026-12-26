@@ -1,0 +1,1747 @@
+{
+  "bvid": "BV1Dpwoe3Eoe",
+  "title": "ARRI ENSO PRIME全网首测：科学版\"Ultra Prime\"？",
+  "date": "2025-02-17",
+  "duration": 1417.13,
+  "category": "lens",
+  "devices": [
+    {
+      "id": "arri-enso-18",
+      "brand": "ARRI",
+      "model": "Ensō Prime 18mm T2.1",
+      "type": "定焦电影镜头",
+      "cover": 673,
+      "summary": "Mini LF 上全开时，中心和边角分辨率为 1,769 和 1,347 LW/PH，加权 MTF50 为 1,672 LW/PH。另有 α7R V 上的 10、50、80 线对测量。",
+      "measurements": [
+        {
+          "at": 198,
+          "label": "T2.1",
+          "values": {
+            "rescenter": 1769,
+            "resedge": 1347
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 198,
+          "label": "T2.8",
+          "values": {
+            "rescenter": 1777,
+            "resedge": 1338
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 198,
+          "label": "T4",
+          "values": {
+            "rescenter": 1777,
+            "resedge": 1547
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 198,
+          "label": "T5.6",
+          "values": {
+            "rescenter": 1738,
+            "resedge": 1428
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 198,
+          "label": "T8",
+          "values": {
+            "rescenter": 1706,
+            "resedge": 1453
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 198,
+          "label": "T11",
+          "values": {
+            "rescenter": 1648,
+            "resedge": 1396
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 198,
+          "label": "T16",
+          "values": {
+            "rescenter": 1503,
+            "resedge": 1222
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 234,
+          "label": "T2.1",
+          "values": {
+            "mtf50": 1672,
+            "mtf20res": 2186,
+            "caarea": 0.0251
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          },
+          "roi": [
+            1539,
+            1529,
+            1626,
+            1596,
+            1662,
+            1703,
+            1685,
+            1639,
+            1670,
+            1669,
+            1677,
+            1750,
+            1648,
+            1694,
+            1683,
+            1615,
+            1655,
+            1653,
+            1447,
+            1640,
+            1638,
+            1661,
+            1687,
+            1679,
+            1697,
+            1664,
+            1742,
+            1735,
+            1769,
+            1663,
+            1758,
+            1741,
+            1708,
+            1713,
+            1695,
+            1715,
+            1685,
+            1690,
+            1602,
+            1681,
+            1466,
+            1601,
+            1647,
+            1419,
+            1669,
+            1697,
+            1674,
+            1653,
+            1667,
+            1665,
+            1715,
+            1632,
+            1692,
+            1642,
+            1655,
+            1665,
+            1619,
+            1573,
+            1347,
+            1483
+          ],
+          "measuredOn": "2025-02-04"
+        },
+        {
+          "at": 535,
+          "label": "T2.1",
+          "values": {
+            "v10": 0.955,
+            "v50": 0.6,
+            "v80": 0.346,
+            "h10": 0.959,
+            "h50": 0.582,
+            "h80": 0.309
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 535,
+          "label": "T4",
+          "values": {
+            "v10": 0.951,
+            "v50": 0.633,
+            "v80": 0.39,
+            "h10": 0.955,
+            "h50": 0.633,
+            "h80": 0.384
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 443,
+          "label": "最近对焦",
+          "values": {
+            "closefocus": 0.2
+          },
+          "conditions": {
+            "起点": "焦平面"
+          },
+          "note": "近摄画面左下角标注 CF，作者补充距离从焦平面起算。",
+          "noteAt": 422
+        }
+      ],
+      "notes": [
+        {
+          "at": 195,
+          "text": "作者说明分辨率对照使用 ARRIRAW。"
+        },
+        {
+          "at": 358,
+          "text": "可回看 Fujifilm GFX100 系列机身上的像场覆盖，切换对焦距离和光圈。"
+        },
+        {
+          "at": 401,
+          "text": "作者说明本组 18 至 105 mm 镜头的放大倍率均为 1∶4。"
+        },
+        {
+          "at": 527,
+          "text": "高线对测试改用 Sony α7R V。两台机身的 MTF 图按不同工况列出。"
+        },
+        {
+          "at": 683,
+          "text": "畸变以同屏棋盘格呈现，未标百分比。"
+        },
+        {
+          "at": 707,
+          "text": "作者指出 18 mm 的呼吸较明显。"
+        }
+      ],
+      "aliases": [
+        "阿莱",
+        "Enso Prime",
+        "Enso 18"
+      ],
+      "summaryAt": [
+        198,
+        234,
+        535
+      ],
+      "category": "lens"
+    },
+    {
+      "id": "arri-enso-24",
+      "brand": "ARRI",
+      "model": "Ensō Prime 24mm T2.1",
+      "type": "定焦电影镜头",
+      "cover": 150,
+      "summary": "Mini LF 上全开时，中心和边角分辨率为 1,775 和 1,344 LW/PH，加权 MTF50 为 1,679 LW/PH。另有 α7R V 上的 10、50、80 线对测量。",
+      "measurements": [
+        {
+          "at": 206,
+          "label": "T2.1",
+          "values": {
+            "rescenter": 1775,
+            "resedge": 1344
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 206,
+          "label": "T2.8",
+          "values": {
+            "rescenter": 1792,
+            "resedge": 1514
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 206,
+          "label": "T4",
+          "values": {
+            "rescenter": 1769,
+            "resedge": 1525
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 206,
+          "label": "T5.6",
+          "values": {
+            "rescenter": 1757,
+            "resedge": 1478
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 206,
+          "label": "T8",
+          "values": {
+            "rescenter": 1713,
+            "resedge": 1462
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 206,
+          "label": "T11",
+          "values": {
+            "rescenter": 1642,
+            "resedge": 1438
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 206,
+          "label": "T16",
+          "values": {
+            "rescenter": 1559,
+            "resedge": 1346
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 234,
+          "label": "T2.1",
+          "values": {
+            "mtf50": 1679,
+            "mtf20res": 2183,
+            "caarea": 0.0133
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          },
+          "roi": [
+            1455,
+            1580,
+            1643,
+            1486,
+            1701,
+            1684,
+            1677,
+            1706,
+            1715,
+            1766,
+            1718,
+            1744,
+            1730,
+            1689,
+            1658,
+            1724,
+            1578,
+            1651,
+            1672,
+            1589,
+            1637,
+            1666,
+            1616,
+            1636,
+            1749,
+            1645,
+            1661,
+            1751,
+            1773,
+            1723,
+            1775,
+            1756,
+            1753,
+            1731,
+            1693,
+            1734,
+            1690,
+            1690,
+            1631,
+            1625,
+            1472,
+            1556,
+            1527,
+            1344,
+            1694,
+            1563,
+            1617,
+            1664,
+            1706,
+            1711,
+            1714,
+            1647,
+            1734,
+            1680,
+            1646,
+            1665,
+            1589,
+            1586,
+            1537,
+            1521
+          ],
+          "measuredOn": "2025-02-04"
+        },
+        {
+          "at": 450,
+          "label": "T2.1",
+          "values": {
+            "v30": 0.597,
+            "v20": 0.86,
+            "v10": 0.968,
+            "h30": 0.613,
+            "h20": 0.871,
+            "h10": 0.975
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 450,
+          "label": "T4",
+          "values": {
+            "v30": 0.608,
+            "v20": 0.857,
+            "v10": 0.964,
+            "h30": 0.62,
+            "h20": 0.87,
+            "h10": 0.972
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 539,
+          "label": "T2.1",
+          "values": {
+            "v10": 0.956,
+            "v50": 0.636,
+            "v80": 0.408,
+            "h10": 0.959,
+            "h50": 0.624,
+            "h80": 0.394
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 539,
+          "label": "T4",
+          "values": {
+            "v10": 0.952,
+            "v50": 0.645,
+            "v80": 0.421,
+            "h10": 0.957,
+            "h50": 0.661,
+            "h80": 0.428
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 434,
+          "label": "最近对焦",
+          "values": {
+            "closefocus": 0.23
+          },
+          "conditions": {
+            "起点": "焦平面"
+          },
+          "note": "近摄画面左下角标注 CF，作者补充距离从焦平面起算。",
+          "noteAt": 422
+        }
+      ],
+      "notes": [
+        {
+          "at": 195,
+          "text": "作者说明分辨率对照使用 ARRIRAW。"
+        },
+        {
+          "at": 362,
+          "text": "可回看 Fujifilm GFX100 系列机身上的像场覆盖，切换对焦距离和光圈。"
+        },
+        {
+          "at": 401,
+          "text": "作者说明本组 18 至 105 mm 镜头的放大倍率均为 1∶4。"
+        },
+        {
+          "at": 527,
+          "text": "高线对测试改用 Sony α7R V。两台机身的 MTF 图按不同工况列出。"
+        },
+        {
+          "at": 683,
+          "text": "畸变以同屏棋盘格呈现，未标百分比。"
+        },
+        {
+          "at": 704,
+          "text": "作者评价 24 至 105 mm 几支镜头的呼吸较轻。"
+        }
+      ],
+      "aliases": [
+        "阿莱",
+        "Enso Prime",
+        "Enso 24"
+      ],
+      "summaryAt": [
+        206,
+        234,
+        539
+      ],
+      "category": "lens"
+    },
+    {
+      "id": "arri-enso-32",
+      "brand": "ARRI",
+      "model": "Ensō Prime 32mm T2.1",
+      "type": "定焦电影镜头",
+      "cover": 675,
+      "summary": "Mini LF 上全开时，中心和边角分辨率为 1,744 和 1,467 LW/PH，加权 MTF50 为 1,644 LW/PH。另有 α7R V 上的 10、50、80 线对测量。",
+      "measurements": [
+        {
+          "at": 210,
+          "label": "T2.1",
+          "values": {
+            "rescenter": 1744,
+            "resedge": 1467
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 210,
+          "label": "T2.8",
+          "values": {
+            "rescenter": 1763,
+            "resedge": 1519
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 210,
+          "label": "T4",
+          "values": {
+            "rescenter": 1762,
+            "resedge": 1543
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 210,
+          "label": "T5.6",
+          "values": {
+            "rescenter": 1755,
+            "resedge": 1580
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 210,
+          "label": "T8",
+          "values": {
+            "rescenter": 1715,
+            "resedge": 1563
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 210,
+          "label": "T11",
+          "values": {
+            "rescenter": 1661,
+            "resedge": 1492
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 210,
+          "label": "T16",
+          "values": {
+            "rescenter": 1540,
+            "resedge": 1394
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 238,
+          "label": "T2.1",
+          "values": {
+            "mtf50": 1644,
+            "mtf20res": 2158,
+            "caarea": 0.0229
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          },
+          "roi": [
+            1690,
+            1690,
+            1729,
+            1716,
+            1679,
+            1709,
+            1657,
+            1684,
+            1639,
+            1617,
+            1589,
+            1711,
+            1681,
+            1658,
+            1654,
+            1651,
+            1729,
+            1686,
+            1558,
+            1703,
+            1693,
+            1728,
+            1699,
+            1685,
+            1596,
+            1542,
+            1601,
+            1568,
+            1744,
+            1655,
+            1713,
+            1693,
+            1586,
+            1601,
+            1535,
+            1553,
+            1639,
+            1638,
+            1624,
+            1575,
+            1671,
+            1610,
+            1695,
+            1628,
+            1629,
+            1653,
+            1608,
+            1636,
+            1594,
+            1467,
+            1480,
+            1541,
+            1515,
+            1508,
+            1496,
+            1528,
+            1643,
+            1616,
+            1536,
+            1650
+          ],
+          "measuredOn": "2025-02-04"
+        },
+        {
+          "at": 488,
+          "label": "T2.1",
+          "values": {
+            "v30": 0.562,
+            "v20": 0.824,
+            "v10": 0.954,
+            "h30": 0.581,
+            "h20": 0.838,
+            "h10": 0.963
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 544,
+          "label": "T2.1",
+          "values": {
+            "v10": 0.945,
+            "v50": 0.594,
+            "v80": 0.362,
+            "h10": 0.951,
+            "h50": 0.612,
+            "h80": 0.372
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 544,
+          "label": "T4",
+          "values": {
+            "v10": 0.954,
+            "v50": 0.651,
+            "v80": 0.421,
+            "h10": 0.959,
+            "h50": 0.675,
+            "h80": 0.448
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 422,
+          "label": "最近对焦",
+          "values": {
+            "closefocus": 0.25
+          },
+          "conditions": {
+            "起点": "焦平面"
+          },
+          "note": "近摄画面左下角标注 CF，作者补充距离从焦平面起算。",
+          "noteAt": 422
+        }
+      ],
+      "notes": [
+        {
+          "at": 195,
+          "text": "作者说明分辨率对照使用 ARRIRAW。"
+        },
+        {
+          "at": 370,
+          "text": "可回看 Fujifilm GFX100 系列机身上的像场覆盖，切换对焦距离和光圈。"
+        },
+        {
+          "at": 401,
+          "text": "作者说明本组 18 至 105 mm 镜头的放大倍率均为 1∶4。"
+        },
+        {
+          "at": 527,
+          "text": "高线对测试改用 Sony α7R V。两台机身的 MTF 图按不同工况列出。"
+        },
+        {
+          "at": 689,
+          "text": "畸变以同屏棋盘格呈现，未标百分比。"
+        },
+        {
+          "at": 704,
+          "text": "作者评价 24 至 105 mm 几支镜头的呼吸较轻。"
+        },
+        {
+          "at": 482,
+          "text": "和 Signature Prime 的对照重现了这张 T2.1 分布图，60 个测点一致。"
+        },
+        {
+          "at": 562,
+          "text": "画面上方沿用 Mini LF 标注。左图与 α7R V 的 T2.1 图一致，右图 EXIF 也为 Sony，未再次计入左图。"
+        }
+      ],
+      "aliases": [
+        "阿莱",
+        "Enso Prime",
+        "Enso 32"
+      ],
+      "summaryAt": [
+        210,
+        238,
+        544
+      ],
+      "category": "lens"
+    },
+    {
+      "id": "arri-enso-47",
+      "brand": "ARRI",
+      "model": "Ensō Prime 47mm T2.1",
+      "type": "定焦电影镜头",
+      "cover": 90,
+      "summary": "Mini LF 上全开时，中心和边角分辨率为 1,780 和 1,304 LW/PH，加权 MTF50 为 1,671 LW/PH。另有 α7R V 上的 10、50、80 线对测量。",
+      "measurements": [
+        {
+          "at": 214,
+          "label": "T2.1",
+          "values": {
+            "rescenter": 1780,
+            "resedge": 1304
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 214,
+          "label": "T2.8",
+          "values": {
+            "rescenter": 1783,
+            "resedge": 1425
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 214,
+          "label": "T4",
+          "values": {
+            "rescenter": 1782,
+            "resedge": 1619
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 214,
+          "label": "T5.6",
+          "values": {
+            "rescenter": 1751,
+            "resedge": 1589
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 214,
+          "label": "T8",
+          "values": {
+            "rescenter": 1718,
+            "resedge": 1551
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 214,
+          "label": "T11",
+          "values": {
+            "rescenter": 1660,
+            "resedge": 1499
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 214,
+          "label": "T16",
+          "values": {
+            "rescenter": 1522,
+            "resedge": 1297
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 238,
+          "label": "T2.1",
+          "values": {
+            "mtf50": 1671,
+            "mtf20res": 2177,
+            "caarea": 0.0239
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          },
+          "roi": [
+            1507,
+            1529,
+            1566,
+            1473,
+            1663,
+            1722,
+            1721,
+            1712,
+            1752,
+            1732,
+            1710,
+            1772,
+            1700,
+            1688,
+            1611,
+            1705,
+            1428,
+            1546,
+            1470,
+            1479,
+            1622,
+            1715,
+            1710,
+            1608,
+            1758,
+            1712,
+            1736,
+            1746,
+            1780,
+            1708,
+            1748,
+            1762,
+            1708,
+            1663,
+            1657,
+            1695,
+            1611,
+            1636,
+            1545,
+            1605,
+            1353,
+            1650,
+            1650,
+            1304,
+            1686,
+            1710,
+            1706,
+            1675,
+            1715,
+            1671,
+            1697,
+            1702,
+            1683,
+            1659,
+            1612,
+            1673,
+            1538,
+            1582,
+            1572,
+            1464
+          ],
+          "measuredOn": "2025-02-04"
+        },
+        {
+          "at": 549,
+          "label": "T2.1",
+          "values": {
+            "v10": 0.953,
+            "v50": 0.625,
+            "v80": 0.39,
+            "h10": 0.959,
+            "h50": 0.64,
+            "h80": 0.403
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 549,
+          "label": "T4",
+          "values": {
+            "v10": 0.955,
+            "v50": 0.659,
+            "v80": 0.426,
+            "h10": 0.956,
+            "h50": 0.669,
+            "h80": 0.443
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 414,
+          "label": "最近对焦",
+          "values": {
+            "closefocus": 0.32
+          },
+          "conditions": {
+            "起点": "焦平面"
+          },
+          "note": "近摄画面左下角标注 CF，作者补充距离从焦平面起算。",
+          "noteAt": 422
+        }
+      ],
+      "notes": [
+        {
+          "at": 195,
+          "text": "作者说明分辨率对照使用 ARRIRAW。"
+        },
+        {
+          "at": 375,
+          "text": "可回看 Fujifilm GFX100 系列机身上的像场覆盖，切换对焦距离和光圈。"
+        },
+        {
+          "at": 401,
+          "text": "作者说明本组 18 至 105 mm 镜头的放大倍率均为 1∶4。"
+        },
+        {
+          "at": 527,
+          "text": "高线对测试改用 Sony α7R V。两台机身的 MTF 图按不同工况列出。"
+        },
+        {
+          "at": 689,
+          "text": "畸变以同屏棋盘格呈现，未标百分比。"
+        },
+        {
+          "at": 704,
+          "text": "作者评价 24 至 105 mm 几支镜头的呼吸较轻。"
+        }
+      ],
+      "aliases": [
+        "阿莱",
+        "Enso Prime",
+        "Enso 47"
+      ],
+      "summaryAt": [
+        214,
+        238,
+        549
+      ],
+      "category": "lens"
+    },
+    {
+      "id": "arri-enso-75",
+      "brand": "ARRI",
+      "model": "Ensō Prime 75mm T2.1",
+      "type": "定焦电影镜头",
+      "cover": 86,
+      "summary": "Mini LF 上全开时，中心和边角分辨率为 1,783 和 1,529 LW/PH，加权 MTF50 为 1,710 LW/PH。另有 α7R V 上的 10、50、80 线对测量。",
+      "measurements": [
+        {
+          "at": 222,
+          "label": "T2.1",
+          "values": {
+            "rescenter": 1783,
+            "resedge": 1529
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 222,
+          "label": "T2.8",
+          "values": {
+            "rescenter": 1797,
+            "resedge": 1573
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 222,
+          "label": "T4",
+          "values": {
+            "rescenter": 1790,
+            "resedge": 1602
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 222,
+          "label": "T5.6",
+          "values": {
+            "rescenter": 1764,
+            "resedge": 1579
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 222,
+          "label": "T8",
+          "values": {
+            "rescenter": 1725,
+            "resedge": 1569
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 222,
+          "label": "T11",
+          "values": {
+            "rescenter": 1665,
+            "resedge": 1515
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 222,
+          "label": "T16",
+          "values": {
+            "rescenter": 1558,
+            "resedge": 1411
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 242,
+          "label": "T2.1",
+          "values": {
+            "mtf50": 1710,
+            "mtf20res": 2201,
+            "caarea": 0.0223
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          },
+          "roi": [
+            1567,
+            1735,
+            1731,
+            1664,
+            1748,
+            1765,
+            1718,
+            1747,
+            1752,
+            1768,
+            1736,
+            1690,
+            1763,
+            1721,
+            1645,
+            1736,
+            1687,
+            1667,
+            1604,
+            1700,
+            1699,
+            1774,
+            1737,
+            1713,
+            1752,
+            1783,
+            1717,
+            1731,
+            1759,
+            1739,
+            1718,
+            1712,
+            1749,
+            1719,
+            1708,
+            1758,
+            1698,
+            1696,
+            1605,
+            1694,
+            1649,
+            1674,
+            1690,
+            1603,
+            1723,
+            1750,
+            1721,
+            1722,
+            1738,
+            1706,
+            1688,
+            1728,
+            1713,
+            1686,
+            1649,
+            1714,
+            1704,
+            1633,
+            1529,
+            1646
+          ],
+          "measuredOn": "2025-02-04"
+        },
+        {
+          "at": 554,
+          "label": "T2.1",
+          "values": {
+            "v10": 0.959,
+            "v50": 0.625,
+            "v80": 0.385,
+            "h10": 0.963,
+            "h50": 0.631,
+            "h80": 0.383
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 554,
+          "label": "T4",
+          "values": {
+            "v10": 0.954,
+            "v50": 0.644,
+            "v80": 0.424,
+            "h10": 0.957,
+            "h50": 0.671,
+            "h80": 0.448
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 402,
+          "label": "最近对焦",
+          "values": {
+            "closefocus": 0.43
+          },
+          "conditions": {
+            "起点": "焦平面"
+          },
+          "note": "近摄画面左下角标注 CF，作者补充距离从焦平面起算。",
+          "noteAt": 422
+        }
+      ],
+      "notes": [
+        {
+          "at": 195,
+          "text": "作者说明分辨率对照使用 ARRIRAW。"
+        },
+        {
+          "at": 382,
+          "text": "可回看 Fujifilm GFX100 系列机身上的像场覆盖，切换对焦距离和光圈。"
+        },
+        {
+          "at": 401,
+          "text": "作者说明本组 18 至 105 mm 镜头的放大倍率均为 1∶4。"
+        },
+        {
+          "at": 527,
+          "text": "高线对测试改用 Sony α7R V。两台机身的 MTF 图按不同工况列出。"
+        },
+        {
+          "at": 693,
+          "text": "畸变以同屏棋盘格呈现，未标百分比。"
+        },
+        {
+          "at": 704,
+          "text": "作者评价 24 至 105 mm 几支镜头的呼吸较轻。"
+        }
+      ],
+      "aliases": [
+        "阿莱",
+        "Enso Prime",
+        "Enso 75"
+      ],
+      "summaryAt": [
+        222,
+        242,
+        554
+      ],
+      "category": "lens"
+    },
+    {
+      "id": "arri-enso-105",
+      "brand": "ARRI",
+      "model": "Ensō Prime 105mm T2.1",
+      "type": "定焦电影镜头",
+      "cover": 74,
+      "summary": "Mini LF 上全开时，中心和边角分辨率为 1,760 和 1,316 LW/PH，加权 MTF50 为 1,640 LW/PH。另有 α7R V 上的 10、50、80 线对测量。",
+      "measurements": [
+        {
+          "at": 230,
+          "label": "T2.1",
+          "values": {
+            "rescenter": 1760,
+            "resedge": 1316
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 230,
+          "label": "T2.8",
+          "values": {
+            "rescenter": 1767,
+            "resedge": 1460
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 230,
+          "label": "T4",
+          "values": {
+            "rescenter": 1774,
+            "resedge": 1532
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 230,
+          "label": "T5.6",
+          "values": {
+            "rescenter": 1746,
+            "resedge": 1593
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 230,
+          "label": "T8",
+          "values": {
+            "rescenter": 1697,
+            "resedge": 1594
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 230,
+          "label": "T11",
+          "values": {
+            "rescenter": 1640,
+            "resedge": 1523
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 230,
+          "label": "T16",
+          "values": {
+            "rescenter": 1549,
+            "resedge": 1435
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 242,
+          "label": "T2.1",
+          "values": {
+            "mtf50": 1640,
+            "mtf20res": 2150,
+            "caarea": 0.0192
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          },
+          "roi": [
+            1409,
+            1420,
+            1590,
+            1595,
+            1690,
+            1720,
+            1689,
+            1711,
+            1760,
+            1711,
+            1720,
+            1742,
+            1716,
+            1725,
+            1665,
+            1717,
+            1547,
+            1596,
+            1316,
+            1626,
+            1611,
+            1604,
+            1696,
+            1629,
+            1699,
+            1667,
+            1670,
+            1672,
+            1720,
+            1692,
+            1687,
+            1672,
+            1711,
+            1687,
+            1676,
+            1682,
+            1640,
+            1688,
+            1510,
+            1604,
+            1497,
+            1470,
+            1622,
+            1404,
+            1619,
+            1671,
+            1670,
+            1572,
+            1598,
+            1662,
+            1679,
+            1517,
+            1665,
+            1674,
+            1644,
+            1592,
+            1559,
+            1571,
+            1373,
+            1435
+          ],
+          "measuredOn": "2025-02-04"
+        },
+        {
+          "at": 458,
+          "label": "T2.1",
+          "values": {
+            "v30": 0.572,
+            "v20": 0.842,
+            "v10": 0.967,
+            "h30": 0.581,
+            "h20": 0.856,
+            "h10": 0.978
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 458,
+          "label": "T4",
+          "values": {
+            "v30": 0.613,
+            "v20": 0.86,
+            "v10": 0.964,
+            "h30": 0.633,
+            "h20": 0.88,
+            "h10": 0.976
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 558,
+          "label": "T2.1",
+          "values": {
+            "v10": 0.96,
+            "v50": 0.652,
+            "v80": 0.421,
+            "h10": 0.97,
+            "h50": 0.659,
+            "h80": 0.429
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 558,
+          "label": "T4",
+          "values": {
+            "v10": 0.955,
+            "v50": 0.679,
+            "v80": 0.472,
+            "h10": 0.961,
+            "h50": 0.702,
+            "h80": 0.489
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 394,
+          "label": "最近对焦",
+          "values": {
+            "closefocus": 0.59
+          },
+          "conditions": {
+            "起点": "焦平面"
+          },
+          "note": "近摄画面左下角标注 CF，作者补充距离从焦平面起算。",
+          "noteAt": 422
+        }
+      ],
+      "notes": [
+        {
+          "at": 195,
+          "text": "作者说明分辨率对照使用 ARRIRAW。"
+        },
+        {
+          "at": 386,
+          "text": "可回看 Fujifilm GFX100 系列机身上的像场覆盖，切换对焦距离和光圈。"
+        },
+        {
+          "at": 401,
+          "text": "作者说明本组 18 至 105 mm 镜头的放大倍率均为 1∶4。"
+        },
+        {
+          "at": 527,
+          "text": "高线对测试改用 Sony α7R V。两台机身的 MTF 图按不同工况列出。"
+        },
+        {
+          "at": 693,
+          "text": "畸变以同屏棋盘格呈现，未标百分比。"
+        },
+        {
+          "at": 704,
+          "text": "作者评价 24 至 105 mm 几支镜头的呼吸较轻。"
+        }
+      ],
+      "aliases": [
+        "阿莱",
+        "Enso Prime",
+        "Enso 105"
+      ],
+      "summaryAt": [
+        230,
+        242,
+        558
+      ],
+      "category": "lens"
+    },
+    {
+      "id": "arri-signature-35",
+      "brand": "ARRI",
+      "model": "Signature Prime 35mm T1.8",
+      "type": "定焦电影镜头",
+      "cover": 126,
+      "summary": "Mini LF 的 T1.8 分布图中，加权 MTF50 为 1,417 LW/PH。30 线对的垂直、水平 MTF 分别为 0.443 和 0.423。",
+      "measurements": [
+        {
+          "at": 482,
+          "label": "T1.8",
+          "values": {
+            "mtf50": 1417,
+            "mtf20res": 1950,
+            "caarea": 0.0161
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          },
+          "roi": [
+            1222,
+            1352,
+            1288,
+            1232,
+            1465,
+            1416,
+            1379,
+            1418,
+            1477,
+            1542,
+            1557,
+            1374,
+            1579,
+            1414,
+            1440,
+            1526,
+            1431,
+            1420,
+            1447,
+            1434,
+            1317,
+            1445,
+            1293,
+            1286,
+            1486,
+            1385,
+            1353,
+            1476,
+            1509,
+            1519,
+            1507,
+            1431,
+            1603,
+            1372,
+            1417,
+            1527,
+            1564,
+            1362,
+            1484,
+            1549,
+            1120,
+            1528,
+            1374,
+            1093,
+            1352,
+            1419,
+            1389,
+            1341,
+            1264,
+            1527,
+            1536,
+            1304,
+            1452,
+            1420,
+            1491,
+            1498,
+            1474,
+            1429,
+            1504,
+            1442
+          ],
+          "measuredOn": "2025-02-04"
+        },
+        {
+          "at": 466,
+          "label": "T1.8",
+          "values": {
+            "v30": 0.443,
+            "v20": 0.746,
+            "v10": 0.939,
+            "h30": 0.423,
+            "h20": 0.732,
+            "h10": 0.94
+          },
+          "conditions": {
+            "机身": "ARRI ALEXA Mini LF",
+            "标板": "ISO 12233:2017 eSFR"
+          }
+        },
+        {
+          "at": 562,
+          "label": "T1.8",
+          "values": {
+            "v10": 0.957,
+            "v50": 0.604,
+            "v80": 0.356,
+            "h10": 0.965,
+            "h50": 0.633,
+            "h80": 0.373
+          },
+          "conditions": {
+            "机身": "Sony α7R V",
+            "标板": "ISO 12233:2017 eSFR"
+          },
+          "note": "图内文件为 ARRI SP 35mm T 1.8.ARW，EXIF 为 Sony。外框下方写 32 mm，上方写 Mini LF，均与图内信息冲突。按原文件记录，并保留冲突说明。",
+          "noteAt": 527
+        }
+      ],
+      "notes": [
+        {
+          "at": 466,
+          "text": "此图下方及文件名都标为 35 mm。"
+        },
+        {
+          "at": 482,
+          "text": "分布图上的文件名为 ASP_35_1.8.tif。"
+        },
+        {
+          "at": 675,
+          "text": "画面展示 Signature Prime 35 mm 和 Ensō Prime 32 mm 的外观区别。"
+        }
+      ],
+      "aliases": [
+        "阿莱",
+        "ASP 35"
+      ],
+      "summaryAt": [
+        482,
+        466
+      ],
+      "batchName": "Ensō Prime 同场对照",
+      "category": "lens"
+    }
+  ]
+}

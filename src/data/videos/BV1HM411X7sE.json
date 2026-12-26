@@ -1,0 +1,438 @@
+{
+  "bvid": "BV1HM411X7sE",
+  "title": "遥遥领先还是如嚼鸡肋？苹果Apple Log核心性能评测",
+  "date": "2023-10-24",
+  "duration": 1032.489,
+  "category": "phone",
+  "devices": [
+    {
+      "id": "apple-iphone-15-pro-max",
+      "brand": "Apple",
+      "model": "iPhone 15 Pro Max",
+      "type": "影像手机",
+      "cover": 14,
+      "summary": "Protake 录制 ProRes 4444，九档感光度中 SNR=2 的最高值为 ISO 1600 下的 14.8 档。实拍可恢复的高光约从 ISO 55 的 +2 EV 增至 ISO 3200 的 +5 EV。",
+      "measurements": [
+        {
+          "at": 75,
+          "label": "1× · Apple Log",
+          "values": {
+            "snr2": 13.6,
+            "snr1": 13.6,
+            "slope": 13.6,
+            "drhigh": 12,
+            "drmedhigh": 13.3
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21",
+            "帧率": "25p",
+            "ISO": "55",
+            "软件": "Protake",
+            "编码": "ProRes 4444"
+          },
+          "note": "Low、Med 均带星号，达到斜率法上限。",
+          "noteAt": 147,
+          "measuredOn": "2023-10-21"
+        },
+        {
+          "at": 126,
+          "label": "1× · Apple Log",
+          "values": {
+            "snr2": 13.8,
+            "snr1": 13.8,
+            "slope": 13.8,
+            "drhigh": 11.7,
+            "drmedhigh": 13.3
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21",
+            "帧率": "25p",
+            "ISO": "100",
+            "软件": "Protake",
+            "编码": "ProRes 4444"
+          },
+          "note": "Low、Med 均带星号，达到斜率法上限。",
+          "noteAt": 147,
+          "measuredOn": "2023-10-21"
+        },
+        {
+          "at": 128,
+          "label": "1× · Apple Log",
+          "values": {
+            "snr2": 13.6,
+            "snr1": 13.6,
+            "slope": 13.6,
+            "drhigh": 11.5,
+            "drmedhigh": 13.3
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21",
+            "帧率": "25p",
+            "ISO": "200",
+            "软件": "Protake",
+            "编码": "ProRes 4444"
+          },
+          "note": "Low、Med 均带星号，达到斜率法上限。",
+          "noteAt": 147,
+          "measuredOn": "2023-10-21"
+        },
+        {
+          "at": 130,
+          "label": "1× · Apple Log",
+          "values": {
+            "snr2": 13.8,
+            "snr1": 13.8,
+            "slope": 13.8,
+            "drhigh": 11.6,
+            "drmedhigh": 13.3
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21",
+            "帧率": "25p",
+            "ISO": "400",
+            "软件": "Protake",
+            "编码": "ProRes 4444"
+          },
+          "note": "Low、Med 均带星号，达到斜率法上限。",
+          "noteAt": 147,
+          "measuredOn": "2023-10-21"
+        },
+        {
+          "at": 135,
+          "label": "1× · Apple Log",
+          "values": {
+            "snr2": 14.5,
+            "snr1": 14.6,
+            "slope": 14.6,
+            "drhigh": 11.8,
+            "drmedhigh": 13.7
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21",
+            "帧率": "25p",
+            "ISO": "800",
+            "软件": "Protake",
+            "编码": "ProRes 4444"
+          },
+          "note": "Low 带星号，达到斜率法上限。",
+          "noteAt": 147,
+          "measuredOn": "2023-10-21"
+        },
+        {
+          "at": 199,
+          "label": "1× · Apple Log",
+          "values": {
+            "snr2": 14.7,
+            "snr1": 15.3,
+            "slope": 15.3,
+            "drhigh": 12,
+            "drmedhigh": 13.7
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21",
+            "帧率": "25p",
+            "ISO": "1100",
+            "软件": "Protake",
+            "编码": "ProRes 4444"
+          },
+          "note": "Low 带星号，达到斜率法上限。",
+          "noteAt": 147,
+          "measuredOn": "2023-10-21"
+        },
+        {
+          "at": 204,
+          "label": "1× · Apple Log",
+          "values": {
+            "snr2": 14.6,
+            "snr1": 15.5,
+            "slope": 15.5,
+            "drhigh": 11.4,
+            "drmedhigh": 13.6
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21",
+            "帧率": "25p",
+            "ISO": "1480",
+            "软件": "Protake",
+            "编码": "ProRes 4444"
+          },
+          "note": "Low 带星号，达到斜率法上限。",
+          "noteAt": 147,
+          "measuredOn": "2023-10-21"
+        },
+        {
+          "at": 161,
+          "label": "1× · Apple Log",
+          "values": {
+            "snr2": 14.8,
+            "snr1": 15.1,
+            "slope": 15.1,
+            "drhigh": 11.5,
+            "drmedhigh": 13.7
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21",
+            "帧率": "25p",
+            "ISO": "1600",
+            "软件": "Protake",
+            "编码": "ProRes 4444"
+          },
+          "note": "Low 带星号，达到斜率法上限。",
+          "noteAt": 147,
+          "measuredOn": "2023-10-21"
+        },
+        {
+          "at": 171,
+          "label": "1× · Apple Log",
+          "values": {
+            "snr2": 12.8,
+            "snr1": 13.6,
+            "slope": 14.4,
+            "drhigh": 9.23,
+            "drmedhigh": 11.5
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21",
+            "帧率": "25p",
+            "ISO": "3200",
+            "软件": "Protake",
+            "编码": "ProRes 4444"
+          },
+          "note": "左侧条件写成 ISO 1600。文件名与汇总图均列为 ISO 3200，按后两者记录。",
+          "noteAt": 209,
+          "measuredOn": "2023-10-21"
+        },
+        {
+          "at": 261,
+          "label": "1× · Apple Log",
+          "values": {
+            "snr2": 13.8,
+            "snr1": 13.8,
+            "slope": 13.8,
+            "drhigh": 12.4,
+            "drmedhigh": 13.7
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21",
+            "帧率": "25p",
+            "ISO": "1480",
+            "软件": "原相机",
+            "编码": "ProRes 422 HQ"
+          },
+          "note": "ISO 取自图中左侧标签，文件名只写 incam。与 Protake 的编码不同，Low、Med 均带星号。",
+          "measuredOn": "2023-10-21"
+        },
+        {
+          "at": 495,
+          "label": "Apple Log · 过曝",
+          "values": {
+            "highlight": 2
+          },
+          "conditions": {
+            "ISO": "55"
+          },
+          "note": "约 +2 EV 能恢复细节，更高时可见肤色褪色。",
+          "kind": "subtitle",
+          "noteAt": 490
+        },
+        {
+          "at": 524,
+          "label": "Apple Log · 过曝",
+          "values": {
+            "highlight": 2
+          },
+          "conditions": {
+            "ISO": "400"
+          },
+          "note": "作者认为 +3 EV 较 ISO 55 略好，仍将安全范围定在 +2 EV。",
+          "kind": "subtitle",
+          "noteAt": 517
+        },
+        {
+          "at": 532,
+          "label": "Apple Log · 过曝",
+          "values": {
+            "highlight": 3
+          },
+          "conditions": {
+            "ISO": "800"
+          },
+          "note": "+3 EV 时细节改善，与 ISO 400 相比约多一档余量。",
+          "kind": "subtitle",
+          "noteAt": 530
+        },
+        {
+          "at": 557,
+          "label": "Apple Log · 过曝",
+          "values": {
+            "highlight": 4
+          },
+          "conditions": {
+            "ISO": "1600"
+          },
+          "note": "+4 EV 仍能恢复肤色细节，到 +5 EV 时有明显损失。",
+          "kind": "subtitle",
+          "noteAt": 560
+        },
+        {
+          "at": 574,
+          "label": "Apple Log · 过曝",
+          "values": {
+            "highlight": 5
+          },
+          "conditions": {
+            "ISO": "3200"
+          },
+          "note": "+5 EV 仍可还原，作者也提示这一档噪声明显。",
+          "kind": "subtitle",
+          "noteAt": 578
+        }
+      ],
+      "notes": [
+        {
+          "at": 69,
+          "text": "动态范围测试使用 DSC Labs Xyla 21。"
+        },
+        {
+          "at": 147,
+          "text": "图例的星号表示达到斜率法上限，不能据此量化机内降噪强度。"
+        },
+        {
+          "at": 209,
+          "text": "九档感光度的 SNR=1 与 SNR=2 对照图。"
+        },
+        {
+          "at": 224,
+          "text": "另图汇总九档感光度的 M-H 与 High。"
+        },
+        {
+          "at": 403,
+          "text": "窗外场景展示多档感光度的亮部表现。"
+        },
+        {
+          "at": 467,
+          "text": "以右侧脸颊反射式测光设定 0 EV。"
+        },
+        {
+          "at": 470,
+          "text": "不具备可调光圈，靠调整快门控制曝光，原片提示室内 LED 光源有频闪。"
+        },
+        {
+          "at": 603,
+          "text": "相同场景暗部的并排对照中，作者认为 ISO 400 层次较丰富。"
+        },
+        {
+          "at": 650,
+          "text": "低照度场景的五档人像对照。"
+        }
+      ],
+      "aliases": [
+        "苹果",
+        "15PM"
+      ],
+      "summaryAt": [
+        209,
+        495,
+        574
+      ],
+      "batchName": "Apple Log 专测",
+      "category": "phone"
+    },
+    {
+      "id": "sony-fx3",
+      "brand": "Sony",
+      "model": "FX3",
+      "type": "全画幅电影机",
+      "summary": "4K 25p 录制 XAVC-I，S-Log3 下的 SNR=1、SNR=2 分别为 14.7 档和 13.7 档。",
+      "measurements": [
+        {
+          "at": 98,
+          "label": "4K XAVC-I",
+          "values": {
+            "snr2": 13.7,
+            "snr1": 14.7,
+            "slope": 15.7,
+            "drhigh": 10.4,
+            "drmedhigh": 12.1
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21",
+            "帧率": "25p",
+            "基准 ISO": "800",
+            "曲线": "S-Log3",
+            "色域": "S-Gamut3.Cine"
+          },
+          "note": "软件提示可能存在图像处理，结果按图例照录。"
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "索尼",
+        "ILME-FX3"
+      ],
+      "category": "camera",
+      "measuredOn": "2023-10-22",
+      "batchName": "Apple Log 片中对照",
+      "summaryAt": [
+        98
+      ]
+    },
+    {
+      "id": "arri-alexa-mini",
+      "brand": "ARRI",
+      "model": "ALEXA Mini",
+      "type": "数字电影机",
+      "summary": "4K 25p 的 ARRIRAW 对照图，EI 800 与 EI 160 下的 SNR=2 分别为 14.5 档和 14.4 档。",
+      "measurements": [
+        {
+          "at": 116,
+          "label": "4K ARRIRAW",
+          "values": {
+            "snr2": 14.5,
+            "snr1": 15.6,
+            "slope": 16.7,
+            "drhigh": 10.7,
+            "drmedhigh": 13
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21",
+            "帧率": "25p",
+            "EI": "800",
+            "曲线": "LogC3",
+            "色域": "ARRI Wide Gamut"
+          }
+        },
+        {
+          "at": 118,
+          "label": "4K ARRIRAW",
+          "values": {
+            "snr2": 14.4,
+            "snr1": 14.4,
+            "slope": 14.4,
+            "drhigh": 11.2,
+            "drmedhigh": 13.2
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21",
+            "帧率": "25p",
+            "EI": "160",
+            "曲线": "LogC3",
+            "色域": "ARRI Wide Gamut"
+          },
+          "note": "低 EI 下，Low、Med 均达到软件给出的斜率法上限。"
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "阿莱"
+      ],
+      "category": "camera",
+      "measuredOn": "2023-10-22",
+      "batchName": "Apple Log 片中对照",
+      "summaryAt": [
+        116,
+        118
+      ]
+    }
+  ]
+}

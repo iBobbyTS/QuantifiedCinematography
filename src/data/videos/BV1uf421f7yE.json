@@ -895,7 +895,11 @@
             "编码": "ProRes 4444"
           },
           "note": "原片嵌入先前 Apple Log 实测的片段。图上 SNR=1 标有星号。",
-          "measuredOn": "2023-10-21"
+          "measuredOn": "2023-10-21",
+          "original": {
+            "bvid": "BV1HM411X7sE",
+            "at": 161
+          }
         }
       ],
       "notes": [

@@ -74,10 +74,18 @@ export function Source({
   )
 }
 export function ReadingNote({ test }: { test: Test }) {
-  if (!test.note && !test.reprint) return null
+  if (!test.note && !test.reprint && !test.original) return null
   return (
     <small className="attention">
       {test.reprint && '历史汇总 · '} {test.note ?? '原片引用'}
+      {test.original && test.originalSource && (
+        <>
+          {' '}
+          <Source source={test.originalSource} at={test.original.at} desc="同图首发片段">
+            原图 {timestamp(test.original.at)} <ArrowUpRight size={12} />
+          </Source>
+        </>
+      )}
       {test.noteAt !== undefined && (
         <>
           {' '}

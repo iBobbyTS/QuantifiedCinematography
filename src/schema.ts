@@ -6,6 +6,7 @@ export type Category = keyof typeof categories
 const text = z.string().trim().min(1)
 const slug = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/)
 const time = z.number().int().nonnegative()
+const bvid = z.string().regex(/^BV[A-Za-z0-9]{10}$/)
 const measurement = z
   .strictObject({
     at: time,
@@ -20,6 +21,7 @@ const measurement = z
       .optional(),
     note: text.optional(),
     noteAt: time.optional(),
+    original: z.strictObject({ bvid, at: time }).optional(),
     kind: z.enum(['chart', 'voice', 'subtitle']).default('chart'),
   })
   .refine((m) => m.noteAt === undefined || Boolean(m.note), '备注时间应当附有说明')
@@ -44,7 +46,7 @@ const equipment = z.strictObject({
 })
 export const videoSchema = z
   .strictObject({
-    bvid: z.string().regex(/^BV[A-Za-z0-9]{10}$/),
+    bvid,
     title: text,
     date: z.iso.date(),
     duration: z.number().positive(),
@@ -87,6 +89,7 @@ export type Video = z.infer<typeof videoSchema>
 export type Device = z.infer<typeof equipment>
 export type Measurement = z.infer<typeof measurement>
 export type Test = Measurement & {
+  originalSource?: Video
   source: Video
   date: string
   runKey: string

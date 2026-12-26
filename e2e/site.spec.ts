@@ -256,3 +256,15 @@ test('past measurements shown in a compilation stay accessible separately from a
   await page.getByLabel('Nikon ZR 测试批次').selectOption('BV19KWkzQEq1-1')
   await expect(first).toHaveAttribute('href', /BV19KWkzQEq1\/\?t=66$/)
 })
+
+test('reposted iPhone chart and original episode have separate links in bars and table', async ({
+  page,
+}) => {
+  await page.goto('/#/device/apple-iphone-15-pro-max/BV1CHmGYPE7C-1')
+  const ref = page.locator('a[href*="BV1HM411X7sE/?t=135"]').filter({ hasText: '原图' })
+  await expect(ref.first()).toBeVisible()
+  await expect(page.locator('.plot-value').first()).toHaveAttribute('href', /BV1CHmGYPE7C\/\?t=1284$/)
+  await page.getByRole('button', { name: '数据表' }).click()
+  await expect(ref.first()).toBeVisible()
+  await expect(page.locator('.table-source').first()).toHaveAttribute('href', /BV1CHmGYPE7C\/\?t=1284$/)
+})

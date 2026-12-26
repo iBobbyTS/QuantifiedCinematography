@@ -24,6 +24,12 @@ const resolution = (name: string, detail: string) =>
 const lux = (name: string, detail: string) => spec(name, 'lx', '照度', detail, name, [0, 1e9])
 const color = (name: string, detail: string) => spec(name, '', '光色表现', detail, name, [-200, 100])
 export const metrics: Record<string, Metric> = {
+  closefocus: spec(
+    '近摄距离标注',
+    'm',
+    '近摄',
+    '原片在近摄展示画面标注的 CF，从焦平面起算。按原片的米制数值记录，未额外推断工作距离。',
+  ),
   highlightloss: dr(
     '高光保留差值（损失）',
     '同机对照时，高光保留档位比参照模式减少的数量。差值按原片表述记录。',

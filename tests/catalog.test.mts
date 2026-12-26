@@ -338,3 +338,63 @@ test('a reused older chart in a new episode cannot supersede a newer measurement
   assert.match(csv([x]), /2025-07-03.*发布/)
   assert.equal(selectRun(x, later.bvid + '-1').tests[0].values.snr2, 10)
 })
+
+test('an exact copy cites both Bilibili videos and keeps the original nine-point ISO series intact', () => {
+  const d = items.find((d) => d.id === 'apple-iphone-15-pro-max')!
+  const series = sweeps(byMetric(d, 'snr2'))
+    .find((a) => a.axis === 'ISO')!
+    .list.find((l) => l.caption.includes('Protake'))!
+  assert.deepEqual(
+    series.points.map((p) => p.n),
+    [55, 100, 200, 400, 800, 1100, 1480, 1600, 3200],
+  )
+  assert.deepEqual(
+    series.points.map((p) => p.test.at),
+    [75, 126, 128, 130, 135, 199, 204, 161, 171],
+  )
+  assert.ok(series.points.every((p) => p.test.source.bvid === 'BV1HM411X7sE'))
+  const quote = selectRun(d, 'BV1CHmGYPE7C-1')
+  const copy = byMetric(quote, 'snr2')[0]
+  assert.equal(copy.originalSource?.bvid, 'BV1HM411X7sE')
+  assert.match(csv([quote]), /同图引用.*BV1CHmGYPE7C\/\?t=1284.*BV1HM411X7sE\/\?t=135/)
+  const last = fixture('last', '2025-03-08', { snr2: 11 }, 40)
+  const old = fixture('ref', '2024-01-01', { snr2: 11 }, 5)
+  const t = last.devices[0].measurements[0]
+  t.measuredOn = old.date
+  t.original = { bvid: old.bvid, at: 5 }
+  assert.equal(catalog([last, old])[0].tests[0].source.bvid, old.bvid)
+  assert.throws(() => catalog([last]))
+  t.original.at = 6
+  assert.throws(() => catalog([last, old]))
+  t.original.at = 5
+  t.values.snr2 = 12
+  assert.throws(() => catalog([last, old]))
+  t.values.snr2 = 11
+  t.measuredOn = last.date
+  assert.throws(() => catalog([last, old]))
+})
+
+test('CSV has one matching header per field for every batch, including charts and quotes', () => {
+  const input = items.flatMap((d) => d.runs)
+  const data = csv(input)
+    .slice(1)
+    .split('\r\n')
+    .map((line) => line.slice(1, -1).split('","'))
+  const header = data.shift()!
+  assert.equal(header.length, new Set(header).size)
+  assert.equal(
+    data.length,
+    input.reduce((sum, r) => sum + valueCount(r), 0),
+  )
+  for (const row of data) {
+    assert.equal(row.length, header.length)
+    const at = (key: string) => row[header.indexOf(key)]
+    assert.equal(
+      at('原片链接'),
+      'https://www.bilibili.com/video/' + at('BV') + '/?t=' + at('时间（秒）'),
+    )
+    assert.ok(Number.isFinite(Number(at('值'))))
+    assert.ok(at('指标') && at('工况') && at('记录类型') && at('B 站发布者'))
+    if (at('记录类型') === '同图引用') assert.match(at('同图首发片段'), /\/video\/BV\w{10}\/\?t=\d+$/)
+  }
+})
