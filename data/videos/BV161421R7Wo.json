@@ -49,6 +49,42 @@
           }
         },
         {
+          "at": 390,
+          "label": "1× · 默认模式",
+          "values": {
+            "center": 2028,
+            "edge": 1509
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx"
+          }
+        },
+        {
+          "at": 390,
+          "label": "1× · 大师模式",
+          "values": {
+            "center": 2065,
+            "edge": 961
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx"
+          }
+        },
+        {
+          "at": 390,
+          "label": "1× · RAW MAX",
+          "values": {
+            "center": 1446,
+            "edge": 998
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx"
+          }
+        },
+        {
           "at": 450,
           "label": "0.6× · 默认模式",
           "values": {
@@ -82,6 +118,42 @@
           "conditions": {
             "标板": "TE42-LL 2AR",
             "照度": "1000 lx"
+          }
+        },
+        {
+          "at": 590,
+          "label": "0.6× · 默认模式",
+          "values": {
+            "center": 1494,
+            "edge": 1006
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx"
+          }
+        },
+        {
+          "at": 590,
+          "label": "0.6× · 大师模式",
+          "values": {
+            "center": 1283,
+            "edge": 807
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx"
+          }
+        },
+        {
+          "at": 590,
+          "label": "0.6× · RAW MAX",
+          "values": {
+            "center": 1094,
+            "edge": 859
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx"
           }
         },
         {
@@ -323,6 +395,74 @@
           }
         },
         {
+          "at": 390,
+          "label": "1× · 默认模式",
+          "values": {
+            "center": 2382,
+            "edge": 1536
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx"
+          }
+        },
+        {
+          "at": 390,
+          "label": "F1.63",
+          "values": {
+            "center": 2390,
+            "edge": 1484
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx",
+            "摄像头": "1×",
+            "模式": "专业模式"
+          }
+        },
+        {
+          "at": 390,
+          "label": "F4",
+          "values": {
+            "center": 2504,
+            "edge": 1846
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx",
+            "摄像头": "1×",
+            "模式": "专业模式"
+          }
+        },
+        {
+          "at": 390,
+          "label": "F1.63",
+          "values": {
+            "center": 1705,
+            "edge": 1090
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx",
+            "摄像头": "1×",
+            "模式": "UltraRAW"
+          }
+        },
+        {
+          "at": 390,
+          "label": "F4",
+          "values": {
+            "center": 1890,
+            "edge": 1306
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx",
+            "摄像头": "1×",
+            "模式": "UltraRAW"
+          }
+        },
+        {
           "at": 450,
           "label": "0.5× · 默认模式",
           "values": {
@@ -368,6 +508,44 @@
           "conditions": {
             "标板": "TE42-LL 2AR",
             "照度": "1000 lx"
+          }
+        },
+        {
+          "at": 590,
+          "label": "0.5× · 默认模式",
+          "values": {
+            "center": 1390,
+            "edge": 824
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx"
+          }
+        },
+        {
+          "at": 590,
+          "label": "0.5× · 专业模式",
+          "values": {
+            "center": 1294,
+            "edge": 871
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx"
+          },
+          "note": "10 lx 下，小米 14 Ultra 使用 0.5× 专业模式，Find X7 Ultra 使用 0.6× 大师模式。",
+          "noteAt": 574
+        },
+        {
+          "at": 590,
+          "label": "0.5× · UltraRAW",
+          "values": {
+            "center": 1255,
+            "edge": 781
+          },
+          "conditions": {
+            "标板": "TE42-LL 2AR",
+            "照度": "10 lx"
           }
         },
         {

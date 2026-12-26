@@ -1669,6 +1669,820 @@
       ],
       "batchName": "PB70 横评",
       "category": "light"
+    },
+    {
+      "id": "aputure-storm-xt52",
+      "brand": "Aputure",
+      "model": "STORM XT52",
+      "type": "双色温 LED 影视灯",
+      "measurements": [
+        {
+          "at": 210,
+          "label": "LOW",
+          "values": {
+            "reflector": 31400
+          },
+          "conditions": {
+            "距离": "5 m",
+            "附件": "35° 标准罩",
+            "模式": "BlackBody"
+          },
+          "original": {
+            "bvid": "BV1ND7bzXEyM",
+            "at": 676
+          }
+        },
+        {
+          "at": 210,
+          "label": "3200 K",
+          "values": {
+            "reflector": 38200
+          },
+          "conditions": {
+            "距离": "5 m",
+            "附件": "35° 标准罩",
+            "模式": "BlackBody"
+          },
+          "original": {
+            "bvid": "BV1ND7bzXEyM",
+            "at": 676
+          }
+        },
+        {
+          "at": 210,
+          "label": "4300 K",
+          "values": {
+            "reflector": 45800
+          },
+          "conditions": {
+            "距离": "5 m",
+            "附件": "35° 标准罩",
+            "模式": "BlackBody"
+          },
+          "original": {
+            "bvid": "BV1ND7bzXEyM",
+            "at": 676
+          }
+        },
+        {
+          "at": 210,
+          "label": "5600 K",
+          "values": {
+            "reflector": 44800
+          },
+          "conditions": {
+            "距离": "5 m",
+            "附件": "35° 标准罩",
+            "模式": "BlackBody"
+          },
+          "original": {
+            "bvid": "BV1ND7bzXEyM",
+            "at": 676
+          }
+        },
+        {
+          "at": 210,
+          "label": "6500 K",
+          "values": {
+            "reflector": 43600
+          },
+          "conditions": {
+            "距离": "5 m",
+            "附件": "35° 标准罩",
+            "模式": "BlackBody"
+          },
+          "original": {
+            "bvid": "BV1ND7bzXEyM",
+            "at": 676
+          }
+        },
+        {
+          "at": 210,
+          "label": "HIGH",
+          "values": {
+            "reflector": 33500
+          },
+          "conditions": {
+            "距离": "5 m",
+            "附件": "35° 标准罩",
+            "模式": "BlackBody"
+          },
+          "original": {
+            "bvid": "BV1ND7bzXEyM",
+            "at": 676
+          }
+        },
+        {
+          "at": 210,
+          "label": "LOW",
+          "values": {
+            "reflector": 31400
+          },
+          "conditions": {
+            "距离": "5 m",
+            "附件": "35° 标准罩",
+            "模式": "DayLight"
+          },
+          "original": {
+            "bvid": "BV1ND7bzXEyM",
+            "at": 676
+          }
+        },
+        {
+          "at": 210,
+          "label": "3200 K",
+          "values": {
+            "reflector": 38300
+          },
+          "conditions": {
+            "距离": "5 m",
+            "附件": "35° 标准罩",
+            "模式": "DayLight"
+          },
+          "original": {
+            "bvid": "BV1ND7bzXEyM",
+            "at": 676
+          }
+        },
+        {
+          "at": 210,
+          "label": "4300 K",
+          "values": {
+            "reflector": 46100
+          },
+          "conditions": {
+            "距离": "5 m",
+            "附件": "35° 标准罩",
+            "模式": "DayLight"
+          },
+          "original": {
+            "bvid": "BV1ND7bzXEyM",
+            "at": 676
+          }
+        },
+        {
+          "at": 210,
+          "label": "5600 K",
+          "values": {
+            "reflector": 45300
+          },
+          "conditions": {
+            "距离": "5 m",
+            "附件": "35° 标准罩",
+            "模式": "DayLight"
+          },
+          "original": {
+            "bvid": "BV1ND7bzXEyM",
+            "at": 676
+          }
+        },
+        {
+          "at": 210,
+          "label": "6500 K",
+          "values": {
+            "reflector": 44100
+          },
+          "conditions": {
+            "距离": "5 m",
+            "附件": "35° 标准罩",
+            "模式": "DayLight"
+          },
+          "original": {
+            "bvid": "BV1ND7bzXEyM",
+            "at": 676
+          }
+        },
+        {
+          "at": 210,
+          "label": "HIGH",
+          "values": {
+            "reflector": 34100
+          },
+          "conditions": {
+            "距离": "5 m",
+            "附件": "35° 标准罩",
+            "模式": "DayLight"
+          },
+          "original": {
+            "bvid": "BV1ND7bzXEyM",
+            "at": 676
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "爱图仕",
+        "PB70"
+      ],
+      "reprint": true,
+      "batchName": "PB70 片中引用 · 5 m 标准罩",
+      "batch": 2,
+      "category": "light"
+    },
+    {
+      "id": "nanlux-evoke-5000b",
+      "brand": "NANLUX",
+      "model": "EVOKE 5000B",
+      "type": "双色温 LED 影视灯",
+      "measurements": [
+        {
+          "at": 210,
+          "label": "LOW",
+          "values": {
+            "reflector": 39800
+          },
+          "conditions": {
+            "距离": "5 m",
+            "附件": "30° 标准罩",
+            "模式": "常规"
+          },
+          "original": {
+            "bvid": "BV1ND7bzXEyM",
+            "at": 676
+          }
+        },
+        {
+          "at": 210,
+          "label": "3200 K",
+          "values": {
+            "reflector": 43200
+          },
+          "conditions": {
+            "距离": "5 m",
+            "附件": "30° 标准罩",
+            "模式": "常规"
+          },
+          "original": {
+            "bvid": "BV1ND7bzXEyM",
+            "at": 676
+          }
+        },
+        {
+          "at": 210,
+          "label": "4300 K",
+          "values": {
+            "reflector": 47700
+          },
+          "conditions": {
+            "距离": "5 m",
+            "附件": "30° 标准罩",
+            "模式": "常规"
+          },
+          "original": {
+            "bvid": "BV1ND7bzXEyM",
+            "at": 676
+          }
+        },
+        {
+          "at": 210,
+          "label": "5600 K",
+          "values": {
+            "reflector": 51300
+          },
+          "conditions": {
+            "距离": "5 m",
+            "附件": "30° 标准罩",
+            "模式": "常规"
+          },
+          "original": {
+            "bvid": "BV1ND7bzXEyM",
+            "at": 676
+          }
+        },
+        {
+          "at": 210,
+          "label": "6500 K",
+          "values": {
+            "reflector": 51600
+          },
+          "conditions": {
+            "距离": "5 m",
+            "附件": "30° 标准罩",
+            "模式": "常规"
+          },
+          "original": {
+            "bvid": "BV1ND7bzXEyM",
+            "at": 676
+          }
+        },
+        {
+          "at": 210,
+          "label": "LOW",
+          "values": {
+            "reflector": 43900
+          },
+          "conditions": {
+            "距离": "5 m",
+            "附件": "30° 标准罩",
+            "模式": "HighSpeed"
+          },
+          "original": {
+            "bvid": "BV1ND7bzXEyM",
+            "at": 676
+          }
+        },
+        {
+          "at": 210,
+          "label": "3200 K",
+          "values": {
+            "reflector": 48100
+          },
+          "conditions": {
+            "距离": "5 m",
+            "附件": "30° 标准罩",
+            "模式": "HighSpeed"
+          },
+          "original": {
+            "bvid": "BV1ND7bzXEyM",
+            "at": 676
+          }
+        },
+        {
+          "at": 210,
+          "label": "4300 K",
+          "values": {
+            "reflector": 55600
+          },
+          "conditions": {
+            "距离": "5 m",
+            "附件": "30° 标准罩",
+            "模式": "HighSpeed"
+          },
+          "original": {
+            "bvid": "BV1ND7bzXEyM",
+            "at": 676
+          }
+        },
+        {
+          "at": 210,
+          "label": "5600 K",
+          "values": {
+            "reflector": 57400
+          },
+          "conditions": {
+            "距离": "5 m",
+            "附件": "30° 标准罩",
+            "模式": "HighSpeed"
+          },
+          "original": {
+            "bvid": "BV1ND7bzXEyM",
+            "at": 676
+          }
+        },
+        {
+          "at": 210,
+          "label": "6500 K",
+          "values": {
+            "reflector": 55800
+          },
+          "conditions": {
+            "距离": "5 m",
+            "附件": "30° 标准罩",
+            "模式": "HighSpeed"
+          },
+          "original": {
+            "bvid": "BV1ND7bzXEyM",
+            "at": 676
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "南光",
+        "南冠"
+      ],
+      "reprint": true,
+      "batchName": "PB70 片中引用 · 5 m 标准罩",
+      "batch": 2,
+      "category": "light"
+    },
+    {
+      "id": "godox-mg6k",
+      "brand": "Godox",
+      "model": "MG6K",
+      "type": "双色温 LED 影视灯",
+      "measurements": [
+        {
+          "at": 210,
+          "label": "LOW",
+          "values": {
+            "reflector": 25400
+          },
+          "conditions": {
+            "距离": "5 m",
+            "附件": "30° 标准罩"
+          },
+          "original": {
+            "bvid": "BV1ND7bzXEyM",
+            "at": 676
+          }
+        },
+        {
+          "at": 210,
+          "label": "3200 K",
+          "values": {
+            "reflector": 29700
+          },
+          "conditions": {
+            "距离": "5 m",
+            "附件": "30° 标准罩"
+          },
+          "original": {
+            "bvid": "BV1ND7bzXEyM",
+            "at": 676
+          }
+        },
+        {
+          "at": 210,
+          "label": "4300 K",
+          "values": {
+            "reflector": 37300
+          },
+          "conditions": {
+            "距离": "5 m",
+            "附件": "30° 标准罩"
+          },
+          "original": {
+            "bvid": "BV1ND7bzXEyM",
+            "at": 676
+          }
+        },
+        {
+          "at": 210,
+          "label": "5600 K",
+          "values": {
+            "reflector": 41700
+          },
+          "conditions": {
+            "距离": "5 m",
+            "附件": "30° 标准罩"
+          },
+          "original": {
+            "bvid": "BV1ND7bzXEyM",
+            "at": 676
+          }
+        },
+        {
+          "at": 210,
+          "label": "6500 K",
+          "values": {
+            "reflector": 42400
+          },
+          "conditions": {
+            "距离": "5 m",
+            "附件": "30° 标准罩"
+          },
+          "original": {
+            "bvid": "BV1ND7bzXEyM",
+            "at": 676
+          }
+        },
+        {
+          "at": 210,
+          "label": "HIGH",
+          "values": {
+            "reflector": 41700
+          },
+          "conditions": {
+            "距离": "5 m",
+            "附件": "30° 标准罩"
+          },
+          "original": {
+            "bvid": "BV1ND7bzXEyM",
+            "at": 676
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "神牛"
+      ],
+      "reprint": true,
+      "batchName": "PB70 片中引用 · 5 m 标准罩",
+      "batch": 2,
+      "category": "light"
+    },
+    {
+      "id": "aputure-storm-1200x",
+      "brand": "Aputure",
+      "model": "STORM 1200x",
+      "type": "双色温 LED 影视灯",
+      "measurements": [
+        {
+          "at": 218,
+          "label": "LOW",
+          "values": {
+            "reflector": 14900
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "45° 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "original": {
+            "bvid": "BV1SZpqeMEez",
+            "at": 898
+          }
+        },
+        {
+          "at": 218,
+          "label": "3200 K",
+          "values": {
+            "reflector": 18700
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "45° 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "original": {
+            "bvid": "BV1SZpqeMEez",
+            "at": 898
+          }
+        },
+        {
+          "at": 218,
+          "label": "4300 K",
+          "values": {
+            "reflector": 19100
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "45° 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "original": {
+            "bvid": "BV1SZpqeMEez",
+            "at": 898
+          }
+        },
+        {
+          "at": 218,
+          "label": "5600 K",
+          "values": {
+            "reflector": 18400
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "45° 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "original": {
+            "bvid": "BV1SZpqeMEez",
+            "at": 898
+          }
+        },
+        {
+          "at": 218,
+          "label": "6500 K",
+          "values": {
+            "reflector": 18000
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "45° 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "original": {
+            "bvid": "BV1SZpqeMEez",
+            "at": 898
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "爱图仕"
+      ],
+      "reprint": true,
+      "batchName": "PB70 片中引用 · 3 m 标准罩",
+      "batch": 1,
+      "category": "light"
+    },
+    {
+      "id": "nanlux-evoke-1200b",
+      "brand": "NANLUX",
+      "model": "EVOKE 1200B",
+      "type": "双色温 LED 影视灯",
+      "measurements": [
+        {
+          "at": 218,
+          "label": "LOW",
+          "values": {
+            "reflector": 12500
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "45° 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "original": {
+            "bvid": "BV1SZpqeMEez",
+            "at": 898
+          }
+        },
+        {
+          "at": 218,
+          "label": "3200 K",
+          "values": {
+            "reflector": 13600
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "45° 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "original": {
+            "bvid": "BV1SZpqeMEez",
+            "at": 898
+          }
+        },
+        {
+          "at": 218,
+          "label": "4300 K",
+          "values": {
+            "reflector": 14600
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "45° 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "original": {
+            "bvid": "BV1SZpqeMEez",
+            "at": 898
+          }
+        },
+        {
+          "at": 218,
+          "label": "5600 K",
+          "values": {
+            "reflector": 15500
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "45° 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "original": {
+            "bvid": "BV1SZpqeMEez",
+            "at": 898
+          }
+        },
+        {
+          "at": 218,
+          "label": "6500 K",
+          "values": {
+            "reflector": 15000
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "45° 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "original": {
+            "bvid": "BV1SZpqeMEez",
+            "at": 898
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "南光",
+        "南冠"
+      ],
+      "reprint": true,
+      "batchName": "PB70 片中引用 · 3 m 标准罩",
+      "batch": 1,
+      "category": "light"
+    },
+    {
+      "id": "godox-mg1200bi",
+      "brand": "Godox",
+      "model": "MG1200Bi",
+      "type": "双色温 LED 影视灯",
+      "measurements": [
+        {
+          "at": 218,
+          "label": "LOW",
+          "values": {
+            "reflector": 20900
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "45° 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "original": {
+            "bvid": "BV1SZpqeMEez",
+            "at": 898
+          }
+        },
+        {
+          "at": 218,
+          "label": "3200 K",
+          "values": {
+            "reflector": 22900
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "45° 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "original": {
+            "bvid": "BV1SZpqeMEez",
+            "at": 898
+          }
+        },
+        {
+          "at": 218,
+          "label": "4300 K",
+          "values": {
+            "reflector": 25900
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "45° 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "original": {
+            "bvid": "BV1SZpqeMEez",
+            "at": 898
+          }
+        },
+        {
+          "at": 218,
+          "label": "5600 K",
+          "values": {
+            "reflector": 27300
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "45° 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "original": {
+            "bvid": "BV1SZpqeMEez",
+            "at": 898
+          }
+        },
+        {
+          "at": 218,
+          "label": "6500 K",
+          "values": {
+            "reflector": 27500
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "45° 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "original": {
+            "bvid": "BV1SZpqeMEez",
+            "at": 898
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "神牛",
+        "KNOWLED 1200Bi"
+      ],
+      "reprint": true,
+      "batchName": "PB70 片中引用 · 3 m 标准罩",
+      "batch": 1,
+      "category": "light"
+    },
+    {
+      "id": "aputure-ls-1200d-pro",
+      "brand": "Aputure",
+      "model": "LS 1200d Pro",
+      "type": "日光 LED 影视灯",
+      "measurements": [
+        {
+          "at": 218,
+          "label": "5600 K",
+          "values": {
+            "reflector": 14800
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "45° 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "original": {
+            "bvid": "BV1SZpqeMEez",
+            "at": 898
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "爱图仕"
+      ],
+      "reprint": true,
+      "batchName": "PB70 片中引用 · 3 m 标准罩",
+      "batch": 1,
+      "category": "light"
     }
   ]
 }

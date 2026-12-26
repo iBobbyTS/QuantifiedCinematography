@@ -227,6 +227,7 @@
 - [04:50](https://www.bilibili.com/video/BV161421R7Wo/?t=290)、[04:58](https://www.bilibili.com/video/BV161421R7Wo/?t=298)　OPPO Find X7 Ultra　单机图为 2119.6 LW/PH，稍后的双机对照图把同一栏写作 2118 LW/PH。
 - [04:58](https://www.bilibili.com/video/BV161421R7Wo/?t=298)、[01:24](https://www.bilibili.com/video/BV161421R7Wo/?t=84)　Xiaomi 14 Ultra　此图附有更正。按更换后的图片记录，口述结论未同步更新。
 - [04:58](https://www.bilibili.com/video/BV161421R7Wo/?t=298)、[01:24](https://www.bilibili.com/video/BV161421R7Wo/?t=84)　Xiaomi 14 Ultra　这里的数值与同图专业模式 F4 完全相同。新样机的复测数据另列，见历史记录。
+- [06:30](https://www.bilibili.com/video/BV161421R7Wo/?t=390)、[01:24](https://www.bilibili.com/video/BV161421R7Wo/?t=84)　Xiaomi 14 Ultra　1×、10 lx 图上有作者红字更正，已替换相关图片但无法更改声音。分辨率按新图取值，样机复测另见 BV1jE421G7dj。
 - [15:03](https://www.bilibili.com/video/BV161421R7Wo/?t=903)　OPPO Find X7 Ultra　长焦图表标题为 1000 lx。旁白正在讨论弱光下算法的影响，未将图表改记为 10 lx。
 - [20:26](https://www.bilibili.com/video/BV161421R7Wo/?t=1226)　OPPO Find X7 Ultra　画面仍标为默认模式，软件显示 Photo_1x_ProJPG.jpg。原片注明降噪告警，两个信噪比读数都有星号。
 
