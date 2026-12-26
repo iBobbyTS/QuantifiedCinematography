@@ -1,0 +1,2 @@
+# Optional, for the local screen command. Recognition weights ship with this wheel.
+rapidocr-onnxruntime==1.4.4

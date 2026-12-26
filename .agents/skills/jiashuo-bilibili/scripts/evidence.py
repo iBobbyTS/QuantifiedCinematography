@@ -18,7 +18,11 @@ CONTEXT = {
     "light": "照度，调光，色温，光谱，显色指数，SSI，TLCI，勒克斯，瓦。",
     "phone": "超广角，主摄，长焦，影像，光圈，分辨率，信噪比，动态范围，显示屏。",
 }
-DEFAULT = r"勘误|更正|口误|实测|测下来|我们测|色温|照度|显色|分辨率|动态范围|信噪|宽容度|噪声|读出|毫秒|畸变|拉回|档|照度|色差|ISO|SNR|MTF|CRI|lux"
+CORRECTION = r"勘[误誤]|更正|口[误誤]|[记記算打标標写寫说說][错錯]|[误誤]植|以(?:字幕|图表|圖表|画面|畫面)[为為][准準]|[纠糾]正|有[误誤]|[计計]算[错錯][误誤]"
+DEFAULT = (
+    CORRECTION
+    + r"|实测|测下来|我们测|色温|照度|显色|分辨率|动态范围|信噪|宽容度|噪声|读出|毫秒|畸变|拉回|[档檔]|色差|过热|ISO|SNR|MTF|CRI|SSI|lux|[0-9]\s*(?:[Ee][Vv]|ms|lx|[分秒度倍米瓦帧])"
+)
 
 
 def ffmpeg(path, at, *options, capture=False, duration=None):
@@ -142,6 +146,19 @@ def transcribe(args, dst, meta):
     print(srt, len(result), "条。机器识别仅用于定位，须回听并看图。")
 
 
+def screen(args, dst, meta):
+    from screen import run
+
+    a, b = interval(meta, args.start, args.end)
+    run(dst, meta, a, b, (a, b) == interval(meta))
+
+
+def candidates(dst, meta):
+    candidate = load(dst / "candidate.json")
+    ensure(candidate["bvid"] == meta["bvid"], "候选数据与原片不符")
+    return [r["at"] for d in candidate["devices"] for r in d["measurements"]]
+
+
 def find(args, dst, meta):
     a, b = interval(meta, args.start, args.end)
     file = dst / (args.track + ".json")
@@ -149,10 +166,23 @@ def find(args, dst, meta):
     sub = load(file)
     ensure(sub["bvid"] == meta["bvid"], "字幕与原片不符")
     query = re.compile(args.pattern, re.IGNORECASE)
+    near = getattr(args, "uncovered", None)
+    times = candidates(dst, meta) if near is not None else []
+    if near is not None:
+        ensure(0 <= near <= 120, "跳过已登记片段的半径应在 0 至 120 秒内")
     for x in sub["segments"]:
-        if x["end"] <= a or x["start"] >= b or not query.search(x["text"]):
+        if x["end"] <= a or x["start"] >= b:
             continue
-        sec = math.floor(x["start"])
+        correction = re.search(CORRECTION, x["text"]) is not None
+        if (
+            near is not None
+            and not correction
+            and any(x["start"] - near <= t <= x["end"] + near for t in times)
+        ):
+            continue
+        if not query.search(x["text"]) and not (near is not None and correction):
+            continue
+        sec = math.floor(max(x["start"], a))
         print(
             timestamp(x["start"]),
             url(meta["bvid"]) + "?t=" + str(sec),
@@ -254,7 +284,7 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--work", type=Path, default=HOME)
     commands = p.add_subparsers(dest="action", required=True)
-    for name in ("transcribe", "find", "frames", "listen", "boards"):
+    for name in ("transcribe", "screen", "find", "frames", "listen", "boards"):
         c = commands.add_parser(name)
         c.add_argument("bv", type=target)
         if name == "frames":
@@ -278,6 +308,12 @@ def main():
         if name == "find":
             c.add_argument("pattern", nargs="?", default=DEFAULT)
             c.add_argument("--track", default="whisper")
+            c.add_argument(
+                "--uncovered",
+                type=int,
+                metavar="SECONDS",
+                help="查找远离候选读数的片段，附近勘误也一并保留",
+            )
     args = p.parse_args()
     dst = args.work / args.bv
     meta = load(dst / "source.json")
@@ -292,6 +328,7 @@ def main():
         ensure(args.threads > 0 and args.beam > 0, "线程和 beam 必须为正数")
     actions = {
         "transcribe": transcribe,
+        "screen": screen,
         "find": find,
         "frames": frames,
         "listen": listen,

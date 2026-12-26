@@ -8,6 +8,9 @@
 - 动态范围常见 `snr2`、`snr1`、`slope`。只抄对应列。宽容度测试按作者的基准和终点选 `pullplus`、`pullminus`、`highlight` 等，不能用动态范围代替。逐模式读出时间用 `readout`，单位 ms。感光度、散热、连拍、自动对焦、码率等也须有实际测试，区分报警、停机和复录。
 - [SIGMA FP2 · 05:25](https://www.bilibili.com/video/BV1UcUCz3EMc/?t=325) 的 4K L-Log H.265、ISO 1250、25p 图为 `snr2 = 12.6`、`snr1 = 13.8`、`slope = 15.9`。对应 `data/videos/BV1UcUCz3EMc.json`。
 - [FUJIFILM GFX100 II · 08:33](https://www.bilibili.com/video/BV1cj411x7hK/?t=513) 的 Premista 5.4K 17:9 采用画面勘误字幕的 `readout = 28.25`。不在展示页附冲突说明。
+- [Nikon Z8 · 14:55](https://www.bilibili.com/video/BV1Pj411Q7Q4/?t=895) 用后出的字幕卡，40 °C 下 8K NRAW 25p 与 50p 分别为 20 和 16 分钟。用两个 `thermalmins`，均标 `kind: "subtitle"`。没有说停机就不要填过热停机时间。
+- [Pocket 4P · 10:33](https://www.bilibili.com/video/BV17GJg6CE6N/?t=633) 把慢动作的 1× 100p、1× 240p、3× 100p、3× 200p 分开。图表给出了四个值，不能只抄作者念出的两项。
+- 口述区间按本片分开录入。例如 [FX5 · 19:41](https://www.bilibili.com/video/BV1F4g66VERt/?t=1181) 欠曝约 −3 到 −4 EV，下界 `underlow = -4`、上界 `underhigh = -3`。注意负号和大小关系，禁止取平均。过曝可拉回、细节损失起点、偏色和噪声起点分别用 `pullplus`、`clipplus`、`shadowtint` 和 `shadowgrain`。
 
 ## 镜头 · lens
 

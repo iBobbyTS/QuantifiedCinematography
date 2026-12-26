@@ -4,7 +4,7 @@
 
 ## 1. 环境和采集
 
-需要 Node.js 24（或 22.19+ 的 22.x）、Python 3.10+、ffmpeg 与 ffprobe。`npm ci` 安装站点依赖。Python 额外依赖只用于下载和转写。
+需要 Node.js 24（或 22.19+ 的 22.x）、Python 3.10+、ffmpeg 与 ffprobe。`npm ci` 安装站点依赖。下载、转写和可选的画面字幕识别使用额外的 Python 依赖。
 
 ```sh
 S=.agents/skills/jiashuo-bilibili
@@ -69,6 +69,27 @@ python "$S/scripts/evidence.py" listen "$BV" 8:28 8:38
 ```
 
 每段读数按 [字段与示例](fields.md) 填入 `candidate.json`。纯口述的区间保留限制条件，参见 [ZV-E1 · 02:58](https://www.bilibili.com/video/BV1kX4y1R731/?t=178)。作者没有解释的现象不增加解释。任何核对记录另放 `review/source-checks.md`，按 BV 号、秒级链接、对象与工况、疑点、处理及依据记录。不要把核对记录放在 `public/`、`data/` 或网页构建输入目录。
+
+### 画面字幕与遗漏复扫
+
+有烧录字幕且本机支持时，另外执行以下步骤。可选的 RapidOCR 模型随依赖包安装，识别在本地完成，不需要把视频交给其他服务。
+
+```sh
+python -m pip install -r "$S/scripts/requirements-screen.txt"
+python "$S/scripts/evidence.py" screen "$BV"
+python "$S/scripts/evidence.py" find "$BV" '勘误|口误|记错|更正|说错|以字幕为准' --track screen
+```
+
+`screen.json` 每 0.5 秒采样画面底部的白字或黄字，独立于原始语音转写。仅检查片段时可用 `screen "$BV" --start 8:24 --end 8:45`，对应 `find "$BV" '勘误' --track screen-504000-525000`。识别可能遗漏正中的更正卡、无声图、闪现文字或不同位置的字幕。索引为空也要人工看图。看到「记错」等提示要继续向后查，直到找到给出更正数值的画面或确认没有公布更正值。
+
+初步整理完 `candidate.json` 再检索一次。
+
+```sh
+python "$S/scripts/evidence.py" find "$BV" --uncovered 12
+python "$S/scripts/evidence.py" find "$BV" --track screen --uncovered 12
+```
+
+`--uncovered 12` 重点列出与任何已登记读数相隔超过 12 秒的命中句，已登记处附近的勘误提示仍会列出。距离只用于排查遗漏。附近的图表仍可能多出工况、行或列，需要逐项看图。没有画面索引时只运行第一条并直接复查完整影片。画面索引和检索不会改动 `candidate.json`。
 
 ## 4. 逐项核对
 

@@ -15,7 +15,7 @@ const bvPattern = /^BV[0-9a-zA-Z]{10}$/
 const intro =
   'node --experimental-strip-types scripts/audit.mjs [--repo ROOT] [--template] [--existing | --replace] .video-work/BV…'
 const splitReview =
-  /勘误|口误|误标|写错|标错|有误|不一致|待核对|存疑|未纳入|不作交集|无法确认|另列|暂不收录|推算值|更正前|核对文件|整理者|疑似有误|按原图保留|https?:\/\/|www\./
+  /勘[误誤]|口[误誤]|误标|[记記算打标標写寫说說][错錯]|有误|不一致|待核对|存疑|未纳入|不作交集|无法确认|另列|暂不收录|推算值|更正前|核对文件|整理者|疑似有误|按原图保留|https?:\/\/|www\./
 function checkText(s, where) {
   if (!s) return
   assert(!splitReview.test(s), where + ' 含校勘、外链或整理者用语，请移至 review/ 后复核')
