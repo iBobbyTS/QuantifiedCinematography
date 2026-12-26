@@ -17,6 +17,15 @@ export function sourceURL(v: Pick<Video, 'bvid' | 'duration'>, at: number, reply
   if (reply !== undefined && !/^[1-9][0-9]{0,23}$/.test(reply)) throw Error('无效的 B 站评论 ID')
   return 'https://www.bilibili.com/video/' + v.bvid + '/?t=' + at + (reply ? '#reply' + reply : '')
 }
+// A pinned explanation has its own timestamp. It only changes the reading link
+// when the number itself came from the pinned comment.
+export function readingSource(test: Test) {
+  return { source: test.source, at: test.at, reply: test.kind === 'pinned' ? test.rpid : undefined }
+}
+export function readingURL(test: Test) {
+  const { source, at, reply } = readingSource(test)
+  return sourceURL(source, at, reply)
+}
 export function timestamp(at: number) {
   return [Math.floor(at / 60), Math.floor(at % 60)].map((x) => String(x).padStart(2, '0')).join(':')
 }
@@ -455,7 +464,7 @@ export function csv(data: Run[]) {
           t.kind,
           t.source.bvid,
           t.at,
-          sourceURL(t.source, t.at),
+          readingURL(t),
           t.note ?? '',
           t.note ? originLabels[t.noteOrigin ?? 'video'] : '',
           t.note ? sourceURL(t.source, t.noteAt ?? t.at) : '',

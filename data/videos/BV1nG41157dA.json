@@ -97,12 +97,22 @@
           "at": 1112,
           "label": "5600 K",
           "values": {
-            "duv": 0.0008,
-            "ssi": 73
+            "duv": 0.0008
           },
           "conditions": {
             "参照": "CIE D55"
           }
+        },
+        {
+          "at": 1112,
+          "label": "5600 K",
+          "conditions": {
+            "参照": "CIE D55"
+          },
+          "values": {
+            "ssi": 73
+          },
+          "kind": "subtitle"
         }
       ],
       "notes": [

@@ -1728,5 +1728,25 @@
       0,
       10000
     ]
+  },
+  "fineonsetmin": {
+    "name": "起亮区间下限 · INT Fine",
+    "unit": "",
+    "group": "灯光控制",
+    "short": "起亮下限",
+    "range": [
+      0,
+      255
+    ]
+  },
+  "fineonsetmax": {
+    "name": "起亮区间上限 · INT Fine",
+    "unit": "",
+    "group": "灯光控制",
+    "short": "起亮上限",
+    "range": [
+      0,
+      255
+    ]
   }
 }

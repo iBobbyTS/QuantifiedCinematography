@@ -2,9 +2,18 @@
   import Grid3X3 from '@lucide/svelte/icons/grid-3x3'
   import type { ReportView } from '../reportView'
   import type { Run } from '../schema'
-  import { condition, conditionId, regionMetric, regionId, regionUnit, timestamp } from '../library'
+  import {
+    readingSource,
+    condition,
+    conditionId,
+    regionMetric,
+    regionId,
+    regionUnit,
+    timestamp,
+  } from '../library'
   import RegionGrid from './RegionGrid.svelte'
-  import { resolutionMaps, mapLabels, initialCell } from '../regions'
+  import { resolutionMaps, mapLabels, initialCell, regionDirections, sides } from '../regions'
+  import MapDirection from './MapDirection.svelte'
   import Source from './Source.svelte'
   import ReadingNote from './ReadingNote.svelte'
   let { run, view }: { run: Run; view: ReportView } = $props()
@@ -47,14 +56,14 @@
   let single = $derived(current.sources.length === 1 ? current.main : undefined)
   let labels = $derived(mapLabels(rows))
   let cross = $derived(cell(position))
-  const side = ['上', '左', '右', '下']
+  let directions = $derived(regionDirections([current], view.params.get('side')))
 </script>
 
 <section class="panel map">
   <div class="section-head">
     <h2><Grid3X3 />画面分布</h2>
     {#if single}
-      <Source class="origin" at={single.at} source={single.source}>
+      <Source class="origin" {...readingSource(single)}>
         <span>{single.date}</span><b>{timestamp(single.at)} ↗</b>
       </Source>
     {:else}<span class="muted">按测点分别标注来源</span>{/if}
@@ -66,16 +75,7 @@
         </button>
       {/each}
     </div>{/if}
-  {#if ca}
-    <p>每格显示四边的平均值（%Ctr-Cor），最多保留五位小数。缺测格不求均值，点选可看原始读数。</p>
-  {:else}
-    <p>
-      每格显示上、左、右、下四个 {metric} 读数的均值（{unit}，取整）。点选格子查看原始读数。缺少测点时不计算均值。{unit ===
-      '图示值'
-        ? ''
-        : '同一指标与单位下各档共用色阶。'}
-    </p>
-  {/if}
+  <p>{metric} · {unit}。选择上、左、右、下切换全图读数。点选方格查看四个测点与出处。</p>
   <div class="tabs">
     {#each rows as r, i (regionId(r.main))}
       <button type="button" onclick={() => pick(i)} aria-pressed={i === index}>
@@ -88,25 +88,32 @@
       {condition(current.main)}
     </p>
   {/if}
+  <MapDirection {directions} select={(side) => view.update({ map: regionId(current.main), side })} />
   <div class={['map-body', { ca }]}>
-    <RegionGrid {current} {position} {min} {max} {change} />
+    <RegionGrid {current} {position} direction={directions.current} {min} {max} {change} />
     <div class="region">
       <h3>{current.main.label} · 第 {Math.floor(position / 5) + 1} 行，第 {(position % 5) + 1} 列</h3>
       <div class={single ? 'region-cross' : 'region-details'}>
         {#each cross as point, j}
           {#if point}
             {const test = $derived(point.test)}
-            <Source at={test.at} source={test.source} desc={test.date + ' ' + (test.batchName ?? '')}>
-              <small>{side[j]}</small>{point.value}
+            <Source
+              {...readingSource(test)}
+              desc={test.date + ' ' + (test.batchName ?? '')}
+              class={j === directions.current ? 'active-point' : ''}
+            >
+              <small>{sides[j]}</small>{point.value}
               {#if !single}<small>{test.date} · {timestamp(test.at)}</small>{/if}
             </Source>
-          {:else}<span class="muted">{side[j]} —</span>{/if}
+          {:else}<span class="muted">{sides[j]} —</span>{/if}
         {/each}
       </div>
       <small>{metric} · {unit}</small>
     </div>
   </div>
-  {#each current.sources.filter((t) => t.note) as test}<p><ReadingNote {test} /></p>{/each}
+  {#each current.sources.filter((t) => t.note || t.original || t.reprint || t.kind === 'description' || t.kind === 'pinned') as test}<p>
+      <ReadingNote {test} />
+    </p>{/each}
   {#if new Set(current.sources.map((t) => t.runKey)).size > 1}<p class="map-condition">
       * 该格包含不同批次的测点。可切换至单次测试查看原始分布。
     </p>{/if}

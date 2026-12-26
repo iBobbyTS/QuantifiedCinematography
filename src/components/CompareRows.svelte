@@ -1,7 +1,15 @@
 <script lang="ts">
   import ArrowUpRight from '@lucide/svelte/icons/arrow-up-right'
   import Info from '@lucide/svelte/icons/info'
-  import { conditionId, byMetric, metricIds, title, condition, timestamp } from '../library'
+  import {
+    readingSource,
+    conditionId,
+    byMetric,
+    metricIds,
+    title,
+    condition,
+    timestamp,
+  } from '../library'
   import { durationLabel, metrics, formatValue } from '../metrics'
   import type { Run, Test } from '../schema'
   import { mapComparisons } from '../regions'
@@ -100,7 +108,7 @@
               {const v = $derived(t.values[id])}
               <div class="cell">
                 <small>{title(runs[i])}</small>
-                <Source source={t.source} at={t.at} class="value">
+                <Source {...readingSource(t)} class="value">
                   {formatValue(v)} <small>{m.unit}</small>
                   {#if durationLabel(m.unit, v)}<small class="duration-label">
                       {durationLabel(m.unit, v)}
@@ -115,7 +123,7 @@
                   {#each choices as x, j}<option value={j}>{x.label} {condition(x)}</option>{/each}
                 </select>
                 <p>{condition(t)}<ReadingNote test={t} /></p>
-                <Source source={t.source} at={t.at}>
+                <Source {...readingSource(t)}>
                   {t.date} · {timestamp(t.at)}
                   <ArrowUpRight size={13} />
                 </Source>

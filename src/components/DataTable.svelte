@@ -1,7 +1,7 @@
 <script lang="ts">
   import ArrowUpRight from '@lucide/svelte/icons/arrow-up-right'
   import type { Test } from '../schema'
-  import { measurementsByCondition, condition, timestamp } from '../library'
+  import { readingSource, measurementsByCondition, condition, timestamp } from '../library'
   import { durationLabel, metrics, formatValue } from '../metrics'
   import Source from './Source.svelte'
   import ReadingNote from './ReadingNote.svelte'
@@ -35,8 +35,7 @@
               <td>
                 <Source
                   class="table-source"
-                  source={t.source}
-                  at={t.at}
+                  {...readingSource(t)}
                   desc={metrics[id].name + ' ' + t.label}
                 >
                   <strong>{formatValue(t.values[id])}</strong>

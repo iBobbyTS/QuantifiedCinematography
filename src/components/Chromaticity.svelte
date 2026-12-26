@@ -1,6 +1,6 @@
 <script lang="ts">
   import { xyReadings, rgbSets, series, type XYReading } from '../colour'
-  import { condition, title, timestamp, sourceURL } from '../library'
+  import { readingSource, condition, title, timestamp, readingURL } from '../library'
   import { formatValue } from '../metrics'
   import type { Run, Test } from '../schema'
   import Source from './Source.svelte'
@@ -37,7 +37,7 @@
 
 {#snippet coordinate(t: Test | undefined, k: 'ciex' | 'ciey', own: boolean)}
   {#if t}
-    <Source source={t.source} at={t.at} desc={t.label + ' · ' + t.date}>
+    <Source {...readingSource(t)} desc={t.label + ' · ' + t.date}>
       <b>{k === 'ciex' ? 'x' : 'y'} {formatValue(t.values[k])}</b>
       {#if own}<small>{t.date} · {timestamp(t.at)} ↗</small>{/if}
     </Source>
@@ -85,7 +85,7 @@
         {#each points as p (pin(p))}
           {#if p.point && p.tx}
             <a
-              href={sourceURL(p.tx.source, p.tx.at)}
+              href={readingURL(p.tx)}
               target="_blank"
               rel="noopener noreferrer"
               aria-label={name(p) + ' · ' + pair(p) + ' · 查看 x 来源 ' + timestamp(p.tx.at)}
@@ -145,7 +145,7 @@
                 {@render coordinate(p.ty, 'ciey', !same)}
               </div>
               {#if same}
-                <Source class="moment" source={p.main.source} at={p.main.at} desc={name(p)}>
+                <Source class="moment" {...readingSource(p.main)} desc={name(p)}>
                   {p.main.date} · {timestamp(p.main.at)} ↗
                 </Source>
               {/if}

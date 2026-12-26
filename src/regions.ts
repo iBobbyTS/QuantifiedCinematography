@@ -19,10 +19,21 @@ export function resolutionMaps(tests: Test[]) {
   }
   return [...rows.values()]
 }
-export function cellMean(points: (RegionPoint | null)[]) {
-  if (points.length !== 4 || points.some((p) => !p)) return undefined
-  const mean = points.reduce((s, p) => s + p!.value, 0) / 4
-  return points[0]?.test.roiUnit === '%Ctr-Cor' ? Number(mean.toFixed(5)) : Math.round(mean)
+export const sides = ['上', '左', '右', '下'] as const
+export const sideKeys = ['top', 'left', 'right', 'bottom'] as const
+
+// One index addresses the same physical point across all selected charts.
+// Never fill gaps from an adjacent point, even when the other three are available.
+export function regionDirections(maps: MapRow[], preferred?: string | null) {
+  const enabled = sides.map((_, side) =>
+    maps.some((r) => r.points.some((p, i) => i % 4 === side && p !== null)),
+  )
+  const selected = sideKeys.findIndex((key) => key === preferred)
+  const current = enabled[selected] ? selected : Math.max(0, enabled.indexOf(true))
+  return { enabled, current }
+}
+export function regionReading(row: MapRow, cell: number, side: number) {
+  return row.points[cell * 4 + side]
 }
 
 export function parseRegion(input: string) {

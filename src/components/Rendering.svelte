@@ -1,7 +1,7 @@
 <script lang="ts">
   import ArrowUpRight from '@lucide/svelte/icons/arrow-up-right'
   import { rendering, renderingProfiles } from '../colour'
-  import { condition, title, timestamp } from '../library'
+  import { readingSource, condition, title, timestamp } from '../library'
   import { formatValue, metrics } from '../metrics'
   import type { ReportView } from '../reportView'
   import type { Run, Test } from '../schema'
@@ -81,7 +81,7 @@
             {#if row.main.conditions}<p>{condition(row.main)}</p>{/if}
             <div class="profile-legend">
               {#each sources as t, ordinal}
-                <Source source={t.source} at={t.at} desc={t.batchName ?? ''}>
+                <Source {...readingSource(t)} desc={t.batchName ?? ''}>
                   {#if sources.length > 1}<sup>{ordinal + 1}</sup>{/if}
                   {t.date} · {timestamp(t.at)}
                   <ArrowUpRight size={12} />
@@ -96,8 +96,7 @@
                   {const v = $derived(t.values[key])}
                   <Source
                     class={'sample' + (metric === key ? ' current' : '')}
-                    source={t.source}
-                    at={t.at}
+                    {...readingSource(t)}
                     desc={title(runs[i]) + ' · ' + t.label + ' · ' + metrics[key].name + ' · ' + t.date}
                   >
                     <span>{label}</span>

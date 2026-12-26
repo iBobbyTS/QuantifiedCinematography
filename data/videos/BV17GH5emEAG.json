@@ -1,0 +1,53 @@
+{
+  "bvid": "BV17GH5emEAG",
+  "title": "爱图仕 Sidus 生态详解：打破灯控壁垒，影视灯光控制完全解决方案",
+  "date": "2024-08-30",
+  "duration": 2831.487,
+  "category": "light",
+  "devices": [
+    {
+      "id": "aputure-600c-pro-ii",
+      "brand": "Aputure",
+      "model": "600c Pro II",
+      "type": "全彩 LED 影视灯",
+      "measurements": [
+        {
+          "at": 833,
+          "label": "开始发光",
+          "values": {
+            "fineonsetmin": 20,
+            "fineonsetmax": 30
+          },
+          "conditions": {
+            "软件": "Sidus Link Pro",
+            "模式": "16 bit",
+            "通道": "INT Fine"
+          },
+          "kind": "subtitle",
+          "note": "与亮度滑块设为 1% 相比，灯光开始输出时的亮度更微弱。",
+          "noteAt": 837
+        }
+      ],
+      "notes": [
+        {
+          "at": 750,
+          "text": "LS 600c Pro II 的 CCT&RGB 16-Bit 配置。"
+        },
+        {
+          "at": 763,
+          "text": "灯具亮度设到 1% 后，通过主控滑条仍可继续降低亮度。"
+        },
+        {
+          "at": 816,
+          "text": "第一个通道控制亮度，第二个 INT Fine 通道处理微弱的亮度变化。"
+        }
+      ],
+      "aliases": [
+        "爱图仕",
+        "LS 600c Pro II"
+      ],
+      "batchName": "Sidus Link Pro · 16 bit 调光",
+      "category": "light"
+    }
+  ]
+}

@@ -318,7 +318,12 @@
 
 ### 平民级ALEXA65？富士GFX 100II动态影像详解 · BV1cj411x7hK
 
+- [08:30](https://www.bilibili.com/video/BV1cj411x7hK/?t=510)　FUJIFILM GFX100 II　5.8K GF、作者勘误字幕为 26.05 ms，数据表采用该值。
 - [08:33](https://www.bilibili.com/video/BV1cj411x7hK/?t=513)　FUJIFILM GFX100 II　5.4K 17:9、Premista。作者勘误字幕明确给出 28.25 ms，已采用。画面中间为 28.28 ms，未更正的口播为 38.83 ms。
+- [08:39](https://www.bilibili.com/video/BV1cj411x7hK/?t=519)　FUJIFILM GFX100 II　4.8K 35mm、作者勘误字幕为 27.95 ms，数据表采用该值。
+- [08:51](https://www.bilibili.com/video/BV1cj411x7hK/?t=531)　FUJIFILM GFX100 II　8K GF、作者勘误字幕为 31.92 ms，数据表采用该值。
+- [09:23](https://www.bilibili.com/video/BV1cj411x7hK/?t=563)　FUJIFILM GFX100 II　4K GF，F-Log2 动态范围优先关、作者勘误字幕为 14.93 ms，数据表采用该值。
+- [09:36](https://www.bilibili.com/video/BV1cj411x7hK/?t=576)　FUJIFILM GFX100 II　4K GF，F-Log2 动态范围优先开、作者勘误字幕为 26.47 ms，数据表采用该值。
 - [16:27](https://www.bilibili.com/video/BV1cj411x7hK/?t=987)　FUJIFILM GFX100 II　作者说可以接受的感光度为 3200 左右或者 6400。保留两端和原话。
 
 ### 紧凑版威尼斯2？SONY CineAltaB首发评测 · BV1p34y1K78x
@@ -352,7 +357,7 @@
 
 ### 《这可能是2023年最复杂的机型！尼康Z8评测》 · BV1Pj411Q7Q4
 
-- [05:39](https://www.bilibili.com/video/BV1Pj411Q7Q4/?t=339)　Nikon Z9　原片字幕标出 +5 EV 处的口误，未据此指定 Lo 2 的高光极限。
+- [05:38](https://www.bilibili.com/video/BV1Pj411Q7Q4/?t=338)、[05:41](https://www.bilibili.com/video/BV1Pj411Q7Q4/?t=341)　Nikon Z9　Lo 2 时，口播为 +4 EV。勘误字幕写明 +5 EV，场记板也写 +5 EV。记录为高光细节无法还原的档位，另列 Lo 1 的可拉回档位。
 - [07:11](https://www.bilibili.com/video/BV1Pj411Q7Q4/?t=431)　Nikon Z8　图中 EXIF 标为 70 mm，实拍标板角标写作 NIKKOR Z 50 F1.2，故未将焦距列为确定条件。
 - [07:20](https://www.bilibili.com/video/BV1Pj411Q7Q4/?t=440)　Nikon Z8　图中 EXIF 标为 70 mm，实拍标板角标写作 NIKKOR Z 50 F1.2，故未将焦距列为确定条件。
 - [07:27](https://www.bilibili.com/video/BV1Pj411Q7Q4/?t=447)　Nikon Z8　图中 EXIF 标为 70 mm，实拍标板角标写作 NIKKOR Z 50 F1.2，故未将焦距列为确定条件。
@@ -380,6 +385,7 @@
 ### 买前请三思！索尼20-70 F4 G镜头评测 · BV12h411G7o5
 
 - [12:06](https://www.bilibili.com/video/BV12h411G7o5/?t=726)　Sony FE 20–70mm F4 G　字幕校正了口误。这里讨论的是 20–70，文件名也以 2070 开头。
+- [12:07](https://www.bilibili.com/video/BV12h411G7o5/?t=727)　Sony FE 20–70mm F4 G　作者口播说成 24–70，画面字幕明确标为 20–70。色差读数归入 20–70。
 
 ### 告别圆形管灯！爱图仕INFINIBAR&艾蒙拉PT首发评测 · BV18D4y1u7iW
 
@@ -450,7 +456,6 @@
 
 ### 最强光效管灯！爱图仕MT-Pro凭什么卖这么贵? · BV1nG41157dA
 
-- [18:32](https://www.bilibili.com/video/BV1nG41157dA/?t=1112)　Aputure MT Pro　画面列出了口播的勘误，以仪器读数为准。
 - [18:32](https://www.bilibili.com/video/BV1nG41157dA/?t=1112)　Aputure MT Pro　本行取仪表读数。口播说 MT Pro 为 84，原片字幕更正为 73。84 出现在前面的钨丝灯对照。
 
 ### R5C&C70|差一点就完美！换门16年后我为何又选择了佳能？ · BV13g411f7EH
@@ -494,6 +499,8 @@
 - [21:18](https://www.bilibili.com/video/BV1NCjEz9ETW/?t=1278)　扫街日记ep4：SIGMA BF，徒有其表？　SIGMA BF 扫街体验。对焦速度为主观体验，未见可定位的定量实测结果。
 - [04:57](https://www.bilibili.com/video/BV1PV6JYME45/?t=297)　扫街日记ep1：青岛老城区的光影，随富士X100VI和铁头复古套件一起感受　富士 X100VI 实拍及区域对焦讲解。光圈、拍摄距离是拍摄设置，未见具体器材的量化测试结果。
 - [00:32](https://www.bilibili.com/video/BV1BcypY2EmU/?t=32)　关于vivo X200 Pro眩光问题，没有哪边是无辜的　手机和镜头的眩光实拍对比，画面显示了焦段和拍摄设置，未发现可核对的眩光量化读数。
+- [13:13](https://www.bilibili.com/video/BV1nM4y1b7VW/?t=793)　超多干货！如影4D镜头搭配&色彩处理流程详解　如影 4D 镜头适配与色彩流程。与 ALEXA Mini LF 合拍色卡后展示的是匹配 LUT 的曲线，未给出两台相机各自可辨认的量化读数。后段转码耗时对应后期流程。
+- [05:46](https://www.bilibili.com/video/BV1io4y1L7pR/?t=346)　如影随形！手把手教你单兵玩转大疆如影4D　如影 4D 单兵拍摄。遮挡与不遮挡传感器的测试展示实拍差异，未给出稳定性读数。后面的电池容量和持续输出电流是搭配建议，未计作相机耗电实测。
 - [07:01](https://www.bilibili.com/video/BV1ph411u7xm/?t=421)　首发上手！索尼FX3 3.0固件详解　FX3 3.0 固件的反挤压显示、呼吸补偿等功能演示。给出的是菜单选项和监看设置，未见可核实的性能测量值。
 - [03:50](https://www.bilibili.com/video/BV1hK41167dG/?t=230)　【上集】顶级全彩LED到底好在哪？正面硬刚的对比测试带你揭晓！　上集为三灯的操作体验。ThunderOne Pro 色光图出现于产品介绍，未确认是作者实测。三款主测灯的照度、调光、显色和光谱实测见下集。
 - [12:41](https://www.bilibili.com/video/BV1ra411P7Yi/?t=761)　【全网首测】索尼CineAltaV 2 8K上手体验　索尼 CineAltaV 2 8K 上手。时长表按 1 TB AXS 卡、各模式的记录规格列示，未见实际录满计时。片尾说明技术测试另有一期。

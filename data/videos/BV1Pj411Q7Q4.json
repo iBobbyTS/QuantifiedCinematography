@@ -591,6 +591,20 @@
             951
           ],
           "measuredOn": "2023-06-18"
+        },
+        {
+          "at": 360,
+          "label": "8K NRAW 欠曝拉回",
+          "values": {
+            "pullshown": 2
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "帧率": "25p",
+            "方向": "欠曝",
+            "拉回至": "+1 EV"
+          },
+          "kind": "subtitle"
         }
       ],
       "notes": [
@@ -653,6 +667,39 @@
       "model": "Z9",
       "type": "全画幅无反相机",
       "measurements": [
+        {
+          "at": 338,
+          "label": "8K NRAW 人像过曝拉回",
+          "values": {
+            "clipplus": 5
+          },
+          "conditions": {
+            "曲线": "N-Log",
+            "感光度": "Lo 2",
+            "帧率": "25p",
+            "光圈": "F2",
+            "快门": "1/50 秒",
+            "白平衡": "5600 K"
+          },
+          "kind": "subtitle",
+          "note": "作者指出，此时无法还原细节。",
+          "noteAt": 341
+        },
+        {
+          "at": 360,
+          "label": "8K NRAW 欠曝拉回",
+          "values": {
+            "pullshown": 4
+          },
+          "conditions": {
+            "感光度": "Lo 2",
+            "EI": "200",
+            "帧率": "25p",
+            "方向": "欠曝",
+            "拉回至": "+1 EV"
+          },
+          "kind": "subtitle"
+        },
         {
           "at": 365,
           "label": "N-Log 人像",

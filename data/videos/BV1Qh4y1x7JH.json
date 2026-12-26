@@ -1,0 +1,59 @@
+{
+  "bvid": "BV1Qh4y1x7JH",
+  "title": "有手就会的车拍利器！如影4D车载拍摄流程详解",
+  "date": "2023-05-25",
+  "duration": 899.284,
+  "category": "camera",
+  "devices": [
+    {
+      "id": "dji-ronin-4d-6k",
+      "brand": "DJI",
+      "model": "Ronin 4D 6K",
+      "type": "云台电影机",
+      "measurements": [
+        {
+          "at": 674,
+          "label": "读出时间对照",
+          "values": {
+            "readout": 19.6
+          },
+          "kind": "subtitle",
+          "note": "作者认为，对相对速度不高的车拍，约 20 毫秒的读出时间影响不大。",
+          "noteAt": 685
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "大疆",
+        "如影 4D 6K",
+        "X9-6K",
+        "R4D"
+      ],
+      "batchName": "车载拍摄 · 果冻效应",
+      "category": "camera"
+    },
+    {
+      "id": "sony-fx3",
+      "brand": "Sony",
+      "model": "FX3",
+      "type": "全画幅电影机",
+      "measurements": [
+        {
+          "at": 674,
+          "label": "读出时间对照",
+          "values": {
+            "readout": 8.8
+          },
+          "kind": "subtitle"
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "索尼",
+        "ILME-FX3"
+      ],
+      "batchName": "车载拍摄 · 果冻效应",
+      "category": "camera"
+    }
+  ]
+}

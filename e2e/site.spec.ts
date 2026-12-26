@@ -165,7 +165,8 @@ test('edit individual lens resolution points and open mixed sources', async ({ p
   ).toBeTruthy()
   await page.locator('.report-tools select').selectOption('BV1234567812-1')
   await expect(page.locator('.region-cross a')).toHaveCount(1)
-  await expect(page.locator('.map-grid button[aria-pressed="true"]')).toHaveText('部分')
+  await expect(page.locator('.map-grid button[aria-pressed="true"]')).toHaveText('2450')
+  await expect(page.locator('.directions button').nth(1)).toBeDisabled()
 })
 test('the correction episode links to both samples and the two can be compared directly', async ({
   page,
@@ -552,7 +553,10 @@ test('compare matching positions in two MTF50 charts and open each original seco
   await cols.last().locator('.map-grid button').first().click()
   await expect(cols.first().locator('.region-details a').first()).toContainText('403')
   await expect(cols.last().locator('.region-details a').first()).toContainText('775')
-  await expect(maps.locator('button[aria-pressed=true]')).toHaveCount(2)
+  await expect(maps.locator('.map-grid button[aria-pressed=true]')).toHaveCount(2)
+  await maps.locator('.directions').getByRole('button', { name: '左' }).click()
+  await expect(cols.first().locator('.map-grid button').first()).toHaveText('666')
+  await expect(cols.last().locator('.map-grid button').first()).toHaveText('689')
   await expect(page.getByText('当前批次没有共同指标')).toHaveCount(0)
   if (process.env.CAPTURE) await maps.screenshot({ path: testInfo.outputPath('map-compare.png') })
   await page.setViewportSize({ width: 320, height: 780 })
@@ -605,4 +609,26 @@ test('filter maps by threshold, inspect an available point and append one measur
   await map.getByRole('button', { name: 'MTF50P', exact: true }).click()
   await expect(map.locator('.region-cross a').nth(1)).toContainText('1487')
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy()
+})
+
+test('distribution grids show source readings and remember the exact point with its timestamp', async ({
+  page,
+}) => {
+  await page.goto('/#/device/nisi-t1-prime-50')
+  const map = page.locator('.map')
+  const center = map.locator('.map-grid button').nth(7)
+  await expect(center).toHaveText('1420')
+  await map.locator('.directions').getByRole('button', { name: '左' }).click()
+  await expect(center).toHaveText('1566')
+  await expect(map.locator('.region-cross a.active-point')).toHaveAttribute(
+    'href',
+    /BV1rDaw6ZEt6\/?\?t=624$/,
+  )
+  await page.reload()
+  await expect(center).toHaveText('1566')
+  await map.locator('.directions').getByRole('button', { name: '右' }).click()
+  await expect(center).toHaveText('1605')
+  await map.locator('.directions').getByRole('button', { name: '下' }).click()
+  await expect(center).toHaveText('1512')
+  await expect(map).not.toContainText('1526')
 })

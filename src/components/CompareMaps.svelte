@@ -1,6 +1,7 @@
 <script lang="ts">
-  import { condition, conditionId, title, timestamp } from '../library'
-  import { type MapComparison, mapLabels, initialCell } from '../regions'
+  import { readingSource, condition, conditionId, title, timestamp } from '../library'
+  import { type MapComparison, mapLabels, initialCell, regionDirections, sides } from '../regions'
+  import MapDirection from './MapDirection.svelte'
   import type { Run } from '../schema'
   import RegionGrid from './RegionGrid.svelte'
   import Source from './Source.svelte'
@@ -31,7 +32,13 @@
   let different = $derived(
     new Set(columns.flatMap(({ current }) => (current ? [conditionId(current.main)] : []))).size > 1,
   )
-  const side = ['上', '左', '右', '下']
+  let side = $state<string>()
+  let directions = $derived(
+    regionDirections(
+      columns.flatMap((c) => (c.current ? [c.current] : [])),
+      side,
+    ),
+  )
 </script>
 
 <section class="compare-row map-compare">
@@ -41,9 +48,8 @@
         工况不同
       </small>{/if}
   </h3>
-  <p class="map-help">
-    点选任意方格，同步查看各机型同一位置。每格为四边均值，缺测时不计算。星号表示测点来自不同批次。
-  </p>
+  <p class="map-help">切换测点或点选方格，同步查看各机型同一位置的读数。星号表示测点来自不同批次。</p>
+  <MapDirection {directions} select={(s) => (side = s)} />
   <div class="compare-grid">
     {#each columns as { index, current, labels }, i}
       {#if !current}
@@ -61,18 +67,29 @@
             {/each}
           </select>
           <p>{condition(current.main)}</p>
-          <RegionGrid {current} {position} {min} {max} change={(n) => (selectedCell = n)} />
+          <RegionGrid
+            {current}
+            {position}
+            direction={directions.current}
+            {min}
+            {max}
+            change={(n) => (selectedCell = n)}
+          />
           <h5>第 {Math.floor(position / 5) + 1} 行，第 {(position % 5) + 1} 列</h5>
           <div class="region-details">
             {#each current.points.slice(position * 4, position * 4 + 4) as point, j}
               {#if point}
                 {const test = $derived(point.test)}
-                <Source source={test.source} at={test.at} desc={test.batchName ?? ''}>
-                  <small>{side[j]}</small>{point.value}<small>
+                <Source
+                  {...readingSource(test)}
+                  desc={test.batchName ?? ''}
+                  class={j === directions.current ? 'active-point' : ''}
+                >
+                  <small>{sides[j]}</small>{point.value}<small>
                     {test.date} · {timestamp(test.at)} ↗
                   </small>
                 </Source>
-              {:else}<span class="muted">{side[j]} —</span>{/if}
+              {:else}<span class="muted">{sides[j]} —</span>{/if}
             {/each}
           </div>
           {#each current.sources as test}
@@ -92,6 +109,9 @@
     font-size: 13px;
     line-height: 1.6;
     margin-bottom: 16px;
+  }
+  .compare-grid {
+    margin-top: 16px;
   }
   h4 {
     margin: 0 0 12px;

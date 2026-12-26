@@ -100,7 +100,7 @@
 </div>
 {#if entries.length >= 2}
   <div class="between">
-    <p class="hint"><Info size={16} />条形长度代表读数绝对值。不同模式、机身与测试距离会影响可比性。</p>
+    <p class="hint"><Info size={16} />条形长度表示读数绝对值。可在各列选择测试条件。</p>
     <div class="tabs">
       <button aria-pressed={!all} onclick={() => (all = false)}>共同指标</button>
       <button aria-pressed={all} onclick={() => (all = true)}>全部指标</button>

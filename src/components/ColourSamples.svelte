@@ -1,7 +1,7 @@
 <script lang="ts">
   import ArrowUpRight from '@lucide/svelte/icons/arrow-up-right'
   import { colourSamples, swatch, type ColourReading } from '../colour'
-  import { condition, title, timestamp } from '../library'
+  import { readingSource, condition, title, timestamp } from '../library'
   import { formatValue } from '../metrics'
   import type { Run, Test } from '../schema'
   import Source from './Source.svelte'
@@ -16,15 +16,15 @@
     {const sat = $derived(cell.sat)}
     <i aria-hidden="true" style:background-color={swatch(hue?.values.hue, sat?.values.sat)}></i>
     <div>
-      {#if hue}<Source source={hue.source} at={hue.at} desc={'实测色相 · ' + hue.date}>
+      {#if hue}<Source {...readingSource(hue)} desc={'实测色相 · ' + hue.date}>
           H{formatValue(hue.values.hue)}
         </Source>{:else}H —{/if}
-      {#if sat}<Source source={sat.source} at={sat.at} desc={'实测饱和度 · ' + sat.date}>
+      {#if sat}<Source {...readingSource(sat)} desc={'实测饱和度 · ' + sat.date}>
           S{formatValue(sat.values.sat)}
         </Source>{:else}S —{/if}
     </div>
     {#each [...new Set([hue, sat])] as t}
-      {#if t}<Source source={t.source} at={t.at}>
+      {#if t}<Source {...readingSource(t)}>
           <small>{t.date} · {timestamp(t.at)}<ArrowUpRight size={12} /></small>
         </Source>{/if}
     {/each}
@@ -50,7 +50,7 @@
           {#each rows as { hue, sat, cells, source }}
             <tr>
               <th scope="row">
-                <Source source={source.source} at={source.at} desc={condition(source)}>
+                <Source {...readingSource(source)} desc={condition(source)}>
                   <i aria-hidden="true" style:background-color={swatch(hue, sat)}></i>
                   {source.label}
                   <ArrowUpRight size={12} /><small>{condition(source)}</small>

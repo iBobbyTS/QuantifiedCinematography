@@ -2618,6 +2618,18 @@ footer > div:first-child a {
 .map-grid sup {
   font-size: 0.75em;
 }
+.region-cross a.active-point,
+.region-details a.active-point {
+  color: var(--accent);
+  font-weight: 600;
+}
+.map-grid button sup {
+  position: absolute;
+  inset: 0 2px auto auto;
+}
+.map-grid button {
+  position: relative;
+}
 @media (max-width: 430px) {
   .map-grid button {
     padding-inline: 0;

@@ -8,6 +8,8 @@ import {
   csv,
   selectRun,
   sourceURL,
+  readingSource,
+  readingURL,
   timestamp,
   validate,
   valueCount,
@@ -30,6 +32,14 @@ test('source notes accept only Bilibili ID anchors and retain the video position
   const run = selectRun(d, 'BV1gb421p7kA-1')
   const t = run.tests.find((t) => t.at === 540)!
   assert.equal(t.noteOrigin, 'pinned')
+  assert.equal(readingURL(t), 'https://www.bilibili.com/video/BV1gb421p7kA/?t=540')
+  assert.equal(readingSource(t).reply, undefined)
+  const pinAsSource = { ...t, kind: 'pinned' as const }
+  assert.equal(
+    readingURL(pinAsSource),
+    'https://www.bilibili.com/video/BV1gb421p7kA/?t=540#reply226755476576',
+  )
+  assert.match(csv([{ ...run, tests: [pinAsSource] }]), /t=540#reply226755476576/)
   assert.equal(
     sourceURL(t.source, t.noteAt!, t.rpid),
     'https://www.bilibili.com/video/BV1gb421p7kA/?t=514#reply226755476576',
@@ -68,6 +78,18 @@ test('the production inventory has no private review text or lesson-only entries
       )
     }
   }
+})
+test('the Sidus dimming test keeps raw channel bounds separate from percentage or lux', () => {
+  const item = items.find((i) => i.id === 'aputure-600c-pro-ii')!
+  const t = byMetric(item, 'fineonsetmin')[0]
+  assert.equal(t.source.bvid, 'BV17GH5emEAG')
+  assert.deepEqual(t.values, { fineonsetmin: 20, fineonsetmax: 30 })
+  assert.equal(t.at, 833)
+  assert.equal(t.noteAt, 837)
+  assert.equal(t.conditions?.['通道'], 'INT Fine')
+  assert.equal(metrics.fineonsetmin.unit, '')
+  assert.ok(byMetric(item, 'reflector').length)
+  assert.match(csv([item]), /INT Fine.*"20".*t=833.*t=837/)
 })
 test('display calibration, camera performance and incomplete chart rows stay distinct', () => {
   const phone = items.find((d) => d.id === 'apple-iphone-15-pro-max')!
@@ -251,7 +273,14 @@ test('find items and videos by aliases, conditions and measurement name', () => 
   assert.ok(searchItem(oppo, 'o-log2 3x SNR2'))
 })
 
-import { mapComparisons, resolutionMaps, parseRegion, cellMean, mapLabels } from '../src/regions.ts'
+import {
+  mapComparisons,
+  resolutionMaps,
+  parseRegion,
+  regionDirections,
+  regionReading,
+  mapLabels,
+} from '../src/regions.ts'
 test('each sparse resolution reading inherits independently and exports its own source', () => {
   const old = fixture('oldMap', '2025-03-02', { mtf50: 1500 }, 10)
   old.devices[0].measurements[0].roi = Array(60).fill(1083)
@@ -267,8 +296,15 @@ test('each sparse resolution reading inherits independently and exports its own 
   assert.equal(map.points[28]?.test.at, 15)
   assert.equal(map.points[29]?.value, 1083)
   assert.equal(map.points[29]?.test.at, 10)
-  assert.equal(cellMean(map.points.slice(28, 32)), 1054)
-  assert.equal(cellMean(resolutionMaps(d.runs[0].tests)[0].points.slice(28, 32)), undefined)
+  assert.deepEqual(
+    [0, 1, 2, 3].map((i) => regionReading(map, 7, i)?.value),
+    [0, 1083, 2050, 1083],
+  )
+  const subset = resolutionMaps(d.runs[0].tests)
+  assert.deepEqual(regionDirections(subset, 'left'), { enabled: [true, false, true, false], current: 0 })
+  assert.equal(regionDirections(subset, 'right').current, 2)
+  assert.equal(regionDirections(subset, 'wrong').current, 0)
+  assert.equal(regionReading(subset[0], 7, 1), null)
   const rows = csv([d]).split('\r\n')
   assert.equal(rows.length, 62)
   assert.equal(rows.filter((r) => r.includes('newMap')).length, 2)
@@ -672,8 +708,11 @@ test('unscaled chart points have independent histories, labels, units and source
   const grid = resolutionMaps(c400.tests).find((r) => r.main.source.bvid === 'BV1gb421p7kA')!
   assert.equal(grid.points.filter(Boolean).length, 56)
   assert.equal(grid.main.at, 740)
-  assert.equal(cellMean(grid.points.slice(28, 32)), 1138)
-  assert.equal(cellMean(grid.points.slice(8, 12)), undefined)
+  assert.deepEqual(
+    [0, 1, 2, 3].map((i) => regionReading(grid, 7, i)?.value),
+    [1152, 1147, 1141, 1112],
+  )
+  assert.equal(regionReading(grid, 2, 1), null)
   assert.equal(searchItem(c400, 'MTF50 图示值'), true)
   assert.throws(() =>
     validate({
@@ -693,7 +732,7 @@ test('PAVO active T stop, partial maps and conflicting original charts remain in
   assert.equal(map.points[31]?.value, 891)
   assert.equal(map.points[31]?.test.at, 366)
   assert.equal(map.points[8], null)
-  assert.equal(cellMean(map.points.slice(0, 4)), undefined)
+  assert.ok([0, 1, 2, 3].some((i) => regionReading(map, 0, i) === null))
   assert.equal(byMetric(lens, 'rescenter').length, 7)
 })
 
@@ -811,6 +850,45 @@ test('GFX100 II follows the author correction subtitles, with a single public re
   assert.match(data, /28\.25.*BV1cj411x7hK\/\?t=513/)
   assert.doesNotMatch(data, /28\.28|38\.83/)
 })
+test('correction captions have field-level attribution even when the instrument shows other measurements', () => {
+  const lamp = selectRun(
+    items.find((i) => i.id === 'aputure-mt-pro')!,
+    'BV1nG41157dA-1',
+  )
+  const ssi = byMetric(lamp, 'ssi').find((t) => t.at === 1112)!
+  const duv = byMetric(lamp, 'duv').find((t) => t.at === 1112)!
+  assert.deepEqual([ssi.values.ssi, ssi.kind], [73, 'subtitle'])
+  assert.deepEqual([duv.values.duv, duv.kind], [0.0008, 'chart'])
+  const z9 = selectRun(
+    items.find((i) => i.id === 'nikon-z9')!,
+    'BV1Pj411Q7Q4-1',
+  )
+  const corrected = byMetric(z9, 'clipplus').find((t) => t.at === 338)!
+  assert.deepEqual(
+    [corrected.conditions?.['感光度'], corrected.kind, corrected.values.clipplus],
+    ['Lo 2', 'subtitle', 5],
+  )
+  const z8 = selectRun(
+    items.find((i) => i.id === 'nikon-z8')!,
+    'BV1Pj411Q7Q4-1',
+  )
+  assert.deepEqual(
+    [z9, z8].map((r) => byMetric(r, 'pullshown').find((t) => t.at === 360)?.values.pullshown),
+    [4, 2],
+  )
+})
+test('a process video can include an identifiable measured comparison', () => {
+  const pair = ['dji-ronin-4d-6k', 'sony-fx3'].map((id) =>
+    selectRun(
+      items.find((i) => i.id === id)!,
+      'BV1Qh4y1x7JH-1',
+    ),
+  )
+  assert.deepEqual(
+    pair.map((r) => byMetric(r, 'readout').map((t) => [t.at, t.values.readout])),
+    [[[674, 19.6]], [[674, 8.8]]],
+  )
+})
 
 import { durationLabel } from '../src/metrics.ts'
 test('duration labels preserve raw seconds and the stated reporting interval', () => {
@@ -889,7 +967,10 @@ test('spatial chromatic aberration and MTF50 retain their own units, precision a
     ca.map((r) => r.main.at),
     [705, 711, 717, 723, 729],
   )
-  assert.equal(cellMean(ca[0].points.slice(0, 4)), 0.01621)
+  assert.deepEqual(
+    [0, 1, 2, 3].map((i) => regionReading(ca[0], 0, i)?.value),
+    [0.00774, 0.0279, 0.0152, 0.014],
+  )
   assert.equal(ca[0].points[28], null)
   assert.equal(rows.find((r) => r.main.at === 194)?.points[28]?.value, 2860)
   assert.match(csv([source]), /色差面积 第1行1列 上.*0.00774.*%Ctr-Cor.*t=705/)

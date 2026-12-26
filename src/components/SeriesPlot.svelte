@@ -2,7 +2,7 @@
   import ArrowUpRight from '@lucide/svelte/icons/arrow-up-right'
   import type { ReportView } from '../reportView'
   import type { Test } from '../schema'
-  import { condition, sourceURL, timestamp } from '../library'
+  import { readingSource, condition, readingURL, timestamp } from '../library'
   import { sweeps } from '../sweep'
   import { formatValue, metrics } from '../metrics'
   import Source from './Source.svelte'
@@ -130,7 +130,7 @@
               )}
               <a
                 aria-label={hint}
-                href={sourceURL(p.test.source, p.test.at)}
+                href={readingURL(p.test)}
                 rel="noopener noreferrer"
                 target="_blank"
                 onmouseenter={() => (peek = [id, j])}
@@ -166,7 +166,7 @@
       >
         {#each line.points as p, i}<option value={i}>{p.label}</option>{/each}
       </select>
-      <Source source={point.test.source} at={point.test.at} class="series-value">
+      <Source {...readingSource(point.test)} class="series-value">
         {formatValue(value(point)) + ' ' + m.unit}
         <small>{point.test.date}　{timestamp(point.test.at)}</small>
         <ArrowUpRight size={14} />
