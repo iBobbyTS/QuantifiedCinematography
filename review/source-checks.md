@@ -489,6 +489,7 @@
 - [16:44](https://www.bilibili.com/video/BV18t4y1W7zQ/?t=1004)　Godox TL60　作者明确说明本灯 5600 K 测试的第二个标准光源设错了。
 - [16:53](https://www.bilibili.com/video/BV18t4y1W7zQ/?t=1013)、[16:44](https://www.bilibili.com/video/BV18t4y1W7zQ/?t=1004)　Godox TL60　作者指出参照光源误设为 6500 K。仪表显示 CIE D 6500 K，不能与其他灯的 CIE D 5600 K 直接比较。
 - [20:35](https://www.bilibili.com/video/BV18t4y1W7zQ/?t=1235)　Nanlite 15C　图上色温数字与照度值重叠，只取可确认的照度。
+- [21:25](https://www.bilibili.com/video/BV18t4y1W7zQ/?t=1285)、[21:35](https://www.bilibili.com/video/BV18t4y1W7zQ/?t=1295)　利帅 T60　口播说错品牌，画面字幕更正为利帅。最低亮度 36.3 lx 另见 21:35 的 3200 K 调光图。
 - [22:42](https://www.bilibili.com/video/BV18t4y1W7zQ/?t=1362)　利帅 T60　与 300FS 比较的 SSI 在仪表上显示 Under，摘要写成 0。未将超出量程的显示计为精确值。
 - [22:44](https://www.bilibili.com/video/BV18t4y1W7zQ/?t=1364)　Godox TL60　绿色样本的仪表显示 SSI 为 69、88，下方摘要写成 86、89。此处按 SN-CG-09 仪表读取。
 - [22:44](https://www.bilibili.com/video/BV18t4y1W7zQ/?t=1364)　Godox TL60　蓝色样本的仪表显示 SSI 为 19、76，下方摘要写成 14、73。此处按 SN-CG-10 仪表读取。

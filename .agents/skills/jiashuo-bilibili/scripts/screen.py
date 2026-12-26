@@ -13,6 +13,7 @@ from pathlib import Path
 from collect import ensure, load, save
 
 WIDTH, HEIGHT = 1280, 104
+LINE_WIDTH, LINE_HEIGHT = 1920, 80
 STEP = 0.5
 
 
@@ -92,10 +93,49 @@ def amber(frame, cv, np):
     )
 
 
-def strips(video, a, b):
+def narrow(gray, cv, np, italic):
+    """Detect thin, grey or slanted strokes within a manually located white line."""
+    if italic:
+        # Rectify the glyphs in memory. Never change the original media.
+        gray = cv.warpAffine(
+            gray, np.float32([[1, 0.14, -5.6], [0, 1, 0]]), (LINE_WIDTH, LINE_HEIGHT)
+        )
+    kernel = cv.getStructuringElement(cv.MORPH_RECT, (12, 12))
+    strokes = cv.morphologyEx(gray, cv.MORPH_TOPHAT, kernel)
+    mask = cv.inRange(gray, 147, 255) & cv.inRange(strokes, 45, 255)
+    mask[:8] = 0
+    mask[-8:] = 0
+    columns = cv.reduce(mask, 0, cv.REDUCE_SUM, dtype=cv.CV_32S)[0]
+    xs = np.flatnonzero(columns >= 6 * 255)
+    if len(xs) < 13:
+        return
+    runs = np.split(xs, np.flatnonzero(np.diff(xs) > 66) + 1)
+    line = min(runs, key=lambda r: abs(r[0] + r[-1] - LINE_WIDTH) - 0.60 * len(r))
+    if abs(line[0] + line[-1] - LINE_WIDTH) > 370 or len(line) < 12:
+        return
+    left, right = max(0, int(line[0]) - 16), min(LINE_WIDTH, int(line[-1]) + 17)
+    if right - left < 57:
+        return
+    text = gray[:, left:right]
+    if italic:
+        text = cv.resize(
+            text,
+            (int(text.shape[1] * 1.26), LINE_HEIGHT),
+            interpolation=cv.INTER_LINEAR,
+        )
+    return text, mask, (left, 0, right, LINE_HEIGHT)
+
+
+def strips(video, a, b, line=None):
     """Stream cropped frames. Do not save the movie or the frame sequence again."""
     size = WIDTH * HEIGHT * 3
     filters = f"fps=2,crop=iw:ih*0.145:0:ih-oh,scale={WIDTH}:{HEIGHT}:flags=fast_bilinear,format=bgr24"
+    if line is not None:
+        size = LINE_WIDTH * LINE_HEIGHT
+        filters = (
+            f"fps=2,crop=iw:min(iw/24\\,ih*0.08):0:ih*{line}-oh/2:exact=1,"
+            f"scale={LINE_WIDTH}:{LINE_HEIGHT}:flags=bilinear,format=gray"
+        )
     cmd = [
         "ffmpeg",
         "-nostdin",
@@ -140,7 +180,7 @@ def strips(video, a, b):
                 process.terminate()
 
 
-def segments(chunks, reader, cv, np):
+def segments(chunks, reader, cv, np, line=None, italic=False):
     """Buffer only small groups of distinct subtitle crops before recognition."""
     pending = []
     output = []
@@ -164,16 +204,22 @@ def segments(chunks, reader, cv, np):
         pending.clear()
 
     for a, b, data in chunks:
-        img = np.frombuffer(data, dtype=np.uint8).reshape(HEIGHT, WIDTH, 3)
-        result = amber(img, cv, np) or white(
-            cv.cvtColor(img, cv.COLOR_BGR2GRAY), cv, np
-        )
+        if line is not None:
+            img = np.frombuffer(data, dtype=np.uint8).reshape(LINE_HEIGHT, LINE_WIDTH)
+            result = narrow(img, cv, np, italic)
+        else:
+            img = np.frombuffer(data, dtype=np.uint8).reshape(HEIGHT, WIDTH, 3)
+            result = amber(img, cv, np) or white(
+                cv.cvtColor(img, cv.COLOR_BGR2GRAY), cv, np
+            )
         if not result:
             prev = None
             continue
         crop, mask, rect = result
         x, y, x2, y2 = rect
-        signature = cv.resize(mask, (320, 52), interpolation=cv.INTER_AREA)
+        signature = cv.resize(
+            mask, (mask.shape[1] // 4, mask.shape[0] // 2), interpolation=cv.INTER_AREA
+        )
         if prev is not None and abs(prev[1] - (x2 - x)) < 24 and abs(prev[2] - y) < 10:
             part = np.s_[y // 2 : y2 // 2, x // 4 : x2 // 4]
             if cv.absdiff(prev[0][part], signature[part]).mean() < 17:
@@ -187,7 +233,7 @@ def segments(chunks, reader, cv, np):
     return output
 
 
-def scan(video, a, b):
+def scan(video, a, b, line=None, italic=False):
     import cv2
     import numpy as np
     import rapidocr_onnxruntime as runtime
@@ -203,11 +249,22 @@ def scan(video, a, b):
         inter_op_num_threads=1,
         rec_batch_num=4,
     )
-    return segments(strips(video, a, b), TextRecognizer(config), cv2, np)
+    return segments(
+        strips(video, a, b, line), TextRecognizer(config), cv2, np, line, italic
+    )
 
 
-def run(dst, meta, a, b, whole):
-    stem = "screen" if whole else f"screen-{round(a * 1000)}-{round(b * 1000)}"
+def run(dst, meta, a, b, whole, line=None, italic=False):
+    ensure(line is not None or not italic, "--italic 需要指定 --line")
+    stem = "screen"
+    if line is not None:
+        ensure(
+            math.isfinite(line) and 0.04 <= line <= 0.96 and round(line, 3) == line,
+            "字幕中心比例应在 0.04 至 0.96 以内，最多三位小数",
+        )
+        stem += f"-line{round(line * 1000)}" + ("-italic" if italic else "")
+    if not whole:
+        stem += f"-{round(a * 1000)}-{round(b * 1000)}"
     file = dst / (stem + ".json")
     settings = {
         "bvid": meta["bvid"],
@@ -216,6 +273,8 @@ def run(dst, meta, a, b, whole):
         "step": STEP,
         "engine": "rapidocr-1.4.4-subtitles",
     }
+    if line is not None:
+        settings.update(line=line, italic=italic)
     if file.exists():
         old = load(file)
         ensure(
@@ -225,7 +284,11 @@ def run(dst, meta, a, b, whole):
         )
         print("复用画面索引", file)
         return
-    rows = scan(meta["video"], a, b)
+    rows = (
+        scan(meta["video"], a, b, line, italic)
+        if line is not None
+        else scan(meta["video"], a, b)
+    )
     save(file, dict(**settings, segments=rows))
     print(file, len(rows), "条，仅作定位，须查原帧。")
     if not rows:

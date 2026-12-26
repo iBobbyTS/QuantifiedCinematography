@@ -82,6 +82,27 @@ class ScreenTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             screen.run(self.dst, {**META, "bvid": "BV1Pj411Q7Q4"}, 510, 570, False)
 
+    def test_inset_and_italic_lines_get_independent_caches(self):
+        with (
+            patch.object(screen, "scan", return_value=ROWS) as scan,
+            redirect_stdout(StringIO()),
+        ):
+            for _ in range(2):
+                screen.run(self.dst, META, 510, 570, False, 0.86, False)
+                screen.run(self.dst, META, 510, 570, False, 0.86, True)
+            self.assertEqual(scan.call_count, 2)
+            scan.assert_called_with("example.mp4", 510, 570, 0.86, True)
+        for suffix in ["", "-italic"]:
+            data = collect.load(self.dst / f"screen-line860{suffix}-510000-570000.json")
+            self.assertEqual(data["line"], 0.86)
+            self.assertEqual(data["italic"], bool(suffix))
+        self.assertNotIn("line", collect.load(self.dst / "screen.json"))
+
+    def test_inset_line_limits_checked_before_invoking_ffmpeg(self):
+        for value in [None, 0.02, 0.975, float("nan"), float("inf"), 0.8599]:
+            with self.assertRaises(ValueError):
+                screen.run(self.dst, META, 510, 570, False, value, True)
+
     def test_collaboration_video_limits_and_empty_scan(self):
         meta = {**META, "collaboration": {"start": 500, "end": 525}}
         args = argparse.Namespace(start=None, end=None)

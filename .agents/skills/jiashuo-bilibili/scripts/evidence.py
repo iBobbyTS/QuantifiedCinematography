@@ -64,7 +64,7 @@ def transcribe(args, dst, meta):
     stem = (
         "whisper"
         if (a, b) == interval(meta)
-        else "clip-%d-%d" % (round(a * 1000), round(b * 1000))
+        else f"clip-{round(a * 1000)}-{round(b * 1000)}"
     )
     srt = dst / (stem + ".srt")
     info = dst / (stem + ".json")
@@ -127,7 +127,12 @@ def transcribe(args, dst, meta):
             if hi <= lo or not body:
                 continue
             result.append(
-                dict(start=lo, end=hi, text=body, avg_logprob=round(x.avg_logprob, 4))
+                {
+                    "start": lo,
+                    "end": hi,
+                    "text": body,
+                    "avg_logprob": round(x.avg_logprob, 4),
+                }
             )
             print(
                 len(result),
@@ -140,7 +145,14 @@ def transcribe(args, dst, meta):
             )
     ensure(result, "该时间段无可识别语音，请直接听音并检查画面")
     save(
-        info, dict(bvid=meta["bvid"], model=args.model, start=a, end=b, segments=result)
+        info,
+        {
+            "bvid": meta["bvid"],
+            "model": args.model,
+            "start": a,
+            "end": b,
+            "segments": result,
+        },
     )
     tmp.replace(srt)
     print(srt, len(result), "条。机器识别仅用于定位，须回听并看图。")
@@ -150,7 +162,15 @@ def screen(args, dst, meta):
     from screen import run
 
     a, b = interval(meta, args.start, args.end)
-    run(dst, meta, a, b, (a, b) == interval(meta))
+    run(
+        dst,
+        meta,
+        a,
+        b,
+        (a, b) == interval(meta),
+        getattr(args, "line", None),
+        getattr(args, "italic", False),
+    )
 
 
 def candidates(dst, meta):
@@ -203,7 +223,7 @@ def frames(args, dst, meta):
             if a <= n < b:
                 chosen.add(n)
     for at in sorted(chosen):
-        path = folder / ("%09d.png" % round(at * 1000))
+        path = folder / f"{round(at * 1000):09d}.png"
         if not path.exists() or path.stat().st_size == 0:
             ffmpeg(
                 meta["video"],
@@ -226,7 +246,7 @@ def listen(args, dst, meta):
     a, b = interval(meta, args.start, args.end)
     folder = dst / "audio"
     folder.mkdir(exist_ok=True)
-    out = folder / ("%09d-%09d.wav" % (round(a * 1000), round(b * 1000)))
+    out = folder / f"{round(a * 1000):09d}-{round(b * 1000):09d}.wav"
     ffmpeg(
         meta["audio"],
         a,
@@ -251,7 +271,7 @@ def boards(args, dst, meta):
     a, b = interval(meta, args.start, args.end)
     step = args.step
     ensure(1 <= step <= 60, "缩略图间隔需要 1 至 60 秒")
-    folder = dst / ("overview-%d-%d-%ds" % (round(a * 1000), round(b * 1000), step))
+    folder = dst / f"overview-{round(a * 1000)}-{round(b * 1000)}-{step}s"
     folder.mkdir(exist_ok=True)
     # Each sheet contains up to 20 frames. Index file is independent of fonts or drawtext.
     fmt = f"fps=1/{step}:start_time=0:round=up,scale=360:-2,tile=4x5:padding=3:margin=3"
@@ -299,6 +319,18 @@ def main():
             c.add_argument("--end", type=seconds)
         if name == "boards":
             c.add_argument("--step", type=int, default=10)
+        if name == "screen":
+            c.add_argument(
+                "--line",
+                type=float,
+                metavar="RATIO",
+                help="只识别一行白字，指定字幕中心距画面顶部的比例，例如 0.86",
+            )
+            c.add_argument(
+                "--italic",
+                action="store_true",
+                help="配合 --line 校正窄体斜字，仅用于识别副本",
+            )
         if name == "transcribe":
             c.add_argument("--model", default="small")
             c.add_argument("--offline", action="store_true")
