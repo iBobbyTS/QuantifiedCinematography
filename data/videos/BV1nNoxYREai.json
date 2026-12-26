@@ -887,6 +887,10 @@
             "机身": "Sony FX3",
             "标板": "ISO 12233:2017 eSFR",
             "焦距": "24 mm"
+          },
+          "original": {
+            "bvid": "BV1oh4y1C7rA",
+            "at": 375
           }
         },
         {
@@ -900,6 +904,10 @@
             "机身": "Sony FX3",
             "标板": "ISO 12233:2017 eSFR",
             "焦距": "24 mm"
+          },
+          "original": {
+            "bvid": "BV1oh4y1C7rA",
+            "at": 375
           }
         },
         {
@@ -913,6 +921,10 @@
             "机身": "Sony FX3",
             "标板": "ISO 12233:2017 eSFR",
             "焦距": "24 mm"
+          },
+          "original": {
+            "bvid": "BV1oh4y1C7rA",
+            "at": 375
           }
         },
         {
@@ -926,6 +938,10 @@
             "机身": "Sony FX3",
             "标板": "ISO 12233:2017 eSFR",
             "焦距": "24 mm"
+          },
+          "original": {
+            "bvid": "BV1oh4y1C7rA",
+            "at": 375
           }
         },
         {
@@ -939,6 +955,10 @@
             "机身": "Sony FX3",
             "标板": "ISO 12233:2017 eSFR",
             "焦距": "24 mm"
+          },
+          "original": {
+            "bvid": "BV1oh4y1C7rA",
+            "at": 375
           }
         },
         {
@@ -1015,7 +1035,12 @@
             405,
             null,
             485
-          ]
+          ],
+          "original": {
+            "bvid": "BV1oh4y1C7rA",
+            "at": 377
+          },
+          "measuredOn": "2023-07-21"
         }
       ],
       "notes": [
@@ -1037,6 +1062,7 @@
         48
       ],
       "batchName": "X-TRACT 片中引用",
+      "reprint": true,
       "category": "lens"
     },
     {
@@ -1057,6 +1083,10 @@
             "机身": "Sony FX3",
             "标板": "ISO 12233:2017 eSFR 0.5×",
             "焦距": "24 mm"
+          },
+          "original": {
+            "bvid": "BV1oh4y1C7rA",
+            "at": 348
           }
         },
         {
@@ -1070,6 +1100,10 @@
             "机身": "Sony FX3",
             "标板": "ISO 12233:2017 eSFR 0.5×",
             "焦距": "24 mm"
+          },
+          "original": {
+            "bvid": "BV1oh4y1C7rA",
+            "at": 348
           }
         },
         {
@@ -1083,6 +1117,10 @@
             "机身": "Sony FX3",
             "标板": "ISO 12233:2017 eSFR 0.5×",
             "焦距": "24 mm"
+          },
+          "original": {
+            "bvid": "BV1oh4y1C7rA",
+            "at": 348
           }
         },
         {
@@ -1096,6 +1134,10 @@
             "机身": "Sony FX3",
             "标板": "ISO 12233:2017 eSFR 0.5×",
             "焦距": "24 mm"
+          },
+          "original": {
+            "bvid": "BV1oh4y1C7rA",
+            "at": 348
           }
         },
         {
@@ -1109,6 +1151,10 @@
             "机身": "Sony FX3",
             "标板": "ISO 12233:2017 eSFR 0.5×",
             "焦距": "24 mm"
+          },
+          "original": {
+            "bvid": "BV1oh4y1C7rA",
+            "at": 348
           }
         },
         {
@@ -1185,7 +1231,12 @@
             450,
             164,
             398
-          ]
+          ],
+          "original": {
+            "bvid": "BV1oh4y1C7rA",
+            "at": 380
+          },
+          "measuredOn": "2023-07-21"
         }
       ],
       "notes": [
@@ -1211,6 +1262,7 @@
         52
       ],
       "batchName": "X-TRACT 片中引用",
+      "reprint": true,
       "category": "lens"
     }
   ]

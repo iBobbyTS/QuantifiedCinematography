@@ -35,6 +35,18 @@ export function sweeps(tests: Test[]) {
       const sensitivity = /^(?:ISO\s*)?(\d+)$/i.exec(v)
       if (!iso && (field === 'ISO' || field === '基准 ISO' || field === 'EI') && sensitivity)
         add(field, Number(sensitivity[1]), field + ' ' + sensitivity[1], t.label, [field])
+      if (field === '机内降噪' || field === '降噪' || field === '后期降噪') {
+        // Ordinal labels and numeric levels have different meanings. Keep separate axes
+        // and never connect two modes with different fixed settings or analysis dates.
+        const order = ['关', '低', '中', '高'].indexOf(v)
+        if (order >= 0) add(field, order, v, t.label, [field])
+        const level = v.replace('−', '-')
+        if (/^[+-]?\d+(?:\.\d+)?$/.test(level)) {
+          add(field + '数值', Number(level), v, t.label, [field])
+        } else if (field === '后期降噪' && v === '无') {
+          add(field + '数值', 0, v, t.label, [field])
+        }
+      }
       const where = /^(\d+(?:\.\d+)?)\s*(lx|mm|m|K|%)$/.exec(v)
       if (!where) continue
       const axes: Record<string, string> = {

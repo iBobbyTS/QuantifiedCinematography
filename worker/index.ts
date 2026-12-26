@@ -132,7 +132,7 @@ export class SharedRecords extends DurableObject<Env> {
         )
           throw Error('Conflicting device')
         for (const t of d.measurements) {
-          verifyOriginal(t, d.id, addition, t.measuredOn ?? d.measuredOn ?? addition.date, byBV)
+          verifyOriginal(t, d.id, addition, t.measuredOn ?? d.measuredOn, byBV)
         }
       }
     } catch {

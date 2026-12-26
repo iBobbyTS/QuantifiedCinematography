@@ -445,3 +445,18 @@ test('zoom focal length persists in a shared resolution map link', async ({ page
   await expect(left).toContainText('1558')
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy()
 })
+test('noise reduction curves keep the original timestamp when changing the processing stage', async ({
+  page,
+}) => {
+  await page.goto('/#/device/sony-cinealta-b/BV1p34y1K78x-1?metric=snr2')
+  const point = page.getByLabel('曲线测点', { exact: true })
+  await point.selectOption({ label: '高' })
+  const value = page.locator('.series-value')
+  await expect(value).toContainText('13.1')
+  await expect(value).toHaveAttribute('href', /t=831$/)
+  await page.getByLabel('横轴', { exact: true }).selectOption({ label: '后期降噪数值' })
+  await point.selectOption({ label: '20' })
+  await page.reload()
+  await expect(value).toContainText('14.9')
+  await expect(value).toHaveAttribute('href', /t=856$/)
+})

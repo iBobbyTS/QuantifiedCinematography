@@ -1277,5 +1277,86 @@
       0,
       2000
     ]
+  },
+  "noiseei": {
+    "name": "噪声明显增加时的曝光指数",
+    "unit": "EI",
+    "group": "低照度",
+    "detail": "从原片 EI 逐档实拍中记录作者指出噪声明显的档位。机身基准感光度并不随 EI 等比例变化。",
+    "short": "噪声转折 EI",
+    "range": [
+      1,
+      10000000
+    ]
+  },
+  "caareapx": {
+    "name": "局部色差面积",
+    "unit": "px",
+    "group": "色差",
+    "detail": "RGB 边缘曲线之间的面积折算为像素，保留 Imatest 的 CA (area) 原值。",
+    "short": "局部色差面积"
+  },
+  "cadist": {
+    "name": "局部色差面积占比",
+    "unit": "%",
+    "group": "色差",
+    "detail": "局部 CA (area) 相对于中心至选区距离的百分比，区别于整幅加权值。",
+    "short": "局部色差面积占比"
+  },
+  "cacross": {
+    "name": "交点色差",
+    "unit": "px",
+    "group": "色差",
+    "detail": "Imatest 在边缘交点法下报告的 CA (crossing)。",
+    "short": "交点色差"
+  },
+  "cacrosspct": {
+    "name": "交点色差占比",
+    "unit": "%",
+    "group": "色差",
+    "detail": "交点色差相对于中心至该选区距离的百分比。",
+    "short": "交点色差占比"
+  },
+  "carg": {
+    "name": "R−G 相对偏移",
+    "unit": "%",
+    "group": "色差",
+    "detail": "红通道相对绿通道的偏移，保留 RGB 斜边图的百分比与方向。",
+    "short": "R−G 相对偏移"
+  },
+  "cabg": {
+    "name": "B−G 相对偏移",
+    "unit": "%",
+    "group": "色差",
+    "detail": "蓝通道相对绿通道的偏移，保留 RGB 斜边图的百分比与方向。",
+    "short": "B−G 相对偏移"
+  },
+  "cargpx": {
+    "name": "R−G 径向偏移",
+    "unit": "px",
+    "group": "色差",
+    "detail": "红通道相对绿通道的径向偏移，沿用图中 radial 的符号。",
+    "short": "R−G 径向偏移"
+  },
+  "cabgpx": {
+    "name": "B−G 径向偏移",
+    "unit": "px",
+    "group": "色差",
+    "detail": "蓝通道相对绿通道的径向偏移，沿用图中 radial 的符号。",
+    "short": "B−G 径向偏移"
+  },
+  "cargx": {
+    "name": "R−G 水平偏移",
+    "unit": "px",
+    "group": "色差",
+    "detail": "红通道相对绿通道的水平偏移，取自 x-pixel shift。",
+    "short": "R−G 水平偏移"
+  },
+  "cabgx": {
+    "name": "B−G 水平偏移",
+    "unit": "px",
+    "group": "色差",
+    "detail": "蓝通道相对绿通道的水平偏移，取自 x-pixel shift。",
+    "short": "B−G 水平偏移"
   }
 }

@@ -596,3 +596,71 @@ test('Ronin 4D readout retains expansion setting and frame rate', () => {
     assert.equal(x.at, t)
   }
 })
+test('BURANO shows in-camera and post noise reduction independently, with sources on every point', () => {
+  const run = selectRun(
+    items.find((r) => r.id === 'sony-cinealta-b')!,
+    'BV1p34y1K78x-1',
+  )
+  const axes = sweeps(byMetric(run, 'snr2'))
+  const camera = axes.find((x) => x.axis === '机内降噪')!
+  assert.deepEqual(
+    camera.ticks.map((t) => t[1]),
+    ['关', '低', '中', '高'],
+  )
+  assert.deepEqual(
+    camera.list.map((l) => l.points.map((p) => p.test.at)),
+    [
+      [792, 838, 834, 831],
+      [910, 910, 910],
+    ],
+  )
+  assert.deepEqual(
+    camera.list[0].points.map((p) => p.test.values.snr2),
+    [12.4, 12.4, 12.9, 13.1],
+  )
+  const post = axes.find((x) => x.axis === '后期降噪数值')!
+  assert.deepEqual(
+    post.list.map((l) => l.points.map((p) => p.test.values.snr2)),
+    [[12.4, 14.3, 14.9]],
+  )
+})
+test('Laowa charts reused in the X-TRACT episode reference their originals without becoming fresh tests', () => {
+  for (const [id, sec, count] of [
+    ['laowa-24-t14-periprobe', 377, 55],
+    ['laowa-24-t8-pro2be', 380, 60],
+  ] as const) {
+    const d = items.find((i) => i.id === id)!
+    const cited = selectRun(d, 'BV1nNoxYREai-1')
+    assert.ok(cited.tests.every((t) => t.originalSource?.bvid === 'BV1oh4y1C7rA'))
+    const grid = cited.tests.find((t) => t.roi)!
+    assert.equal(grid.original?.at, sec)
+    assert.equal(grid.roi!.filter((n) => n !== null).length, count)
+    assert.equal(grid.date, '2023-07-21')
+    const bar = byMetric(cited, 'rescenter')[0]
+    assert.equal(bar.date, '2023-07-23')
+    assert.equal(bar.measuredOn, undefined)
+    assert.equal(cited.date, '2025-03-26')
+    assert.ok(selectRun(d, 'latest').tests.every((t) => t.source.bvid === 'BV1oh4y1C7rA'))
+  }
+})
+test('ATHENA keeps both centre charts and separates local and whole-frame CA', () => {
+  const d = items.find((i) => i.id === 'nisi-athena-50')!
+  const r = selectRun(d, 'BV14k4y1g7dn-1')
+  assert.deepEqual(
+    byMetric(r, 'rescenter')
+      .filter((t) => t.label === 'T5.6')
+      .map((t) => t.values.rescenter)
+      .sort(),
+    [1787, 1803],
+  )
+  assert.equal(byMetric(r, 'caarea')[0].values.caarea, 0.038)
+  assert.equal(byMetric(r, 'caareapx')[0].values.caareapx, 0.167)
+  assert.equal(byMetric(r, 'cabgx')[0].at, 560)
+})
+test('GFX100 II uses corrected timings and keeps its alternate subtitle with a source', () => {
+  const d = items.find((i) => i.id === 'fuji-gfx-100-ii')!
+  const readout = byMetric(selectRun(d, 'BV1cj411x7hK-1'), 'readout')
+  assert.equal(readout.find((t) => t.at === 576)?.values.readout, 26.47)
+  assert.equal(readout.find((t) => t.at === 513)?.values.readout, 28.28)
+  assert.match(readout.find((t) => t.at === 513)!.note!, /28\.25/)
+})

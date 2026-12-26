@@ -1,0 +1,595 @@
+{
+  "bvid": "BV1cj411x7hK",
+  "title": "平民级ALEXA65？富士GFX 100II动态影像详解",
+  "date": "2023-10-11",
+  "duration": 1348.265,
+  "category": "camera",
+  "devices": [
+    {
+      "id": "fuji-gfx-100-ii",
+      "brand": "FUJIFILM",
+      "model": "GFX100 II",
+      "type": "中画幅无反相机",
+      "cover": 171,
+      "summary": "GF 画幅 4K 的读出时间为 14.93 ms，启用 F-Log2 动态范围优先后为 26.47 ms。ISO 800 下开启该功能，降噪从 −4 调至 +4，SNR=2 从 12.1 档变为 15.1 档。",
+      "measurements": [
+        {
+          "at": 510,
+          "label": "5.8K CINE 2.35",
+          "values": {
+            "readout": 26.05
+          },
+          "conditions": {
+            "画幅": "GF"
+          },
+          "note": "读出时间按片中勘误后的画面记录。"
+        },
+        {
+          "at": 513,
+          "label": "5.4K 17:9",
+          "values": {
+            "readout": 28.28
+          },
+          "conditions": {
+            "画幅": "Premista"
+          },
+          "note": "片中结果卡为 28.28 ms，同秒勘误字幕为 28.25 ms。两者相差 0.03 ms，主值取结果卡。"
+        },
+        {
+          "at": 519,
+          "label": "4.8K 3:2",
+          "values": {
+            "readout": 27.95
+          },
+          "conditions": {
+            "画幅": "35mm"
+          },
+          "note": "读出时间按片中勘误后的画面记录。"
+        },
+        {
+          "at": 531,
+          "label": "8K",
+          "values": {
+            "readout": 31.92
+          },
+          "conditions": {
+            "画幅": "GF"
+          },
+          "note": "读出时间按片中勘误后的画面记录。"
+        },
+        {
+          "at": 563,
+          "label": "4K",
+          "values": {
+            "readout": 14.93
+          },
+          "conditions": {
+            "画幅": "GF",
+            "F-Log2 动态范围优先": "关"
+          },
+          "note": "读出时间按片中勘误后的画面记录。"
+        },
+        {
+          "at": 576,
+          "label": "4K",
+          "values": {
+            "readout": 26.47
+          },
+          "conditions": {
+            "画幅": "GF",
+            "F-Log2 动态范围优先": "开"
+          },
+          "note": "读出时间按片中勘误后的画面记录。"
+        },
+        {
+          "at": 633,
+          "label": "8K",
+          "values": {
+            "mtf50": 3136,
+            "mtf20res": 3821
+          },
+          "conditions": {
+            "画幅": "35mm",
+            "分析文件": "8192 × 4320",
+            "焦距": "70 mm",
+            "标板": "ISO 12233:2017 eSFR"
+          },
+          "note": "Imatest 只选取中心四个测点。图上的加权值仅代表这四个点，不能与整幅图加权均值直接比较。",
+          "roi": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            3204,
+            3095,
+            3124,
+            3121,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "measuredOn": "2023-10-05"
+        },
+        {
+          "at": 640,
+          "label": "4K 25p",
+          "values": {
+            "mtf50": 2121,
+            "mtf20res": 2763
+          },
+          "conditions": {
+            "画幅": "GF",
+            "分析文件": "3840 × 2160",
+            "焦距": "70 mm",
+            "标板": "ISO 12233:2017 eSFR",
+            "F-Log2 动态范围优先": "开"
+          },
+          "note": "Imatest 只选取中心四个测点。图上的加权值仅代表这四个点，不能与整幅图加权均值直接比较。",
+          "roi": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            2405,
+            1842,
+            1885,
+            2352,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "measuredOn": "2023-10-05"
+        },
+        {
+          "at": 770,
+          "label": "4K 25p",
+          "values": {
+            "mtf50": 2132,
+            "mtf20res": 2671
+          },
+          "conditions": {
+            "画幅": "GF",
+            "分析文件": "3840 × 2160",
+            "焦距": "70 mm",
+            "标板": "ISO 12233:2017 eSFR",
+            "F-Log2 动态范围优先": "开",
+            "降噪": "-4",
+            "基准 ISO": "800",
+            "编码": "ProRes 422 HQ"
+          },
+          "note": "Imatest 只选取中心四个测点。图上的加权值仅代表这四个点，不能与整幅图加权均值直接比较。",
+          "roi": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            2407,
+            1834,
+            1862,
+            2424,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "measuredOn": "2023-10-05"
+        },
+        {
+          "at": 773,
+          "label": "4K 25p",
+          "values": {
+            "mtf50": 2114,
+            "mtf20res": 2628
+          },
+          "conditions": {
+            "画幅": "GF",
+            "分析文件": "3840 × 2160",
+            "焦距": "70 mm",
+            "标板": "ISO 12233:2017 eSFR",
+            "F-Log2 动态范围优先": "开",
+            "降噪": "+4",
+            "基准 ISO": "800",
+            "编码": "ProRes 422 HQ"
+          },
+          "note": "Imatest 只选取中心四个测点。图上的加权值仅代表这四个点，不能与整幅图加权均值直接比较。",
+          "roi": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            2410,
+            1824,
+            1881,
+            2343,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "measuredOn": "2023-10-05"
+        },
+        {
+          "at": 720,
+          "label": "4K 25p ProRes 422 HQ",
+          "values": {
+            "snr2": 12.4,
+            "snr1": 14,
+            "slope": 16.5,
+            "drhigh": 6.11,
+            "drmedhigh": 11.1
+          },
+          "conditions": {
+            "画幅": "GF",
+            "基准 ISO": "800",
+            "F-Log2 动态范围优先": "关",
+            "分析文件": "3840 × 2160"
+          },
+          "measuredOn": "2023-09-23"
+        },
+        {
+          "at": 750,
+          "label": "4K 25p ProRes 422 HQ",
+          "values": {
+            "snr2": 12.1,
+            "snr1": 13.7,
+            "slope": 16.3,
+            "drhigh": 5.28,
+            "drmedhigh": 10.2
+          },
+          "conditions": {
+            "画幅": "GF",
+            "基准 ISO": "800",
+            "F-Log2 动态范围优先": "开",
+            "分析文件": "3840 × 2160",
+            "降噪": "-4"
+          },
+          "measuredOn": "2023-09-23"
+        },
+        {
+          "at": 759,
+          "label": "4K 25p ProRes 422 HQ",
+          "values": {
+            "snr2": 15.1,
+            "snr1": 16.3,
+            "slope": 16.7,
+            "drhigh": 12.3,
+            "drmedhigh": 13.8
+          },
+          "conditions": {
+            "画幅": "GF",
+            "基准 ISO": "800",
+            "F-Log2 动态范围优先": "开",
+            "分析文件": "3840 × 2160",
+            "降噪": "+4"
+          },
+          "measuredOn": "2023-09-23"
+        },
+        {
+          "at": 848,
+          "label": "4K 25p ProRes 422 HQ",
+          "values": {
+            "snr2": 13.5,
+            "snr1": 14.6,
+            "slope": 16.1,
+            "drhigh": 7.71,
+            "drmedhigh": 11.4
+          },
+          "conditions": {
+            "画幅": "GF",
+            "基准 ISO": "2500",
+            "F-Log2 动态范围优先": "开",
+            "分析文件": "3840 × 2160",
+            "降噪": "0"
+          },
+          "note": "降噪档位由后续字幕补充。",
+          "measuredOn": "2023-09-23",
+          "noteAt": 851
+        },
+        {
+          "at": 883,
+          "label": "4K 人像过曝",
+          "values": {
+            "pullplus": 5
+          },
+          "conditions": {
+            "画幅": "GF",
+            "F-Log2 动态范围优先": "关",
+            "判据": "皮肤细节"
+          },
+          "kind": "subtitle"
+        },
+        {
+          "at": 904,
+          "label": "4K 人像过曝",
+          "values": {
+            "pullplus": 5
+          },
+          "conditions": {
+            "画幅": "GF",
+            "F-Log2 动态范围优先": "开",
+            "判据": "皮肤细节"
+          },
+          "kind": "subtitle"
+        },
+        {
+          "at": 987,
+          "label": "4K 25p 人像高感",
+          "values": {
+            "usableiso": 3200
+          },
+          "conditions": {
+            "画幅": "GF",
+            "降噪": "-4"
+          },
+          "note": "作者给出约 ISO 3200 或 6400 两种判断，主值取较保守的 3200。",
+          "kind": "voice"
+        },
+        {
+          "at": 993,
+          "label": "4K 25p 人像高感",
+          "values": {
+            "usableiso": 12800
+          },
+          "conditions": {
+            "画幅": "GF",
+            "降噪": "0"
+          },
+          "note": "作者认为降噪归零时 ISO 12800 的效果仍可接受。",
+          "kind": "voice"
+        }
+      ],
+      "notes": [
+        {
+          "at": 572,
+          "text": "本段验证 F-Log2 动态范围优先对读出时间的影响。"
+        },
+        {
+          "at": 580,
+          "text": "录制 50 帧时，此开关不可用。"
+        },
+        {
+          "at": 639,
+          "text": "GF 无裁切 4K 的左右测点明显低于上下测点。"
+        },
+        {
+          "at": 657,
+          "text": "作者据此推测无裁切 4K 结合跳采与超采，未提供芯片内部读出流程。"
+        },
+        {
+          "at": 774,
+          "text": "降噪从 −4 到 +4，中心分辨率变化很小。"
+        },
+        {
+          "at": 845,
+          "text": "作者在逐档观察噪声后指出第二个基准感光度在 ISO 2500。"
+        },
+        {
+          "at": 877,
+          "text": "按人物右侧面颊反射式测光确定 0 EV。"
+        },
+        {
+          "at": 890,
+          "text": "过曝 +6 EV，皮肤出现明显白切。"
+        },
+        {
+          "at": 907,
+          "text": "开启动态范围优先后，+6 EV 仍无法恢复皮肤细节。"
+        },
+        {
+          "at": 923,
+          "text": "欠曝 −2 EV 时开启动态范围优先，作者认为暗部噪声优于默认设置。"
+        },
+        {
+          "at": 973,
+          "text": "默认降噪下观察头发细节与涂抹。"
+        }
+      ],
+      "aliases": [
+        "富士",
+        "GFX 100II",
+        "GFX 100 II"
+      ],
+      "summaryAt": [
+        563,
+        576,
+        750,
+        759
+      ],
+      "category": "camera"
+    }
+  ]
+}

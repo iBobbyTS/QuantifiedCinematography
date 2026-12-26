@@ -207,7 +207,7 @@ export function verifyOriginal(
   t: Measurement,
   deviceId: string,
   source: Video,
-  date: string,
+  measuredOn: string | undefined,
   byBV: ReadonlyMap<string, Video>,
 ) {
   if (!t.original) return
@@ -215,22 +215,28 @@ export function verifyOriginal(
   const v = byBV.get(bvid)
   if (!v || bvid === source.bvid || v.date > source.date)
     throw Error('同图引用需要指定已收录且不晚于本片的原片')
-  const found = v.devices.some(
-    (d) =>
-      d.id === deviceId &&
-      d.measurements.some(
-        (m) =>
-          m.at === at &&
-          !m.original &&
-          conditionId(m) === conditionId(t) &&
-          (m.measuredOn ?? d.measuredOn ?? v.date) === date &&
-          Object.entries(t.values).every(([k, n]) => m.values[k] === n) &&
-          (!t.roi ||
-            (regionUnit(t) === regionUnit(m) && t.roi.every((n, j) => n === null || n === m.roi?.[j]))),
-      ),
-  )
-  if (!found) throw Error('同图引用与原图的秒数、器材、条件、日期或读数不一致：' + bvid + ' @ ' + at)
-  return v
+  // Resolve the date from the referenced frame. A release date is not evidence
+  // that a measurement was made that day, even if the quoting video is later.
+  const dates = new Set<string | undefined>()
+  for (const device of v.devices) {
+    if (device.id !== deviceId) continue
+    for (const m of device.measurements) {
+      if (m.at !== at || m.original || conditionId(m) !== conditionId(t)) continue
+      const actual = m.measuredOn ?? device.measuredOn
+      if (measuredOn && measuredOn !== (actual ?? v.date)) continue
+      if (!Object.entries(t.values).every(([k, n]) => m.values[k] === n)) continue
+      if (
+        t.roi &&
+        (regionUnit(t) !== regionUnit(m) || !t.roi.every((n, j) => n === null || n === m.roi?.[j]))
+      )
+        continue
+      dates.add(actual)
+    }
+  }
+  if (!dates.size)
+    throw Error('同图引用与原图的秒数、器材、条件、日期或读数不一致：' + bvid + ' @ ' + at)
+  if (dates.size > 1) throw Error('该秒对应多次测量，请填写原图实测日')
+  return { source: v, measuredOn: [...dates][0] }
 }
 
 export function catalog(videos: Video[]): Item[] {
@@ -240,17 +246,21 @@ export function catalog(videos: Video[]): Item[] {
     for (const { measurements, notes, ...device } of source.devices) {
       const key = source.bvid + '-' + device.batch
       const date = device.measuredOn ?? source.date
-      const tests = measurements.map((t) => ({
-        ...t,
-        source,
-        date: t.measuredOn ?? date,
-        originalSource: verifyOriginal(t, device.id, source, t.measuredOn ?? date, byBV),
-        measuredOn: t.measuredOn ?? device.measuredOn,
-        batch: device.batch,
-        reprint: device.reprint,
-        runKey: key,
-        batchName: device.batchName,
-      }))
+      const tests = measurements.map((t) => {
+        const original = verifyOriginal(t, device.id, source, t.measuredOn ?? device.measuredOn, byBV)
+        const measuredOn = original ? original.measuredOn : (t.measuredOn ?? device.measuredOn)
+        return {
+          ...t,
+          source,
+          date: measuredOn ?? original?.source.date ?? date,
+          originalSource: original?.source,
+          measuredOn,
+          batch: device.batch,
+          reprint: device.reprint,
+          runKey: key,
+          batchName: device.batchName,
+        }
+      })
       const remarks = notes.map((n) => ({ ...n, source }))
       const list = perId.get(device.id) ?? []
       if (list.length && (list[0].category !== device.category || title(list[0]) !== title(device)))
