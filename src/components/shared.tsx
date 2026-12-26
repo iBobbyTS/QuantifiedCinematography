@@ -211,12 +211,23 @@ export function CompareButton({
     </button>
   )
 }
-export function Card({ item, selection, index }: { item: Item; selection: Selection; index: number }) {
+export function Card({
+  item,
+  selection,
+  index,
+  metric,
+}: {
+  item: Item
+  selection: Selection
+  index: number
+  metric?: string
+}) {
+  const href = '#/device/' + item.id + (metric ? '?metric=' + encodeURIComponent(metric) : '')
   const Icon = icons[item.category]
   return (
     <article className="card">
       <div className="card-thumb">
-        <a href={'#/device/' + item.id} tabIndex={-1}>
+        <a href={href} tabIndex={-1}>
           <Photo item={item} lazy={index > 7} />
         </a>
         {item.runs.length > 1 && (
@@ -236,11 +247,11 @@ export function Card({ item, selection, index }: { item: Item; selection: Select
           <time>{item.reprint ? '历史汇总' : item.date.replaceAll('-', '.')}</time>
         </div>
         <h3>
-          <a href={'#/device/' + item.id}>{title(item)}</a>
+          <a href={href}>{title(item)}</a>
         </h3>
         <div className="metrics">
           {!item.tests.some((t) => Object.keys(t.values).length) && (
-            <a href={'#/device/' + item.id}>画面分布 · {valueCount(item)} 个测点</a>
+            <a href={href}>画面分布 · {valueCount(item)} 个测点</a>
           )}
           {highlights(item).map((x) => (
             <MetaValue key={x.id} latest={item.key} {...x} />

@@ -297,7 +297,7 @@ export function Library({
         >
           {result.map((item, i) => (
             <div key={item.id}>
-              <Card item={item} selection={selection} index={i} />
+              <Card item={item} selection={selection} index={i} metric={metric} />
               {metric && (
                 <div className="filtered-value">
                   <MetaValue id={metric} latest={item.key} test={byMetric(item, metric)[0]} />

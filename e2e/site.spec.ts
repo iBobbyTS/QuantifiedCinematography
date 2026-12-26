@@ -268,3 +268,52 @@ test('reposted iPhone chart and original episode have separate links in bars and
   await expect(ref.first()).toBeVisible()
   await expect(page.locator('.table-source').first()).toHaveAttribute('href', /BV1CHmGYPE7C\/\?t=1284$/)
 })
+
+test('copied report URL opens a precise series point, filters and table across reloads', async ({
+  page,
+  context,
+}) => {
+  test.setTimeout(90000)
+  await context.grantPermissions(['clipboard-read', 'clipboard-write'])
+  await page.goto('/#/device/dji-mavic-4-pro/BV1BcEFztEsS-1?metric=snr2')
+  const lens = page.locator('.data-filters').getByRole('combobox', { name: '镜头' })
+  const fps = page.locator('.data-filters').getByRole('combobox', { name: '帧率' })
+  await lens.selectOption('1×')
+  await fps.selectOption('100p')
+  await page.getByLabel('曲线测点', { exact: true }).selectOption({ label: 'ISO 2000' })
+  const result = page.locator('.series-value')
+  await expect(result).toContainText('9.9')
+  await expect(result).toHaveAttribute('href', /BV1BcEFztEsS\/\?t=594$/)
+  await page.getByRole('button', { name: '复制页面链接' }).click()
+  const link = await page.evaluate(() => navigator.clipboard.readText())
+  expect(link).toBe(page.url())
+  await page.goto('/#/videos')
+  await page.goto(link)
+  await expect(lens).toHaveValue('1×')
+  await expect(fps).toHaveValue('100p')
+  await expect(result).toContainText('9.9')
+  await expect(page.locator('.plot')).toHaveCount(8)
+  await page.getByRole('button', { name: '数据表', exact: true }).click()
+  await page.reload()
+  await expect(page.locator('tbody tr')).toHaveCount(8)
+  await expect(page.locator('tbody tr').nth(5)).toContainText('9.9')
+  await page.getByRole('button', { name: '清除条件' }).click()
+  expect(page.url()).not.toContain('f.')
+  await page.goBack()
+  await expect(page).toHaveURL(/#\/videos$/)
+})
+
+test('grid link identifies the condition and exact cell, and ignores unsupported fields', async ({
+  page,
+}) => {
+  await page.goto('/#/device/dji-mavic-4-pro?metric=nonexistent&f.bad=bad&cell=0&map=bad')
+  await expect(page.locator('h1')).toContainText('DJI Mavic 4 Pro')
+  const map = page.locator('.map')
+  await map.getByRole('button', { name: '1× · 4K 慢动作', exact: true }).click()
+  await map.getByRole('button', { name: /第1行第5列/ }).click()
+  await expect(map.locator('.region-cross a')).toHaveCount(3)
+  await page.reload()
+  await expect(map.locator('.region h3')).toContainText('第 1 行，第 5 列')
+  await expect(map.locator('.region-cross a').first()).toContainText('863')
+  await expect(map.locator('.region-cross a').first()).toHaveAttribute('href', /t=1186$/)
+})

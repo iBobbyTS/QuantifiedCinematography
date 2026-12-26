@@ -438,3 +438,29 @@ test('lighting charts retain zero, gaps and discrepancies between graphics and v
     assert.ok(Math.abs(sum / 8 - row.values.ra) < 0.101)
   }
 })
+
+import { reportView } from '../src/reportView.ts'
+test('report filters use round-trippable names and reset only when changing metric groups', () => {
+  let url = '#/device/one'
+  const view = () =>
+    reportView(url, (s) => {
+      url = s
+    })
+  view().update({
+    metric: 'snr2',
+    'f.镜头': '1×',
+    'f.编码': 'H.265 / 4:2:2',
+    line: '1/60 s',
+    point: 'ISO 400',
+    map: 'T2.8',
+    cell: '7',
+  })
+  assert.equal(view().params.get('f.编码'), 'H.265 / 4:2:2')
+  view().update({ 'f.镜头': '2.5×' }, 'plot')
+  assert.equal(view().params.get('f.镜头'), '2.5×')
+  assert.equal(view().params.get('point'), null)
+  view().update({ metric: 'readout' }, 'filters')
+  assert.equal(view().params.get('f.镜头'), null)
+  assert.equal(view().params.get('map'), 'T2.8')
+  assert.equal(view().params.get('cell'), '7')
+})

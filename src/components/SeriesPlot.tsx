@@ -1,3 +1,4 @@
+import type { ReportView } from '../reportView'
 import { useState } from 'react'
 import type { Test } from '../schema'
 import { condition, sourceURL, timestamp } from '../library'
@@ -6,17 +7,31 @@ import { formatValue, metrics } from '../metrics'
 import { ArrowUpRight } from 'lucide-react'
 import { Source } from './shared'
 
-export function SeriesPlot({ rows, metric }: { rows: Test[]; metric: string }) {
+export function SeriesPlot({ rows, metric, view }: { rows: Test[]; metric: string; view: ReportView }) {
   const all = sweeps(rows)
-  const [axis, choose] = useState(0)
-  const [active, setActive] = useState(0)
-  const [spot, pick] = useState(0)
-  const [focus, only] = useState(false)
-  const graph = all[axis] ?? all[0]
+  const axis = Math.max(
+    0,
+    all.findIndex((g) => g.axis === view.params.get('axis')),
+  )
+  const [peek, preview] = useState<[number, number] | null>(null)
+  const graph = all[axis]
   if (!graph) return null
   const { ticks, list } = graph
-  const line = list[active] ?? list[0]
-  const point = line.points[spot] ?? line.points[0]
+  const lineId = (s: (typeof list)[number]) =>
+    [s.points[0].test.runKey, s.points[0].test.date, s.caption].join(' ')
+  const focus = view.params.get('solo') === '1' && list.length > 1
+  const active = Math.max(
+    0,
+    list.findIndex((s) => lineId(s) === view.params.get('line')),
+  )
+  const line = list[peek?.[0] ?? active] ?? list[active]
+  const point =
+    (peek ? line.points[peek[1]] : line.points.find((p) => p.label === view.params.get('point'))) ??
+    line.points[0]
+  function select(id: number, spot: number) {
+    preview(null)
+    view.update({ axis: graph.axis, line: lineId(list[id]), point: list[id].points[spot].label })
+  }
   const value = (p: typeof point) => p.test.values[metric]
   const visible = focus ? [line] : list
   const nums = visible.flatMap((x) => x.points.map(value))
@@ -44,9 +59,8 @@ export function SeriesPlot({ rows, metric }: { rows: Test[]; metric: string }) {
             value={axis}
             aria-label="横轴"
             onChange={(e) => {
-              choose(+e.target.value)
-              setActive(0)
-              pick(0)
+              preview(null)
+              view.update({ axis: all[+e.target.value].axis }, 'line')
             }}
           >
             {all.map(({ axis }, i) => (
@@ -58,13 +72,19 @@ export function SeriesPlot({ rows, metric }: { rows: Test[]; metric: string }) {
         )}
         {list.length > 1 && (
           <label className="check">
-            <input type="checkbox" checked={focus} onChange={(e) => only(e.target.checked)} />
+            <input
+              type="checkbox"
+              checked={focus}
+              onChange={(e) => view.update({ solo: e.target.checked ? '1' : undefined })}
+            />
             仅看选中曲线
           </label>
         )}
       </div>
       <div
         className="series-svg"
+        onMouseLeave={() => preview(null)}
+        onBlur={() => preview(null)}
         tabIndex={0}
         role="region"
         aria-label={m.name + ' · ' + graph.axis + ' 曲线'}
@@ -120,12 +140,10 @@ export function SeriesPlot({ rows, metric }: { rows: Test[]; metric: string }) {
                       rel="noopener noreferrer"
                       target="_blank"
                       onMouseEnter={() => {
-                        setActive(id)
-                        pick(j)
+                        preview([id, j])
                       }}
                       onFocus={() => {
-                        setActive(id)
-                        pick(j)
+                        preview([id, j])
                       }}
                     >
                       <title>{hint}</title>
@@ -148,10 +166,7 @@ export function SeriesPlot({ rows, metric }: { rows: Test[]; metric: string }) {
         <select
           aria-label="曲线条件"
           value={list.indexOf(line)}
-          onChange={(e) => {
-            setActive(+e.target.value)
-            pick(0)
-          }}
+          onChange={(e) => select(+e.target.value, 0)}
           style={{ borderLeft: '4px solid ' + colors[list.indexOf(line) % colors.length] }}
         >
           {list.map((s, i) => (
@@ -163,7 +178,7 @@ export function SeriesPlot({ rows, metric }: { rows: Test[]; metric: string }) {
         <select
           aria-label="曲线测点"
           value={line.points.indexOf(point)}
-          onChange={(e) => pick(+e.target.value)}
+          onChange={(e) => select(list.indexOf(line), +e.target.value)}
         >
           {line.points.map((p, i) => (
             <option key={i} value={i}>

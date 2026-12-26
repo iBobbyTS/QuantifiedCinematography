@@ -17,6 +17,7 @@ import type { Video } from './schema'
 import { catalog, combine, title, channel, csv } from './library'
 import { Card, Modal, download } from './components/shared'
 import { Library, clean } from './components/Library'
+import { reportView } from './reportView'
 import { Report } from './components/Report'
 import { Compare, CompareTray, Picker } from './components/Compare'
 import { Videos } from './components/Videos'
@@ -65,7 +66,8 @@ function localWith(shared: Video[]) {
 }
 function App() {
   const [hash, navigate] = useState(location.hash)
-  const [page = '', id, runKey = ''] = hash.replace(/^#\/?/, '').split('/')
+  const [path] = hash.split('?')
+  const [page = '', id, runKey = ''] = path.replace(/^#\/?/, '').split('/')
   const [info, setInfo] = useState(false)
   const [search, open] = useState(false)
   const [prefs, configure] = useState<Shared>({ entries: [], enabled: false })
@@ -145,7 +147,7 @@ function App() {
             >
           )[page] ?? '影像器材实测库')) + ' · Quantified Cinematography'
     window.scrollTo(0, 0)
-  }, [hash])
+  }, [path, item?.model, item?.brand])
   function restore(records: Video[]) {
     catalog(combine([...videos, ...records]))
     if (records.some((v) => !v.devices.length || v.devices.some((d) => d.cover !== undefined)))
@@ -270,6 +272,10 @@ function App() {
             key={item.id}
             item={item}
             runKey={runKey}
+            view={reportView(hash, (updated) => {
+              history.replaceState(history.state, '', updated)
+              navigate(updated)
+            })}
             selection={actions}
             saved={saved.includes(id)}
             mark={() => {

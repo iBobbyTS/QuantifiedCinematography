@@ -1,3 +1,4 @@
+import type { ReportView } from '../reportView'
 import { ResolutionMap } from './ResolutionMap'
 import { SeriesPlot } from './SeriesPlot'
 import { useState } from 'react'
@@ -158,18 +159,19 @@ function DataTable({ run, ids }: { run: Run; ids: string[] }) {
 }
 function Results({
   run,
+  view,
   metric,
   keys,
   table,
 }: {
   run: Run
+  view: ReportView
   metric: string
   keys: string[]
   table: boolean
 }) {
   const ids = table ? keys : [metric]
   const source = run.tests.filter((t) => ids.some((k) => Object.hasOwn(t.values, k)))
-  const [filter, set] = useState<Record<string, string>>({})
   const names = [...new Set(source.flatMap((t) => Object.keys(t.conditions ?? {})))]
   const options = names
     .map((name) => ({
@@ -179,6 +181,12 @@ function Results({
       ],
     }))
     .filter((f) => f.values.length > 1)
+  const filter = Object.fromEntries(
+    options.flatMap(({ name, values }) => {
+      const v = view.params.get('f.' + name)
+      return v && values.includes(v) ? [[name, v]] : []
+    }),
+  )
   const rows = source.filter((t) =>
     Object.entries(filter).every(([k, v]) => !v || t.conditions?.[k] === v),
   )
@@ -192,8 +200,8 @@ function Results({
             <label key={name}>
               {name}
               <select
-                value={filter[name] ?? ''}
-                onChange={(e) => set({ ...filter, [name]: e.target.value })}
+                value={Object.hasOwn(filter, name) ? filter[name] : ''}
+                onChange={(e) => view.update({ ['f.' + name]: e.target.value }, 'plot')}
               >
                 <option value="">全部</option>
                 {values.map((v) => (
@@ -205,7 +213,7 @@ function Results({
             </label>
           ))}
           {enabled && (
-            <button className="link" onClick={() => set({})}>
+            <button className="link" onClick={() => view.update({}, 'filters')}>
               清除条件
             </button>
           )}
@@ -217,20 +225,26 @@ function Results({
         <DataTable run={{ ...run, tests: rows }} ids={shown} />
       ) : (
         <>
-          <SeriesPlot key={JSON.stringify(filter)} rows={rows} metric={metric} />
+          <SeriesPlot key={JSON.stringify(filter)} rows={rows} metric={metric} view={view} />
           <Bars rows={rows} metric={metric} />
         </>
       )}
     </>
   )
 }
-function ReportData({ run }: { run: Run }) {
+function ReportData({ run, view }: { run: Run; view: ReportView }) {
   const ids = metricIds(run)
   const groups = [...new Set(ids.map((k) => metrics[k].group))]
-  const [chosen, change] = useState(ids[0])
-  const [table, showTable] = useState(false)
+  const chosen = view.params.get('metric') ?? ''
+  const table = view.params.get('view') === 'table'
+  const change = (key: string) => {
+    if (key !== metric) view.update({ metric: key }, 'filters')
+  }
+  const showTable = (yes: boolean) => {
+    if (yes !== table) view.update({ view: yes ? 'table' : undefined, metric }, 'plot')
+  }
   const metric = ids.includes(chosen) ? chosen : ids[0]
-  if (!metric) return <ResolutionMap run={run} />
+  if (!metric) return <ResolutionMap run={run} view={view} />
   const m = metrics[metric]
   const keys = ids.filter((k) => metrics[k].group === m.group)
   return (
@@ -284,21 +298,30 @@ function ReportData({ run }: { run: Run }) {
             <span>{m.detail}</span>
           </div>
         )}
-        <Results run={run} keys={keys} metric={metric} table={table} key={table ? m.group : metric} />
+        <Results
+          view={view}
+          run={run}
+          keys={keys}
+          metric={metric}
+          table={table}
+          key={table ? m.group : metric}
+        />
       </section>
-      {run.tests.some((t) => t.roi) && <ResolutionMap run={run} />}
+      {run.tests.some((t) => t.roi) && <ResolutionMap run={run} view={view} />}
     </>
   )
 }
 export function Report({
   item,
   runKey,
+  view,
   selection,
   saved,
   mark,
 }: {
   item: Item
   runKey: string
+  view: ReportView
   selection: Selection
   saved: boolean
   mark: () => void
@@ -308,7 +331,12 @@ export function Report({
   const [expanded, expand] = useState(false)
   const [copyError, fail] = useState(false)
   const go = (s: string) => {
-    location.hash = '/device/' + item.id + (s ? '/' + s : '')
+    const target = selectRun(item, s)
+    const key = view.params.get('metric')
+    const next = new URLSearchParams()
+    if (key && metricIds(target).includes(key)) next.set('metric', key)
+    if (view.params.get('view') === 'table') next.set('view', 'table')
+    location.hash = '/device/' + item.id + (s ? '/' + s : '') + (next.size ? '?' + next.toString() : '')
   }
   const sources = run === item ? item.runs : [run]
   const primary = run === item ? item.runs.find((r) => r.key === item.key)! : run
@@ -317,6 +345,7 @@ export function Report({
   async function share() {
     try {
       await navigator.clipboard.writeText(location.href)
+      fail(false)
       setCopied(true)
       setTimeout(() => setCopied(false), 2000)
     } catch {
@@ -415,7 +444,7 @@ export function Report({
         {run.tests.some((t) => t.reprint) &&
           ' 标为“历史汇总”的数据来自片中引用的表格，发布日期不代表复测日期。'}
       </p>
-      <ReportData key={item.id + runKey} run={run} />
+      <ReportData key={item.id + runKey} run={run} view={view} />
       <div className="supplement">
         {run.remarks.length > 0 && (
           <section className="panel">

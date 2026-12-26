@@ -1,0 +1,587 @@
+{
+  "bvid": "BV1ei42127FK",
+  "title": "中端电影镜头最强音？蔡司Nano Prime首发评测",
+  "date": "2024-04-18",
+  "duration": 945.706,
+  "category": "lens",
+  "devices": [
+    {
+      "id": "zeiss-nano-prime-18",
+      "brand": "ZEISS",
+      "model": "Nano Prime 18mm T1.5",
+      "type": "E 卡口电影定焦镜头",
+      "cover": 62,
+      "summary": "T1.5 全开时中心 MTF50 为 1307 LW/PH，边缘为 792 LW/PH。中心最高值出现在 T11，达到 2317 LW/PH。",
+      "measurements": [
+        {
+          "at": 274,
+          "label": "T1.5",
+          "values": {
+            "center": 1307,
+            "edge": 792
+          },
+          "conditions": {
+            "标板": "TE-42 LL 2AR 正弦西门子星"
+          }
+        },
+        {
+          "at": 274,
+          "label": "T2",
+          "values": {
+            "center": 1385,
+            "edge": 892
+          },
+          "conditions": {
+            "标板": "TE-42 LL 2AR 正弦西门子星"
+          }
+        },
+        {
+          "at": 274,
+          "label": "T2.8",
+          "values": {
+            "center": 1490,
+            "edge": 1033
+          },
+          "conditions": {
+            "标板": "TE-42 LL 2AR 正弦西门子星"
+          }
+        },
+        {
+          "at": 274,
+          "label": "T4",
+          "values": {
+            "center": 1663,
+            "edge": 1242
+          },
+          "conditions": {
+            "标板": "TE-42 LL 2AR 正弦西门子星"
+          }
+        },
+        {
+          "at": 274,
+          "label": "T5.6",
+          "values": {
+            "center": 1943,
+            "edge": 1338
+          },
+          "conditions": {
+            "标板": "TE-42 LL 2AR 正弦西门子星"
+          }
+        },
+        {
+          "at": 274,
+          "label": "T8",
+          "values": {
+            "center": 2276,
+            "edge": 1207
+          },
+          "conditions": {
+            "标板": "TE-42 LL 2AR 正弦西门子星"
+          }
+        },
+        {
+          "at": 274,
+          "label": "T11",
+          "values": {
+            "center": 2317,
+            "edge": 1099
+          },
+          "conditions": {
+            "标板": "TE-42 LL 2AR 正弦西门子星"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 59,
+          "text": "本期测了套组中除 24 mm 外的五支镜头。"
+        },
+        {
+          "at": 270,
+          "text": "本组分辨率图使用 TE42-LL 2AR 标板。"
+        },
+        {
+          "at": 218,
+          "text": "实景测试卡中展示全开中心。"
+        },
+        {
+          "at": 231,
+          "text": "作者在实景卡上数线对，口述约为 44 至 46。未明确归一化单位，和 MTF50 图分开。"
+        },
+        {
+          "at": 284,
+          "text": "作者指出在边缘存在桶形畸变。"
+        }
+      ],
+      "aliases": [
+        "蔡司",
+        "Nano Primes",
+        "NP 18"
+      ],
+      "summaryAt": [
+        274
+      ],
+      "category": "lens"
+    },
+    {
+      "id": "zeiss-nano-prime-35",
+      "brand": "ZEISS",
+      "model": "Nano Prime 35mm T1.5",
+      "type": "E 卡口电影定焦镜头",
+      "cover": 66,
+      "summary": "T1.5 全开时中心 MTF50 为 2286 LW/PH，边缘为 766 LW/PH。中心最高值出现在 T5.6，达到 2677 LW/PH。",
+      "measurements": [
+        {
+          "at": 394,
+          "label": "T1.5",
+          "values": {
+            "center": 2286,
+            "edge": 766
+          },
+          "conditions": {
+            "标板": "TE-42 LL 2AR 正弦西门子星"
+          }
+        },
+        {
+          "at": 394,
+          "label": "T2",
+          "values": {
+            "center": 2280,
+            "edge": 879
+          },
+          "conditions": {
+            "标板": "TE-42 LL 2AR 正弦西门子星"
+          }
+        },
+        {
+          "at": 394,
+          "label": "T2.8",
+          "values": {
+            "center": 2413,
+            "edge": 1475
+          },
+          "conditions": {
+            "标板": "TE-42 LL 2AR 正弦西门子星"
+          }
+        },
+        {
+          "at": 394,
+          "label": "T4",
+          "values": {
+            "center": 2615,
+            "edge": 1950
+          },
+          "conditions": {
+            "标板": "TE-42 LL 2AR 正弦西门子星"
+          }
+        },
+        {
+          "at": 394,
+          "label": "T5.6",
+          "values": {
+            "center": 2677,
+            "edge": 2059
+          },
+          "conditions": {
+            "标板": "TE-42 LL 2AR 正弦西门子星"
+          }
+        },
+        {
+          "at": 394,
+          "label": "T8",
+          "values": {
+            "center": 2650,
+            "edge": 1999
+          },
+          "conditions": {
+            "标板": "TE-42 LL 2AR 正弦西门子星"
+          }
+        },
+        {
+          "at": 394,
+          "label": "T11",
+          "values": {
+            "center": 2305,
+            "edge": 1704
+          },
+          "conditions": {
+            "标板": "TE-42 LL 2AR 正弦西门子星"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 59,
+          "text": "本期测了套组中除 24 mm 外的五支镜头。"
+        },
+        {
+          "at": 270,
+          "text": "本组分辨率图使用 TE42-LL 2AR 标板。"
+        },
+        {
+          "at": 118,
+          "text": "同屏展示 Supreme Prime 35 和 Nano Prime 35 两支镜头的尺寸差异。"
+        },
+        {
+          "at": 434,
+          "text": "T1.5 状态下与 50 mm 的紫边对照。"
+        },
+        {
+          "at": 802,
+          "text": "35 mm T8 棋盘格拉焦对照。"
+        }
+      ],
+      "aliases": [
+        "蔡司",
+        "Nano Primes",
+        "NP 35"
+      ],
+      "summaryAt": [
+        394
+      ],
+      "category": "lens"
+    },
+    {
+      "id": "zeiss-nano-prime-50",
+      "brand": "ZEISS",
+      "model": "Nano Prime 50mm T1.5",
+      "type": "E 卡口电影定焦镜头",
+      "cover": 70,
+      "summary": "T1.5 全开时中心 MTF50 为 1643 LW/PH，边缘为 962 LW/PH。中心最高值出现在 T5.6，达到 2866 LW/PH。",
+      "measurements": [
+        {
+          "at": 458,
+          "label": "T1.5",
+          "values": {
+            "center": 1643,
+            "edge": 962
+          },
+          "conditions": {
+            "标板": "TE-42 LL 2AR 正弦西门子星"
+          }
+        },
+        {
+          "at": 458,
+          "label": "T2",
+          "values": {
+            "center": 1794,
+            "edge": 1149
+          },
+          "conditions": {
+            "标板": "TE-42 LL 2AR 正弦西门子星"
+          }
+        },
+        {
+          "at": 458,
+          "label": "T2.8",
+          "values": {
+            "center": 2153,
+            "edge": 1349
+          },
+          "conditions": {
+            "标板": "TE-42 LL 2AR 正弦西门子星"
+          }
+        },
+        {
+          "at": 458,
+          "label": "T4",
+          "values": {
+            "center": 2610,
+            "edge": 1467
+          },
+          "conditions": {
+            "标板": "TE-42 LL 2AR 正弦西门子星"
+          }
+        },
+        {
+          "at": 458,
+          "label": "T5.6",
+          "values": {
+            "center": 2866,
+            "edge": 1562
+          },
+          "conditions": {
+            "标板": "TE-42 LL 2AR 正弦西门子星"
+          }
+        },
+        {
+          "at": 458,
+          "label": "T8",
+          "values": {
+            "center": 2662,
+            "edge": 1622
+          },
+          "conditions": {
+            "标板": "TE-42 LL 2AR 正弦西门子星"
+          }
+        },
+        {
+          "at": 458,
+          "label": "T11",
+          "values": {
+            "center": 2293,
+            "edge": 1543
+          },
+          "conditions": {
+            "标板": "TE-42 LL 2AR 正弦西门子星"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 59,
+          "text": "本期测了套组中除 24 mm 外的五支镜头。"
+        },
+        {
+          "at": 270,
+          "text": "本组分辨率图使用 TE42-LL 2AR 标板。"
+        },
+        {
+          "at": 434,
+          "text": "与 35 mm 并排观察 T1.5 处的紫边。"
+        },
+        {
+          "at": 810,
+          "text": "50 mm T8 棋盘格展示拉焦时的画面变化。"
+        }
+      ],
+      "aliases": [
+        "蔡司",
+        "Nano Primes",
+        "NP 50"
+      ],
+      "summaryAt": [
+        458
+      ],
+      "category": "lens"
+    },
+    {
+      "id": "zeiss-nano-prime-75",
+      "brand": "ZEISS",
+      "model": "Nano Prime 75mm T1.5",
+      "type": "E 卡口电影定焦镜头",
+      "cover": 74,
+      "summary": "T1.5 全开时中心 MTF50 为 2285 LW/PH，边缘为 1199 LW/PH。中心最高值出现在 T5.6，达到 2829 LW/PH。",
+      "measurements": [
+        {
+          "at": 486,
+          "label": "T1.5",
+          "values": {
+            "center": 2285,
+            "edge": 1199
+          },
+          "conditions": {
+            "标板": "TE-42 LL 2AR 正弦西门子星"
+          }
+        },
+        {
+          "at": 486,
+          "label": "T2",
+          "values": {
+            "center": 2335,
+            "edge": 1254
+          },
+          "conditions": {
+            "标板": "TE-42 LL 2AR 正弦西门子星"
+          }
+        },
+        {
+          "at": 486,
+          "label": "T2.8",
+          "values": {
+            "center": 2576,
+            "edge": 1892
+          },
+          "conditions": {
+            "标板": "TE-42 LL 2AR 正弦西门子星"
+          }
+        },
+        {
+          "at": 486,
+          "label": "T4",
+          "values": {
+            "center": 2777,
+            "edge": 2062
+          },
+          "conditions": {
+            "标板": "TE-42 LL 2AR 正弦西门子星"
+          }
+        },
+        {
+          "at": 486,
+          "label": "T5.6",
+          "values": {
+            "center": 2829,
+            "edge": 2060
+          },
+          "conditions": {
+            "标板": "TE-42 LL 2AR 正弦西门子星"
+          }
+        },
+        {
+          "at": 486,
+          "label": "T8",
+          "values": {
+            "center": 2600,
+            "edge": 1932
+          },
+          "conditions": {
+            "标板": "TE-42 LL 2AR 正弦西门子星"
+          }
+        },
+        {
+          "at": 486,
+          "label": "T11",
+          "values": {
+            "center": 2260,
+            "edge": 1810
+          },
+          "conditions": {
+            "标板": "TE-42 LL 2AR 正弦西门子星"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 59,
+          "text": "本期测了套组中除 24 mm 外的五支镜头。"
+        },
+        {
+          "at": 270,
+          "text": "本组分辨率图使用 TE42-LL 2AR 标板。"
+        },
+        {
+          "at": 464,
+          "text": "由此进入 75 mm 的实景卡测试。"
+        }
+      ],
+      "aliases": [
+        "蔡司",
+        "Nano Primes",
+        "NP 75"
+      ],
+      "summaryAt": [
+        486
+      ],
+      "category": "lens"
+    },
+    {
+      "id": "zeiss-nano-prime-100",
+      "brand": "ZEISS",
+      "model": "Nano Prime 100mm T1.5",
+      "type": "E 卡口电影定焦镜头",
+      "cover": 98,
+      "summary": "T1.5 全开时中心 MTF50 为 1562 LW/PH，边缘为 1023 LW/PH。中心最高值出现在 T5.6，达到 2682 LW/PH。",
+      "measurements": [
+        {
+          "at": 526,
+          "label": "T1.5",
+          "values": {
+            "center": 1562,
+            "edge": 1023
+          },
+          "conditions": {
+            "标板": "TE-42 LL 2AR 正弦西门子星"
+          }
+        },
+        {
+          "at": 526,
+          "label": "T2",
+          "values": {
+            "center": 1692,
+            "edge": 1147
+          },
+          "conditions": {
+            "标板": "TE-42 LL 2AR 正弦西门子星"
+          }
+        },
+        {
+          "at": 526,
+          "label": "T2.8",
+          "values": {
+            "center": 2229,
+            "edge": 1449
+          },
+          "conditions": {
+            "标板": "TE-42 LL 2AR 正弦西门子星"
+          }
+        },
+        {
+          "at": 526,
+          "label": "T4",
+          "values": {
+            "center": 2611,
+            "edge": 1822
+          },
+          "conditions": {
+            "标板": "TE-42 LL 2AR 正弦西门子星"
+          }
+        },
+        {
+          "at": 526,
+          "label": "T5.6",
+          "values": {
+            "center": 2682,
+            "edge": 2134
+          },
+          "conditions": {
+            "标板": "TE-42 LL 2AR 正弦西门子星"
+          }
+        },
+        {
+          "at": 526,
+          "label": "T8",
+          "values": {
+            "center": 2600,
+            "edge": 2182
+          },
+          "conditions": {
+            "标板": "TE-42 LL 2AR 正弦西门子星"
+          }
+        },
+        {
+          "at": 526,
+          "label": "T11",
+          "values": {
+            "center": 2169,
+            "edge": 1871
+          },
+          "conditions": {
+            "标板": "TE-42 LL 2AR 正弦西门子星"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 59,
+          "text": "本期测了套组中除 24 mm 外的五支镜头。"
+        },
+        {
+          "at": 270,
+          "text": "本组分辨率图使用 TE42-LL 2AR 标板。"
+        },
+        {
+          "at": 98,
+          "text": "作者介绍 100 mm 的重量为 1.26 kg，未见独立称量过程。"
+        },
+        {
+          "at": 498,
+          "text": "实景卡展示 100 mm 全开细节。"
+        },
+        {
+          "at": 818,
+          "text": "100 mm T8 的棋盘格拉焦画面。"
+        }
+      ],
+      "aliases": [
+        "蔡司",
+        "Nano Primes",
+        "NP 100"
+      ],
+      "summaryAt": [
+        526
+      ],
+      "category": "lens"
+    }
+  ]
+}

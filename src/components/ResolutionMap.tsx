@@ -1,14 +1,22 @@
-import { useState, type CSSProperties } from 'react'
+import type { ReportView } from '../reportView'
+import { type CSSProperties } from 'react'
 import { Grid3X3 } from 'lucide-react'
 import { type Run } from '../schema'
-import { condition, timestamp } from '../library'
+import { condition, conditionId, timestamp } from '../library'
 import { cellMean, resolutionMaps } from '../regions'
 import { Source, ReadingNote } from './shared'
 
-export function ResolutionMap({ run }: { run: Run }) {
+export function ResolutionMap({ run, view }: { run: Run; view: ReportView }) {
   const rows = resolutionMaps(run.tests)
-  const [index, pick] = useState(0)
-  const [position, change] = useState(7)
+  const index = Math.max(
+    0,
+    rows.findIndex((r) => conditionId(r.main) === view.params.get('map')),
+  )
+  const cellNumber = Number(view.params.get('cell'))
+  const position =
+    Number.isInteger(cellNumber) && cellNumber >= 1 && cellNumber <= 15 ? cellNumber - 1 : 7
+  const pick = (n: number) => view.update({ map: conditionId(rows[n].main) })
+  const change = (n: number) => view.update({ map: conditionId(rows[index].main), cell: String(n + 1) })
   const current = rows[index] ?? rows[0]
   const pixels = rows.flatMap((r) => r.points.flatMap((p) => (p ? [p.value] : [])))
   const min = Math.min(...pixels),
