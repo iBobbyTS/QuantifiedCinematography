@@ -203,33 +203,39 @@ export function combine(input: unknown[]): Video[] {
     (a, b) => b.date.localeCompare(a.date) || a.bvid.localeCompare(b.bvid),
   )
 }
+export function verifyOriginal(
+  t: Measurement,
+  deviceId: string,
+  source: Video,
+  date: string,
+  byBV: ReadonlyMap<string, Video>,
+) {
+  if (!t.original) return
+  const { bvid, at } = t.original
+  const v = byBV.get(bvid)
+  if (!v || bvid === source.bvid || v.date > source.date)
+    throw Error('同图引用需要指定已收录且不晚于本片的原片')
+  const found = v.devices.some(
+    (d) =>
+      d.id === deviceId &&
+      d.measurements.some(
+        (m) =>
+          m.at === at &&
+          !m.original &&
+          conditionId(m) === conditionId(t) &&
+          (m.measuredOn ?? d.measuredOn ?? v.date) === date &&
+          Object.entries(t.values).every(([k, n]) => m.values[k] === n) &&
+          (!t.roi ||
+            (regionUnit(t) === regionUnit(m) && t.roi.every((n, j) => n === null || n === m.roi?.[j]))),
+      ),
+  )
+  if (!found) throw Error('同图引用与原图的秒数、器材、条件、日期或读数不一致：' + bvid + ' @ ' + at)
+  return v
+}
+
 export function catalog(videos: Video[]): Item[] {
   const perId = new Map<string, Run[]>()
   const byBV = new Map(videos.map((v) => [v.bvid, v]))
-  function verifyOriginal(t: Measurement, deviceId: string, source: Video, date: string) {
-    if (!t.original) return
-    const { bvid, at } = t.original
-    const v = byBV.get(bvid)
-    if (!v || bvid === source.bvid || v.date > source.date)
-      throw Error('同图引用需要指定已收录且不晚于本片的原片')
-    const found = v.devices.some(
-      (d) =>
-        d.id === deviceId &&
-        d.measurements.some(
-          (m) =>
-            m.at === at &&
-            !m.original &&
-            conditionId(m) === conditionId(t) &&
-            (m.measuredOn ?? d.measuredOn ?? v.date) === date &&
-            Object.entries(t.values).every(([k, n]) => m.values[k] === n) &&
-            (!t.roi ||
-              (regionUnit(t) === regionUnit(m) &&
-                t.roi.every((n, j) => n === null || n === m.roi?.[j]))),
-        ),
-    )
-    if (!found) throw Error('同图引用与原图的秒数、器材、条件、日期或读数不一致：' + bvid + ' @ ' + at)
-    return v
-  }
   for (const source of videos) {
     for (const { measurements, notes, ...device } of source.devices) {
       const key = source.bvid + '-' + device.batch
@@ -238,7 +244,7 @@ export function catalog(videos: Video[]): Item[] {
         ...t,
         source,
         date: t.measuredOn ?? date,
-        originalSource: verifyOriginal(t, device.id, source, t.measuredOn ?? date),
+        originalSource: verifyOriginal(t, device.id, source, t.measuredOn ?? date, byBV),
         measuredOn: t.measuredOn ?? device.measuredOn,
         batch: device.batch,
         reprint: device.reprint,

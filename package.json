@@ -4,34 +4,41 @@
   "private": true,
   "type": "module",
   "engines": {
-    "node": ">=22.14"
+    "node": "^22.19.0 || >=24"
   },
   "scripts": {
-    "dev": "vite",
+    "data": "node --experimental-strip-types scripts/pack.mjs",
+    "dev": "npm run data && vite",
+    "check": "npm run data && svelte-check --tsconfig ./tsconfig.json && tsc -p tsconfig.worker.json && node --experimental-strip-types --test tests/*.test.mts",
     "build": "npm run check && vite build",
-    "check": "tsc --noEmit && node --experimental-strip-types --test tests/*.test.mts",
     "preview": "vite preview",
     "test": "npm run check",
     "test:e2e": "playwright test",
-    "format": "prettier --write src tests",
+    "worker:dev": "wrangler dev --local",
+    "worker:check": "wrangler deploy --dry-run",
+    "test:worker": "node --experimental-strip-types scripts/test-worker.mjs",
+    "deploy": "wrangler deploy",
+    "format": "prettier --write src worker scripts tests e2e",
     "start": "node --experimental-strip-types server/start.mjs"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^6.0.0",
     "@fontsource/ibm-plex-mono": "^6.0.0",
-    "lucide-react": "^1.96.0",
-    "react": "^19.3.1",
-    "react-dom": "^19.3.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261223.1",
+    "@lucide/svelte": "^1.96.0",
     "@playwright/test": "^1.66.1",
+    "@sveltejs/ts-content-mapper": "^0.2.2",
+    "@sveltejs/vite-plugin-svelte": "^7.4.0",
     "@types/node": "^26.6.12",
-    "@types/react": "^19.3.4",
-    "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.4.0",
     "prettier": "^3.10.3",
+    "prettier-plugin-svelte": "^4.2.0",
+    "svelte": "^5.63.0",
+    "svelte-check": "^4.8.2",
     "typescript": "^7.1.2",
-    "vite": "^8.4.6"
+    "vite": "^8.4.6",
+    "wrangler": "^4.177.0"
   }
 }

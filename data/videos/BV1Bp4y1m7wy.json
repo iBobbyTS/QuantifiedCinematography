@@ -1,0 +1,328 @@
+{
+  "bvid": "BV1Bp4y1m7wy",
+  "title": "20档动态范围的怪物有多强？！RED RAPTOR-X首发评测",
+  "date": "2024-01-29",
+  "duration": 886.399,
+  "category": "camera",
+  "devices": [
+    {
+      "id": "red-v-raptor-x",
+      "brand": "RED",
+      "model": "V-RAPTOR [X]",
+      "type": "数字电影机",
+      "cover": 15,
+      "summary": "8K R3D HQ 在基准 ISO 800 下，启用高光扩展前、后的 SNR=2 为 14.3、16.7 档。标题里的 20 档对应的是斜率法测得的 19.9 档。",
+      "measurements": [
+        {
+          "at": 97,
+          "label": "8K R3D HQ",
+          "values": {
+            "snr2": 14.3,
+            "snr1": 15.9,
+            "slope": 16.5,
+            "drhigh": 8.19,
+            "drmedhigh": 12.2
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21",
+            "帧率": "25p",
+            "基准 ISO": "800",
+            "高光扩展": "关"
+          },
+          "measuredOn": "2024-01-27"
+        },
+        {
+          "at": 295,
+          "label": "8K R3D HQ",
+          "values": {
+            "snr2": 16.7,
+            "snr1": 18.1,
+            "slope": 19.9,
+            "drhigh": 8.4,
+            "drmedhigh": 12.7
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21",
+            "帧率": "25p",
+            "基准 ISO": "800",
+            "高光扩展": "开"
+          },
+          "measuredOn": "2024-01-28"
+        },
+        {
+          "at": 163,
+          "label": "低照度实拍",
+          "values": {
+            "usableiso": 3200
+          },
+          "note": "作者认为 ISO 1600、3200 的表现均可用。",
+          "kind": "subtitle",
+          "noteAt": 160
+        },
+        {
+          "at": 168,
+          "label": "低照度实拍",
+          "values": {
+            "noiseiso": 6400
+          },
+          "note": "作者认为在 ISO 6400 出现明显分界。",
+          "kind": "subtitle"
+        },
+        {
+          "at": 213,
+          "label": "人像高光拉回",
+          "values": {
+            "pullplus": 4
+          },
+          "conditions": {
+            "高光扩展": "关",
+            "ISO": "800"
+          },
+          "note": "以人物右侧脸颊反射式测光为零点。+5 EV 出现细节损失。",
+          "kind": "subtitle",
+          "noteAt": 216
+        },
+        {
+          "at": 479,
+          "label": "人像高光拉回",
+          "values": {
+            "pullplus": 8.667
+          },
+          "conditions": {
+            "高光扩展": "开",
+            "ISO": "800"
+          },
+          "note": "原片手写板写 +9 EV，作者明确修正为 +8 又 2/3 EV。保留三位小数用于绘图。",
+          "kind": "subtitle",
+          "noteAt": 475
+        }
+      ],
+      "notes": [
+        {
+          "at": 111,
+          "text": "未开启高光扩展时，与 V-RAPTOR 的两档信噪比阈值实测均相差 0.3 档。"
+        },
+        {
+          "at": 134,
+          "text": "对照同等进光量与 ISO 12800 的暗部表现。"
+        },
+        {
+          "at": 203,
+          "text": "以模特右侧脸颊的反射式测光值为 0 EV。"
+        },
+        {
+          "at": 300,
+          "text": "开启高光扩展后，放大图例中的 High 和 M-H 分别为 8.4 和 12.7 档。"
+        },
+        {
+          "at": 345,
+          "text": "并排对比开启高光扩展与 ALEXA 35 的信噪比阈值测试。"
+        },
+        {
+          "at": 405,
+          "text": "斜率法对照中 V-RAPTOR [X] 为 19.9 档，ALEXA 35 为 18.5 档。"
+        },
+        {
+          "at": 420,
+          "text": "同图比较开关高光扩展的动态范围。"
+        },
+        {
+          "at": 447,
+          "text": "开启高光扩展后 +7 EV 人像观察。"
+        },
+        {
+          "at": 465,
+          "text": "作者判断开启高光扩展后 +8 EV 仍可恢复细节。"
+        },
+        {
+          "at": 484,
+          "text": "+8 又 2/3 EV 的人像高光恢复细节特写。"
+        },
+        {
+          "at": 695,
+          "text": "对照高光扩展开关的波形分布。"
+        }
+      ],
+      "aliases": [
+        "RED Raptor X",
+        "V-RAPTOR-X",
+        "猛禽"
+      ],
+      "summaryAt": [
+        97,
+        295,
+        310
+      ],
+      "category": "camera"
+    },
+    {
+      "id": "red-v-raptor",
+      "brand": "RED",
+      "model": "V-RAPTOR",
+      "type": "数字电影机",
+      "cover": 35,
+      "summary": "同场对照的 V-RAPTOR 使用 8K R3D HQ 25p，基准 ISO 800 时 SNR=1 为 16.2 档，SNR=2 为 14.6 档。",
+      "measurements": [
+        {
+          "at": 107,
+          "label": "8K R3D HQ",
+          "values": {
+            "snr2": 14.6,
+            "snr1": 16.2,
+            "slope": 16.7,
+            "drhigh": 8.67,
+            "drmedhigh": 12.4
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21",
+            "帧率": "25p",
+            "基准 ISO": "800"
+          },
+          "measuredOn": "2024-01-27"
+        },
+        {
+          "at": 173,
+          "label": "低照度实拍",
+          "values": {
+            "noiseiso": 6400
+          },
+          "note": "作者认为出现明显噪声的分界与 V-RAPTOR [X] 相近。",
+          "kind": "subtitle",
+          "noteAt": 168
+        },
+        {
+          "at": 220,
+          "label": "人像高光拉回",
+          "values": {
+            "pullplus": 4
+          },
+          "note": "作者认为与 V-RAPTOR [X] 未开高光扩展的表现一致，+4 EV 能恢复皮肤细节，+5 EV 有损失。",
+          "kind": "subtitle",
+          "noteAt": 213
+        }
+      ],
+      "notes": [
+        {
+          "at": 112,
+          "text": "与 V-RAPTOR [X] 的同图对照。"
+        },
+        {
+          "at": 185,
+          "text": "夜景样片标为 ISO 1600。"
+        }
+      ],
+      "aliases": [
+        "RED Raptor",
+        "猛禽"
+      ],
+      "summaryAt": [
+        107
+      ],
+      "batchName": "V-RAPTOR [X] 片中对照",
+      "category": "camera"
+    },
+    {
+      "id": "arri-alexa-35",
+      "brand": "ARRI",
+      "model": "ALEXA 35",
+      "type": "数字电影机",
+      "cover": 358,
+      "summary": "4.6K Open Gate 25p、EI 800 的 SNR=2 为 17 档。斜率法的 18.5 档在另一张图中与 V-RAPTOR [X] 对照。",
+      "measurements": [
+        {
+          "at": 338,
+          "label": "4.6K Open Gate",
+          "values": {
+            "snr2": 17,
+            "snr1": 18.2,
+            "slope": 18.5,
+            "drhigh": 11.1,
+            "drmedhigh": 14
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21",
+            "帧率": "25p",
+            "EI": "800"
+          },
+          "measuredOn": "2024-01-27"
+        },
+        {
+          "at": 469,
+          "label": "人像高光拉回",
+          "values": {
+            "pullplus": 8
+          },
+          "conditions": {
+            "EI": "800"
+          },
+          "note": "作者称 +8 EV 为本次测试的极限，+9 EV 时出现明显细节损失。",
+          "kind": "subtitle",
+          "noteAt": 472
+        }
+      ],
+      "notes": [
+        {
+          "at": 345,
+          "text": "SNR=1 与 SNR=2 的两机对照。"
+        },
+        {
+          "at": 472,
+          "text": "+9 EV 人像测试。"
+        }
+      ],
+      "aliases": [
+        "阿莱",
+        "Alexa35"
+      ],
+      "summaryAt": [
+        338,
+        405
+      ],
+      "batchName": "V-RAPTOR [X] 片中对照",
+      "category": "camera"
+    },
+    {
+      "id": "arri-alexa-mini",
+      "brand": "ARRI",
+      "model": "ALEXA Mini",
+      "type": "数字电影机",
+      "summary": "3.2K ProRes 4444 XQ 25p 的测试图上，SNR=1 为 15 档，SNR=2 为 14 档。",
+      "measurements": [
+        {
+          "at": 395,
+          "label": "3.2K ProRes 4444 XQ",
+          "values": {
+            "snr2": 14,
+            "snr1": 15,
+            "slope": 15.7,
+            "drhigh": 10.1,
+            "drmedhigh": 12.7
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21",
+            "帧率": "25p"
+          },
+          "measuredOn": "2023-05-29",
+          "note": "画面标 3.2K ProRes 4444 XQ，原图文件为 3840 × 2160。采用图片 EXIF 日期，分析图生成于 2023 年 6 月 3 日。",
+          "noteAt": 393
+        }
+      ],
+      "notes": [
+        {
+          "at": 393,
+          "text": "画面标明分辨率、编码与帧率。"
+        }
+      ],
+      "aliases": [
+        "阿莱"
+      ],
+      "summaryAt": [
+        393,
+        395
+      ],
+      "batchName": "V-RAPTOR [X] 片中对照",
+      "measuredOn": "2023-05-29",
+      "category": "camera"
+    }
+  ]
+}

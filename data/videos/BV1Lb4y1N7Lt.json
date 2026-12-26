@@ -1,0 +1,333 @@
+{
+  "bvid": "BV1Lb4y1N7Lt",
+  "title": "世界首款全域快门全画幅微单相机，真的够强吗？索尼A93首发评测",
+  "date": "2024-01-20",
+  "duration": 993.407,
+  "category": "camera",
+  "devices": [
+    {
+      "id": "sony-a9-iii",
+      "brand": "Sony",
+      "model": "α9 III",
+      "type": "全画幅无反相机",
+      "cover": 25,
+      "summary": "4K 25p、基准 ISO 2000 的 SNR=2 为 12.5 档，后期降噪后为 14 档。ISO 5000 与 6400 分别测到 11.3 和 11.7 档。",
+      "measurements": [
+        {
+          "at": 412,
+          "label": "4K XAVC S-I",
+          "values": {
+            "snr2": 12.5,
+            "snr1": 13.9,
+            "slope": 16.3,
+            "drhigh": 8.81,
+            "drmedhigh": 11.1
+          },
+          "conditions": {
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "基准 ISO": "2000",
+            "曲线": "S-Log3"
+          },
+          "measuredOn": "2024-01-10"
+        },
+        {
+          "at": 454,
+          "label": "4K XAVC S-I",
+          "values": {
+            "snr2": 14,
+            "snr1": 15,
+            "slope": 16.5,
+            "drhigh": 10.2,
+            "drmedhigh": 12.4
+          },
+          "conditions": {
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "基准 ISO": "2000",
+            "曲线": "S-Log3",
+            "后期降噪": "10"
+          },
+          "measuredOn": "2024-01-10"
+        },
+        {
+          "at": 520,
+          "label": "4K XAVC S-I",
+          "values": {
+            "snr2": 11.3,
+            "snr1": 12.7,
+            "slope": 15.5,
+            "drhigh": 7.95,
+            "drmedhigh": 10.1
+          },
+          "conditions": {
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "ISO": "5000",
+            "曲线": "S-Log3"
+          },
+          "measuredOn": "2024-01-10"
+        },
+        {
+          "at": 529,
+          "label": "4K XAVC S-I",
+          "values": {
+            "snr2": 11.7,
+            "snr1": 13.2,
+            "slope": 15.9,
+            "drhigh": 7.83,
+            "drmedhigh": 10.3
+          },
+          "conditions": {
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "ISO": "6400",
+            "曲线": "S-Log3"
+          },
+          "measuredOn": "2024-01-10"
+        },
+        {
+          "at": 472,
+          "label": "人像高光拉回",
+          "values": {
+            "pullplus": 5
+          },
+          "conditions": {
+            "基准 ISO": "2000",
+            "基准": "右侧脸颊反射式测光"
+          },
+          "note": "作者认为 +5 EV 能恢复皮肤细节，+6 EV 开始损失细节。",
+          "kind": "subtitle",
+          "noteAt": 475
+        },
+        {
+          "at": 679,
+          "label": "降低感光度",
+          "values": {
+            "highlightloss": 1
+          },
+          "conditions": {
+            "ISO": "800",
+            "对照": "基准 ISO 2000"
+          },
+          "note": "从基准感光度下调时画面更干净，作者估计高光少约一档。",
+          "kind": "subtitle",
+          "noteAt": 671
+        },
+        {
+          "at": 558,
+          "label": "4K XAVC S-I · 中心四点",
+          "values": {
+            "mtf50": 1564,
+            "mtf20res": 2097,
+            "caarea": 0
+          },
+          "conditions": {
+            "ISO": "6400",
+            "焦距": "70 mm",
+            "输出": "3840 × 2160",
+            "帧率": "25p"
+          },
+          "note": "原图只测中心四点。加权摘要为 1564 LW/PH，后面的中心柱状图另列 1578，不能当作同一指标。",
+          "noteAt": 562,
+          "measuredOn": "2024-01-11",
+          "roi": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            1554,
+            1566,
+            1558,
+            1578,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "at": 562,
+          "label": "4K XAVC S-I · 中心柱状图",
+          "values": {
+            "esfrcenterraw": 1591
+          },
+          "conditions": {
+            "基准 ISO": "2000",
+            "标板": "ISO 12233:2017 eSFR"
+          },
+          "note": "此图只标注中心分辨率，未列算法及单位。"
+        },
+        {
+          "at": 562,
+          "label": "4K XAVC S-I · 中心柱状图",
+          "values": {
+            "esfrcenterraw": 1575
+          },
+          "conditions": {
+            "ISO": "5000",
+            "标板": "ISO 12233:2017 eSFR"
+          },
+          "note": "此图只标注中心分辨率，未列算法及单位。"
+        },
+        {
+          "at": 562,
+          "label": "4K XAVC S-I · 中心柱状图",
+          "values": {
+            "esfrcenterraw": 1578
+          },
+          "conditions": {
+            "ISO": "6400",
+            "标板": "ISO 12233:2017 eSFR"
+          },
+          "note": "此图只标注中心分辨率，未列算法及单位。"
+        }
+      ],
+      "notes": [
+        {
+          "at": 430,
+          "text": "在各自基准感光度下，与 FX3 的两种信噪比阈值动态范围对照。"
+        },
+        {
+          "at": 435,
+          "text": "α9 III 和 FX3 的斜率法读数分别为 16.3、16.1 档。"
+        },
+        {
+          "at": 451,
+          "text": "本次降噪由后期处理。"
+        },
+        {
+          "at": 464,
+          "text": "使用右侧脸颊的反射式测光值作为 0 EV。"
+        },
+        {
+          "at": 517,
+          "text": "画面放大后对照 ISO 5000 和 6400 的噪声。"
+        },
+        {
+          "at": 534,
+          "text": "作者指出 ISO 6400 处测值上升，尚不能据此判定是第二档基准 ISO。"
+        },
+        {
+          "at": 597,
+          "text": "作者建议使用 S-Log3 时优先选 ISO 2000 或 6400。"
+        },
+        {
+          "at": 641,
+          "text": "两机基准 ISO 的色卡暗部放大对照。"
+        },
+        {
+          "at": 726,
+          "text": "与 α7R V、FX3 对照 ISO 8000 的色卡。"
+        }
+      ],
+      "aliases": [
+        "索尼",
+        "A93",
+        "A9 III",
+        "A9M3",
+        "α9M3"
+      ],
+      "summaryAt": [
+        412,
+        454,
+        520,
+        529
+      ],
+      "category": "camera"
+    },
+    {
+      "id": "sony-fx3",
+      "brand": "Sony",
+      "model": "FX3",
+      "type": "全画幅电影机",
+      "summary": "α9 III 评测中的 FX3 对照图使用 4K XAVC S-I，基准 ISO 800 的 SNR=2 为 13.9 档。",
+      "measurements": [
+        {
+          "at": 420,
+          "label": "4K XAVC S-I",
+          "values": {
+            "snr2": 13.9,
+            "snr1": 14.9,
+            "slope": 16.1,
+            "drhigh": 10.6,
+            "drmedhigh": 12.4
+          },
+          "conditions": {
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "基准 ISO": "800"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 430,
+          "text": "两机在 4K 25p 模式下对照。"
+        },
+        {
+          "at": 435,
+          "text": "同图展示斜率法读数。"
+        }
+      ],
+      "aliases": [
+        "索尼",
+        "ILME-FX3"
+      ],
+      "measuredOn": "2023-07-01",
+      "summaryAt": [
+        420
+      ],
+      "batchName": "α9 III 片中对照",
+      "category": "camera"
+    }
+  ]
+}

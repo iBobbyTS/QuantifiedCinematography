@@ -1,0 +1,991 @@
+{
+  "bvid": "BV1Ri4y16722",
+  "title": "贵就一定好？佳能RF24-105F2.8L全网最深度评测 | 技术测试 照片 视频体验",
+  "date": "2024-01-01",
+  "duration": 2442.026,
+  "category": "lens",
+  "devices": [
+    {
+      "id": "canon-rf-24-105-f28-z",
+      "brand": "Canon",
+      "model": "RF 24-105mm F2.8 L IS USM Z",
+      "type": "全画幅标准变焦镜头",
+      "cover": 62,
+      "summary": "五个焦段各测六档光圈。24 mm 全开时，中心柱状图标 2724，口播及图中单个测点为 2742 LW/PH，边角柱状图为 1500 LW/PH。",
+      "measurements": [
+        {
+          "at": 102,
+          "label": "F2.8",
+          "values": {
+            "rescenter": 2724
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          },
+          "note": "柱状图写 2724。口播与软件图中心下方单点均为 2742 LW/PH，测点保留在分布图。",
+          "noteAt": 78
+        },
+        {
+          "at": 102,
+          "label": "F4",
+          "values": {
+            "rescenter": 2666
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 102,
+          "label": "F5.6",
+          "values": {
+            "rescenter": 2203
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 102,
+          "label": "F8",
+          "values": {
+            "rescenter": 1931
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 102,
+          "label": "F11",
+          "values": {
+            "rescenter": 1684
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 102,
+          "label": "F16",
+          "values": {
+            "rescenter": 1418
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 115,
+          "label": "F2.8",
+          "values": {
+            "resedge": 1500
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 115,
+          "label": "F4",
+          "values": {
+            "resedge": 1680
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 115,
+          "label": "F5.6",
+          "values": {
+            "resedge": 1506
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 115,
+          "label": "F8",
+          "values": {
+            "resedge": 1429
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 115,
+          "label": "F11",
+          "values": {
+            "resedge": 1264
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 115,
+          "label": "F16",
+          "values": {
+            "resedge": 1099
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 134,
+          "label": "F2.8",
+          "values": {
+            "rescenter": 2251
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 134,
+          "label": "F4",
+          "values": {
+            "rescenter": 2713
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 134,
+          "label": "F5.6",
+          "values": {
+            "rescenter": 1930
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 134,
+          "label": "F8",
+          "values": {
+            "rescenter": 2174
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 134,
+          "label": "F11",
+          "values": {
+            "rescenter": 1739
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 134,
+          "label": "F16",
+          "values": {
+            "rescenter": 1497
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 145,
+          "label": "F2.8",
+          "values": {
+            "resedge": 1328
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 145,
+          "label": "F4",
+          "values": {
+            "resedge": 1344
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 145,
+          "label": "F5.6",
+          "values": {
+            "resedge": 1167
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 145,
+          "label": "F8",
+          "values": {
+            "resedge": 1727
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 145,
+          "label": "F11",
+          "values": {
+            "resedge": 1416
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 145,
+          "label": "F16",
+          "values": {
+            "resedge": 1274
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 136,
+          "label": "F2.8",
+          "values": {
+            "rescenter": 2043
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 136,
+          "label": "F4",
+          "values": {
+            "rescenter": 2075
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 136,
+          "label": "F5.6",
+          "values": {
+            "rescenter": 2025
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 136,
+          "label": "F8",
+          "values": {
+            "rescenter": 1995
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 136,
+          "label": "F11",
+          "values": {
+            "rescenter": 1807
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 136,
+          "label": "F16",
+          "values": {
+            "rescenter": 1432
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 146,
+          "label": "F2.8",
+          "values": {
+            "resedge": 1212
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 146,
+          "label": "F4",
+          "values": {
+            "resedge": 1562
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 146,
+          "label": "F5.6",
+          "values": {
+            "resedge": 1898
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 146,
+          "label": "F8",
+          "values": {
+            "resedge": 1936
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 146,
+          "label": "F11",
+          "values": {
+            "resedge": 1677
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 146,
+          "label": "F16",
+          "values": {
+            "resedge": 1380
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 138,
+          "label": "F2.8",
+          "values": {
+            "rescenter": 1943
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "85 mm"
+          }
+        },
+        {
+          "at": 138,
+          "label": "F4",
+          "values": {
+            "rescenter": 2265
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "85 mm"
+          }
+        },
+        {
+          "at": 138,
+          "label": "F5.6",
+          "values": {
+            "rescenter": 2162
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "85 mm"
+          }
+        },
+        {
+          "at": 138,
+          "label": "F8",
+          "values": {
+            "rescenter": 2066
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "85 mm"
+          }
+        },
+        {
+          "at": 138,
+          "label": "F11",
+          "values": {
+            "rescenter": 1786
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "85 mm"
+          }
+        },
+        {
+          "at": 138,
+          "label": "F16",
+          "values": {
+            "rescenter": 1455
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "85 mm"
+          }
+        },
+        {
+          "at": 149,
+          "label": "F2.8",
+          "values": {
+            "resedge": 1317
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "85 mm"
+          }
+        },
+        {
+          "at": 149,
+          "label": "F4",
+          "values": {
+            "resedge": 1523
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "85 mm"
+          }
+        },
+        {
+          "at": 149,
+          "label": "F5.6",
+          "values": {
+            "resedge": 1431
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "85 mm"
+          }
+        },
+        {
+          "at": 149,
+          "label": "F8",
+          "values": {
+            "resedge": 1397
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "85 mm"
+          }
+        },
+        {
+          "at": 149,
+          "label": "F11",
+          "values": {
+            "resedge": 1325
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "85 mm"
+          }
+        },
+        {
+          "at": 149,
+          "label": "F16",
+          "values": {
+            "resedge": 1197
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "85 mm"
+          }
+        },
+        {
+          "at": 140,
+          "label": "F2.8",
+          "values": {
+            "rescenter": 1985
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "105 mm"
+          }
+        },
+        {
+          "at": 140,
+          "label": "F4",
+          "values": {
+            "rescenter": 2135
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "105 mm"
+          }
+        },
+        {
+          "at": 140,
+          "label": "F5.6",
+          "values": {
+            "rescenter": 1944
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "105 mm"
+          }
+        },
+        {
+          "at": 140,
+          "label": "F8",
+          "values": {
+            "rescenter": 2026
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "105 mm"
+          }
+        },
+        {
+          "at": 140,
+          "label": "F11",
+          "values": {
+            "rescenter": 1741
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "105 mm"
+          }
+        },
+        {
+          "at": 140,
+          "label": "F16",
+          "values": {
+            "rescenter": 1410
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "105 mm"
+          }
+        },
+        {
+          "at": 152,
+          "label": "F2.8",
+          "values": {
+            "resedge": 1154
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "105 mm"
+          }
+        },
+        {
+          "at": 152,
+          "label": "F4",
+          "values": {
+            "resedge": 1396
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "105 mm"
+          }
+        },
+        {
+          "at": 152,
+          "label": "F5.6",
+          "values": {
+            "resedge": 1565
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "105 mm"
+          }
+        },
+        {
+          "at": 152,
+          "label": "F8",
+          "values": {
+            "resedge": 1459
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "105 mm"
+          }
+        },
+        {
+          "at": 152,
+          "label": "F11",
+          "values": {
+            "resedge": 1367
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "105 mm"
+          }
+        },
+        {
+          "at": 152,
+          "label": "F16",
+          "values": {
+            "resedge": 1184
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "105 mm"
+          }
+        },
+        {
+          "at": 76,
+          "label": "F2.8",
+          "values": {
+            "mtf50": 1991,
+            "mtf20res": 3089,
+            "caarea": 0.0562,
+            "asymx": -12.3,
+            "asymy": -6
+          },
+          "conditions": {
+            "焦距": "24 mm",
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW ST",
+            "机内校正": "关",
+            "标板": "ISO 12233:2017 eSFR"
+          },
+          "note": "软件文件名与口播均为 24 mm，导出图片 EXIF 显示 70 mm。图中部分四位数字重叠，缺位未猜填。",
+          "measuredOn": "2023-12-18",
+          "roi": [
+            1377,
+            null,
+            null,
+            1500,
+            1647,
+            1433,
+            1719,
+            2028,
+            1942,
+            null,
+            null,
+            2510,
+            1766,
+            1890,
+            1652,
+            2127,
+            1236,
+            null,
+            null,
+            1173,
+            1676,
+            1041,
+            1308,
+            1786,
+            2436,
+            1614,
+            2154,
+            2556,
+            2729,
+            2340,
+            2380,
+            2742,
+            2368,
+            2250,
+            1906,
+            2292,
+            1273,
+            1404,
+            1195,
+            1272,
+            1549,
+            944,
+            null,
+            1635,
+            2117,
+            1391,
+            1630,
+            1882,
+            2396,
+            null,
+            null,
+            2044,
+            1639,
+            1631,
+            1455,
+            1432,
+            917,
+            973,
+            941,
+            888
+          ]
+        },
+        {
+          "at": 462,
+          "label": "24 mm 视角比较",
+          "values": {
+            "fovwideleast": 2,
+            "fovwidemost": 3
+          },
+          "conditions": {
+            "对照镜头": "RF 24–105mm F4",
+            "机内校正": "关"
+          },
+          "note": "原片为对照估计值。",
+          "kind": "subtitle",
+          "noteAt": 457
+        },
+        {
+          "at": 469,
+          "label": "24 mm 视角比较",
+          "values": {
+            "fovnarrow": 1
+          },
+          "conditions": {
+            "对照镜头": "RF 24–105mm F4",
+            "机内校正": "开"
+          },
+          "note": "原片为对照估计值。",
+          "kind": "subtitle",
+          "noteAt": 465
+        }
+      ],
+      "notes": [
+        {
+          "at": 64,
+          "text": "家硕使用 ISO 12233:2017 eSFR 标板。"
+        },
+        {
+          "at": 78,
+          "text": "口述 24 mm F2.8 的中心分辨率为 2742 LW/PH。"
+        },
+        {
+          "at": 90,
+          "text": "边角约为 1500 LW/PH。"
+        },
+        {
+          "at": 108,
+          "text": "作者以 LW/PH 说明中心分辨率柱状图。"
+        },
+        {
+          "at": 130,
+          "text": "其余四个焦段的中心分辨率峰值在 F4 左右。"
+        },
+        {
+          "at": 188,
+          "text": "比较机内校正对暗角的影响。"
+        },
+        {
+          "at": 242,
+          "text": "开启校正后，原图斜边处的倍率色散减弱。"
+        },
+        {
+          "at": 293,
+          "text": "展示 5 个焦段在 F8 的校正后棋盘格。"
+        },
+        {
+          "at": 324,
+          "text": "关闭校正后观察 24 mm 的桶形畸变。"
+        },
+        {
+          "at": 477,
+          "text": "作者指出后期手动校正可以进一步缩小画角差异。"
+        },
+        {
+          "at": 498,
+          "text": "搭配 RED V-RAPTOR 时，8K 17:9 画面有明显暗角。"
+        },
+        {
+          "at": 505,
+          "text": "作者建议缩到约 7K 以改善画面覆盖。"
+        },
+        {
+          "at": 528,
+          "text": "棋盘格对比近远焦的视角变化。"
+        },
+        {
+          "at": 557,
+          "text": "边缘光斑存在切削。"
+        },
+        {
+          "at": 642,
+          "text": "本段展示了不同光圈下的星芒效果。"
+        }
+      ],
+      "aliases": [
+        "佳能",
+        "RF24-105 F2.8",
+        "RF24105",
+        "24–105mm"
+      ],
+      "summaryAt": [
+        102,
+        78,
+        115
+      ],
+      "category": "lens"
+    }
+  ],
+  "collaboration": {
+    "uploader": "影视小红帽",
+    "start": 50,
+    "end": 655
+  }
+}

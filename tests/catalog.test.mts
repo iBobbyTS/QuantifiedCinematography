@@ -18,7 +18,7 @@ import {
 } from '../src/library.ts'
 import { metrics } from '../src/metrics.ts'
 import { type Video } from '../src/schema.ts'
-const root = 'src/data/videos/'
+const root = 'data/videos/'
 const all = combine(
   readdirSync(root)
     .filter((x) => x.endsWith('.json'))

@@ -17,7 +17,7 @@ import { combine, catalog, validate } from '../src/library.ts'
 
 const root = fileURLToPath(new URL('../', import.meta.url))
 const web = join(root, 'dist')
-const builtin = join(root, 'src/data/videos')
+const builtin = join(root, 'data/videos')
 const storage = resolve(process.env.QC_DATA_DIR || join(root, '.records'))
 const secret = process.env.QC_ADMIN_TOKEN || ''
 if (secret && Buffer.byteLength(secret) < 24) throw Error('Choose QC_ADMIN_TOKEN of at least 24 bytes')
@@ -104,7 +104,7 @@ const server = createServer(async (req, res) => {
     )
       return send(404, { error: 'not found' })
     // Keep uncompressed assets available for static hosting and clients that decline gzip.
-    const precompressed = /\.(js|css)$/.test(file) && existsSync(file + '.gz')
+    const precompressed = /\.(js|css|json)$/.test(file) && existsSync(file + '.gz')
     if (precompressed) res.setHeader('Vary', 'Accept-Encoding')
     const gzip =
       precompressed &&
@@ -120,7 +120,10 @@ const server = createServer(async (req, res) => {
     res.writeHead(200, {
       'Content-Type': types[extname(file)],
       'Content-Length': statSync(asset).size,
-      'Cache-Control': name.startsWith('assets/') ? 'public, max-age=31536000, immutable' : 'no-cache',
+      'Cache-Control':
+        name.startsWith('assets/') || name.startsWith('data/')
+          ? 'public, max-age=31536000, immutable'
+          : 'no-cache',
     })
     if (req.method === 'HEAD') return res.end()
     createReadStream(asset)

@@ -8,3 +8,8 @@ playwright-report/
 .env*
 .DS_Store
 .records/
+
+.wrangler/
+.dev.vars*
+.generated/
+.wrangler-state/

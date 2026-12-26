@@ -1,2 +1,6 @@
-src/data/videos
+data/videos
 package-lock.json
+
+.wrangler
+.generated
+data/metrics.json

@@ -1,0 +1,161 @@
+<script lang="ts">
+  import Copy from '@lucide/svelte/icons/copy'
+  import Trash2 from '@lucide/svelte/icons/trash'
+  import { metrics } from '../metrics'
+  import { condition, regionUnit } from '../library'
+  import type { Item } from '../schema'
+  import { type Line, isMap } from './entryHelpers'
+  let {
+    l,
+    index,
+    current,
+    minSec,
+    maxSec,
+    copy,
+    remove,
+    patch,
+  }: {
+    l: Line
+    index: number
+    current?: Item
+    minSec: number
+    maxSec?: number
+    copy: () => void
+    remove?: () => void
+    patch: (p: Partial<Line>) => void
+  } = $props()
+  function useHistory(menu: HTMLSelectElement) {
+    const t = current?.tests[+menu.value]
+    if (!t) return
+    patch({
+      label: t.label,
+      conditions: Object.entries(t.conditions ?? {})
+        .map(([k, v]) => k + '=' + v)
+        .join('；'),
+      metric:
+        Object.keys(t.values)[0] ??
+        (t.roi ? (regionUnit(t) === '图示值' ? 'roi-unscaled' : 'roi') : l.metric),
+      raw: '',
+    })
+    menu.value = ''
+  }
+</script>
+
+<fieldset>
+  <legend>读数 {index + 1}</legend>
+  <div class="form-grid">
+    {#if current}
+      <label class="full">
+        沿用历史工况
+        <select value="" onchange={(e) => useHistory(e.currentTarget)}>
+          <option value="" disabled>选择历史工况</option>
+          {#each current.tests as t, j}<option value={j}>{t.label} {condition(t)}</option>{/each}
+        </select>
+      </label>
+    {/if}
+    <label>
+      工况名<input
+        value={l.label}
+        oninput={(e) => patch({ label: e.currentTarget.value })}
+        placeholder="例如 4K H.265"
+        required
+      />
+    </label>
+    <label>
+      条件（可选）<input
+        value={l.conditions}
+        oninput={(e) => patch({ conditions: e.currentTarget.value })}
+        placeholder="ISO=800；帧率=25p"
+      />
+    </label>
+    <label>
+      指标
+      <select value={l.metric} onchange={(e) => patch({ metric: e.currentTarget.value, raw: '' })}>
+        <option value="roi">分辨率 · 画面分布测点（LW/PH）</option>
+        <option value="roi-unscaled">分辨率 · 画面分布测点（图示值）</option>
+        {#each Object.entries(metrics) as [k, m]}<option value={k}>{m.group} · {m.name}</option>{/each}
+      </select>
+    </label>
+    {#if isMap(l.metric)}
+      <label class="full">
+        画面分布测点 · {l.metric === 'roi-unscaled' ? '图示值' : 'LW/PH'}
+        <textarea
+          value={l.raw}
+          required
+          oninput={(e) => patch({ raw: e.currentTarget.value })}
+          placeholder="29=1420 30=1566"></textarea>
+        <small>
+          按 3 行 5 列逐行填写，每格依次为上、左、右、下。整图用空格分隔 60 个值，缺测写
+          -。也可以只填部分点，序号从 1 开始，例如 29=1420 为中心格上方。
+        </small>
+      </label>
+    {:else}
+      <label>
+        实测值 {metrics[l.metric].unit}
+        <input
+          type="number"
+          step="any"
+          value={l.raw}
+          required
+          oninput={(e) => patch({ raw: e.currentTarget.value })}
+        />
+      </label>
+    {/if}
+    <label>
+      本项实测日（可选）
+      <input
+        type="date"
+        value={l.measuredOn}
+        oninput={(e) => patch({ measuredOn: e.currentTarget.value })}
+      />
+      <small>引用其他日期的测试图时单独填写。留空沿用本批次日期。</small>
+    </label>
+    <label>
+      读数备注（可选）
+      <input
+        value={l.note}
+        oninput={(e) => patch({ note: e.currentTarget.value })}
+        placeholder="注明读数限制或图表差异"
+      />
+    </label>
+    {#if l.note.trim()}
+      <label>
+        备注对应秒数（可选）
+        <input
+          type="number"
+          min={minSec}
+          step="1"
+          max={maxSec}
+          value={l.noteAt}
+          oninput={(e) => patch({ noteAt: e.currentTarget.value })}
+          placeholder="与读数出处不同时填写"
+        />
+      </label>
+    {/if}
+    <label>
+      来源秒数<input
+        type="number"
+        step="1"
+        min={minSec}
+        max={maxSec}
+        value={l.at}
+        oninput={(e) => patch({ at: e.currentTarget.value })}
+        required
+      />
+    </label>
+    <label>
+      依据
+      <select value={l.kind} onchange={(e) => patch({ kind: e.currentTarget.value as Line['kind'] })}>
+        <option value="chart">原片图表</option>
+        <option value="subtitle">画面字幕</option>
+        <option value="voice">人工复听口播</option>
+      </select>
+    </label>
+  </div>
+  <div class="actions">
+    <button type="button" class="link" onclick={copy}><Copy size={14} />复制工况</button>
+    {#if remove}<button type="button" class="link" onclick={remove}>
+        <Trash2 size={14} />删除
+      </button>{/if}
+  </div>
+</fieldset>

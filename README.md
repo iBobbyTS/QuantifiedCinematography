@@ -2,6 +2,8 @@
 
 面向摄影与电影制作的器材实测库。内置内容只取自 [家硕_JiashuoMedia](https://space.bilibili.com/228311343/video) 在 B 站发布或署名的实测。涵盖相机及电影机、镜头、灯光、手机。站内读数、测试备注、曲线测点、表格单元格与导出文件均可跳回原片对应秒数。
 
+站点采用 **Svelte 5、TypeScript 和 Vite**，可直接部署到 Cloudflare Workers。器材实测、指标字典和精选顺序都放在独立的 [data](data/) 目录。构建时先校验数据，再随站点一起发布。浏览和本机录入均不依赖数据库。
+
 ## 使用
 
 - 在器材库按类别、品牌和指标筛选。按 `/`、`Ctrl+K` 或 `⌘K` 搜索型号、别名、条件、指标或 BV 号。可以用空格组合关键词，例如 `PB70 80m` 或 `O-Log2 3x SNR2`。
@@ -30,14 +32,14 @@
 
 ## 本地开发
 
-建议 Node.js 24 和 npm。用 Node.js 22 时请使用近期的 22.x 版本。
+建议使用 Node.js 24 和 npm。若用 Node.js 22，请使用 22.19 或更高的 22.x 版本。
 
 ```shell
 npm ci
 npm run dev
 ```
 
-构建会运行 TypeScript 检查、数据校验与单元测试。浏览器测试需 Chromium，已有可执行文件时可设置 `CHROMIUM_PATH`。
+构建会检查 Svelte 和 Worker 类型、校验数据并运行单元测试。浏览器测试需 Chromium，已有可执行文件时可设置 `CHROMIUM_PATH`。
 
 ```shell
 npm run build
@@ -48,7 +50,27 @@ npm start
 
 默认监听 `127.0.0.1:5173`。也可将 `dist/` 直接发布到静态服务器或子目录。使用哈希路由，无需服务端重写。字体和缩略图本地提供。浏览器不会自动向 B 站请求媒体。
 
-## 可选的共享录入
+## Cloudflare Workers 部署
+
+在项目根目录安装依赖后，使用仓库自带的 Wrangler。配置文件 [wrangler.jsonc](wrangler.jsonc) 通过自定义构建命令运行 `npm run build`，前端及数据包走 Workers Static Assets，`/api/*` 交给 [worker/index.ts](worker/index.ts)。本地预检和测试的命令如下。
+
+```shell
+npm ci
+npm run worker:check
+npm run test:worker
+npm run worker:dev
+```
+
+- `worker:check` 执行 `wrangler deploy --dry-run`，完成构建和绑定校验，不发布。
+- `test:worker` 要求已有本次构建产物。用隔离的本地 workerd 和临时 SQLite 测试静态数据、鉴权、并发提交、跨片引用与重启持久化。
+- `worker:dev` 本地预览，默认地址为 `http://127.0.0.1:8787`。可在另一终端运行 `QC_E2E_BASE_URL=http://127.0.0.1:8787 npm run test:e2e`。
+- 正式发布用 `npx wrangler login` 登录目标账号，再运行 `npm run deploy`。接入 Workers Builds 时使用仓库根目录和 Node 24，部署命令为 `npm run deploy`。留意项目名需与配置中的 `name` 一致。构建已由 Wrangler 调用，无须重复设置。
+
+默认共享接口只读，本机记录保存在当前浏览器。需要跨设备共享时，在目标 Worker 上使用 `npx wrangler secret put QC_ADMIN_TOKEN` 设置至少 24 字节的随机密钥。页面会在核对结果后提供共享写入选项。切勿把密钥放进 `data/`、`VITE_*` 或代码。需要本地试写可在已忽略的 `.dev.vars` 里配置测试密钥。
+
+共享写入由绑定 `RECORDS` 指向的 SQLite Durable Object 串行检查和追加。首次部署的迁移已随配置提供，无须手工建库。共享记录会公开展示。关闭写入后若仍需展示既有共享记录，把普通变量 `QC_SHARED_READ` 设为字符串 `1` 并移除密钥。静态数据、共享记录与浏览器本机记录分开存放，部署新版本前请避免在不同存储中重复收录相同批次。
+
+## 可选的 Node 与 Docker 服务
 
 `npm start` 运行 Node 单进程服务。未设置 `QC_ADMIN_TOKEN` 时共享接口只读。本机录入始终可用。配置至少 24 字节的随机管理密钥后，管理员可在核对读数后选择「共享库」并输入密钥。共享记录对访问者公开，请勿写入私密内容。密钥只用于本次提交，不写入浏览器存储或前端构建产物。公网部署请在 HTTPS 反向代理后使用。
 
@@ -71,21 +93,30 @@ docker compose -f docker-compose.prod.yml up -d --build
 
 | 位置 | 责任 |
 | --- | --- |
-| `src/data/videos/*.json` | 每期原片或独立追加批次 |
+| `data/videos/*.json` | 每期原片或独立追加批次 |
 | `src/schema.ts` | 结构、类型、日期、BV 号、时间码与批次校验 |
-| `src/metrics.ts` | 指标标识、单位、中文名称、口径与取值范围 |
+| `data/metrics.json` | 指标标识、单位、中文名称、口径与取值范围 |
+| `data/featured.json` | 首页精选的器材 ID、BV 号与顺序 |
+| `scripts/pack.mjs` | 合并与校验数据，生成生产数据和 Worker 冲突校验索引 |
+| `src/data.ts`、`src/metrics.ts` | 加载带内容指纹的生产数据包、提供指标定义与数字格式 |
 | `src/library.ts` | 版本合并、工况、来源地址、CSV、搜索与摘要读数 |
 | `src/sweep.ts` | 同一批次内的测点与曲线分组 |
-| `src/components/` | 器材、报告、对比、原片与录入界面 |
+| `src/App.svelte`、`src/components/*.svelte` | 路由、器材、报告、对比、原片与录入界面 |
+| `worker/index.ts`、`wrangler.jsonc` | Workers 入口、静态资源绑定、共享存储与迁移 |
 | `public/stills/` | 取自原片的展示缩略图 |
 | `server/start.mjs` | 静态服务与可选的共享追加接口 |
 | `tests/`、`e2e/` | 单元测试、全库校验与浏览器回归 |
 
-添加器材时可参考 [SIGMA FP2 的记录](src/data/videos/BV1UcUCz3EMc.json) 和 [该片第 325 秒](https://www.bilibili.com/video/BV1UcUCz3EMc/?t=325)。内置数据使用以下约定。
+### 更新器材库
+
+用站内「录入测试」核对后可下载 JSON。把单条 JSON 放进 `data/videos/`，文件名建议写成 `BV号.json` 或 `BV号-批次名.json`，然后运行 `npm run data` 单独检查。更新内置数据后重新运行 `npm run dev` 或 `npm run build`。所有期次会合并到 `dist/data/catalog-<内容指纹>.json`，文件名随数据变化，旧缓存不会覆盖新读数。静态资源和 Worker 索引来自同一次构建，不要直接编辑 `.generated/` 或 `dist/`。
+
+添加器材时可参考 [SIGMA FP2 的记录](data/videos/BV1UcUCz3EMc.json) 和 [该片第 325 秒](https://www.bilibili.com/video/BV1UcUCz3EMc/?t=325)。内置数据使用以下约定。
 
 1. 原片以 `bvid` 为键，`date` 为发布日期，`duration` 为总秒数。一个视频的 `devices` 可包含不同器材，也可包含同一器材的不同批次。纯方法不写入实测库。若为联合投稿，使用 `collaboration` 记录发布者 `uploader` 和家硕的技术测试章节起止秒数 `start`、`end`。按左闭右开区间校验读数、备注、摘要和封面。
 2. 同一型号复用 `id`、`brand`、`model` 与 `category`。同片多次测量使用递增的 `batch`。可用 `batchName` 区分样本与固件，用 `measuredOn` 填写已知实测日。读数本身也可以有 `measuredOn`，适合标注同一原片里早先拍摄的对照图，排序和导出时优先使用该日期。录入未知日期时请省略该字段。
 3. `measurements` 每行包含工况 `label`、条件字典 `conditions`、数值字典 `values` 与整数秒 `at`。同一工况中来源秒数不同的读数分行保存。缺失字段省略。单位由指标 ID 决定。可选的 `roi` 包含 60 个 MTF50 测点，逐行、从左到右排列，每格依次为上、左、右、下，缺失位置设为 `null`。只有测点时传 `values: {}`。界面支持整图粘贴或以 `29=1420 30=1566` 形式只录入部分点，序号从 1 开始。同一批次同一工况不能重复录入相同指标。
 4. `kind` 可选 `chart`、`subtitle` 或 `voice`。若读数备注 `note` 涉及同片另一幅图或一段口播，可以用 `noteAt` 填写对应秒数，导出时列入「补充出处」。每条 `notes` 也含独立的 `at`。使用 `summaryAt` 指明摘要涉及的原片秒数，缺省时提供该批次的全部测量时间。若有封面，填入 `cover` 秒数并提供 `public/stills/{id}-{bvid}.webp`。录入表单导出的无封面 JSON 同样可用。
-5. 新增物理量时在 `src/metrics.ts` 注册新 ID，选择独立单位与合理范围。口径不同请使用不同 ID。新增或修改数据后运行 `npm run build`。
-6. 版本库仅包含站点、测试、读数和展示缩略图。完整视频、音轨、转写及本机私有配置不随站点分发。
+5. 新增物理量时在 `data/metrics.json` 注册新 ID，选择独立单位与合理范围。口径不同请使用不同 ID。新增或修改数据后运行 `npm run build`。
+6. 跨片出现完全一致的旧图时，可以用 `original` 指明原片 `bvid` 和原图秒数 `at`。构建会核对原始日期、器材、条件和具体数值。精确引用保留在单次记录，不重复计作新的实测。
+7. 版本库仅包含站点、测试、读数和展示缩略图。完整视频、音轨、转写及本机私有配置不随站点分发。

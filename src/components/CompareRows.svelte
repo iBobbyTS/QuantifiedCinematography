@@ -1,0 +1,91 @@
+<script lang="ts">
+  import ArrowUpRight from '@lucide/svelte/icons/arrow-up-right'
+  import Info from '@lucide/svelte/icons/info'
+  import { conditionId, byMetric, metricIds, title, condition, timestamp } from '../library'
+  import { metrics, formatValue } from '../metrics'
+  import type { Run, Test } from '../schema'
+  import ColourSamples from './ColourSamples.svelte'
+  import ReadingNote from './ReadingNote.svelte'
+  import Source from './Source.svelte'
+  let { runs, all }: { runs: Run[]; all: boolean } = $props()
+  let settings = $state<Record<string, number>>({})
+  let group = $state('')
+  let ids = $derived([...new Set(runs.flatMap(metricIds))])
+  let available = $derived(all ? ids : ids.filter((k) => runs.every((r) => byMetric(r, k).length)))
+  let groups = $derived([...new Set(available.map((k) => metrics[k].group))])
+  let active = $derived(groups.includes(group) ? group : '')
+  let keys = $derived(available.filter((k) => !active || metrics[k].group === active))
+  function compare(id: string) {
+    const tests = runs.map((r) => byMetric(r, id))
+    const matched = tests[0]
+      .map(conditionId)
+      .find((c) => tests.every((rows) => rows.some((t) => conditionId(t) === c)))
+    const options = tests.map((choices, i) => {
+      const r = runs[i]
+      const key = id + ':' + r.id + ':' + r.key + ':' + i
+      const common = matched ? choices.findIndex((t) => conditionId(t) === matched) : 0
+      const index = settings[key] ?? common
+      const t: Test | undefined = choices[index] ?? choices[0]
+      return { key, choices, index, t }
+    })
+    const max = Math.max(0.00001, ...options.map((o) => Math.abs(o.t?.values[id] ?? 0)))
+    return { options, max }
+  }
+</script>
+
+{#if !keys.length}
+  <div class="empty">
+    <Info />
+    <h3>当前批次没有共同指标</h3>
+    <p>选择「全部指标」查看各自的实测，或更换器材与批次。</p>
+  </div>
+{:else}
+  <div class="compare-rows">
+    {#if groups.length > 1}
+      <div class="group-tabs" role="group" aria-label="对比指标分类">
+        {#each ['', ...groups] as g}<button
+            type="button"
+            aria-pressed={active === g}
+            onclick={() => (group = g)}
+          >
+            {g || '全部分类'}
+          </button>{/each}
+      </div>
+    {/if}
+    {#if keys.some((k) => k === 'hue' || k === 'sat')}<ColourSamples {runs} {all} />{/if}
+    {#each keys as id (id)}
+      {const m = $derived(metrics[id])}
+      {const { options, max } = $derived(compare(id))}
+      <section class="compare-row">
+        <h3>{m.group} <span>/</span> {m.name} <small>{m.unit}</small></h3>
+        <div class="compare-grid">
+          {#each options as { key, choices, index, t }, i (key)}
+            {#if !t}<div class="missing">该批次未测</div>
+            {:else}
+              {const v = $derived(t.values[id])}
+              <div class="cell">
+                <small>{title(runs[i])}</small>
+                <Source source={t.source} at={t.at} class="value">
+                  {formatValue(v)} <small>{m.unit}</small>
+                </Source>
+                <div class="track"><span style:width={(100 * Math.abs(v)) / max + '%'}></span></div>
+                <select
+                  value={index}
+                  aria-label={title(runs[i]) + ' ' + m.name + ' 条件'}
+                  onchange={(e) => (settings[key] = Number(e.currentTarget.value))}
+                >
+                  {#each choices as x, j}<option value={j}>{x.label} {condition(x)}</option>{/each}
+                </select>
+                <p>{condition(t)}<ReadingNote test={t} /></p>
+                <Source source={t.source} at={t.at}>
+                  {t.date} · {timestamp(t.at)}
+                  <ArrowUpRight size={13} />
+                </Source>
+              </div>
+            {/if}
+          {/each}
+        </div>
+      </section>
+    {/each}
+  </div>
+{/if}

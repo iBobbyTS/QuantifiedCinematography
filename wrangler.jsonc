@@ -1,0 +1,19 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "quantified-cinematography",
+  "main": "worker/index.ts",
+  "compatibility_date": "2025-11-01",
+  "build": {
+    "command": "npm run build",
+    "watch_dir": ["src", "data", "public", "worker", "scripts"]
+  },
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "durable_objects": {
+    "bindings": [{ "name": "RECORDS", "class_name": "SharedRecords" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["SharedRecords"] }]
+}

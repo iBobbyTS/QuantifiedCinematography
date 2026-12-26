@@ -1,20 +1,22 @@
-import { writeFileSync } from 'node:fs'
+import { readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { gzipSync } from 'node:zlib'
 import { defineConfig } from 'vite'
-import react from '@vitejs/plugin-react'
+import { svelte } from '@sveltejs/vite-plugin-svelte'
 
+const catalog = JSON.parse(readFileSync('.generated/index.json', 'utf8')).asset as string
 export default defineConfig({
   base: './',
   plugins: [
-    react(),
+    svelte(),
     {
       name: 'precompress-text-assets',
       apply: 'build',
       writeBundle(options, bundle) {
         if (!options.dir) return
+        if (!bundle[catalog]) throw Error('缺少打包后的器材数据')
         for (const [name, asset] of Object.entries(bundle)) {
-          if (!/\.(?:js|css)$/.test(name)) continue
+          if (!/\.(?:js|css|json)$/.test(name)) continue
           const content = asset.type === 'chunk' ? asset.code : asset.source
           writeFileSync(join(options.dir, name + '.gz'), gzipSync(content, { level: 9 }))
         }
@@ -23,14 +25,11 @@ export default defineConfig({
   ],
   build: {
     target: 'es2022',
+    assetsInlineLimit: 0,
     rolldownOptions: {
       output: {
-        codeSplitting: {
-          groups: [
-            { name: 'measurements', test: /\/src\/data\/videos\//, maxSize: 320 * 1024 },
-            { name: 'runtime', test: /\/node_modules\/(?:react|react-dom|scheduler)\// },
-          ],
-        },
+        assetFileNames: (info) =>
+          info.names.some((name) => name === 'catalog.json') ? catalog : 'assets/[name]-[hash][extname]',
       },
     },
   },

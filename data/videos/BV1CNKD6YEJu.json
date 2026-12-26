@@ -121,6 +121,56 @@
       ],
       "batchName": "自动对焦对照",
       "category": "camera"
+    },
+    {
+      "id": "red-v-raptor-x",
+      "brand": "RED",
+      "model": "V-RAPTOR [X]",
+      "type": "数字电影机",
+      "summary": "本期展示 V-RAPTOR [X] 开启高光扩展的旧图。原测 SNR=2 为 16.7 档，属于 [X] 机型。",
+      "measurements": [
+        {
+          "at": 97,
+          "label": "8K R3D HQ",
+          "values": {
+            "snr2": 16.7,
+            "snr1": 18.1,
+            "slope": 19.9,
+            "drhigh": 8.4,
+            "drmedhigh": 12.7
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21",
+            "帧率": "25p",
+            "基准 ISO": "800",
+            "高光扩展": "开"
+          },
+          "note": "文件名 RAPTORX_EH_ON_ISO800.tif 与原测一致，EXIF 均为 2024 年 1 月 28 日 18 时 58 分 04 秒。",
+          "original": {
+            "bvid": "BV1Bp4y1m7wy",
+            "at": 295
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 99,
+          "text": "放大后可读出 High 8.4 档、M-H 12.7 档。"
+        }
+      ],
+      "aliases": [
+        "RED Raptor X",
+        "V-RAPTOR-X",
+        "猛禽"
+      ],
+      "summaryAt": [
+        97,
+        99
+      ],
+      "reprint": true,
+      "measuredOn": "2024-01-28",
+      "batchName": "V-RAPTOR XE 片中引用",
+      "category": "camera"
     }
   ]
 }
