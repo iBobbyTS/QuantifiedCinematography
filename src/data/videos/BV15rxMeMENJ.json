@@ -1,0 +1,312 @@
+{
+  "bvid": "BV15rxMeMENJ",
+  "title": "佳能C80评测：小\"C400\"，能否劝你回“佳”？",
+  "date": "2024-09-28",
+  "duration": 1096.746,
+  "category": "camera",
+  "devices": [
+    {
+      "id": "canon-c80",
+      "brand": "Canon",
+      "model": "EOS C80",
+      "type": "全画幅电影机",
+      "cover": 2,
+      "summary": "6K RAW 在三档基准 ISO 下的 SNR=2 分别为 12.1、11.1、9.68 档。4K XF-AVC 对应为 13.6、12.6、11.5 档。",
+      "measurements": [
+        {
+          "at": 638,
+          "label": "6K RAW",
+          "values": {
+            "snr2": 12.1,
+            "snr1": 13.3
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 638,
+          "label": "6K RAW",
+          "values": {
+            "snr2": 11.1,
+            "snr1": 12.3
+          },
+          "conditions": {
+            "基准 ISO": "3200",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 638,
+          "label": "6K RAW",
+          "values": {
+            "snr2": 9.68,
+            "snr1": 11.2
+          },
+          "conditions": {
+            "基准 ISO": "12800",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 644,
+          "label": "4K XF-AVC",
+          "values": {
+            "snr2": 13.6,
+            "snr1": 14.8
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "note": "在随后与 C70 对照的图中，C80 的同档读数相同。",
+          "noteAt": 650
+        },
+        {
+          "at": 650,
+          "label": "4K XF-AVC",
+          "values": {
+            "slope": 16.5
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "note": "作者连读 16.5、14.8、13.6，后两项对应本图 C80 基准 ISO 800 的 SNR=1 与 SNR=2。",
+          "kind": "subtitle"
+        },
+        {
+          "at": 644,
+          "label": "4K XF-AVC",
+          "values": {
+            "snr2": 12.6,
+            "snr1": 13.9
+          },
+          "conditions": {
+            "基准 ISO": "3200",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "note": "在随后与 C70 对照的图中，C80 的同档读数相同。",
+          "noteAt": 650
+        },
+        {
+          "at": 644,
+          "label": "4K XF-AVC",
+          "values": {
+            "snr2": 11.5,
+            "snr1": 13
+          },
+          "conditions": {
+            "基准 ISO": "12800",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "note": "在随后与 C70 对照的图中，C80 的同档读数相同。",
+          "noteAt": 650
+        },
+        {
+          "at": 661,
+          "label": "人像高光拉回",
+          "values": {
+            "highlightmin": 5,
+            "highlightmax": 6
+          },
+          "note": "按作者口述的区间记录。这一秒的实拍示例画面标为 +4 EV。",
+          "kind": "subtitle"
+        }
+      ],
+      "notes": [
+        {
+          "at": 644,
+          "text": "作者将 4K 模式的表现归因于 6K 超采和机内噪声控制。"
+        },
+        {
+          "at": 690,
+          "text": "作者观察到 C80 欠曝拉回后的色彩保持优于 C70。"
+        },
+        {
+          "at": 752,
+          "text": "比较基准 ISO 3200 下的 ISO 800 和基准 ISO 12800 下的 ISO 3200。"
+        },
+        {
+          "at": 775,
+          "text": "作者提醒，上述两种设置会牺牲两档高光空间。"
+        }
+      ],
+      "aliases": [
+        "佳能",
+        "Cinema EOS"
+      ],
+      "summaryAt": [
+        638,
+        644
+      ],
+      "category": "camera"
+    },
+    {
+      "id": "canon-c400",
+      "brand": "Canon",
+      "model": "EOS C400",
+      "type": "全画幅电影机",
+      "cover": 408,
+      "summary": "本期对照图中，基准 ISO 800 的 6K RAW 和 4K XF-AVC 在 SNR=2 下分别为 12.5 和 13.9 档。",
+      "measurements": [
+        {
+          "at": 638,
+          "label": "6K RAW",
+          "values": {
+            "snr2": 12.5,
+            "snr1": 13.7
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 638,
+          "label": "6K RAW",
+          "values": {
+            "snr2": 11.5,
+            "snr1": 12.7
+          },
+          "conditions": {
+            "基准 ISO": "3200",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 638,
+          "label": "6K RAW",
+          "values": {
+            "snr2": 10.4,
+            "snr1": 11.8
+          },
+          "conditions": {
+            "基准 ISO": "12800",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 644,
+          "label": "4K XF-AVC",
+          "values": {
+            "snr2": 13.9,
+            "snr1": 15
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 644,
+          "label": "4K XF-AVC",
+          "values": {
+            "snr2": 12.6,
+            "snr1": 14
+          },
+          "conditions": {
+            "基准 ISO": "3200",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 644,
+          "label": "4K XF-AVC",
+          "values": {
+            "snr2": 11.5,
+            "snr1": 13
+          },
+          "conditions": {
+            "基准 ISO": "12800",
+            "标板": "DSC Labs Xyla 21"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 635,
+          "text": "本期与 EOS C80 同图比较，另有作者历史汇总的数据。"
+        }
+      ],
+      "aliases": [
+        "佳能",
+        "Cinema EOS"
+      ],
+      "summaryAt": [
+        638,
+        644
+      ],
+      "category": "camera"
+    },
+    {
+      "id": "canon-c70",
+      "brand": "Canon",
+      "model": "EOS C70",
+      "type": "Super 35 电影机",
+      "cover": 185,
+      "summary": "4K XF-AVC 的 SNR=2 在 ISO 800、3200 和 12800 分别为 14、13.1 和 11 档。",
+      "measurements": [
+        {
+          "at": 650,
+          "label": "4K XF-AVC",
+          "values": {
+            "snr2": 14,
+            "snr1": 15.1
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 650,
+          "label": "4K XF-AVC",
+          "values": {
+            "snr2": 13.1,
+            "snr1": 14.4
+          },
+          "conditions": {
+            "ISO": "3200",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 650,
+          "label": "4K XF-AVC",
+          "values": {
+            "snr2": 11,
+            "snr1": 12.3
+          },
+          "conditions": {
+            "ISO": "12800",
+            "标板": "DSC Labs Xyla 21"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 650,
+          "text": "图中只有 ISO 800 标为 Base ISO，另两档保留一般 ISO 标签。"
+        },
+        {
+          "at": 701,
+          "text": "作者观察到 C70 欠曝拉回后的噪声颗粒更细。"
+        },
+        {
+          "at": 724,
+          "text": "到 ISO 12800 时，C70 的低照度表现落后于 C80。"
+        }
+      ],
+      "aliases": [
+        "佳能",
+        "Cinema EOS"
+      ],
+      "summaryAt": [
+        650
+      ],
+      "category": "camera"
+    }
+  ]
+}

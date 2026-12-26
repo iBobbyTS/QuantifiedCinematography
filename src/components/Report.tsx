@@ -1,3 +1,4 @@
+import { ColourSamples } from './ColourSamples'
 import type { ReportView } from '../reportView'
 import { ResolutionMap } from './ResolutionMap'
 import { SeriesPlot } from './SeriesPlot'
@@ -225,6 +226,7 @@ function Results({
         <DataTable run={{ ...run, tests: rows }} ids={shown} />
       ) : (
         <>
+          {(metric === 'hue' || metric === 'sat') && <ColourSamples runs={[run]} selected={rows} />}
           <SeriesPlot key={JSON.stringify(filter)} rows={rows} metric={metric} view={view} />
           <Bars rows={rows} metric={metric} />
         </>

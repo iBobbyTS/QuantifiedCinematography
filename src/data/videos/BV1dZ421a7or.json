@@ -1,0 +1,1750 @@
+{
+  "bvid": "BV1dZ421a7or",
+  "title": "老牌新秀？佳能CN-R电影镜头首发评测",
+  "date": "2024-03-13",
+  "duration": 688.34,
+  "category": "lens",
+  "devices": [
+    {
+      "id": "canon-cn-r-24",
+      "brand": "Canon",
+      "model": "CN-R 24mm T1.5",
+      "type": "RF 卡口电影定焦镜头",
+      "cover": 26,
+      "summary": "T1.5 全开时中心读数为 1489，边缘为 748。收至 T4 时分别为 2521 和 1923。原图未标单位。",
+      "measurements": [
+        {
+          "at": 188,
+          "label": "T1.5",
+          "values": {
+            "esfrcenterraw": 1489
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 188,
+          "label": "T2",
+          "values": {
+            "esfrcenterraw": 1765
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 188,
+          "label": "T2.8",
+          "values": {
+            "esfrcenterraw": 2422
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 188,
+          "label": "T4",
+          "values": {
+            "esfrcenterraw": 2521
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 188,
+          "label": "T5.6",
+          "values": {
+            "esfrcenterraw": 2403
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 188,
+          "label": "T8",
+          "values": {
+            "esfrcenterraw": 2201
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 210,
+          "label": "T1.5",
+          "values": {
+            "esfredgeraw": 748
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 210,
+          "label": "T2",
+          "values": {
+            "esfredgeraw": 856
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 210,
+          "label": "T2.8",
+          "values": {
+            "esfredgeraw": 1396
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 210,
+          "label": "T4",
+          "values": {
+            "esfredgeraw": 1923
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 210,
+          "label": "T5.6",
+          "values": {
+            "esfredgeraw": 1925
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 210,
+          "label": "T8",
+          "values": {
+            "esfredgeraw": 1910
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 170,
+          "text": "使用 EOS R5 C 录制 8K RAW。"
+        },
+        {
+          "at": 175,
+          "text": "采用 ISO 12233:2017 eSFR 分辨率标板。"
+        },
+        {
+          "at": 188,
+          "text": "图中未标出单位和 MTF 阈值，仅列本片的图示数值。"
+        },
+        {
+          "at": 210,
+          "text": "同一焦距的三组边缘数据由左到右依次为 CN-R、CN-E 和 Sumire Prime。"
+        }
+      ],
+      "aliases": [
+        "佳能",
+        "CNR 24",
+        "CN-R 24"
+      ],
+      "summaryAt": [
+        188,
+        210
+      ],
+      "category": "lens"
+    },
+    {
+      "id": "canon-cn-r-35",
+      "brand": "Canon",
+      "model": "CN-R 35mm T1.5",
+      "type": "RF 卡口电影定焦镜头",
+      "cover": 26,
+      "summary": "T1.5 全开时中心读数为 1831，边缘为 766。收至 T4 时分别为 2250 和 1929。原图未标单位。",
+      "measurements": [
+        {
+          "at": 190,
+          "label": "T1.5",
+          "values": {
+            "esfrcenterraw": 1831
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 190,
+          "label": "T2",
+          "values": {
+            "esfrcenterraw": 2260
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 190,
+          "label": "T2.8",
+          "values": {
+            "esfrcenterraw": 2414
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 190,
+          "label": "T4",
+          "values": {
+            "esfrcenterraw": 2250
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 190,
+          "label": "T5.6",
+          "values": {
+            "esfrcenterraw": 2531
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 190,
+          "label": "T8",
+          "values": {
+            "esfrcenterraw": 2280
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 214,
+          "label": "T1.5",
+          "values": {
+            "esfredgeraw": 766
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 214,
+          "label": "T2",
+          "values": {
+            "esfredgeraw": 856
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 214,
+          "label": "T2.8",
+          "values": {
+            "esfredgeraw": 1175
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 214,
+          "label": "T4",
+          "values": {
+            "esfredgeraw": 1929
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 214,
+          "label": "T5.6",
+          "values": {
+            "esfredgeraw": 2291
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 214,
+          "label": "T8",
+          "values": {
+            "esfredgeraw": 2168
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 170,
+          "text": "使用 EOS R5 C 录制 8K RAW。"
+        },
+        {
+          "at": 175,
+          "text": "采用 ISO 12233:2017 eSFR 分辨率标板。"
+        },
+        {
+          "at": 190,
+          "text": "图中未标出单位和 MTF 阈值，仅列本片的图示数值。"
+        },
+        {
+          "at": 214,
+          "text": "同一焦距的三组边缘数据由左到右依次为 CN-R、CN-E 和 Sumire Prime。"
+        }
+      ],
+      "aliases": [
+        "佳能",
+        "CNR 35",
+        "CN-R 35"
+      ],
+      "summaryAt": [
+        190,
+        214
+      ],
+      "category": "lens"
+    },
+    {
+      "id": "canon-cn-r-50",
+      "brand": "Canon",
+      "model": "CN-R 50mm T1.3",
+      "type": "RF 卡口电影定焦镜头",
+      "cover": 122,
+      "summary": "T1.3 全开时中心读数为 1125，边缘为 705。收至 T4 时分别为 1882 和 1639。原图未标单位。",
+      "measurements": [
+        {
+          "at": 194,
+          "label": "T1.3",
+          "values": {
+            "esfrcenterraw": 1125
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 194,
+          "label": "T2",
+          "values": {
+            "esfrcenterraw": 1553
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 194,
+          "label": "T2.8",
+          "values": {
+            "esfrcenterraw": 1653
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 194,
+          "label": "T4",
+          "values": {
+            "esfrcenterraw": 1882
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 194,
+          "label": "T5.6",
+          "values": {
+            "esfrcenterraw": 2121
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 194,
+          "label": "T8",
+          "values": {
+            "esfrcenterraw": 2123
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 218,
+          "label": "T1.3",
+          "values": {
+            "esfredgeraw": 705
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 218,
+          "label": "T2",
+          "values": {
+            "esfredgeraw": 788
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 218,
+          "label": "T2.8",
+          "values": {
+            "esfredgeraw": 1295
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 218,
+          "label": "T4",
+          "values": {
+            "esfredgeraw": 1639
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 218,
+          "label": "T5.6",
+          "values": {
+            "esfredgeraw": 1850
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 218,
+          "label": "T8",
+          "values": {
+            "esfredgeraw": 1886
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 170,
+          "text": "使用 EOS R5 C 录制 8K RAW。"
+        },
+        {
+          "at": 175,
+          "text": "采用 ISO 12233:2017 eSFR 分辨率标板。"
+        },
+        {
+          "at": 194,
+          "text": "图中未标出单位和 MTF 阈值，仅列本片的图示数值。"
+        },
+        {
+          "at": 218,
+          "text": "同一焦距的三组边缘数据由左到右依次为 CN-R、CN-E 和 Sumire Prime。"
+        }
+      ],
+      "aliases": [
+        "佳能",
+        "CNR 50",
+        "CN-R 50"
+      ],
+      "summaryAt": [
+        194,
+        218
+      ],
+      "category": "lens"
+    },
+    {
+      "id": "canon-cn-e-24",
+      "brand": "Canon",
+      "model": "CN-E 24mm T1.5",
+      "type": "EF 卡口电影定焦镜头",
+      "summary": "T1.5 全开时中心读数为 1504，边缘为 789。收至 T4 时分别为 2514 和 1849。原图未标单位。",
+      "measurements": [
+        {
+          "at": 188,
+          "label": "T1.5",
+          "values": {
+            "esfrcenterraw": 1504
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 188,
+          "label": "T2",
+          "values": {
+            "esfrcenterraw": 1968
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 188,
+          "label": "T2.8",
+          "values": {
+            "esfrcenterraw": 2310
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 188,
+          "label": "T4",
+          "values": {
+            "esfrcenterraw": 2514
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 188,
+          "label": "T5.6",
+          "values": {
+            "esfrcenterraw": 2432
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 188,
+          "label": "T8",
+          "values": {
+            "esfrcenterraw": 2243
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 210,
+          "label": "T1.5",
+          "values": {
+            "esfredgeraw": 789
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 210,
+          "label": "T2",
+          "values": {
+            "esfredgeraw": 886
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 210,
+          "label": "T2.8",
+          "values": {
+            "esfredgeraw": 1404
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 210,
+          "label": "T4",
+          "values": {
+            "esfredgeraw": 1849
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 210,
+          "label": "T5.6",
+          "values": {
+            "esfredgeraw": 1862
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 210,
+          "label": "T8",
+          "values": {
+            "esfredgeraw": 1845
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 170,
+          "text": "使用 EOS R5 C 录制 8K RAW。"
+        },
+        {
+          "at": 175,
+          "text": "采用 ISO 12233:2017 eSFR 分辨率标板。"
+        },
+        {
+          "at": 188,
+          "text": "图中未标出单位和 MTF 阈值，仅列本片的图示数值。"
+        },
+        {
+          "at": 210,
+          "text": "同一焦距的三组边缘数据由左到右依次为 CN-R、CN-E 和 Sumire Prime。"
+        }
+      ],
+      "aliases": [
+        "佳能",
+        "CNE 24",
+        "CN-E 24"
+      ],
+      "summaryAt": [
+        188,
+        210
+      ],
+      "category": "lens"
+    },
+    {
+      "id": "canon-cn-e-35",
+      "brand": "Canon",
+      "model": "CN-E 35mm T1.5",
+      "type": "EF 卡口电影定焦镜头",
+      "summary": "T1.5 全开时中心读数为 1584，边缘为 827。收至 T4 时分别为 2508 和 2132。原图未标单位。",
+      "measurements": [
+        {
+          "at": 190,
+          "label": "T1.5",
+          "values": {
+            "esfrcenterraw": 1584
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 190,
+          "label": "T2",
+          "values": {
+            "esfrcenterraw": 2163
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 190,
+          "label": "T2.8",
+          "values": {
+            "esfrcenterraw": 2517
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 190,
+          "label": "T4",
+          "values": {
+            "esfrcenterraw": 2508
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 190,
+          "label": "T5.6",
+          "values": {
+            "esfrcenterraw": 2383
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 190,
+          "label": "T8",
+          "values": {
+            "esfrcenterraw": 2122
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 214,
+          "label": "T1.5",
+          "values": {
+            "esfredgeraw": 827
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 214,
+          "label": "T2",
+          "values": {
+            "esfredgeraw": 981
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 214,
+          "label": "T2.8",
+          "values": {
+            "esfredgeraw": 1491
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 214,
+          "label": "T4",
+          "values": {
+            "esfredgeraw": 2132
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 214,
+          "label": "T5.6",
+          "values": {
+            "esfredgeraw": 2191
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 214,
+          "label": "T8",
+          "values": {
+            "esfredgeraw": 2135
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 170,
+          "text": "使用 EOS R5 C 录制 8K RAW。"
+        },
+        {
+          "at": 175,
+          "text": "采用 ISO 12233:2017 eSFR 分辨率标板。"
+        },
+        {
+          "at": 190,
+          "text": "图中未标出单位和 MTF 阈值，仅列本片的图示数值。"
+        },
+        {
+          "at": 214,
+          "text": "同一焦距的三组边缘数据由左到右依次为 CN-R、CN-E 和 Sumire Prime。"
+        }
+      ],
+      "aliases": [
+        "佳能",
+        "CNE 35",
+        "CN-E 35"
+      ],
+      "summaryAt": [
+        190,
+        214
+      ],
+      "category": "lens"
+    },
+    {
+      "id": "canon-cn-e-50",
+      "brand": "Canon",
+      "model": "CN-E 50mm T1.3",
+      "type": "EF 卡口电影定焦镜头",
+      "summary": "T1.3 全开时中心读数为 1144，边缘为 713。收至 T4 时分别为 2389 和 1520。原图未标单位。",
+      "measurements": [
+        {
+          "at": 194,
+          "label": "T1.3",
+          "values": {
+            "esfrcenterraw": 1144
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 194,
+          "label": "T2",
+          "values": {
+            "esfrcenterraw": 1877
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 194,
+          "label": "T2.8",
+          "values": {
+            "esfrcenterraw": 2095
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 194,
+          "label": "T4",
+          "values": {
+            "esfrcenterraw": 2389
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 194,
+          "label": "T5.6",
+          "values": {
+            "esfrcenterraw": 2383
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 194,
+          "label": "T8",
+          "values": {
+            "esfrcenterraw": 2236
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 218,
+          "label": "T1.3",
+          "values": {
+            "esfredgeraw": 713
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 218,
+          "label": "T2",
+          "values": {
+            "esfredgeraw": 864
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 218,
+          "label": "T2.8",
+          "values": {
+            "esfredgeraw": 1260
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 218,
+          "label": "T4",
+          "values": {
+            "esfredgeraw": 1520
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 218,
+          "label": "T5.6",
+          "values": {
+            "esfredgeraw": 1795
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 218,
+          "label": "T8",
+          "values": {
+            "esfredgeraw": 1911
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 170,
+          "text": "使用 EOS R5 C 录制 8K RAW。"
+        },
+        {
+          "at": 175,
+          "text": "采用 ISO 12233:2017 eSFR 分辨率标板。"
+        },
+        {
+          "at": 194,
+          "text": "图中未标出单位和 MTF 阈值，仅列本片的图示数值。"
+        },
+        {
+          "at": 218,
+          "text": "同一焦距的三组边缘数据由左到右依次为 CN-R、CN-E 和 Sumire Prime。"
+        }
+      ],
+      "aliases": [
+        "佳能",
+        "CNE 50",
+        "CN-E 50"
+      ],
+      "summaryAt": [
+        194,
+        218
+      ],
+      "category": "lens"
+    },
+    {
+      "id": "canon-sumire-prime-24",
+      "brand": "Canon",
+      "model": "Sumire Prime 24mm T1.5",
+      "type": "PL 卡口电影定焦镜头",
+      "summary": "T1.5 全开时中心读数为 551，边缘为 649。收至 T4 时分别为 1536 和 1504。原图未标单位。",
+      "measurements": [
+        {
+          "at": 188,
+          "label": "T1.5",
+          "values": {
+            "esfrcenterraw": 551
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 188,
+          "label": "T2",
+          "values": {
+            "esfrcenterraw": 1229
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 188,
+          "label": "T2.8",
+          "values": {
+            "esfrcenterraw": 1602
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 188,
+          "label": "T4",
+          "values": {
+            "esfrcenterraw": 1536
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 188,
+          "label": "T5.6",
+          "values": {
+            "esfrcenterraw": 1627
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 188,
+          "label": "T8",
+          "values": {
+            "esfrcenterraw": 1865
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 210,
+          "label": "T1.5",
+          "values": {
+            "esfredgeraw": 649
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 210,
+          "label": "T2",
+          "values": {
+            "esfredgeraw": 724
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 210,
+          "label": "T2.8",
+          "values": {
+            "esfredgeraw": 1156
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 210,
+          "label": "T4",
+          "values": {
+            "esfredgeraw": 1504
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 210,
+          "label": "T5.6",
+          "values": {
+            "esfredgeraw": 1659
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        },
+        {
+          "at": 210,
+          "label": "T8",
+          "values": {
+            "esfredgeraw": 1663
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "24 mm"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 170,
+          "text": "使用 EOS R5 C 录制 8K RAW。"
+        },
+        {
+          "at": 175,
+          "text": "采用 ISO 12233:2017 eSFR 分辨率标板。"
+        },
+        {
+          "at": 188,
+          "text": "图中未标出单位和 MTF 阈值，仅列本片的图示数值。"
+        },
+        {
+          "at": 210,
+          "text": "同一焦距的三组边缘数据由左到右依次为 CN-R、CN-E 和 Sumire Prime。"
+        }
+      ],
+      "aliases": [
+        "佳能",
+        "CN-E Sumire 24",
+        "Sumire Prime 24"
+      ],
+      "summaryAt": [
+        188,
+        210
+      ],
+      "category": "lens"
+    },
+    {
+      "id": "canon-sumire-prime-35",
+      "brand": "Canon",
+      "model": "Sumire Prime 35mm T1.5",
+      "type": "PL 卡口电影定焦镜头",
+      "cover": 74,
+      "summary": "T1.5 全开时中心读数为 921，边缘为 683。收至 T4 时分别为 1659 和 1808。原图未标单位。",
+      "measurements": [
+        {
+          "at": 190,
+          "label": "T1.5",
+          "values": {
+            "esfrcenterraw": 921
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 190,
+          "label": "T2",
+          "values": {
+            "esfrcenterraw": 1628
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 190,
+          "label": "T2.8",
+          "values": {
+            "esfrcenterraw": 1523
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 190,
+          "label": "T4",
+          "values": {
+            "esfrcenterraw": 1659
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 190,
+          "label": "T5.6",
+          "values": {
+            "esfrcenterraw": 1721
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 190,
+          "label": "T8",
+          "values": {
+            "esfrcenterraw": 1860
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 214,
+          "label": "T1.5",
+          "values": {
+            "esfredgeraw": 683
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 214,
+          "label": "T2",
+          "values": {
+            "esfredgeraw": 757
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 214,
+          "label": "T2.8",
+          "values": {
+            "esfredgeraw": 1089
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 214,
+          "label": "T4",
+          "values": {
+            "esfredgeraw": 1808
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 214,
+          "label": "T5.6",
+          "values": {
+            "esfredgeraw": 2262
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        },
+        {
+          "at": 214,
+          "label": "T8",
+          "values": {
+            "esfredgeraw": 2160
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "35 mm"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 170,
+          "text": "使用 EOS R5 C 录制 8K RAW。"
+        },
+        {
+          "at": 175,
+          "text": "采用 ISO 12233:2017 eSFR 分辨率标板。"
+        },
+        {
+          "at": 190,
+          "text": "图中未标出单位和 MTF 阈值，仅列本片的图示数值。"
+        },
+        {
+          "at": 214,
+          "text": "同一焦距的三组边缘数据由左到右依次为 CN-R、CN-E 和 Sumire Prime。"
+        }
+      ],
+      "aliases": [
+        "佳能",
+        "CN-E Sumire 35",
+        "Sumire Prime 35"
+      ],
+      "summaryAt": [
+        190,
+        214
+      ],
+      "category": "lens"
+    },
+    {
+      "id": "canon-sumire-prime-50",
+      "brand": "Canon",
+      "model": "Sumire Prime 50mm T1.3",
+      "type": "PL 卡口电影定焦镜头",
+      "summary": "T1.3 全开时中心读数为 508，边缘为 416。收至 T4 时分别为 1808 和 1372。原图未标单位。",
+      "measurements": [
+        {
+          "at": 194,
+          "label": "T1.3",
+          "values": {
+            "esfrcenterraw": 508
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 194,
+          "label": "T2",
+          "values": {
+            "esfrcenterraw": 1478
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 194,
+          "label": "T2.8",
+          "values": {
+            "esfrcenterraw": 1690
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 194,
+          "label": "T4",
+          "values": {
+            "esfrcenterraw": 1808
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 194,
+          "label": "T5.6",
+          "values": {
+            "esfrcenterraw": 2052
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 194,
+          "label": "T8",
+          "values": {
+            "esfrcenterraw": 2089
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 218,
+          "label": "T1.3",
+          "values": {
+            "esfredgeraw": 416
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 218,
+          "label": "T2",
+          "values": {
+            "esfredgeraw": 513
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 218,
+          "label": "T2.8",
+          "values": {
+            "esfredgeraw": 892
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 218,
+          "label": "T4",
+          "values": {
+            "esfredgeraw": 1372
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 218,
+          "label": "T5.6",
+          "values": {
+            "esfredgeraw": 1651
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        },
+        {
+          "at": 218,
+          "label": "T8",
+          "values": {
+            "esfredgeraw": 1813
+          },
+          "conditions": {
+            "机身": "Canon EOS R5 C",
+            "格式": "8K RAW",
+            "标板": "ISO 12233:2017 eSFR",
+            "焦距": "50 mm"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 170,
+          "text": "使用 EOS R5 C 录制 8K RAW。"
+        },
+        {
+          "at": 175,
+          "text": "采用 ISO 12233:2017 eSFR 分辨率标板。"
+        },
+        {
+          "at": 194,
+          "text": "图中未标出单位和 MTF 阈值，仅列本片的图示数值。"
+        },
+        {
+          "at": 218,
+          "text": "同一焦距的三组边缘数据由左到右依次为 CN-R、CN-E 和 Sumire Prime。"
+        }
+      ],
+      "aliases": [
+        "佳能",
+        "CN-E Sumire 50",
+        "Sumire Prime 50"
+      ],
+      "summaryAt": [
+        194,
+        218
+      ],
+      "category": "lens"
+    }
+  ]
+}

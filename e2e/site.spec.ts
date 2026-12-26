@@ -317,3 +317,34 @@ test('grid link identifies the condition and exact cell, and ignores unsupported
   await expect(map.locator('.region-cross a').first()).toContainText('863')
   await expect(map.locator('.region-cross a').first()).toHaveAttribute('href', /t=1186$/)
 })
+test('HSI comparisons align six samples and cite independent values on a small screen', async ({
+  page,
+}, testInfo) => {
+  await page.setViewportSize({ width: 390, height: 844 })
+  await page.addInitScript(() =>
+    localStorage.setItem(
+      'qc-compare',
+      JSON.stringify(['arri-orbiter', 'prolycht-675fs', 'aputure-600c-pro']),
+    ),
+  )
+  await page.goto('/#/compare')
+  await page.getByRole('button', { name: '色光还原', exact: true }).click()
+  const swatches = page.getByRole('region', { name: '色光样本对照' })
+  await expect(swatches.locator('tbody tr')).toHaveCount(6)
+  const line = swatches.locator('tbody tr').nth(1)
+  for (const [i, h] of ['H33', 'H31', 'H48'].entries()) {
+    const link = line.getByRole('link', { name: new RegExp('^' + h + ' B 站原片') })
+    await expect(link).toHaveAttribute('href', 'https://www.bilibili.com/video/BV1dK411671P/?t=1246')
+    expect(await link.evaluate((e) => e.closest('td')?.cellIndex)).toBe(i + 1)
+  }
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy()
+  if (process.env.CAPTURE) {
+    await page.setViewportSize({ width: 1220, height: 920 })
+    await swatches.screenshot({ path: testInfo.outputPath('colour.png') })
+  }
+  await page.setViewportSize({ width: 320, height: 765 })
+  await page.goto('/#/device/arri-orbiter?metric=hue')
+  await expect(swatches.locator('tbody tr')).toHaveCount(6)
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy()
+  if (process.env.CAPTURE) await swatches.screenshot({ path: testInfo.outputPath('sample.png') })
+})

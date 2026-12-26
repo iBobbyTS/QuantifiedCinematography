@@ -24,6 +24,57 @@ const resolution = (name: string, detail: string) =>
 const lux = (name: string, detail: string) => spec(name, 'lx', '照度', detail, name, [0, 1e9])
 const color = (name: string, detail: string) => spec(name, '', '光色表现', detail, name, [-200, 100])
 export const metrics: Record<string, Metric> = {
+  esfrcenterraw: spec(
+    '中心分辨率（图示值）',
+    '图示值',
+    'eSFR 原图',
+    '原片 eSFR 柱状图的中心分辨率读数，未标 MTF 阈值和物理单位。仅供同一张图上的镜头和光孔相互对照。',
+    '中心读数',
+    [0, 100000],
+  ),
+  esfredgeraw: spec(
+    '边缘分辨率（图示值）',
+    '图示值',
+    'eSFR 原图',
+    '原片 eSFR 柱状图的边缘分辨率读数，未标 MTF 阈值和物理单位。仅供同一张图上的镜头和光孔相互对照。',
+    '边缘读数',
+    [0, 100000],
+  ),
+  footcandle: spec(
+    '照度（英尺烛光）',
+    'fc',
+    '照度',
+    '原片仪器以英尺烛光标出的照度。与勒克斯列分别照录，保留各自的舍入精度。',
+    '照度',
+    [0, 1e9],
+  ),
+  lbindex: spec('LB 指数', 'MK⁻¹', '光色表现', '白平衡报告的色温转换指数，沿用原图正负号。'),
+  ccgm: spec(
+    'G/M 偏移',
+    '',
+    '光色表现',
+    '原片白平衡图中 G 记为正数，M 记为负数。与单列的 CC 指数符号不同。',
+  ),
+  tlmf: color(
+    'TLMF',
+    '相对于指定参照灯的电视照明匹配指数。保留各方向的实测值，两灯互换时读数可能不同。',
+  ),
+  hue: spec(
+    '实测色相 H',
+    '°',
+    '色光还原',
+    '色温表在指定 HSI 色样下的实测色相角。色相为环形量，0° 与 360° 同向。',
+    '色相',
+    [0, 360],
+  ),
+  sat: spec(
+    '实测饱和度 S',
+    '%',
+    '色光还原',
+    '色温表在指定 HSI 色样下的实测饱和度。',
+    '饱和度',
+    [0, 100],
+  ),
   asymx: spec(
     'MTF 左右不对称度',
     '%',

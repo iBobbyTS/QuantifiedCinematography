@@ -1,3 +1,4 @@
+import { ColourSamples } from './ColourSamples'
 import { useState } from 'react'
 import {
   Plus,
@@ -115,7 +116,11 @@ function CompareRows({ runs, all }: { runs: Run[]; all: boolean }) {
   const [settings, set] = useState<Record<string, number>>({})
   const ids = [...new Set(runs.flatMap(metricIds))]
   const same = ids.filter((k) => runs.every((r) => byMetric(r, k).length))
-  const keys = all ? ids : same
+  const available = all ? ids : same
+  const [group, setGroup] = useState('')
+  const groups = [...new Set(available.map((k) => metrics[k].group))]
+  const active = groups.includes(group) ? group : ''
+  const keys = available.filter((k) => !active || metrics[k].group === active)
   if (!keys.length)
     return (
       <div className="empty">
@@ -126,6 +131,16 @@ function CompareRows({ runs, all }: { runs: Run[]; all: boolean }) {
     )
   return (
     <div className="compare-rows">
+      {groups.length > 1 && (
+        <div className="group-tabs" aria-label="对比指标分类">
+          {['', ...groups].map((g) => (
+            <button key={g} type="button" aria-pressed={active === g} onClick={() => setGroup(g)}>
+              {g || '全部分类'}
+            </button>
+          ))}
+        </div>
+      )}
+      {keys.some((k) => k === 'hue' || k === 'sat') && <ColourSamples runs={runs} all={all} />}
       {keys.map((id) => {
         const m = metrics[id]
         const tests = runs.map((r) => byMetric(r, id))

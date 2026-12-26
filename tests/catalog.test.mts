@@ -464,3 +464,55 @@ test('report filters use round-trippable names and reset only when changing metr
   assert.equal(view().params.get('map'), 'T2.8')
   assert.equal(view().params.get('cell'), '7')
 })
+
+import { colourSamples, swatch } from '../src/colour.ts'
+test('HSI colour targets keep distinct fixtures, readings and second links', () => {
+  const lamps = ['arri-orbiter', 'prolycht-675fs', 'aputure-600c-pro'].map((id) =>
+    items.find((x) => x.id === id)!,
+  )
+  const samples = colourSamples(lamps, false)
+  assert.equal(samples.length, 6)
+  assert.deepEqual(
+    samples[1].cells.map((c) => [c?.hue?.values.hue, c?.sat?.values.sat, c?.sat?.at]),
+    [
+      [33, 23, 1246],
+      [31, 28, 1246],
+      [48, 52, 1246],
+    ],
+  )
+  assert.equal(swatch(20, undefined), undefined)
+  assert.ok(swatch(0, 0))
+  const arr = selectRun(lamps[0], 'BV1dK411671P-1')
+  assert.equal(byMetric(arr, 'dimlux').find((x) => x.conditions?.调光 === '指数')!.values.dimlux, 0)
+  assert.equal(byMetric(arr, 'r12').find((t) => t.label === '5600 K')!.at, 802)
+  assert.equal(byMetric(arr, 'tm30rf').length, 7)
+  const old = byMetric(selectRun(lamps[1], 'BV1dx4y1U77K-1'), 'lux').find(
+    (t) => t.label === '5600 K' && t.at === 319,
+  )!
+  assert.equal(old.original?.at, 166)
+  assert.equal(old.date, '2022-11-22')
+  assert.equal(old.values.lux, 74800)
+  assert.equal(byMetric(lamps[1], 'lux').filter((t) => t.original).length, 0)
+})
+
+test('Canon C80 has two base-ISO sweeps, three threshold types and a direct spoken source', () => {
+  const run = selectRun(
+    items.find((d) => d.id === 'canon-c80')!,
+    'BV15rxMeMENJ-1',
+  )
+  const base = sweeps(byMetric(run, 'snr2')).find((x) => x.axis === '基准 ISO')!
+  assert.deepEqual(
+    base.list.map((l) => l.points.map((p) => p.test.values.snr2)),
+    [
+      [12.1, 11.1, 9.68],
+      [13.6, 12.6, 11.5],
+    ],
+  )
+  const t = byMetric(run, 'slope')[0]
+  assert.equal(sourceURL(t.source, t.at), 'https://www.bilibili.com/video/BV15rxMeMENJ/?t=650')
+  assert.equal(t.values.slope, 16.5)
+  const esfr = items.filter((d) => d.runs.some((r) => r.source.bvid === 'BV1dZ421a7or'))
+  assert.equal(esfr.length, 9)
+  assert.ok(esfr.every((d) => byMetric(selectRun(d, 'BV1dZ421a7or-1'), 'esfredgeraw').length === 6))
+  assert.equal(metrics.esfrcenterraw.unit, '图示值')
+})

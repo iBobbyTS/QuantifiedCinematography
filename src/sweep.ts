@@ -33,8 +33,8 @@ export function sweeps(tests: Test[]) {
     for (const [field, raw] of Object.entries(t.conditions ?? {})) {
       const v = raw.normalize('NFKC').trim()
       const sensitivity = /^(?:ISO\s*)?(\d+)$/i.exec(v)
-      if (!iso && field === 'ISO' && sensitivity)
-        add('ISO', Number(sensitivity[1]), 'ISO ' + sensitivity[1], t.label, [field])
+      if (!iso && (field === 'ISO' || field === '基准 ISO' || field === 'EI') && sensitivity)
+        add(field, Number(sensitivity[1]), field + ' ' + sensitivity[1], t.label, [field])
       const where = /^(\d+(?:\.\d+)?)\s*(lx|mm|m|K|%)$/.exec(v)
       if (!where) continue
       const axes: Record<string, string> = {

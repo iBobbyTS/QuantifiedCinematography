@@ -1,0 +1,4414 @@
+{
+  "bvid": "BV1dK411671P",
+  "title": "【下集】贵的就一定好？顶级LED灯具の世纪对决！",
+  "date": "2022-12-11",
+  "duration": 1660.287,
+  "category": "light",
+  "devices": [
+    {
+      "id": "aputure-600c-pro",
+      "brand": "Aputure",
+      "model": "600c Pro",
+      "type": "全彩 COB 灯",
+      "cover": 50,
+      "summary": "5600 K 档配 Hyper Reflector，在 1 米处测得 51,000 lx。裸灯调至 0.1% 时，线性模式为 322 lx，指数模式为 361 lx。",
+      "measurements": [
+        {
+          "at": 70,
+          "label": "2300 K",
+          "values": {
+            "lux": 38300,
+            "footcandle": 3560,
+            "cct": 2318,
+            "duv": 0.0007
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Hyper Reflector 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 283,
+          "label": "2300 K",
+          "values": {
+            "cctoffset": 18,
+            "ccgm": 0.1
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Hyper Reflector 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 730,
+          "label": "2300 K",
+          "values": {
+            "ra": 96.4,
+            "r1": 96.9,
+            "r2": 98.6,
+            "r3": 96.6,
+            "r4": 95,
+            "r5": 96.5,
+            "r6": 94.2,
+            "r7": 97.3,
+            "r8": 95.9,
+            "r9": 89.4,
+            "r10": 99,
+            "r11": 90.1,
+            "r12": 93.6,
+            "r13": 96.8,
+            "r14": 96.3,
+            "r15": 98.9
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Hyper Reflector 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 1082,
+          "label": "2300 K",
+          "values": {
+            "tm30rf": 95,
+            "tm30rg": 100
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Hyper Reflector 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 70,
+          "label": "2800 K",
+          "values": {
+            "lux": 40000,
+            "footcandle": 3720,
+            "cct": 2788,
+            "duv": 0.0
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Hyper Reflector 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 283,
+          "label": "2800 K",
+          "values": {
+            "cctoffset": -12,
+            "ccgm": 0,
+            "lbindex": -2
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Hyper Reflector 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 730,
+          "label": "2800 K",
+          "values": {
+            "ra": 98,
+            "r1": 99.6,
+            "r2": 99.6,
+            "r3": 97.2,
+            "r4": 98.9,
+            "r5": 99.5,
+            "r6": 97.8,
+            "r7": 97.1,
+            "r8": 94,
+            "r9": 85.7,
+            "r10": 97.5,
+            "r11": 96,
+            "r12": 89.7,
+            "r13": 99.7,
+            "r14": 97.3,
+            "r15": 97.2
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Hyper Reflector 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 1082,
+          "label": "2800 K",
+          "values": {
+            "tm30rf": 95,
+            "tm30rg": 101
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Hyper Reflector 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 70,
+          "label": "3200 K",
+          "values": {
+            "lux": 41400,
+            "footcandle": 3850,
+            "cct": 3188,
+            "duv": 0.0001
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Hyper Reflector 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22",
+          "note": "照度页为 3188 K，白平衡页为 3173 K，后者偏移 −27 K。两页分开记录。",
+          "noteAt": 283
+        },
+        {
+          "at": 283,
+          "label": "3200 K",
+          "values": {
+            "cctoffset": -27,
+            "ccgm": -0.1,
+            "lbindex": -1,
+            "cct": 3173
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Hyper Reflector 标准罩",
+            "仪器": "Sekonic C-800",
+            "页面": "白平衡"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 730,
+          "label": "3200 K",
+          "values": {
+            "ra": 98.1,
+            "r1": 98,
+            "r2": 99.8,
+            "r3": 96.4,
+            "r4": 96.7,
+            "r5": 98.6,
+            "r6": 97.8,
+            "r7": 99.2,
+            "r8": 98.5,
+            "r9": 94.7,
+            "r10": 98.5,
+            "r11": 93.4,
+            "r12": 87.4,
+            "r13": 98.2,
+            "r14": 97,
+            "r15": 99.1
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Hyper Reflector 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 1082,
+          "label": "3200 K",
+          "values": {
+            "tm30rf": 95,
+            "tm30rg": 101
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Hyper Reflector 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 70,
+          "label": "5600 K",
+          "values": {
+            "lux": 51000,
+            "footcandle": 4740,
+            "cct": 5574,
+            "duv": 0.0004
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Hyper Reflector 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 283,
+          "label": "5600 K",
+          "values": {
+            "cctoffset": -26,
+            "ccgm": 0,
+            "lbindex": -1
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Hyper Reflector 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 730,
+          "label": "5600 K",
+          "values": {
+            "ra": 96.8,
+            "r1": 98,
+            "r2": 97.6,
+            "r3": 94.2,
+            "r4": 97.8,
+            "r5": 96.8,
+            "r6": 93.8,
+            "r7": 98.2,
+            "r8": 97.8,
+            "r9": 93.3,
+            "r10": 92.4,
+            "r11": 96.4,
+            "r12": 76.9,
+            "r13": 98.8,
+            "r14": 96.3,
+            "r15": 97.9
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Hyper Reflector 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 1082,
+          "label": "5600 K",
+          "values": {
+            "tm30rf": 93,
+            "tm30rg": 101
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Hyper Reflector 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 70,
+          "label": "6500 K",
+          "values": {
+            "lux": 50400,
+            "footcandle": 4680,
+            "cct": 6462,
+            "duv": -0.0002
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Hyper Reflector 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22",
+          "note": "色温汇总折线图在这里标成 6562 K。仪器表和白平衡页均为 6462 K。",
+          "noteAt": 370
+        },
+        {
+          "at": 283,
+          "label": "6500 K",
+          "values": {
+            "cctoffset": -38,
+            "ccgm": 0.3,
+            "lbindex": -1
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Hyper Reflector 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 730,
+          "label": "6500 K",
+          "values": {
+            "ra": 95.3,
+            "r1": 96.5,
+            "r2": 96.7,
+            "r3": 93.4,
+            "r4": 96.4,
+            "r5": 95,
+            "r6": 91.8,
+            "r7": 97.3,
+            "r8": 95.6,
+            "r9": 87.1,
+            "r10": 89.9,
+            "r11": 95.6,
+            "r12": 73,
+            "r13": 97.6,
+            "r14": 96.1,
+            "r15": 96.8
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Hyper Reflector 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 1082,
+          "label": "6500 K",
+          "values": {
+            "tm30rf": 91,
+            "tm30rg": 100
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Hyper Reflector 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 70,
+          "label": "10000 K",
+          "values": {
+            "lux": 45200,
+            "footcandle": 4190,
+            "cct": 10091,
+            "duv": -0.0005
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Hyper Reflector 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 283,
+          "label": "10000 K",
+          "values": {
+            "cctoffset": 91,
+            "ccgm": 0.9,
+            "lbindex": 1
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Hyper Reflector 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 730,
+          "label": "10000 K",
+          "values": {
+            "ra": 94.6,
+            "r1": 96.6,
+            "r2": 95,
+            "r3": 89.3,
+            "r4": 96.8,
+            "r5": 95,
+            "r6": 89.4,
+            "r7": 97,
+            "r8": 98,
+            "r9": 93,
+            "r10": 85.6,
+            "r11": 94,
+            "r12": 67.6,
+            "r13": 97.8,
+            "r14": 94,
+            "r15": 96.7
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Hyper Reflector 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 1082,
+          "label": "10000 K",
+          "values": {
+            "tm30rf": 90,
+            "tm30rg": 100
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Hyper Reflector 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 574,
+          "label": "0.1%",
+          "values": {
+            "dimlux": 322
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 574,
+          "label": "0.2%",
+          "values": {
+            "dimlux": 339
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 574,
+          "label": "0.3%",
+          "values": {
+            "dimlux": 356
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 574,
+          "label": "0.4%",
+          "values": {
+            "dimlux": 371
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 574,
+          "label": "0.5%",
+          "values": {
+            "dimlux": 387
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 574,
+          "label": "0.6%",
+          "values": {
+            "dimlux": 406
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 574,
+          "label": "0.7%",
+          "values": {
+            "dimlux": 422
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 574,
+          "label": "0.8%",
+          "values": {
+            "dimlux": 440
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 574,
+          "label": "0.9%",
+          "values": {
+            "dimlux": 456
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 574,
+          "label": "1%",
+          "values": {
+            "dimlux": 473
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 478,
+          "label": "1%",
+          "values": {
+            "dimlux": 482
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "1%–10%"
+          },
+          "note": "上一段曲线的末点标为 473 lx，与本段首点不同。分段照录。",
+          "noteAt": 574
+        },
+        {
+          "at": 478,
+          "label": "2%",
+          "values": {
+            "dimlux": 646
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 478,
+          "label": "3%",
+          "values": {
+            "dimlux": 821
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 478,
+          "label": "4%",
+          "values": {
+            "dimlux": 993
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 478,
+          "label": "5%",
+          "values": {
+            "dimlux": 1170
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 478,
+          "label": "6%",
+          "values": {
+            "dimlux": 1330
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 478,
+          "label": "7%",
+          "values": {
+            "dimlux": 1510
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 478,
+          "label": "8%",
+          "values": {
+            "dimlux": 1680
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 478,
+          "label": "9%",
+          "values": {
+            "dimlux": 1850
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 478,
+          "label": "10%",
+          "values": {
+            "dimlux": 2020
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 418,
+          "label": "10%",
+          "values": {
+            "dimlux": 2000
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "10%–100%"
+          },
+          "note": "上一段曲线的末点标为 2020 lx，与本段首点不同。分段照录。",
+          "noteAt": 478
+        },
+        {
+          "at": 418,
+          "label": "20%",
+          "values": {
+            "dimlux": 3680
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 418,
+          "label": "30%",
+          "values": {
+            "dimlux": 5380
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 418,
+          "label": "40%",
+          "values": {
+            "dimlux": 7060
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 418,
+          "label": "50%",
+          "values": {
+            "dimlux": 8780
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 418,
+          "label": "60%",
+          "values": {
+            "dimlux": 10500
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 418,
+          "label": "70%",
+          "values": {
+            "dimlux": 12100
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 418,
+          "label": "80%",
+          "values": {
+            "dimlux": 13800
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 418,
+          "label": "90%",
+          "values": {
+            "dimlux": 15400
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 418,
+          "label": "100%",
+          "values": {
+            "dimlux": 17000
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 610,
+          "label": "0.1%",
+          "values": {
+            "dimlux": 361
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "指数",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 610,
+          "label": "0.2%",
+          "values": {
+            "dimlux": 361
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "指数",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 610,
+          "label": "0.3%",
+          "values": {
+            "dimlux": 361
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "指数",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 610,
+          "label": "0.4%",
+          "values": {
+            "dimlux": 364
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "指数",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 610,
+          "label": "0.5%",
+          "values": {
+            "dimlux": 364
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "指数",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 610,
+          "label": "0.6%",
+          "values": {
+            "dimlux": 364
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "指数",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 610,
+          "label": "0.7%",
+          "values": {
+            "dimlux": 364
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "指数",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 610,
+          "label": "0.8%",
+          "values": {
+            "dimlux": 366
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "指数",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 610,
+          "label": "0.9%",
+          "values": {
+            "dimlux": 366
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "指数",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 610,
+          "label": "1%",
+          "values": {
+            "dimlux": 365
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "指数",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 842,
+          "label": "3200 K",
+          "values": {
+            "tlci": 98
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Hyper Reflector 标准罩",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 842,
+          "label": "3200 K",
+          "values": {
+            "tlmf": 91
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Hyper Reflector 标准罩",
+            "仪器": "Sekonic C-800",
+            "参照": "Orbiter"
+          }
+        },
+        {
+          "at": 842,
+          "label": "3200 K",
+          "values": {
+            "tlmf": 94
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Hyper Reflector 标准罩",
+            "仪器": "Sekonic C-800",
+            "参照": "Orion 675 FS"
+          }
+        },
+        {
+          "at": 842,
+          "label": "5600 K",
+          "values": {
+            "tlci": 97
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Hyper Reflector 标准罩",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 842,
+          "label": "5600 K",
+          "values": {
+            "tlmf": 64
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Hyper Reflector 标准罩",
+            "仪器": "Sekonic C-800",
+            "参照": "Orbiter"
+          }
+        },
+        {
+          "at": 842,
+          "label": "5600 K",
+          "values": {
+            "tlmf": 92
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Hyper Reflector 标准罩",
+            "仪器": "Sekonic C-800",
+            "参照": "Orion 675 FS"
+          }
+        },
+        {
+          "at": 1130,
+          "label": "3200 K",
+          "values": {
+            "ssi": 86
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩（SSI 图题）",
+            "仪器": "Sekonic C-800",
+            "参照": "Tungsten 3200 K"
+          }
+        },
+        {
+          "at": 1130,
+          "label": "3200 K",
+          "values": {
+            "ssi": 84
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩（SSI 图题）",
+            "仪器": "Sekonic C-800",
+            "参照": "Planck 3200 K"
+          }
+        },
+        {
+          "at": 1130,
+          "label": "3200 K",
+          "values": {
+            "ssi": 88
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩（SSI 图题）",
+            "仪器": "Sekonic C-800",
+            "参照": "Orbiter"
+          }
+        },
+        {
+          "at": 1130,
+          "label": "3200 K",
+          "values": {
+            "ssi": 92
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩（SSI 图题）",
+            "仪器": "Sekonic C-800",
+            "参照": "Orion 675 FS"
+          }
+        },
+        {
+          "at": 1130,
+          "label": "5600 K",
+          "values": {
+            "ssi": 74
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩（SSI 图题）",
+            "仪器": "Sekonic C-800",
+            "参照": "CIE D55"
+          }
+        },
+        {
+          "at": 1130,
+          "label": "5600 K",
+          "values": {
+            "ssi": 73
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩（SSI 图题）",
+            "仪器": "Sekonic C-800",
+            "参照": "CIE D 5600 K"
+          }
+        },
+        {
+          "at": 1130,
+          "label": "5600 K",
+          "values": {
+            "ssi": 83
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩（SSI 图题）",
+            "仪器": "Sekonic C-800",
+            "参照": "Orbiter"
+          }
+        },
+        {
+          "at": 1130,
+          "label": "5600 K",
+          "values": {
+            "ssi": 94
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩（SSI 图题）",
+            "仪器": "Sekonic C-800",
+            "参照": "Orion 675 FS"
+          }
+        },
+        {
+          "at": 1238,
+          "label": "H14 S68",
+          "values": {
+            "hue": 8,
+            "sat": 100
+          },
+          "conditions": {
+            "模式": "HSI",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1246,
+          "label": "H51 S15",
+          "values": {
+            "hue": 48,
+            "sat": 52
+          },
+          "conditions": {
+            "模式": "HSI",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1250,
+          "label": "H85 S81",
+          "values": {
+            "hue": 98,
+            "sat": 100
+          },
+          "conditions": {
+            "模式": "HSI",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1258,
+          "label": "H159 S55",
+          "values": {
+            "hue": 139,
+            "sat": 76
+          },
+          "conditions": {
+            "模式": "HSI",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1262,
+          "label": "H173 S62",
+          "values": {
+            "hue": 159,
+            "sat": 84
+          },
+          "conditions": {
+            "模式": "HSI",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1274,
+          "label": "H229 S62",
+          "values": {
+            "hue": 240,
+            "sat": 88
+          },
+          "conditions": {
+            "模式": "HSI",
+            "仪器": "Sekonic C-800"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 21,
+          "text": "使用原装标准罩，在一米处用世光 C-800 测量。调光曲线的附件另按图例列出。"
+        },
+        {
+          "at": 82,
+          "text": "4300 K 档未保存读数，表中留空。"
+        },
+        {
+          "at": 214,
+          "text": "恒光输出模式下，作者称各色温档约为 28,000 lx。"
+        },
+        {
+          "at": 1130,
+          "text": "本机 SSI 图题写的是 Wide Beam，其余表格大多为 Hyper Reflector，按图分别标记。"
+        },
+        {
+          "at": 1236,
+          "text": "色光对照表以目标样本的 H 和 S 为标签，读数为色温表测得的色相和饱和度。"
+        },
+        {
+          "at": 1262,
+          "text": "在低饱和度的色样下，作者观察到饱和度明显偏高。"
+        }
+      ],
+      "aliases": [
+        "爱图仕",
+        "LS 600c Pro"
+      ],
+      "summaryAt": [
+        70,
+        574,
+        610
+      ],
+      "category": "light"
+    },
+    {
+      "id": "arri-orbiter",
+      "brand": "ARRI",
+      "model": "Orbiter",
+      "type": "全彩 LED 影视灯",
+      "cover": 102,
+      "summary": "高显色模式配 60° Open Face，4300 K 档实测 20,500 lx。5600 K 下切至指数调光，1% 时一米处为 9.9 lx。",
+      "measurements": [
+        {
+          "at": 118,
+          "label": "2000 K",
+          "values": {
+            "lux": 7660,
+            "footcandle": 712,
+            "cct": 1969,
+            "duv": 0.0002
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 302,
+          "label": "2000 K",
+          "values": {
+            "cctoffset": -31,
+            "ccgm": 0.4
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 722,
+          "label": "2000 K",
+          "values": {
+            "ra": 94.9,
+            "r1": 98,
+            "r2": 99.4,
+            "r3": 97.3,
+            "r4": 98.1,
+            "r5": 98.2,
+            "r6": 95.1,
+            "r7": 90.9,
+            "r8": 82.1,
+            "r9": 63.1,
+            "r10": 95.8,
+            "r11": 94.2,
+            "r12": 94,
+            "r13": 99,
+            "r14": 96.1,
+            "r15": 91.1
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 1010,
+          "label": "2000 K",
+          "values": {
+            "tm30rf": 90,
+            "tm30rg": 101
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 118,
+          "label": "2800 K",
+          "values": {
+            "lux": 12900,
+            "footcandle": 1200,
+            "cct": 2705,
+            "duv": -0.0004
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 302,
+          "label": "2800 K",
+          "values": {
+            "cctoffset": -95,
+            "ccgm": 0.1,
+            "lbindex": -12
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 722,
+          "label": "2800 K",
+          "values": {
+            "ra": 96.5,
+            "r1": 98.5,
+            "r2": 99.5,
+            "r3": 98.8,
+            "r4": 98.2,
+            "r5": 98.6,
+            "r6": 97.1,
+            "r7": 93.9,
+            "r8": 87.5,
+            "r9": 72.3,
+            "r10": 97.5,
+            "r11": 97.2,
+            "r13": 99,
+            "r14": 98.1,
+            "r15": 94.3
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 1010,
+          "label": "2800 K",
+          "values": {
+            "tm30rf": 95,
+            "tm30rg": 101
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 118,
+          "label": "3200 K",
+          "values": {
+            "lux": 15100,
+            "footcandle": 1400,
+            "cct": 3093,
+            "duv": -0.0007
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 302,
+          "label": "3200 K",
+          "values": {
+            "cctoffset": -107,
+            "ccgm": 0,
+            "lbindex": -11
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 722,
+          "label": "3200 K",
+          "values": {
+            "ra": 97.2,
+            "r1": 99.6,
+            "r2": 99.6,
+            "r3": 99.2,
+            "r4": 98.1,
+            "r5": 99,
+            "r6": 96.9,
+            "r7": 95.2,
+            "r8": 90.5,
+            "r9": 77.9,
+            "r10": 99.1,
+            "r11": 96.6,
+            "r13": 99.8,
+            "r14": 98.5,
+            "r15": 96.2
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 1010,
+          "label": "3200 K",
+          "values": {
+            "tm30rf": 96,
+            "tm30rg": 101
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 118,
+          "label": "4300 K",
+          "values": {
+            "lux": 20500,
+            "footcandle": 1900,
+            "cct": 4181,
+            "duv": 0.0
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 302,
+          "label": "4300 K",
+          "values": {
+            "cctoffset": -119,
+            "ccgm": -0.1,
+            "lbindex": -7
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 722,
+          "label": "4300 K",
+          "values": {
+            "ra": 98.3,
+            "r1": 99.4,
+            "r2": 99.7,
+            "r3": 98.4,
+            "r4": 98.1,
+            "r5": 99.3,
+            "r6": 98.1,
+            "r7": 97.9,
+            "r8": 95.8,
+            "r9": 88.6,
+            "r10": 99.3,
+            "r11": 96.9,
+            "r12": 95.6,
+            "r13": 99.4,
+            "r14": 98.5,
+            "r15": 98.8
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 1010,
+          "label": "4300 K",
+          "values": {
+            "tm30rf": 97,
+            "tm30rg": 101
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 118,
+          "label": "5600 K",
+          "values": {
+            "lux": 19300,
+            "footcandle": 1800,
+            "cct": 5535,
+            "duv": 0.0024
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 302,
+          "label": "5600 K",
+          "values": {
+            "cctoffset": -65,
+            "ccgm": -0.1,
+            "lbindex": -2
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 722,
+          "label": "5600 K",
+          "values": {
+            "ra": 97.9,
+            "r1": 99.3,
+            "r2": 99.6,
+            "r3": 98.4,
+            "r4": 96,
+            "r5": 98.3,
+            "r6": 98.3,
+            "r7": 97.2,
+            "r8": 96.2,
+            "r9": 89.8,
+            "r10": 99.2,
+            "r11": 94.8,
+            "r13": 99.6,
+            "r14": 98.8,
+            "r15": 98.8
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 802,
+          "label": "5600 K",
+          "values": {
+            "r12": 98.2
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 1010,
+          "label": "5600 K",
+          "values": {
+            "tm30rf": 97,
+            "tm30rg": 102
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 118,
+          "label": "6500 K",
+          "values": {
+            "lux": 19200,
+            "footcandle": 1780,
+            "cct": 6459,
+            "duv": 0.0023
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 322,
+          "label": "6500 K",
+          "values": {
+            "cctoffset": -41,
+            "ccgm": 0,
+            "lbindex": -1
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 722,
+          "label": "6500 K",
+          "values": {
+            "ra": 98.1,
+            "r1": 99,
+            "r2": 99.6,
+            "r3": 98.7,
+            "r4": 96.4,
+            "r5": 98.6,
+            "r6": 98,
+            "r7": 97.8,
+            "r8": 97,
+            "r9": 91.8,
+            "r10": 99.4,
+            "r11": 94.7,
+            "r12": 95.4,
+            "r13": 99.2,
+            "r14": 99.1,
+            "r15": 99.6
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 1034,
+          "label": "6500 K",
+          "values": {
+            "tm30rg": 102
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 1010,
+          "label": "6500 K",
+          "values": {
+            "tm30rf": 97
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 118,
+          "label": "10000 K",
+          "values": {
+            "lux": 18200,
+            "footcandle": 1690,
+            "cct": 10269,
+            "duv": 0.0023
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 302,
+          "label": "10000 K",
+          "values": {
+            "cctoffset": 269,
+            "ccgm": 0.7,
+            "lbindex": 3
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 722,
+          "label": "10000 K",
+          "values": {
+            "ra": 98.5,
+            "r1": 98.5,
+            "r2": 99.6,
+            "r3": 99.1,
+            "r4": 97.3,
+            "r5": 99.2,
+            "r6": 97.2,
+            "r7": 98.5,
+            "r8": 98.3,
+            "r9": 95.7,
+            "r10": 98.8,
+            "r11": 95,
+            "r12": 90.2,
+            "r13": 98.8,
+            "r14": 99.2,
+            "r15": 98.4
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 1010,
+          "label": "10000 K",
+          "values": {
+            "tm30rf": 96,
+            "tm30rg": 100
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 118,
+          "label": "20000 K",
+          "values": {
+            "lux": 15900,
+            "footcandle": 1480,
+            "cct": 23001,
+            "duv": 0.0027
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 302,
+          "label": "20000 K",
+          "values": {
+            "cctoffset": 3001,
+            "ccgm": 1.5
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 722,
+          "label": "20000 K",
+          "values": {
+            "ra": 98.5,
+            "r1": 97.7,
+            "r2": 98.7,
+            "r3": 99,
+            "r4": 98.1,
+            "r5": 98.9,
+            "r6": 96.9,
+            "r7": 99.2,
+            "r8": 99.4,
+            "r9": 98.4,
+            "r10": 96.4,
+            "r11": 94.6,
+            "r12": 86.7,
+            "r13": 97.8,
+            "r14": 98.5,
+            "r15": 96.6
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 574,
+          "label": "0.1%",
+          "values": {
+            "dimlux": 17.5
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 574,
+          "label": "0.2%",
+          "values": {
+            "dimlux": 35
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 574,
+          "label": "0.3%",
+          "values": {
+            "dimlux": 52.7
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 574,
+          "label": "0.4%",
+          "values": {
+            "dimlux": 70.3
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 574,
+          "label": "0.5%",
+          "values": {
+            "dimlux": 88
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 574,
+          "label": "0.6%",
+          "values": {
+            "dimlux": 105
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 574,
+          "label": "0.7%",
+          "values": {
+            "dimlux": 123
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 574,
+          "label": "0.8%",
+          "values": {
+            "dimlux": 140
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 574,
+          "label": "0.9%",
+          "values": {
+            "dimlux": 158
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 574,
+          "label": "1%",
+          "values": {
+            "dimlux": 175
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 482,
+          "label": "1%",
+          "values": {
+            "dimlux": 176
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "1%–10%"
+          },
+          "note": "上一段曲线的末点标为 175 lx，与本段首点不同。分段照录。",
+          "noteAt": 574
+        },
+        {
+          "at": 482,
+          "label": "2%",
+          "values": {
+            "dimlux": 350
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 482,
+          "label": "3%",
+          "values": {
+            "dimlux": 527
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 482,
+          "label": "4%",
+          "values": {
+            "dimlux": 703
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 482,
+          "label": "5%",
+          "values": {
+            "dimlux": 893
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 482,
+          "label": "6%",
+          "values": {
+            "dimlux": 1080
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 482,
+          "label": "7%",
+          "values": {
+            "dimlux": 1260
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 482,
+          "label": "8%",
+          "values": {
+            "dimlux": 1440
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 482,
+          "label": "9%",
+          "values": {
+            "dimlux": 1620
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 482,
+          "label": "10%",
+          "values": {
+            "dimlux": 1800
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 426,
+          "label": "10%",
+          "values": {
+            "dimlux": 1780
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "10%–100%"
+          },
+          "note": "上一段曲线的末点标为 1800 lx，与本段首点不同。分段照录。",
+          "noteAt": 482
+        },
+        {
+          "at": 426,
+          "label": "20%",
+          "values": {
+            "dimlux": 3560
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 426,
+          "label": "30%",
+          "values": {
+            "dimlux": 5320
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 426,
+          "label": "40%",
+          "values": {
+            "dimlux": 7090
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 426,
+          "label": "50%",
+          "values": {
+            "dimlux": 8870
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 426,
+          "label": "60%",
+          "values": {
+            "dimlux": 10700
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 426,
+          "label": "70%",
+          "values": {
+            "dimlux": 12500
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 426,
+          "label": "80%",
+          "values": {
+            "dimlux": 14300
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 426,
+          "label": "90%",
+          "values": {
+            "dimlux": 16100
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 426,
+          "label": "100%",
+          "values": {
+            "dimlux": 18000
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 646,
+          "label": "0.1%",
+          "values": {
+            "dimlux": 0
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "指数",
+            "区间": "0.1%–1%"
+          },
+          "note": "在一米外低于仪表可测范围，原图记为 0。作者说明灯仍然发光。",
+          "noteAt": 648
+        },
+        {
+          "at": 646,
+          "label": "0.2%",
+          "values": {
+            "dimlux": 1.5
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "指数",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 646,
+          "label": "0.3%",
+          "values": {
+            "dimlux": 2.6
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "指数",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 646,
+          "label": "0.4%",
+          "values": {
+            "dimlux": 3.8
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "指数",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 646,
+          "label": "0.5%",
+          "values": {
+            "dimlux": 4.8
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "指数",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 646,
+          "label": "0.6%",
+          "values": {
+            "dimlux": 5.9
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "指数",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 646,
+          "label": "0.7%",
+          "values": {
+            "dimlux": 6.9
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "指数",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 646,
+          "label": "0.8%",
+          "values": {
+            "dimlux": 7.9
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "指数",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 646,
+          "label": "0.9%",
+          "values": {
+            "dimlux": 8.8
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "指数",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 646,
+          "label": "1%",
+          "values": {
+            "dimlux": 9.9
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "色温": "5600 K",
+            "调光": "指数",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 850,
+          "label": "3200 K",
+          "values": {
+            "tlci": 94
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI"
+          }
+        },
+        {
+          "at": 850,
+          "label": "3200 K",
+          "values": {
+            "tlmf": 92
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "参照": "600c Pro"
+          }
+        },
+        {
+          "at": 850,
+          "label": "3200 K",
+          "values": {
+            "tlmf": 90
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "参照": "Orion 675 FS"
+          }
+        },
+        {
+          "at": 850,
+          "label": "5600 K",
+          "values": {
+            "tlci": 97
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI"
+          }
+        },
+        {
+          "at": 850,
+          "label": "5600 K",
+          "values": {
+            "tlmf": 64
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "参照": "600c Pro"
+          }
+        },
+        {
+          "at": 850,
+          "label": "5600 K",
+          "values": {
+            "tlmf": 71
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "参照": "Orion 675 FS"
+          }
+        },
+        {
+          "at": 1106,
+          "label": "3200 K",
+          "values": {
+            "ssi": 85
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "参照": "Tungsten 3200 K"
+          }
+        },
+        {
+          "at": 1106,
+          "label": "3200 K",
+          "values": {
+            "ssi": 84
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "参照": "Planck 3200 K"
+          }
+        },
+        {
+          "at": 1106,
+          "label": "3200 K",
+          "values": {
+            "ssi": 88
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "参照": "600c Pro"
+          }
+        },
+        {
+          "at": 1106,
+          "label": "3200 K",
+          "values": {
+            "ssi": 91
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "参照": "Orion 675 FS"
+          }
+        },
+        {
+          "at": 1106,
+          "label": "5600 K",
+          "values": {
+            "ssi": 76
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "参照": "CIE D55"
+          }
+        },
+        {
+          "at": 1106,
+          "label": "5600 K",
+          "values": {
+            "ssi": 76
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "参照": "CIE D 5600 K"
+          }
+        },
+        {
+          "at": 1106,
+          "label": "5600 K",
+          "values": {
+            "ssi": 84
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "参照": "600c Pro"
+          }
+        },
+        {
+          "at": 1106,
+          "label": "5600 K",
+          "values": {
+            "ssi": 87
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "60° Open Face",
+            "仪器": "Sekonic C-800",
+            "模式": "High CRI",
+            "参照": "Orion 675 FS"
+          }
+        },
+        {
+          "at": 1238,
+          "label": "H14 S68",
+          "values": {
+            "hue": 7,
+            "sat": 84
+          },
+          "conditions": {
+            "模式": "HSI",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1246,
+          "label": "H51 S15",
+          "values": {
+            "hue": 33,
+            "sat": 23
+          },
+          "conditions": {
+            "模式": "HSI",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1250,
+          "label": "H85 S81",
+          "values": {
+            "hue": 80,
+            "sat": 100
+          },
+          "conditions": {
+            "模式": "HSI",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1258,
+          "label": "H159 S55",
+          "values": {
+            "hue": 155,
+            "sat": 78
+          },
+          "conditions": {
+            "模式": "HSI",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1262,
+          "label": "H173 S62",
+          "values": {
+            "hue": 171,
+            "sat": 92
+          },
+          "conditions": {
+            "模式": "HSI",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1274,
+          "label": "H229 S62",
+          "values": {
+            "hue": 243,
+            "sat": 70
+          },
+          "conditions": {
+            "模式": "HSI",
+            "仪器": "Sekonic C-800"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 21,
+          "text": "使用原装标准罩，在一米处用世光 C-800 测量。调光曲线的附件另按图例列出。"
+        },
+        {
+          "at": 134,
+          "text": "机内状态页显示光引擎功耗为 329 W，此时配置为 60° Open Face。"
+        },
+        {
+          "at": 138,
+          "text": "后续状态页显示功耗为 331 W。"
+        },
+        {
+          "at": 722,
+          "text": "2800 K 和 3200 K 档的 R12 标签难以辨清，两项留空。"
+        },
+        {
+          "at": 1010,
+          "text": "20000 K 档的 TM-30 显示 Over，未录为数字。"
+        },
+        {
+          "at": 1236,
+          "text": "色光对照表以目标样本的 H 和 S 为标签，读数为色温表测得的色相和饱和度。"
+        }
+      ],
+      "aliases": [
+        "阿莱"
+      ],
+      "summaryAt": [
+        118,
+        646
+      ],
+      "category": "light"
+    },
+    {
+      "id": "prolycht-675fs",
+      "brand": "PROLYCHT",
+      "model": "Orion 675 FS",
+      "type": "全彩 LED 影视灯",
+      "cover": 158,
+      "summary": "配 Wide Beam 标准罩，5600 K 档实测色温 5396 K，一米照度 74,800 lx。裸灯线性调光在 0.5% 和 0.6% 两档均为 484 lx。",
+      "measurements": [
+        {
+          "at": 166,
+          "label": "2300 K",
+          "values": {
+            "lux": 38800,
+            "footcandle": 3610,
+            "cct": 1803,
+            "duv": -0.0013
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22",
+          "note": "照度页把最低档写成 2300 K，仪器读数为 1803 K。白平衡、显色图的档位标为 1800 K，保留两种标签。",
+          "noteAt": 334
+        },
+        {
+          "at": 334,
+          "label": "1800 K",
+          "values": {
+            "cctoffset": 3,
+            "ccgm": 1
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 726,
+          "label": "1800 K",
+          "values": {
+            "ra": 93.8,
+            "r1": 95.2,
+            "r2": 96.9,
+            "r3": 92.7,
+            "r4": 94.9,
+            "r5": 95,
+            "r6": 97.9,
+            "r7": 91.6,
+            "r8": 86.1,
+            "r9": 72.5,
+            "r10": 89.9,
+            "r11": 95.4,
+            "r12": 93.3,
+            "r13": 95.7,
+            "r14": 93.2,
+            "r15": 91.2
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 1018,
+          "label": "1800 K",
+          "values": {
+            "tm30rf": 82,
+            "tm30rg": 108
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 166,
+          "label": "2800 K",
+          "values": {
+            "lux": 56600,
+            "footcandle": 5260,
+            "cct": 2773,
+            "duv": 0.0
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 334,
+          "label": "2800 K",
+          "values": {
+            "cctoffset": -27,
+            "ccgm": 0,
+            "lbindex": -3
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 726,
+          "label": "2800 K",
+          "values": {
+            "ra": 95.4,
+            "r1": 96.5,
+            "r2": 96.9,
+            "r3": 94,
+            "r4": 96.7,
+            "r5": 96.1,
+            "r6": 96.6,
+            "r7": 95.4,
+            "r8": 90.7,
+            "r9": 77.6,
+            "r10": 90.3,
+            "r11": 96.9,
+            "r12": 87.7,
+            "r13": 96.7,
+            "r14": 95.3,
+            "r15": 93.6
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 1018,
+          "label": "2800 K",
+          "values": {
+            "tm30rf": 93,
+            "tm30rg": 102
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 166,
+          "label": "3200 K",
+          "values": {
+            "lux": 65100,
+            "footcandle": 6040,
+            "cct": 3173,
+            "duv": 0.0007
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 334,
+          "label": "3200 K",
+          "values": {
+            "cctoffset": -27,
+            "ccgm": -0.1,
+            "lbindex": -3
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 726,
+          "label": "3200 K",
+          "values": {
+            "ra": 96.2,
+            "r1": 97.2,
+            "r2": 97.6,
+            "r3": 95.4,
+            "r4": 97.7,
+            "r5": 96.8,
+            "r6": 97,
+            "r7": 96.3,
+            "r8": 91.8,
+            "r9": 79.6,
+            "r10": 92.2,
+            "r11": 97.8,
+            "r12": 86.9,
+            "r13": 97.4,
+            "r14": 96.2,
+            "r15": 94.4
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 1018,
+          "label": "3200 K",
+          "values": {
+            "tm30rf": 94,
+            "tm30rg": 100
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 166,
+          "label": "4300 K",
+          "values": {
+            "lux": 74700,
+            "footcandle": 6940,
+            "cct": 4242,
+            "duv": 0.0008
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 334,
+          "label": "4300 K",
+          "values": {
+            "cctoffset": -58,
+            "ccgm": -0.1,
+            "lbindex": -3
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 726,
+          "label": "4300 K",
+          "values": {
+            "ra": 98.2,
+            "r1": 99.2,
+            "r2": 98.9,
+            "r3": 94.9,
+            "r4": 98.9,
+            "r5": 98.8,
+            "r6": 96.9,
+            "r7": 99.4,
+            "r8": 99,
+            "r9": 96,
+            "r10": 95.1,
+            "r11": 96.3,
+            "r12": 81.8,
+            "r13": 99.3,
+            "r14": 96.3,
+            "r15": 98
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 1018,
+          "label": "4300 K",
+          "values": {
+            "tm30rf": 95,
+            "tm30rg": 101
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 166,
+          "label": "5600 K",
+          "values": {
+            "lux": 74800,
+            "footcandle": 6950,
+            "cct": 5396,
+            "duv": -0.0002
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 334,
+          "label": "5600 K",
+          "values": {
+            "cctoffset": -204,
+            "ccgm": 0,
+            "lbindex": -7
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 726,
+          "label": "5600 K",
+          "values": {
+            "ra": 97.3,
+            "r1": 98,
+            "r2": 98.5,
+            "r3": 95,
+            "r4": 96.8,
+            "r5": 98.9,
+            "r6": 95.7,
+            "r7": 97.7,
+            "r8": 98,
+            "r9": 93.8,
+            "r10": 95.8,
+            "r11": 94,
+            "r12": 83.6,
+            "r13": 98.4,
+            "r14": 96.5,
+            "r15": 98.8
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 1018,
+          "label": "5600 K",
+          "values": {
+            "tm30rf": 94,
+            "tm30rg": 102
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 166,
+          "label": "6500 K",
+          "values": {
+            "lux": 71800,
+            "footcandle": 6670,
+            "cct": 6316,
+            "duv": -0.0002
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 334,
+          "label": "6500 K",
+          "values": {
+            "cctoffset": -184,
+            "ccgm": 0.2,
+            "lbindex": -4
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 726,
+          "label": "6500 K",
+          "values": {
+            "ra": 97.1,
+            "r1": 96.8,
+            "r2": 98.6,
+            "r3": 93.9,
+            "r4": 96.8,
+            "r5": 98,
+            "r6": 95.2,
+            "r7": 98.9,
+            "r8": 98.6,
+            "r9": 96.1,
+            "r10": 96,
+            "r11": 93.6,
+            "r12": 79.7,
+            "r13": 97.5,
+            "r14": 95.9,
+            "r15": 96.3
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 1018,
+          "label": "6500 K",
+          "values": {
+            "tm30rf": 94,
+            "tm30rg": 102
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 166,
+          "label": "10000 K",
+          "values": {
+            "lux": 66000,
+            "footcandle": 6130,
+            "cct": 9380,
+            "duv": 0.0014
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 338,
+          "label": "10000 K",
+          "values": {
+            "cctoffset": -620,
+            "ccgm": 0.6,
+            "lbindex": -7
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 726,
+          "label": "10000 K",
+          "values": {
+            "ra": 95.5,
+            "r1": 96.3,
+            "r2": 97.4,
+            "r3": 93.6,
+            "r4": 95.6,
+            "r5": 94.5,
+            "r6": 91.8,
+            "r7": 97.9,
+            "r8": 97,
+            "r9": 92,
+            "r10": 90.7,
+            "r11": 95.5,
+            "r12": 70.9,
+            "r13": 98.1,
+            "r14": 96.4,
+            "r15": 95.1
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 1018,
+          "label": "10000 K",
+          "values": {
+            "tm30rf": 90,
+            "tm30rg": 98
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 166,
+          "label": "20000 K",
+          "values": {
+            "lux": 61400,
+            "footcandle": 5700,
+            "cct": 17994,
+            "duv": 0.0006
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 334,
+          "label": "20000 K",
+          "values": {
+            "cctoffset": -2006,
+            "ccgm": 1.5
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 726,
+          "label": "20000 K",
+          "values": {
+            "ra": 95.8,
+            "r1": 95.5,
+            "r2": 98.1,
+            "r3": 96.1,
+            "r4": 96,
+            "r5": 94.7,
+            "r6": 93,
+            "r7": 96.7,
+            "r8": 96.8,
+            "r9": 94.9,
+            "r10": 97.5,
+            "r11": 98.1,
+            "r12": 69.4,
+            "r13": 96.9,
+            "r14": 97.7,
+            "r15": 92.3
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 1018,
+          "label": "20000 K",
+          "values": {
+            "tm30rf": 90,
+            "tm30rg": 98
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800"
+          },
+          "measuredOn": "2022-11-22"
+        },
+        {
+          "at": 574,
+          "label": "0.1%",
+          "values": {
+            "dimlux": 409
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 574,
+          "label": "0.2%",
+          "values": {
+            "dimlux": 429
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 574,
+          "label": "0.3%",
+          "values": {
+            "dimlux": 452
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 574,
+          "label": "0.4%",
+          "values": {
+            "dimlux": 465
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 574,
+          "label": "0.5%",
+          "values": {
+            "dimlux": 484
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 574,
+          "label": "0.6%",
+          "values": {
+            "dimlux": 484
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 574,
+          "label": "0.7%",
+          "values": {
+            "dimlux": 505
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 574,
+          "label": "0.8%",
+          "values": {
+            "dimlux": 525
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 574,
+          "label": "0.9%",
+          "values": {
+            "dimlux": 546
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 574,
+          "label": "1%",
+          "values": {
+            "dimlux": 562
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 470,
+          "label": "1%",
+          "values": {
+            "dimlux": 560
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "1%–10%"
+          },
+          "note": "上一段曲线的末点标为 562 lx，与本段首点不同。分段照录。",
+          "noteAt": 574
+        },
+        {
+          "at": 470,
+          "label": "2%",
+          "values": {
+            "dimlux": 718
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 470,
+          "label": "3%",
+          "values": {
+            "dimlux": 884
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 470,
+          "label": "4%",
+          "values": {
+            "dimlux": 1050
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 470,
+          "label": "5%",
+          "values": {
+            "dimlux": 1200
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 470,
+          "label": "6%",
+          "values": {
+            "dimlux": 1380
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 470,
+          "label": "7%",
+          "values": {
+            "dimlux": 1530
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 470,
+          "label": "8%",
+          "values": {
+            "dimlux": 1690
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 470,
+          "label": "9%",
+          "values": {
+            "dimlux": 1860
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 470,
+          "label": "10%",
+          "values": {
+            "dimlux": 2030
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "1%–10%"
+          }
+        },
+        {
+          "at": 446,
+          "label": "10%",
+          "values": {
+            "dimlux": 2060
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "10%–100%"
+          },
+          "note": "上一段曲线的末点标为 2030 lx，与本段首点不同。分段照录。",
+          "noteAt": 470
+        },
+        {
+          "at": 446,
+          "label": "20%",
+          "values": {
+            "dimlux": 4120
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 446,
+          "label": "30%",
+          "values": {
+            "dimlux": 6200
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 446,
+          "label": "40%",
+          "values": {
+            "dimlux": 8150
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 446,
+          "label": "50%",
+          "values": {
+            "dimlux": 10100
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 446,
+          "label": "60%",
+          "values": {
+            "dimlux": 11500
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 446,
+          "label": "70%",
+          "values": {
+            "dimlux": 12700
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 446,
+          "label": "80%",
+          "values": {
+            "dimlux": 13900
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 446,
+          "label": "90%",
+          "values": {
+            "dimlux": 15200
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 446,
+          "label": "100%",
+          "values": {
+            "dimlux": 16500
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "线性",
+            "区间": "10%–100%"
+          }
+        },
+        {
+          "at": 590,
+          "label": "0.1%",
+          "values": {
+            "dimlux": 97.9
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "指数",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 590,
+          "label": "0.2%",
+          "values": {
+            "dimlux": 98
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "指数",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 590,
+          "label": "0.3%",
+          "values": {
+            "dimlux": 97.8
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "指数",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 590,
+          "label": "0.4%",
+          "values": {
+            "dimlux": 125
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "指数",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 590,
+          "label": "0.5%",
+          "values": {
+            "dimlux": 125
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "指数",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 590,
+          "label": "0.6%",
+          "values": {
+            "dimlux": 125
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "指数",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 590,
+          "label": "0.7%",
+          "values": {
+            "dimlux": 125
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "指数",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 590,
+          "label": "0.8%",
+          "values": {
+            "dimlux": 156
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "指数",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 590,
+          "label": "0.9%",
+          "values": {
+            "dimlux": 156
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "指数",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 590,
+          "label": "1%",
+          "values": {
+            "dimlux": 156
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "裸灯",
+            "仪器": "Sekonic C-800",
+            "色温": "5600 K",
+            "调光": "指数",
+            "区间": "0.1%–1%"
+          }
+        },
+        {
+          "at": 846,
+          "label": "3200 K",
+          "values": {
+            "tlci": 93
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 846,
+          "label": "3200 K",
+          "values": {
+            "tlmf": 94
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800",
+            "参照": "600c Pro"
+          }
+        },
+        {
+          "at": 846,
+          "label": "3200 K",
+          "values": {
+            "tlmf": 90
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800",
+            "参照": "Orbiter"
+          }
+        },
+        {
+          "at": 846,
+          "label": "5600 K",
+          "values": {
+            "tlci": 96
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 846,
+          "label": "5600 K",
+          "values": {
+            "tlmf": 92
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800",
+            "参照": "600c Pro"
+          }
+        },
+        {
+          "at": 846,
+          "label": "5600 K",
+          "values": {
+            "tlmf": 71
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800",
+            "参照": "Orbiter"
+          }
+        },
+        {
+          "at": 1118,
+          "label": "3200 K",
+          "values": {
+            "ssi": 84
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800",
+            "参照": "Tungsten 3200 K"
+          }
+        },
+        {
+          "at": 1118,
+          "label": "3200 K",
+          "values": {
+            "ssi": 83
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800",
+            "参照": "Planck 3200 K"
+          }
+        },
+        {
+          "at": 1118,
+          "label": "3200 K",
+          "values": {
+            "ssi": 93
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800",
+            "参照": "600c Pro"
+          }
+        },
+        {
+          "at": 1118,
+          "label": "3200 K",
+          "values": {
+            "ssi": 90
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800",
+            "参照": "Orbiter"
+          }
+        },
+        {
+          "at": 1118,
+          "label": "5600 K",
+          "values": {
+            "ssi": 74
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800",
+            "参照": "CIE D55"
+          }
+        },
+        {
+          "at": 1118,
+          "label": "5600 K",
+          "values": {
+            "ssi": 74
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800",
+            "参照": "CIE D 5600 K"
+          }
+        },
+        {
+          "at": 1118,
+          "label": "5600 K",
+          "values": {
+            "ssi": 94
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800",
+            "参照": "600c Pro"
+          }
+        },
+        {
+          "at": 1118,
+          "label": "5600 K",
+          "values": {
+            "ssi": 87
+          },
+          "conditions": {
+            "距离": "1 m",
+            "附件": "Wide Beam 标准罩",
+            "仪器": "Sekonic C-800",
+            "参照": "Orbiter"
+          }
+        },
+        {
+          "at": 1238,
+          "label": "H14 S68",
+          "values": {
+            "hue": 12,
+            "sat": 66
+          },
+          "conditions": {
+            "模式": "HSI",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1246,
+          "label": "H51 S15",
+          "values": {
+            "hue": 31,
+            "sat": 28
+          },
+          "conditions": {
+            "模式": "HSI",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1250,
+          "label": "H85 S81",
+          "values": {
+            "hue": 64,
+            "sat": 98
+          },
+          "conditions": {
+            "模式": "HSI",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1258,
+          "label": "H159 S55",
+          "values": {
+            "hue": 156,
+            "sat": 24
+          },
+          "conditions": {
+            "模式": "HSI",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1262,
+          "label": "H173 S62",
+          "values": {
+            "hue": 190,
+            "sat": 38
+          },
+          "conditions": {
+            "模式": "HSI",
+            "仪器": "Sekonic C-800"
+          }
+        },
+        {
+          "at": 1274,
+          "label": "H229 S62",
+          "values": {
+            "hue": 247,
+            "sat": 82
+          },
+          "conditions": {
+            "模式": "HSI",
+            "仪器": "Sekonic C-800"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 21,
+          "text": "使用原装标准罩，在一米处用世光 C-800 测量。调光曲线的附件另按图例列出。"
+        },
+        {
+          "at": 163,
+          "text": "口播确认照度峰值在 5600 K 档。"
+        },
+        {
+          "at": 166,
+          "text": "照度页最低色温标作 2300 K，但仪器也显示 1803 K。"
+        },
+        {
+          "at": 334,
+          "text": "最低色温的白平衡图标为 1800 K，实测 1803 K。"
+        },
+        {
+          "at": 1236,
+          "text": "色光对照表以目标样本的 H 和 S 为标签，读数为色温表测得的色相和饱和度。"
+        }
+      ],
+      "aliases": [
+        "万源光引",
+        "675FS"
+      ],
+      "summaryAt": [
+        166,
+        574
+      ],
+      "category": "light"
+    }
+  ]
+}
