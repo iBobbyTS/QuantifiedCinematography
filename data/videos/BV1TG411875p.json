@@ -1,0 +1,108 @@
+{
+  "bvid": "BV1TG411875p",
+  "title": "⻥和熊掌可以兼得？富士XH2S自费评测",
+  "date": "2022-08-06",
+  "duration": 1076.01,
+  "category": "camera",
+  "devices": [
+    {
+      "id": "fuji-x-h2s",
+      "brand": "FUJIFILM",
+      "model": "X-H2S",
+      "type": "APS-C 无反相机",
+      "cover": 139,
+      "summary": "4K ProRes HQ 25p 实拍，过曝 4 档以内能较好保留细节。作者认为 F-Log2 下 ISO 6400 以内可用，超过 3200 需要降噪。",
+      "measurements": [
+        {
+          "at": 416,
+          "label": "4K ProRes HQ · 过曝拉回",
+          "values": {
+            "pullplus": 4
+          },
+          "conditions": {
+            "帧率": "25p",
+            "基准 ISO": "1250",
+            "基准": "中灰测光"
+          },
+          "note": "作者认为 4 档以内细节保护较好。",
+          "kind": "subtitle",
+          "noteAt": 419
+        },
+        {
+          "at": 461,
+          "label": "4K ProRes HQ · 人像感光度",
+          "values": {
+            "usableiso": 6400
+          },
+          "conditions": {
+            "帧率": "25p",
+            "基准 ISO": "1250",
+            "曲线": "F-Log2",
+            "测试条件": "画面亮度维持一致"
+          },
+          "note": "高于 3200 时，作者认为需要依靠降噪。",
+          "kind": "subtitle",
+          "noteAt": 465
+        },
+        {
+          "at": 465,
+          "label": "4K ProRes HQ · 人像感光度",
+          "values": {
+            "nrabove": 3200
+          },
+          "conditions": {
+            "帧率": "25p",
+            "基准 ISO": "1250",
+            "曲线": "F-Log2",
+            "测试条件": "画面亮度维持一致"
+          },
+          "kind": "voice"
+        }
+      ],
+      "notes": [
+        {
+          "at": 401,
+          "text": "场记板给出的格式为 4K ProRes HQ，25p、ISO 1250。"
+        },
+        {
+          "at": 404,
+          "text": "从中灰测光起点向上增加曝光，共拍摄至 +7 EV。"
+        },
+        {
+          "at": 431,
+          "text": "作者观察到正常曝光的人像局部仍有少量噪声。"
+        },
+        {
+          "at": 446,
+          "text": "低照度组从 ISO 1250 开始，快门为 1/50 秒。"
+        },
+        {
+          "at": 452,
+          "text": "调整曝光组合使不同感光度下的画面亮度接近。"
+        },
+        {
+          "at": 455,
+          "text": "使用 F-Log2 进行感光度测试。"
+        },
+        {
+          "at": 479,
+          "text": "对照 ISO 1600、3200，作者没有观察到明显的噪声重置。"
+        },
+        {
+          "at": 494,
+          "text": "本次测试中也没有看到 ISO 8000 附近有明显变化。"
+        }
+      ],
+      "aliases": [
+        "富士",
+        "XH2S"
+      ],
+      "summaryAt": [
+        416,
+        461,
+        465
+      ],
+      "category": "camera"
+    }
+  ]
+}

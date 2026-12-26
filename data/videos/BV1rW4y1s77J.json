@@ -302,7 +302,7 @@
           "at": 741,
           "label": "8K 人像过曝拉回",
           "values": {
-            "pullplus": 5
+            "pullshown": 5
           },
           "conditions": {
             "帧率": "25p",
