@@ -363,6 +363,7 @@
 - [07:27](https://www.bilibili.com/video/BV1Pj411Q7Q4/?t=447)　Nikon Z8　图中 EXIF 标为 70 mm，实拍标板角标写作 NIKKOR Z 50 F1.2，故未将焦距列为确定条件。
 - [07:54](https://www.bilibili.com/video/BV1Pj411Q7Q4/?t=474)　Nikon Z8　图中 EXIF 标为 70 mm，实拍标板角标写作 NIKKOR Z 50 F1.2，故未将焦距列为确定条件。
 - [09:03](https://www.bilibili.com/video/BV1Pj411Q7Q4/?t=543)　Nikon Z8、待确认　4K 25p H.265 原图左侧写 Z8，分析文件名为 Z9。图例为 SNR=1 13.4、SNR=2 12.6、High 8、M-H 10.8、斜率法 13.4 档。机型存疑，未并入两机的数值。
+- [14:55](https://www.bilibili.com/video/BV1Pj411Q7Q4/?t=895)、[14:50](https://www.bilibili.com/video/BV1Pj411Q7Q4/?t=890)　Nikon Z8　前段口播把 25p 说成 15 至 20 分钟，字幕标注「记错了」。按紧随其后的过热测试结果字幕，40 °C 下 8K NRAW 25p 为 20 分钟，50p 为 16 分钟。
 
 ### 多花两万值不值？RED KOMODO-X首发评测 · BV17u4y1Z75L
 

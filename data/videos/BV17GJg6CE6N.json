@@ -429,12 +429,165 @@
           "conditions": {
             "镜头": "3×"
           }
+        },
+        {
+          "at": 633,
+          "label": "100p",
+          "values": {
+            "readout": 7.11
+          },
+          "conditions": {
+            "镜头": "1×",
+            "模式": "慢动作"
+          }
+        },
+        {
+          "at": 633,
+          "label": "240p",
+          "values": {
+            "readout": 3.26
+          },
+          "conditions": {
+            "镜头": "1×",
+            "模式": "慢动作"
+          }
+        },
+        {
+          "at": 633,
+          "label": "100p",
+          "values": {
+            "readout": 5.76
+          },
+          "conditions": {
+            "镜头": "3×",
+            "模式": "慢动作"
+          }
+        },
+        {
+          "at": 633,
+          "label": "200p",
+          "values": {
+            "readout": 4.06
+          },
+          "conditions": {
+            "镜头": "3×",
+            "模式": "慢动作"
+          }
+        },
+        {
+          "at": 398,
+          "label": "4K 25p · 人像",
+          "values": {
+            "pullplus": 9
+          },
+          "conditions": {
+            "镜头": "1×",
+            "模式": "D-Log 2",
+            "ISO": "800",
+            "0 EV": "右侧脸颊"
+          },
+          "kind": "subtitle",
+          "note": "作者以人物右侧脸颊区域作为 0 EV 的起点。",
+          "noteAt": 392
+        },
+        {
+          "at": 413,
+          "label": "4K 25p · 人像",
+          "values": {
+            "pullplus": 7
+          },
+          "conditions": {
+            "镜头": "1×",
+            "模式": "D-Log",
+            "ISO": "400",
+            "0 EV": "右侧脸颊"
+          },
+          "kind": "subtitle",
+          "note": "作者以人物右侧脸颊区域作为 0 EV 的起点。",
+          "noteAt": 392
+        },
+        {
+          "at": 449,
+          "label": "4K 25p · 人像",
+          "values": {
+            "shadowtint": -3
+          },
+          "conditions": {
+            "镜头": "1×",
+            "模式": "D-Log 2",
+            "ISO": "800"
+          },
+          "kind": "subtitle",
+          "note": "作者认为 −3 EV 时已经开始偏色，噪声颗粒仍控制得住。",
+          "noteAt": 448
+        },
+        {
+          "at": 454,
+          "label": "4K 25p · 人像",
+          "values": {
+            "shadowgrain": -4
+          },
+          "conditions": {
+            "镜头": "1×",
+            "模式": "D-Log 2",
+            "ISO": "800"
+          },
+          "kind": "subtitle",
+          "note": "作者指出噪声变得明显，也不容易通过降噪去除。",
+          "noteAt": 455
+        },
+        {
+          "at": 520,
+          "label": "4K 25p · 人像",
+          "values": {
+            "pullplus": 5
+          },
+          "conditions": {
+            "镜头": "3×",
+            "模式": "D-Log",
+            "ISO": "400"
+          },
+          "kind": "subtitle"
+        },
+        {
+          "at": 523,
+          "label": "4K 25p · 人像",
+          "values": {
+            "clipplus": 6
+          },
+          "conditions": {
+            "镜头": "3×",
+            "模式": "D-Log",
+            "ISO": "400"
+          },
+          "kind": "subtitle",
+          "note": "作者指出此时可以看到明显的细节损失。",
+          "noteAt": 524
+        },
+        {
+          "at": 547,
+          "label": "4K 25p · 人像",
+          "values": {
+            "pullminus": -5
+          },
+          "conditions": {
+            "镜头": "3×",
+            "模式": "D-Log",
+            "ISO": "400"
+          },
+          "kind": "subtitle",
+          "note": "作者认为 −5 EV 时仍有不错的可用性，但画面上方出现了噪声色块。",
+          "noteAt": 549
         }
       ],
       "notes": [
         {
           "at": 262,
           "text": "主摄 D-Log 2 在 ISO 800 与 ISO 1600 的放大对照图。"
+        },
+        {
+          "at": 619,
+          "text": "作者说明，慢动作模式下 1× 模组会关闭 LOFIC 和 DCG，3× 模组会关闭 DCG。"
         },
         {
           "at": 794,

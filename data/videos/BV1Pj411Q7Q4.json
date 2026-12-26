@@ -177,6 +177,30 @@
           }
         },
         {
+          "at": 895,
+          "label": "8K NRAW",
+          "values": {
+            "thermalmins": 20
+          },
+          "conditions": {
+            "帧率": "25p",
+            "环境温度": "40 °C"
+          },
+          "kind": "subtitle"
+        },
+        {
+          "at": 895,
+          "label": "8K NRAW",
+          "values": {
+            "thermalmins": 16
+          },
+          "conditions": {
+            "帧率": "50p",
+            "环境温度": "40 °C"
+          },
+          "kind": "subtitle"
+        },
+        {
           "at": 498,
           "label": "4K ProRes",
           "values": {

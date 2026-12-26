@@ -55,6 +55,19 @@
           }
         },
         {
+          "at": 372,
+          "label": "6K 3:2 L-Log · H.265",
+          "values": {
+            "highlight": 6
+          },
+          "conditions": {
+            "基准 ISO": "1250"
+          },
+          "kind": "subtitle",
+          "note": "作者表示，FP2 的基准 ISO 设在 1250，高光有六档拉回空间。",
+          "noteAt": 369
+        },
+        {
           "at": 254,
           "label": "6K / 4K / ProRes RAW · 全帧率",
           "values": {

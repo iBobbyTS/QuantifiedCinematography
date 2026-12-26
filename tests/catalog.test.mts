@@ -889,6 +889,63 @@ test('a process video can include an identifiable measured comparison', () => {
     [[[674, 19.6]], [[674, 8.8]]],
   )
 })
+test('readout comparisons retain each frame rate and mode, including chart-only figures', () => {
+  const fast = selectRun(
+    items.find((d) => d.id === 'dji-pocket-4p')!,
+    'BV17GJg6CE6N-1',
+  )
+  const slowMotion = byMetric(fast, 'readout').filter((t) => t.conditions?.['模式'] === '慢动作')
+  assert.deepEqual(
+    slowMotion.map((t) => [t.conditions?.['镜头'], t.label, t.values.readout, t.at]),
+    [
+      ['1×', '100p', 7.11, 633],
+      ['1×', '240p', 3.26, 633],
+      ['3×', '100p', 5.76, 633],
+      ['3×', '200p', 4.06, 633],
+    ],
+  )
+  assert.deepEqual(
+    byMetric(fast, 'pullplus').map((t) => [t.conditions?.['模式'], t.at, t.values.pullplus]),
+    [
+      ['D-Log 2', 398, 9],
+      ['D-Log', 413, 7],
+      ['D-Log', 520, 5],
+    ],
+  )
+  const aerial = selectRun(
+    items.find((d) => d.id === 'dji-inspire-3')!,
+    'BV1kX4y117Ac-1',
+  )
+  assert.deepEqual(
+    byMetric(aerial, 'readout').map((t) => [t.conditions?.['帧率'], t.at, t.values.readout]),
+    [
+      ['25p', 1749, 33.48],
+      ['50p', 1767, 17.46],
+    ],
+  )
+  const fx5 = selectRun(
+    items.find((d) => d.id === 'sony-fx5')!,
+    'BV1F4g66VERt-1',
+  )
+  const z8 = selectRun(
+    items.find((d) => d.id === 'nikon-z8')!,
+    'BV1Pj411Q7Q4-1',
+  )
+  assert.deepEqual(
+    byMetric(z8, 'thermalmins').map((t) => [t.at, t.conditions?.['帧率'], t.kind, t.values.thermalmins]),
+    [
+      [895, '25p', 'subtitle', 20],
+      [895, '50p', 'subtitle', 16],
+    ],
+  )
+  assert.deepEqual(
+    byMetric(fx5, 'underlow').map((t) => [t.at, t.values.underlow, t.values.underhigh]),
+    [
+      [1181, -4, -3],
+      [1189, -6, -5],
+    ],
+  )
+})
 
 import { durationLabel } from '../src/metrics.ts'
 test('duration labels preserve raw seconds and the stated reporting interval', () => {

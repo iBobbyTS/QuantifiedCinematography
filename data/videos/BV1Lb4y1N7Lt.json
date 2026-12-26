@@ -13,6 +13,18 @@
       "cover": 25,
       "measurements": [
         {
+          "at": 381,
+          "label": "照片连拍",
+          "values": {
+            "burstdurationmin": 1,
+            "burstdurationmax": 1.5
+          },
+          "conditions": {
+            "连拍速度": "120 张/秒"
+          },
+          "kind": "subtitle"
+        },
+        {
           "at": 412,
           "label": "4K XAVC S-I",
           "values": {

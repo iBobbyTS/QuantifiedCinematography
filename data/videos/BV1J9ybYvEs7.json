@@ -917,6 +917,16 @@
             "仪器": "Sekonic C-800",
             "模式": "ARRI ALEXA Standard"
           }
+        },
+        {
+          "at": 706,
+          "label": "超聚光透镜",
+          "values": {
+            "lux": 53300
+          },
+          "kind": "subtitle",
+          "note": "作者表示，这一照度比加装标准罩的爱图仕 1200x 高 20,000 lx。",
+          "noteAt": 713
         }
       ],
       "notes": [

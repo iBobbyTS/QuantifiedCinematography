@@ -27,6 +27,17 @@
             "afstart": 3.02,
             "afend": 3.48
           }
+        },
+        {
+          "at": 140,
+          "label": "8K 17:9 · 人像",
+          "values": {
+            "pullplus": 5
+          },
+          "conditions": {
+            "ISO": "800"
+          },
+          "kind": "subtitle"
         }
       ],
       "notes": [

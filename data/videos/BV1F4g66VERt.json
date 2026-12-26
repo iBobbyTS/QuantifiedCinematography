@@ -385,6 +385,76 @@
           "values": {
             "readout": 5.97
           }
+        },
+        {
+          "at": 835,
+          "label": "5K 16:9 · 约值",
+          "values": {
+            "readout": 14.21
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "开"
+          },
+          "kind": "subtitle"
+        },
+        {
+          "at": 850,
+          "label": "5K Open Gate · X-OCN LT / C1 / C2",
+          "values": {
+            "readout": 18.4
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "开"
+          },
+          "kind": "subtitle",
+          "note": "作者指出，在 Open Gate 下开启 DCG 时，X-OCN LT、C1 和 C2 的最高帧率均为 30 帧。",
+          "noteAt": 845
+        },
+        {
+          "at": 1170,
+          "label": "5K 16:9 X-OCN LT · 人像",
+          "values": {
+            "pullplus": 5
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "EI": "800",
+            "DCG": "关"
+          },
+          "kind": "subtitle"
+        },
+        {
+          "at": 1181,
+          "label": "5K 16:9 X-OCN LT · 人像",
+          "values": {
+            "underlow": -4,
+            "underhigh": -3
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "EI": "800",
+            "DCG": "关"
+          },
+          "kind": "subtitle"
+        },
+        {
+          "at": 1189,
+          "label": "5K 16:9 X-OCN LT · 人像",
+          "values": {
+            "underlow": -6,
+            "underhigh": -5
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "EI": "800",
+            "DCG": "开",
+            "机内降噪": "关"
+          },
+          "kind": "subtitle",
+          "note": "作者认为开启 DCG 时，在 −5 至 −6 EV 下仍能保证很高的暗部纯净度。",
+          "noteAt": 1191
         }
       ],
       "notes": [
@@ -401,6 +471,52 @@
         "索尼",
         "FX 5"
       ],
+      "category": "camera"
+    },
+    {
+      "id": "sony-cinealta-b",
+      "brand": "Sony",
+      "model": "CineAlta B",
+      "type": "数字电影机",
+      "measurements": [
+        {
+          "at": 903,
+          "label": "全画幅 8K 3:2 Open Gate · X-OCN HQ",
+          "values": {
+            "snr2": 11.8,
+            "snr1": 13.2,
+            "slope": 14.9
+          },
+          "conditions": {
+            "降噪": "关"
+          }
+        }
+      ],
+      "notes": [],
+      "batchName": "FX5 同图对照",
+      "category": "camera"
+    },
+    {
+      "id": "sony-cinealta-v2",
+      "brand": "Sony",
+      "model": "CineAlta V 2",
+      "type": "数字电影机",
+      "measurements": [
+        {
+          "at": 903,
+          "label": "全画幅 8K 3:2 Open Gate · X-OCN HQ",
+          "values": {
+            "snr2": 12.1,
+            "snr1": 13.4,
+            "slope": 14.9
+          },
+          "conditions": {
+            "降噪": "关"
+          }
+        }
+      ],
+      "notes": [],
+      "batchName": "FX5 同图对照",
       "category": "camera"
     }
   ]

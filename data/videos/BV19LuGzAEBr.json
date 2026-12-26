@@ -94,6 +94,30 @@
           }
         },
         {
+          "at": 552,
+          "label": "8K · 机内录制",
+          "values": {
+            "shadowgain": 0.7
+          },
+          "conditions": {
+            "对照": "17K"
+          },
+          "kind": "subtitle",
+          "note": "作者将暗部动态范围的增加归因于下变换时暗部信噪比的提升。",
+          "noteAt": 554
+        },
+        {
+          "at": 558,
+          "label": "8K · 机内录制",
+          "values": {
+            "highlightloss": 1
+          },
+          "conditions": {
+            "对照": "17K"
+          },
+          "kind": "subtitle"
+        },
+        {
           "at": 634,
           "label": "实拍 · 高光",
           "values": {

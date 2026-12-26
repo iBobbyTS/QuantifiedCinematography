@@ -441,6 +441,62 @@
     "group": "实拍宽容度",
     "short": "欠曝拉回"
   },
+  "underlow": {
+    "name": "欠曝拉回约值下界",
+    "unit": "EV",
+    "group": "实拍宽容度",
+    "short": "欠曝约值下界",
+    "range": [
+      -36,
+      0
+    ]
+  },
+  "underhigh": {
+    "name": "欠曝拉回约值上界",
+    "unit": "EV",
+    "group": "实拍宽容度",
+    "short": "欠曝约值上界",
+    "range": [
+      -36,
+      0
+    ]
+  },
+  "shadowgain": {
+    "name": "暗部动态范围增量",
+    "unit": "档",
+    "group": "动态范围",
+    "short": "暗部增量"
+  },
+  "shadowtint": {
+    "name": "暗部偏色起点",
+    "unit": "EV",
+    "group": "实拍宽容度",
+    "short": "暗部偏色",
+    "range": [
+      -30,
+      0
+    ]
+  },
+  "burstdurationmin": {
+    "name": "满速连拍持续时间下限",
+    "unit": "s",
+    "group": "连拍",
+    "short": "连拍时长下限",
+    "range": [
+      0,
+      100000
+    ]
+  },
+  "burstdurationmax": {
+    "name": "满速连拍持续时间上限",
+    "unit": "s",
+    "group": "连拍",
+    "short": "连拍时长上限",
+    "range": [
+      0,
+      100000
+    ]
+  },
   "autoiso": {
     "name": "自动感光度",
     "unit": "ISO",
