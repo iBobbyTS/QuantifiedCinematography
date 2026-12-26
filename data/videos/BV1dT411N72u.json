@@ -1,0 +1,322 @@
+{
+  "bvid": "BV1dT411N72u",
+  "title": "岂止于大？RED RAPTOR XL全网首测",
+  "date": "2022-09-30",
+  "duration": 1233.087,
+  "category": "camera",
+  "devices": [
+    {
+      "id": "red-v-raptor-xl",
+      "brand": "RED",
+      "model": "V-RAPTOR XL",
+      "type": "数字电影机",
+      "cover": 165,
+      "summary": "工程机在 Xyla 21 上可数到 17 档。作者考虑噪声后估计宽容度约 13.5 档，实拍估计高光保护约 5.5 档。",
+      "measurements": [
+        {
+          "at": 724,
+          "label": "标板波形",
+          "values": {
+            "wavecount": 17
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21"
+          },
+          "note": "第 17 档后有隐约的信号，作者判断已无法使用。",
+          "noteAt": 730
+        },
+        {
+          "at": 745,
+          "label": "标板波形",
+          "values": {
+            "latitudelow": 13,
+            "latitudehigh": 14
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 743,
+          "label": "标板波形",
+          "values": {
+            "latitude": 13.5
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21"
+          },
+          "note": "作者口述的约值，图上标出 13 至 14 档。",
+          "kind": "voice",
+          "noteAt": 745
+        },
+        {
+          "at": 772,
+          "label": "人像过曝拉回",
+          "values": {
+            "pullplus": 5
+          },
+          "conditions": {
+            "测光": "入射式",
+            "零点": "F22"
+          },
+          "note": "在入射式测光基础上向上曝光，片中以 F22 为零点。",
+          "kind": "subtitle",
+          "noteAt": 769
+        },
+        {
+          "at": 796,
+          "label": "人像高光估计",
+          "values": {
+            "highlight": 5.5
+          },
+          "conditions": {
+            "测光": "以人脸作为中灰"
+          },
+          "note": "作者同时查看了额头位置能否恢复。",
+          "kind": "subtitle",
+          "noteAt": 793
+        },
+        {
+          "at": 902,
+          "label": "人像感光度",
+          "values": {
+            "darkgreeniso": 6400
+          },
+          "note": "ISO 6400 与 12800 时黑色衣服开始偏绿。",
+          "kind": "subtitle",
+          "noteAt": 905
+        },
+        {
+          "at": 908,
+          "label": "人像感光度",
+          "values": {
+            "noiseiso": 12800
+          },
+          "note": "作者认为颗粒明显，此时几乎不可用。",
+          "kind": "voice",
+          "noteAt": 911
+        },
+        {
+          "at": 929,
+          "label": "人像感光度",
+          "values": {
+            "usableiso": 3200
+          },
+          "note": "作者将 ISO 3200 视作 RAPTOR 和 XL 的临界点。",
+          "kind": "subtitle",
+          "noteAt": 932
+        },
+        {
+          "at": 933,
+          "label": "人像感光度",
+          "values": {
+            "usableiso": 6400
+          },
+          "conditions": {
+            "后期处理": "降噪及超采样"
+          },
+          "note": "口播指两台机身在这一处理条件下应该仍可以使用。",
+          "kind": "voice",
+          "noteAt": 935
+        }
+      ],
+      "notes": [
+        {
+          "at": 715,
+          "text": "使用 DSC Labs Xyla 21 测量。"
+        },
+        {
+          "at": 763,
+          "text": "实拍先用入射式测光设定基准。"
+        },
+        {
+          "at": 784,
+          "text": "画面分别标出人脸和额头的测光位置。"
+        },
+        {
+          "at": 820,
+          "text": "与 RAPTOR 的波形比较。"
+        },
+        {
+          "at": 896,
+          "text": "到 ISO 3200 仍未出现明显的粗颗粒。"
+        },
+        {
+          "at": 920,
+          "text": "ISO 6400 下，8K 和缩至 4K 的画面并列。"
+        },
+        {
+          "at": 956,
+          "text": "与 MONSTRO 并排观察 ISO 6400 下黑色衣服的颜色。"
+        },
+        {
+          "at": 986,
+          "text": "作者观察到在相同感光度下，XL 的彩噪少于 RAPTOR。"
+        }
+      ],
+      "aliases": [
+        "RAPTOR XL",
+        "猛禽 XL",
+        "V-RAPTOR XL 8K VV"
+      ],
+      "summaryAt": [
+        724,
+        743,
+        796
+      ],
+      "batchName": "工程机测试",
+      "category": "camera"
+    },
+    {
+      "id": "red-v-raptor",
+      "brand": "RED",
+      "model": "V-RAPTOR",
+      "type": "数字电影机",
+      "summary": "同场对照的波形标到 17 档。作者认为人像 ISO 3200 是临界点，经过降噪和超采样后 ISO 6400 仍可能可用。",
+      "measurements": [
+        {
+          "at": 819,
+          "label": "标板波形",
+          "values": {
+            "wavecount": 17
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21"
+          },
+          "note": "RAPTOR 的标板波形标到第 17 档。作者称两台机身表现几乎一致，未给出单独的信噪比阈值结果。"
+        },
+        {
+          "at": 929,
+          "label": "人像感光度",
+          "values": {
+            "usableiso": 3200
+          },
+          "note": "作者将 ISO 3200 视作 RAPTOR 和 XL 的临界点。",
+          "kind": "subtitle",
+          "noteAt": 932
+        },
+        {
+          "at": 933,
+          "label": "人像感光度",
+          "values": {
+            "usableiso": 6400
+          },
+          "conditions": {
+            "后期处理": "降噪及超采样"
+          },
+          "note": "口播指两台机身在这一处理条件下应该仍可以使用。",
+          "kind": "voice",
+          "noteAt": 935
+        }
+      ],
+      "notes": [
+        {
+          "at": 813,
+          "text": "说明同场测试了 RAPTOR 与 MONSTRO。"
+        },
+        {
+          "at": 825,
+          "text": "实景曝光宽容度与 XL 对照。"
+        },
+        {
+          "at": 938,
+          "text": "低照度测试从 ISO 800 递增至 12800。"
+        }
+      ],
+      "aliases": [
+        "RED Raptor",
+        "猛禽"
+      ],
+      "summaryAt": [
+        819,
+        929,
+        933
+      ],
+      "batchName": "XL 片中对照",
+      "category": "camera"
+    },
+    {
+      "id": "red-monstro",
+      "brand": "RED",
+      "model": "MONSTRO 8K VV",
+      "type": "数字电影机",
+      "summary": "波形估读动态范围为 14 至 15 档，计入噪声后宽容度约 12 至 13 档。人像过曝 5 档仍能拉回。",
+      "measurements": [
+        {
+          "at": 840,
+          "label": "标板波形",
+          "values": {
+            "wavelow": 14,
+            "wavehigh": 15
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21"
+          },
+          "note": "作者表示第 15 档已不易辨认。",
+          "kind": "subtitle",
+          "noteAt": 843
+        },
+        {
+          "at": 850,
+          "label": "标板波形",
+          "values": {
+            "latitudelow": 12,
+            "latitudehigh": 13
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21"
+          },
+          "note": "原片结合波形和噪声估读。",
+          "kind": "voice"
+        },
+        {
+          "at": 866,
+          "label": "人像过曝拉回",
+          "values": {
+            "pullplus": 5
+          },
+          "note": "作者表示和 XL 一样，第五档仍然能正常还原。",
+          "kind": "subtitle"
+        },
+        {
+          "at": 971,
+          "label": "零响应测试",
+          "values": {
+            "darknoiseiso": 12800
+          },
+          "note": "作者指出 MONSTRO 在此档的噪声显著增加。画面角标有重复，按口播作记录。",
+          "kind": "voice"
+        }
+      ],
+      "notes": [
+        {
+          "at": 849,
+          "text": "波形暗部与可辨档位。"
+        },
+        {
+          "at": 944,
+          "text": "在相同场景下从 ISO 800 逐级提高感光度。"
+        },
+        {
+          "at": 956,
+          "text": "ISO 6400 下对照 XL 的黑色衣物。"
+        },
+        {
+          "at": 974,
+          "text": "零响应测试以口播指认机型，画面有两处都标为 RAPTOR XL。"
+        }
+      ],
+      "aliases": [
+        "DSMC2 MONSTRO",
+        "MONSTRO"
+      ],
+      "summaryAt": [
+        840,
+        850,
+        866
+      ],
+      "batchName": "XL 片中对照",
+      "category": "camera"
+    }
+  ]
+}

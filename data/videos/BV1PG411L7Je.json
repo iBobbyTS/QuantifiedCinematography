@@ -1,0 +1,458 @@
+{
+  "bvid": "BV1PG411L7Je",
+  "title": "14000块到底值不值？关于索尼FX30，你想知道的都在这！",
+  "date": "2022-10-21",
+  "duration": 1096.085,
+  "category": "camera",
+  "devices": [
+    {
+      "id": "sony-fx30",
+      "brand": "Sony",
+      "model": "FX30",
+      "type": "APS-C 电影机",
+      "cover": 17,
+      "summary": "Log 下，4K 25p 在基准 ISO 800 与 2500 时的 SNR=2 分别为 12.6 和 12.4 档。4K 100p、基准 ISO 800 下为 10.8 档。",
+      "measurements": [
+        {
+          "at": 90,
+          "label": "4K",
+          "values": {
+            "snr2": 12.6,
+            "snr1": 13.8,
+            "slope": 15.5,
+            "drhigh": 9.4,
+            "drmedhigh": 11.1
+          },
+          "conditions": {
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "基准 ISO": "800",
+            "计算基准": "Log"
+          }
+        },
+        {
+          "at": 356,
+          "label": "4K",
+          "values": {
+            "snr2": 12.4,
+            "snr1": 13.7,
+            "slope": 15.5,
+            "drhigh": 8.64,
+            "drmedhigh": 10.8
+          },
+          "conditions": {
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "基准 ISO": "2500",
+            "计算基准": "Log"
+          }
+        },
+        {
+          "at": 162,
+          "label": "4K",
+          "values": {
+            "snr2": 11.7,
+            "snr1": 12.6,
+            "slope": 13,
+            "drhigh": 8.22,
+            "drmedhigh": 10.1
+          },
+          "conditions": {
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "基准 ISO": "800",
+            "计算基准": "709"
+          },
+          "note": "本行按 LUT 还原。左右对比图中左侧为 LUT，右侧是手动还原。",
+          "noteAt": 168
+        },
+        {
+          "at": 168,
+          "label": "4K",
+          "values": {
+            "snr2": 11.5,
+            "snr1": 12.8,
+            "slope": 15.3,
+            "drhigh": 8.39,
+            "drmedhigh": 10.1
+          },
+          "conditions": {
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "基准 ISO": "800",
+            "计算基准": "709",
+            "后期处理": "手动还原"
+          },
+          "note": "右侧为手动还原后的结果。片中强调还原方法会影响读数。",
+          "noteAt": 164
+        },
+        {
+          "at": 238,
+          "label": "4K",
+          "values": {
+            "snr2": 14.3,
+            "snr1": 15.2,
+            "slope": 15.7,
+            "drhigh": 11.1,
+            "drmedhigh": 13.1
+          },
+          "conditions": {
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "基准 ISO": "800",
+            "计算基准": "Log",
+            "后期处理": "降噪"
+          },
+          "note": "片中展示了在 DaVinci Resolve 里做降噪的操作。",
+          "noteAt": 226
+        },
+        {
+          "at": 259,
+          "label": "4K",
+          "values": {
+            "snr2": 14.8,
+            "snr1": 15.7,
+            "slope": 15.7,
+            "drhigh": 11.8,
+            "drmedhigh": 13.9
+          },
+          "conditions": {
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "基准 ISO": "800",
+            "计算基准": "Log",
+            "后期处理": "缩至 HD"
+          }
+        },
+        {
+          "at": 280,
+          "label": "4K",
+          "values": {
+            "snr2": 12.8,
+            "snr1": 13.2,
+            "slope": 13.2,
+            "drhigh": 9.96,
+            "drmedhigh": 12
+          },
+          "conditions": {
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "基准 ISO": "800",
+            "计算基准": "709",
+            "后期处理": "降噪"
+          },
+          "note": "原图 Low 后有星号，标示受斜率法限制。"
+        },
+        {
+          "at": 286,
+          "label": "4K",
+          "values": {
+            "snr2": 12.1,
+            "snr1": 12.8,
+            "slope": 12.8,
+            "drhigh": 8.78,
+            "drmedhigh": 11.1
+          },
+          "conditions": {
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "基准 ISO": "800",
+            "计算基准": "709",
+            "后期处理": "缩至 HD"
+          },
+          "note": "原图 Low 后有星号，标示受斜率法限制。"
+        },
+        {
+          "at": 583,
+          "label": "4K",
+          "values": {
+            "snr2": 10.8,
+            "snr1": 12.2,
+            "slope": 15.3,
+            "drhigh": 8.16,
+            "drmedhigh": 9.79
+          },
+          "conditions": {
+            "帧率": "100p",
+            "标板": "DSC Labs Xyla 21",
+            "基准 ISO": "800",
+            "计算基准": "Log"
+          },
+          "note": "片中先提到 120p，分析文件名及该帧字幕为 100p。"
+        },
+        {
+          "at": 374,
+          "label": "4K",
+          "values": {
+            "snr1": 12.5
+          },
+          "conditions": {
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "基准 ISO": "2500",
+            "计算基准": "709"
+          }
+        },
+        {
+          "at": 380,
+          "label": "4K",
+          "values": {
+            "snr2": 11.6
+          },
+          "conditions": {
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "基准 ISO": "2500",
+            "计算基准": "709"
+          }
+        },
+        {
+          "at": 495,
+          "label": "人像感光度",
+          "values": {
+            "noiseiso": 6400
+          },
+          "conditions": {
+            "起点 ISO": "2500",
+            "步进": "1/3 档"
+          },
+          "note": "作者认为经降噪处理后画面还有可能可用。",
+          "kind": "subtitle",
+          "noteAt": 501
+        },
+        {
+          "at": 409,
+          "label": "人像过曝拉回",
+          "values": {
+            "pullplus": 6
+          },
+          "conditions": {
+            "测光": "人脸右侧按 18% 灰曝光"
+          },
+          "note": "口播说 5 档，画面标出「过曝 6 档（口误）」。按作者勘误记录，并保留口播差异。",
+          "kind": "subtitle"
+        }
+      ],
+      "notes": [
+        {
+          "at": 68,
+          "text": "动态范围标板为 DSC Labs Xyla 21。"
+        },
+        {
+          "at": 132,
+          "text": "本段比较其他评测的处理方式，未将其成绩计入。"
+        },
+        {
+          "at": 156,
+          "text": "从 Log 到 709 的还原方式也会影响动态范围结果。"
+        },
+        {
+          "at": 252,
+          "text": "后期下变换到 HD 的分析文件为 1920 × 1080。"
+        },
+        {
+          "at": 374,
+          "text": "SNR=1 的汇总图，蓝色基于 Log，绿色基于 709。"
+        },
+        {
+          "at": 383,
+          "text": "SNR=2 的汇总图保留相同配色。"
+        },
+        {
+          "at": 405,
+          "text": "测试将人脸右侧设为 18% 灰。"
+        },
+        {
+          "at": 469,
+          "text": "FX3 与 FX30 在各自基准感光度下的人像对照。"
+        },
+        {
+          "at": 481,
+          "text": "从 ISO 2500 开始按三分之一档递增。"
+        },
+        {
+          "at": 489,
+          "text": "作者认为 ISO 3200、4000 和 5000 的画面仍较纯净。"
+        },
+        {
+          "at": 505,
+          "text": "作者认为 ISO 8000 和 10000 的画质已不理想。"
+        },
+        {
+          "at": 570,
+          "text": "高速模式标板波形，可观察暗部噪声。"
+        },
+        {
+          "at": 629,
+          "text": "本期频闪灯测得的读出时间由 86 号片场提供，未并入家硕自测数据。"
+        },
+        {
+          "at": 733,
+          "text": "实际摇摄对照，可观察画面两侧的倾斜。"
+        },
+        {
+          "at": 867,
+          "text": "同场景 HD 与 4K 的树皮纹理对照。"
+        }
+      ],
+      "aliases": [
+        "索尼",
+        "ILME-FX30"
+      ],
+      "summaryAt": [
+        90,
+        356,
+        583
+      ],
+      "category": "camera"
+    },
+    {
+      "id": "sony-fx3",
+      "brand": "Sony",
+      "model": "FX3",
+      "type": "全画幅电影机",
+      "summary": "FX30 同场对照中，4K 25p 的 Log 结果在 ISO 800、12800 下分别为 13.7 和 13.2 档（SNR=2）。",
+      "measurements": [
+        {
+          "at": 199,
+          "label": "4K",
+          "values": {
+            "snr2": 13.7,
+            "snr1": 14.7,
+            "slope": 15.9,
+            "drhigh": 10.4,
+            "drmedhigh": 12.2
+          },
+          "conditions": {
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "基准 ISO": "800",
+            "计算基准": "Log"
+          }
+        },
+        {
+          "at": 386,
+          "label": "4K",
+          "values": {
+            "snr2": 12.5
+          },
+          "conditions": {
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "基准 ISO": "800",
+            "计算基准": "709"
+          }
+        },
+        {
+          "at": 341,
+          "label": "4K",
+          "values": {
+            "snr2": 13.2,
+            "snr1": 14.2,
+            "slope": 15.9,
+            "drhigh": 8.53,
+            "drmedhigh": 11.1
+          },
+          "conditions": {
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "基准 ISO": "12800",
+            "计算基准": "Log"
+          }
+        },
+        {
+          "at": 392,
+          "label": "4K",
+          "values": {
+            "snr2": 12.1
+          },
+          "conditions": {
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "基准 ISO": "12800",
+            "计算基准": "709"
+          }
+        },
+        {
+          "at": 409,
+          "label": "人像过曝拉回",
+          "values": {
+            "pullplus": 6
+          },
+          "conditions": {
+            "测光": "人脸右侧按 18% 灰曝光"
+          },
+          "note": "口播说 5 档，画面标出「过曝 6 档（口误）」。按作者勘误记录，并保留口播差异。",
+          "kind": "subtitle"
+        }
+      ],
+      "notes": [
+        {
+          "at": 398,
+          "text": "FX3 人像高光还原。"
+        },
+        {
+          "at": 405,
+          "text": "与 FX30 一样按人脸右侧为 18% 灰曝光。"
+        },
+        {
+          "at": 629,
+          "text": "片中说明频闪测试由 86 号片场提供。"
+        }
+      ],
+      "aliases": [
+        "索尼",
+        "ILME-FX3"
+      ],
+      "summaryAt": [
+        199,
+        341
+      ],
+      "batchName": "FX30 片中对照",
+      "category": "camera"
+    },
+    {
+      "id": "canon-c70",
+      "brand": "Canon",
+      "model": "EOS C70",
+      "type": "Super 35 电影机",
+      "summary": "片中展示的 4K RAW 原图在 SNR=1 与 SNR=2 时分别为 15.2 档和 14.1 档。",
+      "measurements": [
+        {
+          "at": 277,
+          "label": "4K RAW",
+          "values": {
+            "snr2": 14.1,
+            "snr1": 15.2,
+            "slope": 16.5,
+            "drhigh": 10.5,
+            "drmedhigh": 12.7
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21"
+          },
+          "note": "原图分辨率为 3840 × 2160，感光度和帧率未标明。"
+        }
+      ],
+      "notes": [
+        {
+          "at": 274,
+          "text": "作者将后期缩至 HD 的 FX30 与此机 RAW 模式放在一起讨论。"
+        },
+        {
+          "at": 629,
+          "text": "读出时间由其他团队提供，未计入。"
+        }
+      ],
+      "aliases": [
+        "佳能",
+        "C70"
+      ],
+      "summaryAt": [
+        277
+      ],
+      "batchName": "FX30 片中对照",
+      "category": "camera"
+    }
+  ]
+}

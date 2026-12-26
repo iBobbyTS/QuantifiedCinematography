@@ -1,0 +1,125 @@
+{
+  "bvid": "BV1JD4y1i723",
+  "title": "全网首测｜PTZ摄影机终结者！索尼FR7评测",
+  "date": "2022-09-24",
+  "duration": 1007.978,
+  "category": "camera",
+  "devices": [
+    {
+      "id": "sony-fr7",
+      "brand": "Sony",
+      "model": "FR7",
+      "type": "全画幅 PTZ 摄影机",
+      "cover": 142,
+      "summary": "标板波形可辨 15 档，扣除暗部噪声和顶部不完整的档位后估读为 12 档。以 18% 灰为基准，高光保护约 5 档。",
+      "measurements": [
+        {
+          "at": 245,
+          "label": "标板波形",
+          "values": {
+            "wavecount": 15
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21"
+          },
+          "note": "去掉顶部裁切部分，按波形上作者标出的数字计。",
+          "noteAt": 239
+        },
+        {
+          "at": 255,
+          "label": "标板波形",
+          "values": {
+            "latitude": 12
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21"
+          },
+          "note": "剔除被底噪淹没及顶部不足一档的区间。",
+          "noteAt": 249
+        },
+        {
+          "at": 265,
+          "label": "人像高光估计",
+          "values": {
+            "highlight": 5
+          },
+          "conditions": {
+            "基准": "18% 灰"
+          },
+          "kind": "subtitle"
+        },
+        {
+          "at": 275,
+          "label": "人像高光估计",
+          "values": {
+            "highlight": 4
+          },
+          "conditions": {
+            "基准": "人物波形约 60%"
+          },
+          "note": "口播称 3 档，作者在画面上更正为 4 档，并展示 +4 EV 还原样片。",
+          "kind": "subtitle"
+        },
+        {
+          "at": 422,
+          "label": "慢速平移与俯仰",
+          "values": {
+            "panmin": 0.02
+          },
+          "conditions": {
+            "镜头": "FE 100–400 mm",
+            "焦距": "400 mm"
+          },
+          "note": "以最低速测试，作者未发现明显抽搐或振动。数值按作者说明的设定记录。",
+          "kind": "subtitle",
+          "noteAt": 417
+        }
+      ],
+      "notes": [
+        {
+          "at": 231,
+          "text": "测试使用 DSC Labs Xyla 21。"
+        },
+        {
+          "at": 273,
+          "text": "画面同时给出人物波形约 60% 的曝光参考和逐档过曝样片。"
+        },
+        {
+          "at": 277,
+          "text": "+5 EV 拉回样片。"
+        },
+        {
+          "at": 281,
+          "text": "低照度对照采用 ISO 800、12800 两档基准感光度。"
+        },
+        {
+          "at": 293,
+          "text": "两档 EI 的人脸局部并排展示。"
+        },
+        {
+          "at": 303,
+          "text": "电动变焦 16–35 mm T3.1 下演示自动对焦。"
+        },
+        {
+          "at": 389,
+          "text": "长焦端工作状态。"
+        },
+        {
+          "at": 405,
+          "text": "100–400 mm 在 400 mm 端做平移和俯仰测试。"
+        }
+      ],
+      "aliases": [
+        "索尼",
+        "ILME-FR7",
+        "遥控电影机"
+      ],
+      "summaryAt": [
+        245,
+        255,
+        265
+      ],
+      "category": "camera"
+    }
+  ]
+}

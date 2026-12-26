@@ -1,0 +1,192 @@
+{
+  "bvid": "BV1Z8411t7wx",
+  "title": "【炒冷饭】就是为了好玩？RED KOMODO到底还值不值得购买？",
+  "date": "2022-09-17",
+  "duration": 1060.181,
+  "category": "camera",
+  "devices": [
+    {
+      "id": "red-komodo",
+      "brand": "RED",
+      "model": "KOMODO",
+      "type": "数字电影机",
+      "cover": 167,
+      "summary": "18% 灰为基准时，作者更正高光宽容度为 3 档，第 4 档开始有明显细节损失。保持画面亮度不变时，作者将 ISO 3200 视为临界点。",
+      "measurements": [
+        {
+          "at": 214,
+          "label": "6K R3D HQ 人像",
+          "values": {
+            "highlight": 3
+          },
+          "conditions": {
+            "基准": "18% 灰",
+            "ISO": "800",
+            "帧率": "25p",
+            "镜头": "SIGMA 18–35 mm T2"
+          },
+          "note": "口播为 2 档，字幕更正为 3 档。+3 EV 场记板见后续画面。",
+          "kind": "subtitle",
+          "noteAt": 217
+        },
+        {
+          "at": 218,
+          "label": "6K R3D HQ 人像",
+          "values": {
+            "clipplus": 4
+          },
+          "conditions": {
+            "基准": "18% 灰",
+            "ISO": "800",
+            "帧率": "25p",
+            "镜头": "SIGMA 18–35 mm T2"
+          },
+          "note": "字幕、第 4 档场记板与恢复画面相互印证。口播为第 3 档。",
+          "kind": "subtitle"
+        },
+        {
+          "at": 356,
+          "label": "6K R3D HQ 人像低照度",
+          "values": {
+            "usableiso": 3200
+          },
+          "conditions": {
+            "测试条件": "保持画面亮度不变"
+          },
+          "note": "作者将 ISO 3200 视作临界值，本段逐级提高 ISO 并控制画面亮度。",
+          "kind": "subtitle",
+          "noteAt": 365
+        },
+        {
+          "at": 380,
+          "label": "人像低照度估计",
+          "values": {
+            "usableisomin": 1600,
+            "usableisomax": 2000
+          },
+          "conditions": {
+            "测试条件": "其他曝光要素不变"
+          },
+          "note": "这是作者对实际使用的估计，与保持画面亮度不变的测试条件分开。",
+          "kind": "subtitle",
+          "noteAt": 377
+        },
+        {
+          "at": 385,
+          "label": "人像低照度估计",
+          "values": {
+            "noiseiso": 3200
+          },
+          "conditions": {
+            "测试条件": "其他曝光要素不变"
+          },
+          "kind": "voice"
+        }
+      ],
+      "notes": [
+        {
+          "at": 208,
+          "text": "使用 18% 灰作为曝光基准。"
+        },
+        {
+          "at": 209,
+          "text": "6K R3D HQ 的 0 EV 场记板，T16、180° 快门、白平衡 5600 K。"
+        },
+        {
+          "at": 222,
+          "text": "两机使用同一镜头，测试条件相同。"
+        },
+        {
+          "at": 236,
+          "text": "片中的标板与软件分析段落借用其他测评素材，此处只收录本期人像实拍结果。"
+        },
+        {
+          "at": 347,
+          "text": "低照度实拍从 ISO 800 到 12800。"
+        },
+        {
+          "at": 359,
+          "text": "作者认为 ISO 12800 已不可用。"
+        }
+      ],
+      "aliases": [
+        "科莫多"
+      ],
+      "summaryAt": [
+        214,
+        218,
+        356
+      ],
+      "category": "camera"
+    },
+    {
+      "id": "sony-fx6",
+      "brand": "Sony",
+      "model": "FX6",
+      "type": "全画幅电影机",
+      "cover": 205,
+      "summary": "在相同条件下，作者将 FX6 高光宽容度更正为 4 档。第 5 档出现明显的细节丢失。",
+      "measurements": [
+        {
+          "at": 228,
+          "label": "4K XAVC-I 人像",
+          "values": {
+            "highlight": 4
+          },
+          "conditions": {
+            "基准": "18% 灰",
+            "ISO": "800",
+            "帧率": "25p",
+            "镜头": "SIGMA 18–35 mm T2"
+          },
+          "note": "口播说 3 档，字幕更正为 4 档。+4 EV 的场记板见后续画面。",
+          "kind": "subtitle",
+          "noteAt": 231
+        },
+        {
+          "at": 232,
+          "label": "4K XAVC-I 人像",
+          "values": {
+            "clipplus": 5
+          },
+          "conditions": {
+            "基准": "18% 灰",
+            "ISO": "800",
+            "帧率": "25p",
+            "镜头": "SIGMA 18–35 mm T2"
+          },
+          "note": "口播为第 4 档，按字幕和场记板更正为第 5 档。",
+          "kind": "subtitle"
+        }
+      ],
+      "notes": [
+        {
+          "at": 220,
+          "text": "起点为 0 EV，T16、1/50 秒，白平衡 5600 K。"
+        },
+        {
+          "at": 222,
+          "text": "和 KOMODO 采用相同条件。"
+        },
+        {
+          "at": 236,
+          "text": "片中的标板与软件分析段落借用其他测评素材，此处只收录本期人像实拍结果。"
+        },
+        {
+          "at": 332,
+          "text": "两档基准感光度下的人像噪声对照。"
+        }
+      ],
+      "aliases": [
+        "索尼",
+        "ILME-FX6"
+      ],
+      "summaryAt": [
+        228,
+        232
+      ],
+      "batchName": "KOMODO 片中对照",
+      "category": "camera"
+    }
+  ]
+}
