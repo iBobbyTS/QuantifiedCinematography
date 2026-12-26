@@ -35,6 +35,8 @@
 
 ### ARRI Omnibar 评测：百年大厂+中国制造=版本答案？ · BV1sf5g6CEcY
 
+- [02:58](https://www.bilibili.com/video/BV1sf5g6CEcY/?t=178)、[03:11](https://www.bilibili.com/video/BV1sf5g6CEcY/?t=191)　Astera TITAN 和 Aputure INFINIBAR　并列照度图首组横轴统一写 1700。单独对照时分别写作 1700 / 1750 和 1700 / 2000，按两张单独对照图标注。
+- [03:04](https://www.bilibili.com/video/BV1sf5g6CEcY/?t=184)、[15:48](https://www.bilibili.com/video/BV1sf5g6CEcY/?t=948)　Aputure INFINIBAR　图例只标 Aputure Infinibar。15:48 讨论两尺版本的价格，不能据此把这次数据并入 PB6。
 - [10:04](https://www.bilibili.com/video/BV1sf5g6CEcY/?t=604)　ARRI Omnibar　默认指数调光下，3200 K 无附件在 90% 和 100% 时的照度为 1390 lx 与 1380 lx。
 
 ### 索尼 a7 色彩进化论：从 A7M1 到 A7M5 ，索尼的色彩有多大变化？ · BV1hV9aBGEjZ

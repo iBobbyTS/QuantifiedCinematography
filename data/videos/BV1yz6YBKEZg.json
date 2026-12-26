@@ -6254,6 +6254,224 @@
       ],
       "batchName": "Ray 同图对照",
       "category": "light"
+    },
+    {
+      "id": "aputure-storm-1000c",
+      "brand": "Aputure",
+      "model": "STORM 1000c",
+      "type": "全彩 LED 影视灯",
+      "measurements": [
+        {
+          "at": 102,
+          "label": "最高照度",
+          "values": {
+            "reflector": 15400
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "附件": "标准罩",
+            "距离": "3 m"
+          },
+          "original": {
+            "bvid": "BV18eznYUEyg",
+            "at": 650
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "爱图仕"
+      ],
+      "reprint": true,
+      "batchName": "Ray 片中引用",
+      "category": "light"
+    },
+    {
+      "id": "aputure-storm-1200x",
+      "brand": "Aputure",
+      "model": "STORM 1200x",
+      "type": "双色温 LED 影视灯",
+      "measurements": [
+        {
+          "at": 102,
+          "label": "最高照度",
+          "values": {
+            "reflector": 19100
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "附件": "标准罩",
+            "距离": "3 m"
+          },
+          "original": {
+            "bvid": "BV18eznYUEyg",
+            "at": 650
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "爱图仕"
+      ],
+      "reprint": true,
+      "batchName": "Ray 片中引用",
+      "category": "light"
+    },
+    {
+      "id": "aputure-ls-1200d-pro",
+      "brand": "Aputure",
+      "model": "LS 1200d Pro",
+      "type": "日光 LED 影视灯",
+      "measurements": [
+        {
+          "at": 102,
+          "label": "最高照度",
+          "values": {
+            "reflector": 13100
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "附件": "标准罩",
+            "距离": "3 m"
+          },
+          "original": {
+            "bvid": "BV18eznYUEyg",
+            "at": 650
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "爱图仕"
+      ],
+      "reprint": true,
+      "batchName": "Ray 片中引用",
+      "category": "light"
+    },
+    {
+      "id": "aputure-electro-storm-cs15",
+      "brand": "Aputure",
+      "model": "Electro Storm CS15",
+      "type": "全彩 LED 影视灯",
+      "measurements": [
+        {
+          "at": 102,
+          "label": "最高照度",
+          "values": {
+            "reflector": 16740
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "附件": "标准罩",
+            "距离": "3 m"
+          },
+          "original": {
+            "bvid": "BV18eznYUEyg",
+            "at": 650
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "爱图仕"
+      ],
+      "reprint": true,
+      "batchName": "Ray 片中引用",
+      "category": "light"
+    },
+    {
+      "id": "aputure-electro-storm-xt26",
+      "brand": "Aputure",
+      "model": "Electro Storm XT26",
+      "type": "双色温 LED 影视灯",
+      "measurements": [
+        {
+          "at": 102,
+          "label": "最高照度",
+          "values": {
+            "reflector": 33600
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "附件": "标准罩",
+            "距离": "3 m"
+          },
+          "original": {
+            "bvid": "BV18eznYUEyg",
+            "at": 650
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "爱图仕"
+      ],
+      "reprint": true,
+      "batchName": "Ray 片中引用",
+      "category": "light"
+    },
+    {
+      "id": "aputure-600c-pro-ii",
+      "brand": "Aputure",
+      "model": "600c Pro II",
+      "type": "全彩 LED 影视灯",
+      "measurements": [
+        {
+          "at": 102,
+          "label": "最高照度",
+          "values": {
+            "reflector": 10200
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "附件": "标准罩",
+            "距离": "3 m"
+          },
+          "original": {
+            "bvid": "BV18eznYUEyg",
+            "at": 650
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "爱图仕",
+        "LS 600c Pro II"
+      ],
+      "reprint": true,
+      "batchName": "Ray 片中引用",
+      "category": "light"
+    },
+    {
+      "id": "aputure-ls-600x-pro",
+      "brand": "Aputure",
+      "model": "LS 600x Pro",
+      "type": "双色温 LED 影视灯",
+      "measurements": [
+        {
+          "at": 102,
+          "label": "最高照度",
+          "values": {
+            "reflector": 5610
+          },
+          "conditions": {
+            "仪器": "Sekonic C-7000",
+            "附件": "标准罩",
+            "距离": "3 m"
+          },
+          "original": {
+            "bvid": "BV18eznYUEyg",
+            "at": 650
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "爱图仕"
+      ],
+      "reprint": true,
+      "batchName": "Ray 片中引用",
+      "category": "light"
     }
   ]
 }

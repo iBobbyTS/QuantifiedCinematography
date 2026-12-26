@@ -5446,6 +5446,848 @@
         "Omni bar"
       ],
       "category": "light"
+    },
+    {
+      "id": "astera-titan-tube",
+      "brand": "Astera",
+      "model": "Titan Tube",
+      "type": "全彩 LED 管灯",
+      "measurements": [
+        {
+          "at": 178,
+          "label": "1700 / 1750 K",
+          "values": {
+            "lux": 310
+          }
+        },
+        {
+          "at": 178,
+          "label": "2500 K",
+          "values": {
+            "lux": 546
+          }
+        },
+        {
+          "at": 178,
+          "label": "3200 K",
+          "values": {
+            "lux": 610
+          }
+        },
+        {
+          "at": 178,
+          "label": "4300 K",
+          "values": {
+            "lux": 656
+          }
+        },
+        {
+          "at": 178,
+          "label": "5500 K",
+          "values": {
+            "lux": 637
+          }
+        },
+        {
+          "at": 178,
+          "label": "6500 K",
+          "values": {
+            "lux": 611
+          }
+        },
+        {
+          "at": 178,
+          "label": "7500 K",
+          "values": {
+            "lux": 591
+          }
+        },
+        {
+          "at": 178,
+          "label": "10000 K",
+          "values": {
+            "lux": 563
+          }
+        },
+        {
+          "at": 178,
+          "label": "20000 K",
+          "values": {
+            "lux": 500
+          }
+        },
+        {
+          "at": 306,
+          "label": "1700 / 1750 K",
+          "values": {
+            "ra": 92.8
+          }
+        },
+        {
+          "at": 306,
+          "label": "2500 K",
+          "values": {
+            "ra": 95.2
+          }
+        },
+        {
+          "at": 306,
+          "label": "3200 K",
+          "values": {
+            "ra": 96.6
+          }
+        },
+        {
+          "at": 306,
+          "label": "4300 K",
+          "values": {
+            "ra": 97.2
+          }
+        },
+        {
+          "at": 306,
+          "label": "5500 K",
+          "values": {
+            "ra": 96.9
+          }
+        },
+        {
+          "at": 306,
+          "label": "6500 K",
+          "values": {
+            "ra": 96.4
+          }
+        },
+        {
+          "at": 306,
+          "label": "7500 K",
+          "values": {
+            "ra": 95.6
+          }
+        },
+        {
+          "at": 306,
+          "label": "10000 K",
+          "values": {
+            "ra": 94.4
+          }
+        },
+        {
+          "at": 306,
+          "label": "20000 K",
+          "values": {
+            "ra": 89.9
+          }
+        },
+        {
+          "at": 309,
+          "label": "1700 / 1750 K",
+          "values": {
+            "r9": 80.8
+          }
+        },
+        {
+          "at": 309,
+          "label": "2500 K",
+          "values": {
+            "r9": 94.4
+          }
+        },
+        {
+          "at": 309,
+          "label": "3200 K",
+          "values": {
+            "r9": 96.3
+          }
+        },
+        {
+          "at": 309,
+          "label": "4300 K",
+          "values": {
+            "r9": 91.6
+          }
+        },
+        {
+          "at": 309,
+          "label": "5500 K",
+          "values": {
+            "r9": 91.9
+          }
+        },
+        {
+          "at": 309,
+          "label": "6500 K",
+          "values": {
+            "r9": 88.9
+          }
+        },
+        {
+          "at": 309,
+          "label": "7500 K",
+          "values": {
+            "r9": 81.9
+          }
+        },
+        {
+          "at": 309,
+          "label": "10000 K",
+          "values": {
+            "r9": 77.5
+          }
+        },
+        {
+          "at": 309,
+          "label": "20000 K",
+          "values": {
+            "r9": 77.4
+          }
+        },
+        {
+          "at": 331,
+          "label": "1700 / 1750 K",
+          "values": {
+            "tm30rf": 91
+          }
+        },
+        {
+          "at": 331,
+          "label": "2500 K",
+          "values": {
+            "tm30rf": 94
+          }
+        },
+        {
+          "at": 331,
+          "label": "3200 K",
+          "values": {
+            "tm30rf": 94
+          }
+        },
+        {
+          "at": 331,
+          "label": "4300 K",
+          "values": {
+            "tm30rf": 93
+          }
+        },
+        {
+          "at": 331,
+          "label": "5500 K",
+          "values": {
+            "tm30rf": 92
+          }
+        },
+        {
+          "at": 331,
+          "label": "6500 K",
+          "values": {
+            "tm30rf": 91
+          }
+        },
+        {
+          "at": 331,
+          "label": "7500 K",
+          "values": {
+            "tm30rf": 89
+          }
+        },
+        {
+          "at": 331,
+          "label": "10000 K",
+          "values": {
+            "tm30rf": 88
+          }
+        },
+        {
+          "at": 334,
+          "label": "1700 / 1750 K",
+          "values": {
+            "tm30rg": 97
+          }
+        },
+        {
+          "at": 334,
+          "label": "2500 K",
+          "values": {
+            "tm30rg": 101
+          }
+        },
+        {
+          "at": 334,
+          "label": "3200 K",
+          "values": {
+            "tm30rg": 102
+          }
+        },
+        {
+          "at": 334,
+          "label": "4300 K",
+          "values": {
+            "tm30rg": 102
+          }
+        },
+        {
+          "at": 334,
+          "label": "5500 K",
+          "values": {
+            "tm30rg": 102
+          }
+        },
+        {
+          "at": 334,
+          "label": "6500 K",
+          "values": {
+            "tm30rg": 101
+          }
+        },
+        {
+          "at": 334,
+          "label": "7500 K",
+          "values": {
+            "tm30rg": 100
+          }
+        },
+        {
+          "at": 334,
+          "label": "10000 K",
+          "values": {
+            "tm30rg": 98
+          }
+        },
+        {
+          "at": 354,
+          "label": "1700 / 1750 K",
+          "values": {
+            "cctoffset": -8
+          }
+        },
+        {
+          "at": 354,
+          "label": "2500 K",
+          "values": {
+            "cctoffset": 0
+          }
+        },
+        {
+          "at": 354,
+          "label": "3200 K",
+          "values": {
+            "cctoffset": 8
+          }
+        },
+        {
+          "at": 354,
+          "label": "4300 K",
+          "values": {
+            "cctoffset": 52
+          }
+        },
+        {
+          "at": 354,
+          "label": "5500 K",
+          "values": {
+            "cctoffset": 143
+          }
+        },
+        {
+          "at": 354,
+          "label": "6500 K",
+          "values": {
+            "cctoffset": 249
+          }
+        },
+        {
+          "at": 354,
+          "label": "7500 K",
+          "values": {
+            "cctoffset": 434
+          }
+        },
+        {
+          "at": 354,
+          "label": "10000 K",
+          "values": {
+            "cctoffset": 931
+          }
+        },
+        {
+          "at": 354,
+          "label": "20000 K",
+          "values": {
+            "cctoffset": 5589
+          }
+        },
+        {
+          "at": 364,
+          "label": "2500 K",
+          "values": {
+            "duv": -0.001
+          }
+        },
+        {
+          "at": 364,
+          "label": "3200 K",
+          "values": {
+            "duv": -0.0014
+          }
+        },
+        {
+          "at": 364,
+          "label": "4300 K",
+          "values": {
+            "duv": -0.0019
+          }
+        },
+        {
+          "at": 364,
+          "label": "5500 K",
+          "values": {
+            "duv": -0.0015
+          }
+        },
+        {
+          "at": 364,
+          "label": "6500 K",
+          "values": {
+            "duv": -0.0012
+          }
+        },
+        {
+          "at": 450,
+          "label": "3200 K",
+          "values": {
+            "ssi": 83
+          }
+        },
+        {
+          "at": 450,
+          "label": "5500 K",
+          "values": {
+            "ssi": 70
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 335,
+          "text": "作者表示，这次对比的灯具外观都非常接近新品。"
+        }
+      ],
+      "aliases": [
+        "泰坦",
+        "TITAN",
+        "Astera Titan"
+      ],
+      "batchName": "Omnibar 片中对照",
+      "category": "light"
+    },
+    {
+      "id": "aputure-infinibar",
+      "brand": "Aputure",
+      "model": "INFINIBAR",
+      "type": "LED 管灯",
+      "measurements": [
+        {
+          "at": 184,
+          "label": "1700 / 2000 K",
+          "values": {
+            "lux": 396
+          }
+        },
+        {
+          "at": 184,
+          "label": "2500 K",
+          "values": {
+            "lux": 484
+          }
+        },
+        {
+          "at": 184,
+          "label": "3200 K",
+          "values": {
+            "lux": 523
+          }
+        },
+        {
+          "at": 184,
+          "label": "4300 K",
+          "values": {
+            "lux": 555
+          }
+        },
+        {
+          "at": 184,
+          "label": "5500 K",
+          "values": {
+            "lux": 583
+          }
+        },
+        {
+          "at": 184,
+          "label": "6500 K",
+          "values": {
+            "lux": 586
+          }
+        },
+        {
+          "at": 184,
+          "label": "7500 K",
+          "values": {
+            "lux": 586
+          }
+        },
+        {
+          "at": 184,
+          "label": "10000 K",
+          "values": {
+            "lux": 565
+          }
+        },
+        {
+          "at": 312,
+          "label": "1700 / 2000 K",
+          "values": {
+            "ra": 76.9
+          }
+        },
+        {
+          "at": 312,
+          "label": "2500 K",
+          "values": {
+            "ra": 95.1
+          }
+        },
+        {
+          "at": 312,
+          "label": "3200 K",
+          "values": {
+            "ra": 94.7
+          }
+        },
+        {
+          "at": 312,
+          "label": "4300 K",
+          "values": {
+            "ra": 94.8
+          }
+        },
+        {
+          "at": 312,
+          "label": "5500 K",
+          "values": {
+            "ra": 95.8
+          }
+        },
+        {
+          "at": 312,
+          "label": "6500 K",
+          "values": {
+            "ra": 96
+          }
+        },
+        {
+          "at": 312,
+          "label": "7500 K",
+          "values": {
+            "ra": 96.5
+          }
+        },
+        {
+          "at": 312,
+          "label": "10000 K",
+          "values": {
+            "ra": 95.1
+          }
+        },
+        {
+          "at": 317,
+          "label": "1700 / 2000 K",
+          "values": {
+            "r9": 69.4
+          }
+        },
+        {
+          "at": 317,
+          "label": "2500 K",
+          "values": {
+            "r9": 96.7
+          }
+        },
+        {
+          "at": 317,
+          "label": "3200 K",
+          "values": {
+            "r9": 86.4
+          }
+        },
+        {
+          "at": 317,
+          "label": "4300 K",
+          "values": {
+            "r9": 78.5
+          }
+        },
+        {
+          "at": 317,
+          "label": "5500 K",
+          "values": {
+            "r9": 82.6
+          }
+        },
+        {
+          "at": 317,
+          "label": "6500 K",
+          "values": {
+            "r9": 80.1
+          }
+        },
+        {
+          "at": 317,
+          "label": "7500 K",
+          "values": {
+            "r9": 82.9
+          }
+        },
+        {
+          "at": 317,
+          "label": "10000 K",
+          "values": {
+            "r9": 74.9
+          }
+        },
+        {
+          "at": 338,
+          "label": "1700 / 2000 K",
+          "values": {
+            "tm30rf": 80
+          }
+        },
+        {
+          "at": 338,
+          "label": "2500 K",
+          "values": {
+            "tm30rf": 95
+          }
+        },
+        {
+          "at": 338,
+          "label": "3200 K",
+          "values": {
+            "tm30rf": 95
+          }
+        },
+        {
+          "at": 338,
+          "label": "4300 K",
+          "values": {
+            "tm30rf": 94
+          }
+        },
+        {
+          "at": 338,
+          "label": "5500 K",
+          "values": {
+            "tm30rf": 94
+          }
+        },
+        {
+          "at": 338,
+          "label": "6500 K",
+          "values": {
+            "tm30rf": 93
+          }
+        },
+        {
+          "at": 338,
+          "label": "7500 K",
+          "values": {
+            "tm30rf": 92
+          }
+        },
+        {
+          "at": 338,
+          "label": "10000 K",
+          "values": {
+            "tm30rf": 90
+          }
+        },
+        {
+          "at": 343,
+          "label": "1700 / 2000 K",
+          "values": {
+            "tm30rg": 102
+          }
+        },
+        {
+          "at": 343,
+          "label": "2500 K",
+          "values": {
+            "tm30rg": 103
+          }
+        },
+        {
+          "at": 343,
+          "label": "3200 K",
+          "values": {
+            "tm30rg": 104
+          }
+        },
+        {
+          "at": 343,
+          "label": "4300 K",
+          "values": {
+            "tm30rg": 104
+          }
+        },
+        {
+          "at": 343,
+          "label": "5500 K",
+          "values": {
+            "tm30rg": 103
+          }
+        },
+        {
+          "at": 343,
+          "label": "6500 K",
+          "values": {
+            "tm30rg": 102
+          }
+        },
+        {
+          "at": 343,
+          "label": "7500 K",
+          "values": {
+            "tm30rg": 101
+          }
+        },
+        {
+          "at": 343,
+          "label": "10000 K",
+          "values": {
+            "tm30rg": 99
+          }
+        },
+        {
+          "at": 358,
+          "label": "1700 / 2000 K",
+          "values": {
+            "cctoffset": -34
+          }
+        },
+        {
+          "at": 358,
+          "label": "2500 K",
+          "values": {
+            "cctoffset": -36
+          }
+        },
+        {
+          "at": 358,
+          "label": "3200 K",
+          "values": {
+            "cctoffset": -5
+          }
+        },
+        {
+          "at": 358,
+          "label": "4300 K",
+          "values": {
+            "cctoffset": 14
+          }
+        },
+        {
+          "at": 358,
+          "label": "5500 K",
+          "values": {
+            "cctoffset": -7
+          }
+        },
+        {
+          "at": 358,
+          "label": "6500 K",
+          "values": {
+            "cctoffset": 40
+          }
+        },
+        {
+          "at": 358,
+          "label": "7500 K",
+          "values": {
+            "cctoffset": 1
+          }
+        },
+        {
+          "at": 358,
+          "label": "10000 K",
+          "values": {
+            "cctoffset": 116
+          }
+        },
+        {
+          "at": 370,
+          "label": "2500 K",
+          "values": {
+            "duv": -0.0007
+          }
+        },
+        {
+          "at": 370,
+          "label": "3200 K",
+          "values": {
+            "duv": -0.0003
+          }
+        },
+        {
+          "at": 370,
+          "label": "4300 K",
+          "values": {
+            "duv": 0.0001
+          }
+        },
+        {
+          "at": 370,
+          "label": "5500 K",
+          "values": {
+            "duv": -0.0003
+          }
+        },
+        {
+          "at": 370,
+          "label": "6500 K",
+          "values": {
+            "duv": -0.0004
+          }
+        },
+        {
+          "at": 454,
+          "label": "3200 K",
+          "values": {
+            "ssi": 85
+          }
+        },
+        {
+          "at": 454,
+          "label": "5500 K",
+          "values": {
+            "ssi": 74
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 335,
+          "text": "作者表示，这次对比的灯具外观都非常接近新品。"
+        },
+        {
+          "at": 342,
+          "text": "作者认为 INFINIBAR 的色温控制非常严格。"
+        }
+      ],
+      "aliases": [
+        "爱图仕"
+      ],
+      "batchName": "Omnibar 片中对照",
+      "category": "light"
     }
   ]
 }
