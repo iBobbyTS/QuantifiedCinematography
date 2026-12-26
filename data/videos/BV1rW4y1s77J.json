@@ -1,0 +1,516 @@
+{
+  "bvid": "BV1rW4y1s77J",
+  "title": "预⻅未来！索尼A7R5评测报告",
+  "date": "2022-11-13",
+  "duration": 1053.887,
+  "category": "camera",
+  "devices": [
+    {
+      "id": "sony-a7r-v",
+      "brand": "Sony",
+      "model": "α7R V",
+      "type": "全画幅无反相机",
+      "cover": 190,
+      "summary": "基准 ISO 800、8K 25p 下，SNR=2 按 S-Log3 与 709 计算分别为 12.8 和 12 档。全画幅 4K 25p 的 S-Log3 结果为 13 档。",
+      "measurements": [
+        {
+          "at": 562,
+          "label": "8K XAVC HS",
+          "values": {
+            "snr2": 12.8,
+            "snr1": 14.2,
+            "slope": 16.1,
+            "drhigh": 7.06,
+            "drmedhigh": 11
+          },
+          "conditions": {
+            "画幅": "1.2× 裁切",
+            "帧率": "25p",
+            "计算基准": "S-Log3",
+            "基准 ISO": "800",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 570,
+          "label": "8K XAVC HS",
+          "values": {
+            "snr2": 12,
+            "snr1": 12.9,
+            "slope": 13.6,
+            "drhigh": 6.08,
+            "drmedhigh": 10.2
+          },
+          "conditions": {
+            "画幅": "1.2× 裁切",
+            "帧率": "25p",
+            "计算基准": "709",
+            "基准 ISO": "800",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 656,
+          "label": "4K XAVC S-I",
+          "values": {
+            "snr2": 13,
+            "snr1": 14.1,
+            "slope": 15.9,
+            "drhigh": 10,
+            "drmedhigh": 11.5
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "帧率": "25p",
+            "计算基准": "S-Log3",
+            "基准 ISO": "800",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 662,
+          "label": "4K XAVC S-I",
+          "values": {
+            "snr2": 11.9,
+            "snr1": 12.8,
+            "slope": 13.6,
+            "drhigh": 8.58,
+            "drmedhigh": 10.5
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "帧率": "25p",
+            "计算基准": "709",
+            "基准 ISO": "800",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 677,
+          "label": "4K XAVC S-I",
+          "values": {
+            "snr2": 12.6,
+            "snr1": 13.9,
+            "slope": 16.1,
+            "drhigh": 9.55,
+            "drmedhigh": 11.2
+          },
+          "conditions": {
+            "画幅": "1.2× 裁切",
+            "帧率": "50p",
+            "计算基准": "S-Log3",
+            "基准 ISO": "800",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 681,
+          "label": "4K XAVC S-I",
+          "values": {
+            "snr2": 11.7,
+            "snr1": 12.7,
+            "slope": 13.6,
+            "drhigh": 8.35,
+            "drmedhigh": 10.1
+          },
+          "conditions": {
+            "画幅": "1.2× 裁切",
+            "帧率": "50p",
+            "计算基准": "709",
+            "基准 ISO": "800",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 684,
+          "label": "HD XAVC S-I",
+          "values": {
+            "snr2": 13.1,
+            "snr1": 14.3,
+            "slope": 15.9,
+            "drhigh": 10.3,
+            "drmedhigh": 11.7
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "帧率": "25p",
+            "计算基准": "S-Log3",
+            "基准 ISO": "800",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 688,
+          "label": "HD XAVC S-I",
+          "values": {
+            "snr2": 12,
+            "snr1": 12.9,
+            "slope": 13.4,
+            "drhigh": 8.9,
+            "drmedhigh": 10.8
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "帧率": "25p",
+            "计算基准": "709",
+            "基准 ISO": "800",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 696,
+          "label": "4K XAVC S-I",
+          "values": {
+            "snr2": 13.4,
+            "snr1": 14.5,
+            "slope": 15.9,
+            "drhigh": 8.85,
+            "drmedhigh": 11.5
+          },
+          "conditions": {
+            "画幅": "S35",
+            "帧率": "25p",
+            "计算基准": "S-Log3",
+            "基准 ISO": "800",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 702,
+          "label": "4K XAVC S-I",
+          "values": {
+            "snr2": 12.3,
+            "snr1": 13.2,
+            "slope": 13.6,
+            "drhigh": 7.59,
+            "drmedhigh": 10.7
+          },
+          "conditions": {
+            "画幅": "S35",
+            "帧率": "25p",
+            "计算基准": "709",
+            "基准 ISO": "800",
+            "标板": "DSC Labs Xyla 21"
+          },
+          "note": "口播和汇总图将 709 的宽容度标为 13.2 档。Imatest 的 Low 为 13.2、Med 为 12.3 档，按图例分列。",
+          "noteAt": 714
+        },
+        {
+          "at": 706,
+          "label": "HD XAVC S-I",
+          "values": {
+            "snr2": 12.7,
+            "snr1": 14,
+            "slope": 16.1,
+            "drhigh": 10,
+            "drmedhigh": 11.3
+          },
+          "conditions": {
+            "画幅": "S35",
+            "帧率": "25p",
+            "计算基准": "S-Log3",
+            "基准 ISO": "800",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 710,
+          "label": "HD XAVC S-I",
+          "values": {
+            "snr2": 11.7,
+            "snr1": 12.7,
+            "slope": 13.6,
+            "drhigh": 8.63,
+            "drmedhigh": 10.3
+          },
+          "conditions": {
+            "画幅": "S35",
+            "帧率": "25p",
+            "计算基准": "709",
+            "基准 ISO": "800",
+            "标板": "DSC Labs Xyla 21"
+          }
+        },
+        {
+          "at": 302,
+          "label": "未压缩 RAW",
+          "values": {
+            "burstshots": 51
+          },
+          "conditions": {
+            "存储卡": "V90 SD"
+          }
+        },
+        {
+          "at": 302,
+          "label": "未压缩 RAW",
+          "values": {
+            "burstshots": 164
+          },
+          "conditions": {
+            "存储卡": "CFexpress Type A"
+          }
+        },
+        {
+          "at": 302,
+          "label": "压缩 RAW",
+          "values": {
+            "burstshots": 110
+          },
+          "conditions": {
+            "存储卡": "V90 SD"
+          }
+        },
+        {
+          "at": 302,
+          "label": "无损压缩 RAW（L）",
+          "values": {
+            "burstshots": 79
+          },
+          "conditions": {
+            "存储卡": "V90 SD"
+          }
+        },
+        {
+          "at": 314,
+          "label": "未压缩 RAW",
+          "values": {
+            "buffermax": 5
+          },
+          "conditions": {
+            "存储卡": "CFexpress Type A"
+          },
+          "note": "前段说明此处使用 CFexpress Type A 卡。",
+          "kind": "subtitle",
+          "noteAt": 310
+        },
+        {
+          "at": 423,
+          "label": "手持人像",
+          "values": {
+            "handexposure": 1.3
+          },
+          "conditions": {
+            "镜头": "FE 100–400mm GM",
+            "焦距": "100 mm"
+          },
+          "note": "作者没有观察到明显抖动拖影，但不排除轻微抖动降低分辨率。",
+          "kind": "subtitle",
+          "noteAt": 435
+        },
+        {
+          "at": 741,
+          "label": "8K 人像过曝拉回",
+          "values": {
+            "pullplus": 5
+          },
+          "conditions": {
+            "帧率": "25p",
+            "测光": "灰卡"
+          },
+          "note": "这里记录左下角演示的 0 至 +5 EV。口播称中灰上方 5 档、肤色上方 4 档，字幕为 6 档和 5 档。两者不一致，未把任一组当成高光上限。",
+          "kind": "subtitle",
+          "noteAt": 740
+        },
+        {
+          "at": 765,
+          "label": "人像低照度",
+          "values": {
+            "noisereset": 2500
+          },
+          "conditions": {
+            "前一级 ISO": "2000"
+          },
+          "note": "作者表示不能据此判断是否有第二档原生 ISO。",
+          "kind": "subtitle",
+          "noteAt": 771
+        },
+        {
+          "at": 789,
+          "label": "8K 人像感光度",
+          "values": {
+            "noiseiso": 6400
+          },
+          "note": "作者认为 ISO 12800 下的噪声已难以接受。",
+          "kind": "subtitle",
+          "noteAt": 795
+        }
+      ],
+      "notes": [
+        {
+          "at": 216,
+          "text": "与 α7R IV 静态照片感光度对照。"
+        },
+        {
+          "at": 248,
+          "text": "并排展示两台机身的开机响应。"
+        },
+        {
+          "at": 302,
+          "text": "本图 200 表示无限制，不能按 200 张上限统计。CFexpress Type A 下压缩 RAW 和三种无损压缩 RAW、V90 SD 下无损压缩 RAW 的 M 与 S 均在此列。"
+        },
+        {
+          "at": 360,
+          "text": "V90 SD 卡下 JPEG 可持续连拍。"
+        },
+        {
+          "at": 405,
+          "text": "手持测试使用 100–400 mm GM 镜头。"
+        },
+        {
+          "at": 439,
+          "text": "并排放大两台机身的手持样片。"
+        },
+        {
+          "at": 548,
+          "text": "本片使用 DSC Labs Xyla 21。"
+        },
+        {
+          "at": 574,
+          "text": "作者说明 α1 和 R5 C 的对照成绩来自其他测评。此处仅收录本片自行测量的机型。"
+        },
+        {
+          "at": 648,
+          "text": "作者说明 8K 使用 1.2 倍裁切。"
+        },
+        {
+          "at": 654,
+          "text": "4K 25p 使用全幅宽度。"
+        },
+        {
+          "at": 675,
+          "text": "4K 50p 恢复 1.2 倍裁切。"
+        },
+        {
+          "at": 693,
+          "text": "S35 的 4K 模式由 6K 超采样得到。"
+        },
+        {
+          "at": 699,
+          "text": "作者口述 S35 模式宽容度为 13.4 和 13.2 档。709 部分和原图的 Med 项有出入。"
+        },
+        {
+          "at": 744,
+          "text": "肤色上方的高光档数，画面字幕与口播不一致。"
+        },
+        {
+          "at": 804,
+          "text": "同为 ISO 12800 时与 α7R IV 画面对照。"
+        },
+        {
+          "at": 845,
+          "text": "对照 α7S III 查看全幅 4K 标板。"
+        },
+        {
+          "at": 865,
+          "text": "8K 模式标板放大。"
+        },
+        {
+          "at": 881,
+          "text": "使用 35 mm 镜头摇摄标板，观察滚动快门。"
+        }
+      ],
+      "aliases": [
+        "索尼",
+        "A7R5",
+        "A7R V",
+        "A7RM5"
+      ],
+      "summaryAt": [
+        562,
+        570,
+        656
+      ],
+      "category": "camera"
+    },
+    {
+      "id": "sony-a7r-iv",
+      "brand": "Sony",
+      "model": "α7R IV",
+      "type": "全画幅无反相机",
+      "summary": "V90 SD 卡下未压缩 RAW、压缩 RAW 和 JPEG 连拍分别为 30、76 和 72 张。",
+      "measurements": [
+        {
+          "at": 352,
+          "label": "未压缩 RAW",
+          "values": {
+            "burstshots": 30
+          },
+          "conditions": {
+            "存储卡": "V90 SD"
+          },
+          "kind": "subtitle"
+        },
+        {
+          "at": 356,
+          "label": "压缩 RAW",
+          "values": {
+            "burstshots": 76
+          },
+          "conditions": {
+            "存储卡": "V90 SD"
+          },
+          "kind": "subtitle"
+        },
+        {
+          "at": 365,
+          "label": "JPEG",
+          "values": {
+            "burstshots": 72
+          },
+          "conditions": {
+            "存储卡": "V90 SD"
+          },
+          "kind": "subtitle"
+        },
+        {
+          "at": 430,
+          "label": "手持人像",
+          "values": {
+            "handexposure": 1.3
+          },
+          "conditions": {
+            "镜头": "FE 100–400mm GM",
+            "焦距": "100 mm"
+          },
+          "note": "相同焦距和快门下，作者指出拖影明显。",
+          "kind": "subtitle",
+          "noteAt": 432
+        },
+        {
+          "at": 250,
+          "label": "开机等待",
+          "values": {
+            "poweron": 1
+          },
+          "note": "和 α7R V 并排操作时，等待时间约一秒。",
+          "kind": "subtitle"
+        }
+      ],
+      "notes": [
+        {
+          "at": 348,
+          "text": "与 α7R V 相同，使用 V90 级别的 SD 卡。"
+        },
+        {
+          "at": 435,
+          "text": "放大观察手持拍摄的拖影。"
+        }
+      ],
+      "aliases": [
+        "索尼",
+        "A7R4",
+        "α7R4",
+        "A7R IV",
+        "A7RM4"
+      ],
+      "summaryAt": [
+        352,
+        356,
+        365
+      ],
+      "batchName": "α7R V 片中对照",
+      "category": "camera"
+    }
+  ]
+}

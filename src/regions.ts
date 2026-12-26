@@ -1,5 +1,5 @@
 import type { Test, Run } from './schema.ts'
-import { regionId, regionUnit, conditionId } from './library.ts'
+import { regionId, regionUnit, conditionId, mapKey, regionMetric } from './library.ts'
 
 // Measurements keep their original timestamp. Each grid point can reference a different row.
 export type RegionPoint = { value: number; test: Test }
@@ -68,11 +68,14 @@ export function mapLabels(rows: MapRow[]) {
 // common scale, even if two sources use the same descriptive label.
 export function mapComparisons(runs: Run[], all: boolean) {
   const maps = runs.map((r) => resolutionMaps(r.tests))
-  const units = new Set(maps.flatMap((rows) => rows.map((r) => regionUnit(r.main))))
-  return [...units].flatMap((unit) => {
-    if (unit === '图示值') return []
-    const choices = maps.map((rows) => rows.filter((r) => regionUnit(r.main) === unit))
+  const layers = new Set(maps.flatMap((rows) => rows.map((r) => mapKey(r.main))))
+  return [...layers].flatMap((key) => {
+    const choices = maps.map((rows) => rows.filter((r) => mapKey(r.main) === key))
     const populated = choices.filter((l) => l.length)
+    const first = populated[0][0].main
+    const unit = regionUnit(first)
+    if (unit === '图示值') return []
+    const metric = regionMetric(first)
     if (!all && populated.length !== maps.length) return []
     const common = populated[0]
       .map((r) => conditionId(r.main))
@@ -83,7 +86,28 @@ export function mapComparisons(runs: Run[], all: boolean) {
         l.findIndex((r) => conditionId(r.main) === common),
       ),
     )
-    return [{ unit, choices, defaults }]
+    return [{ key, unit, metric, choices, defaults }]
   })
 }
 export type MapComparison = ReturnType<typeof mapComparisons>[number]
+
+// Prefer the centre (outer corner for chromatic aberration), but never open
+// on an empty cell if other cells hold readings. Ties keep the preferred cell.
+export function initialCell(maps: MapRow[], preferred: number) {
+  const score = (n: number) =>
+    maps.reduce((total, row) => {
+      const available = row.points.slice(n * 4, n * 4 + 4).filter(Boolean).length
+      return total + (available ? 100 + available : 0)
+    }, 0)
+  let position = preferred,
+    best = score(preferred)
+  if (best === maps.length * 104) return position
+  for (let n = 0; n < 15; n++) {
+    const value = score(n)
+    if (value > best) {
+      position = n
+      best = value
+    }
+  }
+  return position
+}

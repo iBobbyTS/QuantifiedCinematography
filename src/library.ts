@@ -102,11 +102,24 @@ export function regionUnit(t: Measurement) {
   return t.roiUnit ?? 'LW/PH'
 }
 export function regionMetric(t: Measurement) {
-  return t.roiUnit === '%Ctr-Cor' ? '色差面积' : 'MTF50'
+  return t.roiUnit === '%Ctr-Cor' ? '色差面积' : (t.roiMetric ?? 'MTF50')
+}
+// Equal units alone are insufficient, e.g. the thresholds of MTF50 and MTF50P differ.
+export function mapKey(t: Measurement) {
+  return 'map:' + regionMetric(t) + ' · ' + regionUnit(t)
+}
+export function filterIds(r: Run) {
+  return [...new Set([...metricIds(r), ...r.tests.flatMap((t) => (t.roi ? [mapKey(t)] : []))])]
+}
+export function filterMap(r: Run, key: string) {
+  return r.tests.find((t) => t.roi && mapKey(t) === key)
 }
 export function regionId(t: Measurement) {
   // Older shared links used just the condition for LW/PH.
-  return conditionId(t) + (regionUnit(t) === 'LW/PH' ? '' : '|' + regionUnit(t))
+  return (
+    conditionId(t) +
+    (t.roiMetric ? '|' + t.roiMetric : regionUnit(t) === 'LW/PH' ? '' : '|' + regionUnit(t))
+  )
 }
 export function measurementsByCondition(rows: Test[], ids: string[]) {
   const map = new Map<string, { main: Test; fields: Record<string, Test>; notes: Map<string, Test> }>()
@@ -149,7 +162,7 @@ function groupLatest(runs: Run[]) {
     }
     const values = Object.fromEntries(Object.entries(test.values).filter(([k]) => first(k)))
     const points = test.roi?.map((v, j) =>
-      v !== null && first('roi/' + regionUnit(test) + '/' + j) ? v : null,
+      v !== null && first('roi/' + mapKey(test) + '/' + j) ? v : null,
     )
     const roi = points?.some((v) => v !== null) ? points : undefined
     if (roi || Object.keys(values).length) result.push({ ...test, values, roi })
@@ -234,10 +247,7 @@ export function verifyOriginal(
       const actual = m.measuredOn ?? device.measuredOn
       if (measuredOn && measuredOn !== (actual ?? v.date)) continue
       if (!Object.entries(t.values).every(([k, n]) => m.values[k] === n)) continue
-      if (
-        t.roi &&
-        (regionUnit(t) !== regionUnit(m) || !t.roi.every((n, j) => n === null || n === m.roi?.[j]))
-      )
+      if (t.roi && (mapKey(t) !== mapKey(m) || !t.roi.every((n, j) => n === null || n === m.roi?.[j])))
         continue
       dates.add(actual)
     }
@@ -318,7 +328,7 @@ export function historyPair(item: Item): Run[] {
     for (const t of run.tests) {
       if (t.original) continue
       const ids = Object.keys(t.values)
-      if (t.roi && regionUnit(t) !== '图示值') ids.push('map/' + regionUnit(t))
+      if (t.roi && regionUnit(t) !== '图示值') ids.push(mapKey(t))
       for (const id of ids) {
         metrics.add(id)
         fields.add(conditionId(t) + '|' + id)

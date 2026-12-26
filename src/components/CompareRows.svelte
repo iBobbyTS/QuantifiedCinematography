@@ -67,7 +67,7 @@
       </div>
     {/if}
     {#if !active || active === '画面分布'}
-      {#each maps as config (config.unit)}
+      {#each maps as config (config.key)}
         <CompareMaps {runs} {config} />
       {/each}
     {/if}

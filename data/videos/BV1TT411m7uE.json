@@ -1,0 +1,661 @@
+{
+  "bvid": "BV1TT411m7uE",
+  "title": "自动对焦真能“救”松下？S5MK2&A7M4&R6MK2横评",
+  "date": "2023-01-14",
+  "duration": 1444.65,
+  "category": "camera",
+  "devices": [
+    {
+      "id": "panasonic-s5-ii",
+      "brand": "Panasonic",
+      "model": "S5 II",
+      "type": "全画幅无反相机",
+      "cover": 38,
+      "summary": "6K Open Gate、ISO 640 的 SNR=2 按 Log 与 709 计算分别为 13.6 和 12 档。ISO 4000 下的 Log 结果为 13.1 档。",
+      "measurements": [
+        {
+          "at": 302,
+          "label": "6K Open Gate",
+          "values": {
+            "snr2": 13.6,
+            "snr1": 14.7,
+            "slope": 15.5,
+            "drhigh": 7.85,
+            "drmedhigh": 11.6
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "帧率": "25p",
+            "计算基准": "Log",
+            "基准 ISO": "640",
+            "标板": "DSC Labs Xyla 21",
+            "分析尺寸": "5952 × 3968"
+          },
+          "measuredOn": "2023-01-03"
+        },
+        {
+          "at": 342,
+          "label": "6K Open Gate",
+          "values": {
+            "snr2": 12,
+            "snr1": 12.4,
+            "slope": 12.4,
+            "drhigh": 5.89,
+            "drmedhigh": 10.4
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "帧率": "25p",
+            "计算基准": "709",
+            "基准 ISO": "640",
+            "标板": "DSC Labs Xyla 21",
+            "分析尺寸": "5952 × 3968"
+          },
+          "measuredOn": "2023-01-03",
+          "note": "Imatest 图例给 Low 读数加了星号，表示受斜率法限制。"
+        },
+        {
+          "at": 482,
+          "label": "6K Open Gate",
+          "values": {
+            "snr2": 13.1,
+            "snr1": 14.4,
+            "slope": 15.5,
+            "drhigh": 8.13,
+            "drmedhigh": 11
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "帧率": "25p",
+            "计算基准": "Log",
+            "基准 ISO": "4000",
+            "标板": "DSC Labs Xyla 21",
+            "分析尺寸": "5952 × 3968"
+          },
+          "measuredOn": "2023-01-03"
+        },
+        {
+          "at": 404,
+          "label": "4K UHD",
+          "values": {
+            "snr2": 13.6,
+            "snr1": 14.8,
+            "slope": 15.5,
+            "drhigh": 9.07,
+            "drmedhigh": 11.8
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "帧率": "25p",
+            "计算基准": "Log",
+            "基准 ISO": "640",
+            "标板": "DSC Labs Xyla 21",
+            "分析尺寸": "3840 × 2160"
+          },
+          "measuredOn": "2023-01-03",
+          "note": "以片中的勘误为准，这里的全画幅 4K 使用超采样。",
+          "noteAt": 416
+        },
+        {
+          "at": 426,
+          "label": "HD",
+          "values": {
+            "snr2": 14.1,
+            "snr1": 15.4,
+            "slope": 15.5,
+            "drhigh": 10.2,
+            "drmedhigh": 13
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "帧率": "25p",
+            "计算基准": "Log",
+            "基准 ISO": "640",
+            "标板": "DSC Labs Xyla 21",
+            "分析尺寸": "1920 × 1080"
+          },
+          "measuredOn": "2023-01-04"
+        },
+        {
+          "at": 434,
+          "label": "HD",
+          "values": {
+            "snr2": 12.5,
+            "snr1": 12.8,
+            "slope": 12.8,
+            "drhigh": 8.88,
+            "drmedhigh": 11.5
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "帧率": "25p",
+            "计算基准": "709",
+            "基准 ISO": "640",
+            "标板": "DSC Labs Xyla 21",
+            "分析尺寸": "1920 × 1080"
+          },
+          "measuredOn": "2023-01-04",
+          "note": "Imatest 图例给 Low 读数加了星号，表示受斜率法限制。"
+        },
+        {
+          "at": 666,
+          "label": "4K",
+          "values": {
+            "snr2": 13.2,
+            "snr1": 14.2
+          },
+          "conditions": {
+            "画幅": "S35",
+            "计算基准": "Log"
+          },
+          "note": "原片汇总图列出动态范围和宽容度，未标注该行 ISO 和帧率。"
+        },
+        {
+          "at": 670,
+          "label": "HD",
+          "values": {
+            "snr2": 13.7,
+            "snr1": 14.6
+          },
+          "conditions": {
+            "画幅": "S35",
+            "计算基准": "Log"
+          },
+          "note": "原片汇总图列出动态范围和宽容度，未标注该行 ISO 和帧率。"
+        },
+        {
+          "at": 580,
+          "label": "人像高光拉回",
+          "values": {
+            "pullplus": 5
+          },
+          "conditions": {
+            "基准": "右侧脸颊反射式测光"
+          },
+          "note": "+4 EV 可完整还原，+5 EV 时面部已有一定损失，+6 EV 无法还原。",
+          "kind": "voice",
+          "noteAt": 575
+        },
+        {
+          "at": 694,
+          "label": "人像感光度",
+          "values": {
+            "greeniso": 3200
+          },
+          "note": "ISO 4000 切换到第二档后偏绿改善，6400 时暗部又出现偏绿。",
+          "kind": "voice",
+          "noteAt": 703
+        },
+        {
+          "at": 733,
+          "label": "人像感光度",
+          "values": {
+            "usableiso": 6400
+          },
+          "note": "作者认为勉强可以接受。",
+          "kind": "subtitle"
+        }
+      ],
+      "notes": [
+        {
+          "at": 248,
+          "text": "本片用 DSC Labs Xyla 21 测量。"
+        },
+        {
+          "at": 255,
+          "text": "6K Open Gate 测试场记及波形。"
+        },
+        {
+          "at": 303,
+          "text": "作者将本片 SNR=2 的读数称作宽容度。"
+        },
+        {
+          "at": 327,
+          "text": "对比 S5 的 4K 与 S5 II 的 6K Open Gate。"
+        },
+        {
+          "at": 416,
+          "text": "屏幕勘误说明全画幅 4K 为超采，HD 的像素合并属于推测。"
+        },
+        {
+          "at": 566,
+          "text": "以人物右脸颊反射式测光为起点。"
+        },
+        {
+          "at": 586,
+          "text": "加到 6 档后无法还原。"
+        },
+        {
+          "at": 717,
+          "text": "作者观察到 ISO 6400 下暗部轻微偏绿。"
+        }
+      ],
+      "aliases": [
+        "松下",
+        "S5M2",
+        "S5MK2",
+        "Lumix"
+      ],
+      "summaryAt": [
+        302,
+        342,
+        482
+      ],
+      "batchName": "S5 II 三机横评",
+      "category": "camera"
+    },
+    {
+      "id": "panasonic-s5",
+      "brand": "Panasonic",
+      "model": "S5",
+      "type": "全画幅无反相机",
+      "summary": "在 S5 II 片中，第一代 S5 的全画幅 C4K 25p、基准 ISO 640 测得 SNR=1 为 14.6 档，SNR=2 为 13.6 档。",
+      "measurements": [
+        {
+          "at": 317,
+          "label": "C4K",
+          "values": {
+            "snr2": 13.6,
+            "snr1": 14.6,
+            "slope": 15.5,
+            "drhigh": 10.1,
+            "drmedhigh": 12.3
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "帧率": "25p",
+            "计算基准": "Log",
+            "基准 ISO": "640",
+            "标板": "DSC Labs Xyla 21",
+            "分析尺寸": "4096 × 2160"
+          },
+          "measuredOn": "2023-01-04"
+        }
+      ],
+      "notes": [
+        {
+          "at": 314,
+          "text": "S5 全画幅 4K 25p 的色阶卡。"
+        },
+        {
+          "at": 327,
+          "text": "与 S5 II 的 6K Open Gate 结果对照。"
+        }
+      ],
+      "aliases": [
+        "松下",
+        "Lumix",
+        "DC-S5"
+      ],
+      "summaryAt": [
+        314,
+        317,
+        327
+      ],
+      "batchName": "S5 II 片中对照",
+      "category": "camera"
+    },
+    {
+      "id": "sony-a7-iv",
+      "brand": "Sony",
+      "model": "α7 IV",
+      "type": "全画幅无反相机",
+      "cover": 356,
+      "summary": "4K XAVC-I、ISO 800 按 Log 与 709 计算的 SNR=2 分别为 14 和 12.7 档。ISO 3200 下的 Log 结果为 13.6 档。",
+      "measurements": [
+        {
+          "at": 332,
+          "label": "4K XAVC-I",
+          "values": {
+            "snr2": 14,
+            "snr1": 15,
+            "slope": 16.3,
+            "drhigh": 9.03,
+            "drmedhigh": 12.5
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "帧率": "25p",
+            "计算基准": "Log",
+            "基准 ISO": "800",
+            "标板": "DSC Labs Xyla 21",
+            "分析尺寸": "3840 × 2160"
+          },
+          "measuredOn": "2023-01-03"
+        },
+        {
+          "at": 345,
+          "label": "4K XAVC-I",
+          "values": {
+            "snr2": 12.7,
+            "snr1": 13.6,
+            "slope": 13.6,
+            "drhigh": 8.28,
+            "drmedhigh": 11.8
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "帧率": "25p",
+            "计算基准": "709",
+            "基准 ISO": "800",
+            "标板": "DSC Labs Xyla 21",
+            "分析尺寸": "3840 × 2160"
+          },
+          "measuredOn": "2023-01-03",
+          "note": "Imatest 图例给 Low 读数加了星号，表示受斜率法限制。"
+        },
+        {
+          "at": 500,
+          "label": "4K XAVC-I",
+          "values": {
+            "snr2": 13.6,
+            "snr1": 14.5,
+            "slope": 15.5,
+            "drhigh": 8.02,
+            "drmedhigh": 11.7
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "帧率": "25p",
+            "计算基准": "Log",
+            "基准 ISO": "3200",
+            "标板": "DSC Labs Xyla 21",
+            "分析尺寸": "3840 × 2160"
+          },
+          "measuredOn": "2023-01-03"
+        },
+        {
+          "at": 666,
+          "label": "4K",
+          "values": {
+            "snr2": 13,
+            "snr1": 14.2
+          },
+          "conditions": {
+            "画幅": "S35",
+            "计算基准": "Log"
+          },
+          "note": "原片汇总图列出动态范围和宽容度，未标注该行 ISO 和帧率。"
+        },
+        {
+          "at": 670,
+          "label": "HD",
+          "values": {
+            "snr2": 13.6,
+            "snr1": 14.7
+          },
+          "conditions": {
+            "画幅": "S35",
+            "计算基准": "Log"
+          },
+          "note": "原片汇总图列出动态范围和宽容度，未标注该行 ISO 和帧率。"
+        },
+        {
+          "at": 660,
+          "label": "HD",
+          "values": {
+            "snr2": 13.3,
+            "snr1": 14.4
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "计算基准": "Log"
+          },
+          "note": "此处汇总图未标注 ISO 与帧率。"
+        },
+        {
+          "at": 594,
+          "label": "人像高光拉回",
+          "values": {
+            "pullplus": 6
+          },
+          "conditions": {
+            "基准": "右侧脸颊反射式测光"
+          },
+          "note": "+6 EV 面部细节没有明显损失，+7 EV 则丢失严重。",
+          "kind": "subtitle",
+          "noteAt": 598
+        },
+        {
+          "at": 767,
+          "label": "人像感光度",
+          "values": {
+            "noiseiso": 12800
+          },
+          "note": "ISO 6400 时作者未观察到明显偏绿。",
+          "kind": "voice",
+          "noteAt": 757
+        }
+      ],
+      "notes": [
+        {
+          "at": 330,
+          "text": "4K 全画幅 25p 的色阶卡。"
+        },
+        {
+          "at": 347,
+          "text": "与 S5 II 同按 709 计算。"
+        },
+        {
+          "at": 602,
+          "text": "+7 EV 时人物细节损失严重。"
+        },
+        {
+          "at": 781,
+          "text": "基准 ISO 800 与高感画面并排。"
+        }
+      ],
+      "aliases": [
+        "索尼",
+        "A7 IV",
+        "A7M4"
+      ],
+      "summaryAt": [
+        332,
+        345,
+        500
+      ],
+      "batchName": "S5 II 三机横评",
+      "category": "camera"
+    },
+    {
+      "id": "canon-r6-ii",
+      "brand": "Canon",
+      "model": "EOS R6 Mark II",
+      "type": "全画幅无反相机",
+      "cover": 240,
+      "summary": "全画幅 4K 25p 在 ISO 800 和 3200 下，按 Log 计算的 SNR=2 均为 11.2 档。ISO 800 的 709 结果为 9.99 档。",
+      "measurements": [
+        {
+          "at": 365,
+          "label": "4K UHD",
+          "values": {
+            "snr2": 11.2,
+            "snr1": 12.3,
+            "slope": 12.4,
+            "drhigh": 7.77,
+            "drmedhigh": 9.8
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "帧率": "25p",
+            "计算基准": "Log",
+            "ISO": "800",
+            "标板": "DSC Labs Xyla 21",
+            "分析尺寸": "3840 × 2160"
+          },
+          "measuredOn": "2023-01-10"
+        },
+        {
+          "at": 374,
+          "label": "4K UHD",
+          "values": {
+            "snr2": 9.99,
+            "snr1": 11.2,
+            "slope": 14.2,
+            "drhigh": 6.46,
+            "drmedhigh": 8.34
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "帧率": "25p",
+            "计算基准": "709",
+            "ISO": "800",
+            "标板": "DSC Labs Xyla 21",
+            "分析尺寸": "3840 × 2160"
+          },
+          "measuredOn": "2023-01-10"
+        },
+        {
+          "at": 449,
+          "label": "HD",
+          "values": {
+            "snr2": 11.6,
+            "snr1": 12.6,
+            "slope": 12.6,
+            "drhigh": 8.37,
+            "drmedhigh": 10.2
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "帧率": "25p",
+            "计算基准": "Log",
+            "ISO": "800",
+            "标板": "DSC Labs Xyla 21",
+            "分析尺寸": "1920 × 1080"
+          },
+          "measuredOn": "2023-01-10",
+          "note": "Imatest 图例给 Low 读数加了星号，表示受斜率法限制。"
+        },
+        {
+          "at": 547,
+          "label": "4K UHD",
+          "values": {
+            "snr2": 11.2,
+            "snr1": 12.3,
+            "slope": 12.4,
+            "drhigh": 7.09,
+            "drmedhigh": 9.66
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "帧率": "25p",
+            "计算基准": "Log",
+            "ISO": "3200",
+            "标板": "DSC Labs Xyla 21",
+            "分析尺寸": "3840 × 2160"
+          },
+          "measuredOn": "2023-01-10",
+          "note": "作者未确认 ISO 3200 是第二档原生感光度。",
+          "noteAt": 531
+        },
+        {
+          "at": 666,
+          "label": "4K",
+          "values": {
+            "snr2": 10.6,
+            "snr1": 11.9
+          },
+          "conditions": {
+            "画幅": "S35",
+            "计算基准": "Log"
+          },
+          "note": "原片汇总图列出动态范围和宽容度，未标注该行 ISO 和帧率。"
+        },
+        {
+          "at": 670,
+          "label": "HD",
+          "values": {
+            "snr2": 11.5,
+            "snr1": 12.2
+          },
+          "conditions": {
+            "画幅": "S35",
+            "计算基准": "Log"
+          },
+          "note": "原片汇总图列出动态范围和宽容度，未标注该行 ISO 和帧率。"
+        },
+        {
+          "at": 626,
+          "label": "人像高光拉回",
+          "values": {
+            "pullplus": 4
+          },
+          "conditions": {
+            "基准": "右侧脸颊反射式测光"
+          },
+          "note": "虽能正常还原，但进一步压暗时人物仍出现较大面积的红色溢出。",
+          "kind": "voice",
+          "noteAt": 630
+        },
+        {
+          "at": 646,
+          "label": "人像 · 无明显红色溢出",
+          "values": {
+            "highlightmin": 2,
+            "highlightmax": 3
+          },
+          "conditions": {
+            "基准": "右侧脸颊反射式测光"
+          },
+          "note": "按避免大量红色溢出的标准，作者给出的过曝控制范围。",
+          "kind": "subtitle",
+          "noteAt": 642
+        },
+        {
+          "at": 813,
+          "label": "人像感光度",
+          "values": {
+            "noiseiso": 25600
+          },
+          "kind": "subtitle"
+        },
+        {
+          "at": 817,
+          "label": "人像感光度",
+          "values": {
+            "usableiso": 25600
+          },
+          "note": "作者认为可以尝试使用，但也指出中心细节涂抹较重。",
+          "kind": "subtitle",
+          "noteAt": 825
+        }
+      ],
+      "notes": [
+        {
+          "at": 361,
+          "text": "4K 全画幅 25p 色阶卡。"
+        },
+        {
+          "at": 517,
+          "text": "从 ISO 800 逐档上调，查看波形底部。"
+        },
+        {
+          "at": 539,
+          "text": "作者提出整数档降噪的可能性，此处为推测。"
+        },
+        {
+          "at": 614,
+          "text": "过曝 5 档人像损失明显。"
+        },
+        {
+          "at": 809,
+          "text": "对 ISO 12800 画面噪声的评价。"
+        }
+      ],
+      "aliases": [
+        "佳能",
+        "R6 II",
+        "R62",
+        "R6M2"
+      ],
+      "summaryAt": [
+        365,
+        374,
+        547
+      ],
+      "batchName": "S5 II 三机横评",
+      "category": "camera"
+    }
+  ]
+}

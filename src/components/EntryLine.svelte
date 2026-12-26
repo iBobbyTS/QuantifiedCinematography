@@ -33,7 +33,11 @@
         .map(([k, v]) => k + '=' + v)
         .join('；'),
       metric: t.roi
-        ? (Object.entries(mapTypes).find(([, unit]) => unit === regionUnit(t))?.[0] ?? 'roi')
+        ? t.roiMetric === 'MTF50P'
+          ? 'roi-50p'
+          : t.roiMetric === 'MTF20P'
+            ? 'roi-20p'
+            : (Object.entries(mapTypes).find(([, unit]) => unit === regionUnit(t))?.[0] ?? 'roi')
         : (Object.keys(t.values)[0] ?? l.metric),
       raw: '',
     })
@@ -74,7 +78,9 @@
     <label>
       指标
       <select value={l.metric} onchange={(e) => patch({ metric: e.currentTarget.value, raw: '' })}>
-        <option value="roi">分辨率 · 画面分布测点（LW/PH）</option>
+        <option value="roi">MTF50 · 画面分布测点（LW/PH）</option>
+        <option value="roi-50p">MTF50P · 画面分布测点（LW/PH）</option>
+        <option value="roi-20p">MTF20P · 画面分布测点（LW/PH）</option>
         <option value="roi-ca">色差 · 画面分布测点（%Ctr-Cor）</option>
         <option value="roi-unscaled">分辨率 · 画面分布测点（图示值）</option>
         {#each Object.entries(metrics) as [k, m]}<option value={k}>{m.group} · {m.name}</option>{/each}

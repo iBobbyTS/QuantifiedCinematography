@@ -4,7 +4,7 @@
   import type { Run } from '../schema'
   import { condition, conditionId, regionMetric, regionId, regionUnit, timestamp } from '../library'
   import RegionGrid from './RegionGrid.svelte'
-  import { resolutionMaps, mapLabels } from '../regions'
+  import { resolutionMaps, mapLabels, initialCell } from '../regions'
   import Source from './Source.svelte'
   import ReadingNote from './ReadingNote.svelte'
   let { run, view }: { run: Run; view: ReportView } = $props()
@@ -27,12 +27,14 @@
     ),
   )
   let cellNumber = $derived(Number(view.params.get('cell')))
-  let position = $derived(
-    Number.isInteger(cellNumber) && cellNumber >= 1 && cellNumber <= 15 ? cellNumber - 1 : ca ? 0 : 7,
-  )
   const pick = (n: number) => view.update({ map: regionId(rows[n].main) })
   const change = (n: number) => view.update({ map: regionId(rows[index].main), cell: String(n + 1) })
   let current = $derived(rows[index] ?? rows[0])
+  let position = $derived(
+    Number.isInteger(cellNumber) && cellNumber >= 1 && cellNumber <= 15
+      ? cellNumber - 1
+      : initialCell([current], ca ? 0 : 7),
+  )
   let unit = $derived(regionUnit(current.main))
   let pixels = $derived(
     (unit === '图示值' ? [current] : rows.filter((r) => regionUnit(r.main) === unit)).flatMap((r) =>
@@ -71,10 +73,11 @@
     </p>
   {:else}
     <p>
-      每格显示上、左、右、下四个 MTF50 读数的均值（{unit}，取整）。点选格子查看原始读数。缺少测点时不计算均值。{unit ===
+      {#if current.main.roiMetric}以峰值的 {metric === 'MTF50P' ? '50%' : '20%'} 为阈值。{/if}
+      每格显示上、左、右、下四个 {metric} 读数的均值（{unit}，取整）。点选格子查看原始读数。缺少测点时不计算均值。{unit ===
       '图示值'
         ? '原图未标单位，只供同图对照。'
-        : '同单位各档共用色阶。'}
+        : '同一指标与单位下各档共用色阶。'}
     </p>
   {/if}
   <div class="tabs">

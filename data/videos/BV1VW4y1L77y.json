@@ -1,0 +1,766 @@
+{
+  "bvid": "BV1VW4y1L77y",
+  "title": "五万一只不亏？！ATLAS MERCURY “水星” 变形宽银幕镜头评测",
+  "date": "2022-12-29",
+  "duration": 1221.674,
+  "category": "lens",
+  "devices": [
+    {
+      "id": "atlas-mercury-36",
+      "brand": "Atlas Lens Co.",
+      "model": "Mercury 36mm T2.2 1.5×",
+      "type": "全画幅变形宽银幕镜头",
+      "cover": 205,
+      "summary": "全开时中心左边 MTF50P 的图表原值为 1487 LW/PH，T4 时为 1916 LW/PH。全开时中心附近的色差面积为 0.407 px。",
+      "measurements": [
+        {
+          "at": 290,
+          "label": "T2.2",
+          "values": {},
+          "conditions": {
+            "机身": "RED V-RAPTOR",
+            "标板": "ISO 12233:2017 eSFR",
+            "选区布局": "横向五格"
+          },
+          "note": "原片上下两排选区多处落在黑边，标签重叠并含 NaN。仅收录中排能核对的测点。",
+          "roiMetric": "MTF50P",
+          "roi": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            625,
+            308,
+            379,
+            595,
+            971,
+            886,
+            923,
+            845,
+            1636,
+            1487,
+            990,
+            1040,
+            1091,
+            924,
+            398,
+            594,
+            630,
+            270,
+            173,
+            303,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "at": 290,
+          "label": "T2.2",
+          "values": {},
+          "conditions": {
+            "机身": "RED V-RAPTOR",
+            "标板": "ISO 12233:2017 eSFR",
+            "选区布局": "横向五格"
+          },
+          "note": "原片上下两排选区多处落在黑边，标签重叠并含 NaN。仅收录中排能核对的测点。",
+          "roiMetric": "MTF20P",
+          "roi": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            1205,
+            622,
+            929,
+            1039,
+            1486,
+            1439,
+            1490,
+            1331,
+            2818,
+            2630,
+            2086,
+            2235,
+            1909,
+            1622,
+            1165,
+            1154,
+            1574,
+            679,
+            256,
+            657,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "at": 290,
+          "label": "T2.2",
+          "values": {},
+          "conditions": {
+            "机身": "RED V-RAPTOR",
+            "标板": "ISO 12233:2017 eSFR",
+            "选区布局": "横向五格"
+          },
+          "note": "原片上下两排选区多处落在黑边，标签重叠并含 NaN。仅收录中排能核对的测点。",
+          "roiUnit": "%Ctr-Cor",
+          "roi": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            0.0729,
+            0.0713,
+            null,
+            null,
+            0.0478,
+            0.0588,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            0.0981,
+            0.0328,
+            null,
+            null,
+            0.131,
+            0.117,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "at": 296,
+          "label": "T4",
+          "values": {},
+          "conditions": {
+            "机身": "RED V-RAPTOR",
+            "标板": "ISO 12233:2017 eSFR",
+            "选区布局": "十字形"
+          },
+          "note": "按原图十字形布局记录黄色 MTF50P 测点。未选区域、无效读数或被遮挡的值留空。",
+          "roi": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            1133,
+            827,
+            null,
+            928,
+            null,
+            null,
+            null,
+            null,
+            1968,
+            1916,
+            1799,
+            1604,
+            null,
+            null,
+            null,
+            null,
+            1629,
+            null,
+            311,
+            682,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "roiMetric": "MTF50P"
+        },
+        {
+          "at": 304,
+          "label": "T5.6",
+          "values": {},
+          "conditions": {
+            "机身": "RED V-RAPTOR",
+            "标板": "ISO 12233:2017 eSFR",
+            "选区布局": "十字形"
+          },
+          "note": "按原图十字形布局记录黄色 MTF50P 测点。未选区域、无效读数或被遮挡的值留空。",
+          "roi": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            1249,
+            1018,
+            null,
+            1076,
+            null,
+            null,
+            null,
+            null,
+            2040,
+            1815,
+            1843,
+            1862,
+            null,
+            null,
+            null,
+            null,
+            1755,
+            null,
+            440,
+            984,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "roiMetric": "MTF50P"
+        },
+        {
+          "at": 678,
+          "label": "T2.2",
+          "values": {
+            "rise": 3.05,
+            "riseph": 1414,
+            "caareapx": 0.407,
+            "cacross": 0.439,
+            "cargpx": 0.02,
+            "cabgpx": -0.42,
+            "cargx": -0.02,
+            "cabgx": 0.42
+          },
+          "conditions": {
+            "分析文件": "7680 × 4320",
+            "位置": "中心偏左 7.4%",
+            "选区": "313 × 499 px",
+            "斜边中心": "3514.7, 2167 px",
+            "Gamma": "0.50"
+          }
+        },
+        {
+          "at": 688,
+          "label": "T2.2",
+          "values": {
+            "rise": 11,
+            "riseph": 391.6,
+            "caareapx": 2.4,
+            "cadist": 0.073,
+            "cacross": 1.48,
+            "cacrosspct": 0.045,
+            "carg": 0.0335,
+            "cabg": 0.0336,
+            "cargpx": 1.48,
+            "cabgpx": 1.48,
+            "cargx": -1.48,
+            "cabgx": -1.49
+          },
+          "conditions": {
+            "分析文件": "7680 × 4320",
+            "位置": "左侧 75%",
+            "选区": "279 × 410 px",
+            "斜边中心": "551.09, 2184.5 px",
+            "Gamma": "0.50"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 275,
+          "text": "使用 RED V-RAPTOR，在可控灯光下拍摄 ISO 12233:2017 eSFR 标板。"
+        },
+        {
+          "at": 293,
+          "text": "字幕以 1490 LW/PH 概述，放大图中中央格左边为 1487。"
+        },
+        {
+          "at": 405,
+          "text": "全开与 T2.8 人像锐度对照。"
+        },
+        {
+          "at": 463,
+          "text": "标板上的畸变表现。"
+        },
+        {
+          "at": 510,
+          "text": "观察边缘分辨率。"
+        },
+        {
+          "at": 730,
+          "text": "拉焦时可见视角和畸变同时改变。"
+        },
+        {
+          "at": 834,
+          "text": "全开时点光源眩光。"
+        },
+        {
+          "at": 987,
+          "text": "亮度平衡后观察实景中的中央光斑。"
+        }
+      ],
+      "aliases": [
+        "ATLAS",
+        "水星 36mm",
+        "水星",
+        "Mercury 1.5X"
+      ],
+      "summaryAt": [
+        290,
+        293,
+        296,
+        678
+      ],
+      "category": "lens"
+    },
+    {
+      "id": "atlas-mercury-42",
+      "brand": "Atlas Lens Co.",
+      "model": "Mercury 42mm T2.2 1.5×",
+      "type": "全画幅变形宽银幕镜头",
+      "cover": 340,
+      "summary": "中心横向分辨率在 T2.2 约 1200 LW/PH，T4 约 1900 LW/PH。全开时左侧 76% 处的色差面积为 4.88 px。",
+      "measurements": [
+        {
+          "at": 343,
+          "label": "T2.2",
+          "values": {
+            "hresapprox": 1200
+          },
+          "conditions": {
+            "机身": "RED V-RAPTOR",
+            "标板": "ISO 12233:2017 eSFR"
+          },
+          "note": "字幕为约值。",
+          "kind": "subtitle"
+        },
+        {
+          "at": 349,
+          "label": "T2.8",
+          "values": {
+            "hresapprox": 1600
+          },
+          "conditions": {
+            "机身": "RED V-RAPTOR",
+            "标板": "ISO 12233:2017 eSFR"
+          },
+          "note": "字幕为约值。",
+          "kind": "subtitle"
+        },
+        {
+          "at": 352,
+          "label": "T4",
+          "values": {
+            "hresapprox": 1900
+          },
+          "conditions": {
+            "机身": "RED V-RAPTOR",
+            "标板": "ISO 12233:2017 eSFR"
+          },
+          "note": "字幕为约值。",
+          "kind": "subtitle"
+        },
+        {
+          "at": 358,
+          "label": "T5.6",
+          "values": {
+            "hresapprox": 1900
+          },
+          "conditions": {
+            "机身": "RED V-RAPTOR",
+            "标板": "ISO 12233:2017 eSFR"
+          },
+          "note": "字幕为约值。",
+          "kind": "subtitle"
+        },
+        {
+          "at": 681,
+          "label": "T2.2",
+          "values": {
+            "rise": 3.69,
+            "riseph": 1171,
+            "caareapx": 0.211,
+            "cacross": 0.213,
+            "cargpx": 0.14,
+            "cabgpx": -0.07,
+            "cargx": -0.14,
+            "cabgx": 0.08
+          },
+          "conditions": {
+            "分析文件": "7680 × 4320",
+            "位置": "中心偏左 7.4%",
+            "选区": "311 × 490 px",
+            "斜边中心": "3516.1, 2171.5 px",
+            "Gamma": "0.50"
+          }
+        },
+        {
+          "at": 692,
+          "label": "T2.2",
+          "values": {
+            "rise": 5.69,
+            "riseph": 759.8,
+            "caareapx": 4.88,
+            "cadist": 0.146,
+            "cacross": 2.98,
+            "cacrosspct": 0.089,
+            "carg": 0.0194,
+            "cabg": 0.0675,
+            "cargpx": 0.85,
+            "cabgpx": 2.98,
+            "cargx": -0.86,
+            "cabgx": -2.99
+          },
+          "conditions": {
+            "分析文件": "7680 × 4320",
+            "位置": "左侧 76%",
+            "选区": "281 × 414 px",
+            "斜边中心": "497.24, 2191.5 px",
+            "Gamma": "0.50"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 275,
+          "text": "使用 RED V-RAPTOR，在可控灯光下拍摄 ISO 12233:2017 eSFR 标板。"
+        },
+        {
+          "at": 417,
+          "text": "人像收至 T2.8 的效果。"
+        },
+        {
+          "at": 478,
+          "text": "36 和 42 mm 对照观察畸变。"
+        },
+        {
+          "at": 530,
+          "text": "作者评价边缘表现稍好，但仍有较明显的下降。"
+        },
+        {
+          "at": 607,
+          "text": "实拍中的焦外旋转趋势。"
+        },
+        {
+          "at": 740,
+          "text": "近远切换时呼吸与畸变同时变化。"
+        },
+        {
+          "at": 880,
+          "text": "全开点光源光斑形态。"
+        },
+        {
+          "at": 996,
+          "text": "实拍中对比横跨画面的光斑。"
+        }
+      ],
+      "aliases": [
+        "ATLAS",
+        "水星 42mm",
+        "水星",
+        "Mercury 1.5X"
+      ],
+      "summaryAt": [
+        343,
+        352,
+        692
+      ],
+      "category": "lens"
+    },
+    {
+      "id": "atlas-mercury-72",
+      "brand": "Atlas Lens Co.",
+      "model": "Mercury 72mm T2.3 1.5×",
+      "type": "全画幅变形宽银幕镜头",
+      "cover": 360,
+      "summary": "原片将中心横向分辨率描述为全开超过 600、T4 超过 1000 LW/PH，作者提示可能有对焦偏差。全开时中心附近的色差面积为 0.657 px。",
+      "measurements": [
+        {
+          "at": 365,
+          "label": "T2.3",
+          "values": {
+            "hresfloor": 600
+          },
+          "conditions": {
+            "机身": "RED V-RAPTOR",
+            "标板": "ISO 12233:2017 eSFR"
+          },
+          "note": "原片只给出 600+。作者提示有可能存在轻微对焦偏差。",
+          "kind": "subtitle",
+          "noteAt": 379
+        },
+        {
+          "at": 386,
+          "label": "T4",
+          "values": {
+            "hresfloor": 1000
+          },
+          "conditions": {
+            "机身": "RED V-RAPTOR",
+            "标板": "ISO 12233:2017 eSFR"
+          },
+          "note": "原片只给出 1000 多。",
+          "kind": "subtitle"
+        },
+        {
+          "at": 685,
+          "label": "T2.3",
+          "values": {
+            "rise": 7.09,
+            "riseph": 609.7,
+            "caareapx": 0.657,
+            "cacross": 0.676,
+            "cargpx": 0.64,
+            "cabgpx": -0.04,
+            "cargx": -0.64,
+            "cabgx": 0.04
+          },
+          "conditions": {
+            "分析文件": "7680 × 4320",
+            "位置": "中心偏左 6.6%",
+            "选区": "281 × 440 px",
+            "斜边中心": "3548.2, 2166.5 px",
+            "Gamma": "0.50"
+          }
+        },
+        {
+          "at": 695,
+          "label": "T2.3",
+          "values": {
+            "rise": 6.6,
+            "riseph": 654.8,
+            "caareapx": 3.39,
+            "cadist": 0.103,
+            "cacross": 3.51,
+            "cacrosspct": 0.107,
+            "carg": 0.0753,
+            "cabg": -0.00426,
+            "cargpx": 3.32,
+            "cabgpx": -0.19,
+            "cargx": -3.33,
+            "cabgx": 0.19
+          },
+          "conditions": {
+            "分析文件": "7680 × 4320",
+            "位置": "左侧 75%",
+            "选区": "271 × 413 px",
+            "斜边中心": "555.03, 2176 px",
+            "Gamma": "0.50"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 275,
+          "text": "使用 RED V-RAPTOR，在可控灯光下拍摄 ISO 12233:2017 eSFR 标板。"
+        },
+        {
+          "at": 423,
+          "text": "全开的人像实拍锐度。"
+        },
+        {
+          "at": 442,
+          "text": "收至 T2.8 后的观感。"
+        },
+        {
+          "at": 497,
+          "text": "畸变对照。"
+        },
+        {
+          "at": 544,
+          "text": "作者认为相较两支广角，边缘下降程度较低。"
+        },
+        {
+          "at": 653,
+          "text": "焦外高光实景中的色散观察。"
+        },
+        {
+          "at": 761,
+          "text": "作者认为呼吸和畸变的变化较其他两支更小。"
+        },
+        {
+          "at": 942,
+          "text": "对照另两支镜头的点光源测试。"
+        }
+      ],
+      "aliases": [
+        "ATLAS",
+        "水星 72mm",
+        "水星",
+        "Mercury 1.5X"
+      ],
+      "summaryAt": [
+        365,
+        379,
+        386,
+        685
+      ],
+      "category": "lens"
+    }
+  ]
+}

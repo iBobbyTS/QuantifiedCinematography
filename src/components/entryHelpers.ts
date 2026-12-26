@@ -25,6 +25,8 @@ export const blank = (category: Category): Line => ({
 })
 export const mapTypes = {
   roi: 'LW/PH',
+  'roi-50p': 'LW/PH',
+  'roi-20p': 'LW/PH',
   'roi-unscaled': '图示值',
   'roi-ca': '%Ctr-Cor',
 } as const
@@ -46,6 +48,7 @@ export function measurement(l: Line): Measurement {
     measuredOn: l.measuredOn || undefined,
     label: l.label.trim(),
     values: isMap(l.metric) ? {} : { [l.metric]: Number(l.raw) },
+    roiMetric: l.metric === 'roi-50p' ? 'MTF50P' : l.metric === 'roi-20p' ? 'MTF20P' : undefined,
     roiUnit: isMap(l.metric) && l.metric !== 'roi' ? mapTypes[l.metric] : undefined,
     roi: isMap(l.metric) ? parseRegion(l.raw) : undefined,
     note: l.note.trim() || undefined,

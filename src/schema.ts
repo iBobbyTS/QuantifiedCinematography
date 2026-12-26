@@ -14,6 +14,7 @@ const measurement = z
     label: text,
     conditions: z.record(text, text).optional(),
     values: z.record(slug, z.number().finite()),
+    roiMetric: z.enum(['MTF50P', 'MTF20P']).optional(),
     roiUnit: z.enum(['LW/PH', '图示值', '%Ctr-Cor']).optional(),
     roi: z
       .array(z.number().min(0).max(50000).nullable())
@@ -28,6 +29,10 @@ const measurement = z
   .refine(
     (m) => m.roiUnit !== '%Ctr-Cor' || m.roi?.every((n) => n === null || n <= 100),
     '色差面积读数应在 0 到 100 之间',
+  )
+  .refine(
+    (m) => !m.roiMetric || (!!m.roi && (m.roiUnit ?? 'LW/PH') === 'LW/PH'),
+    '峰值分辨率图须有 LW/PH 测点',
   )
   .refine((m) => m.roi || !m.roiUnit, '分布图单位需要对应测点')
   .refine((m) => m.noteAt === undefined || Boolean(m.note), '备注时间应当附有说明')

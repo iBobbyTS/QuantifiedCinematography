@@ -1,7 +1,7 @@
 <script lang="ts">
   import { untrack } from 'svelte'
   import { metrics } from '../metrics'
-  import { metricIds } from '../library'
+  import { filterIds } from '../library'
   import type { Item } from '../schema'
   import type { Query } from './query'
   import Modal from './Modal.svelte'
@@ -14,9 +14,9 @@
   let brand = $state(untrack(() => query.brand))
   let metric = $state(untrack(() => query.metric))
   let brands = $derived([...new Set(items.map((x) => x.brand))].sort())
-  let ids = $derived([...new Set(items.flatMap(metricIds))])
+  let ids = $derived([...new Set(items.flatMap(filterIds))])
   let amount = $derived(
-    items.filter((x) => (!brand || x.brand === brand) && (!metric || metricIds(x).includes(metric)))
+    items.filter((x) => (!brand || x.brand === brand) && (!metric || filterIds(x).includes(metric)))
       .length,
   )
   function apply(e: SubmitEvent) {
@@ -43,7 +43,11 @@
       包含指标
       <select bind:value={metric}>
         <option value="">所有指标</option>
-        {#each ids as k}<option value={k}>{metrics[k].group} · {metrics[k].name}</option>{/each}
+        {#each ids as k}<option value={k}>
+            {k.startsWith('map:')
+              ? '画面分布 · ' + k.slice(4)
+              : metrics[k].group + ' · ' + metrics[k].name}
+          </option>{/each}
       </select>
     </label>
     <div class="actions">

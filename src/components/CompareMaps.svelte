@@ -1,6 +1,6 @@
 <script lang="ts">
   import { condition, conditionId, title, timestamp } from '../library'
-  import { type MapComparison, mapLabels } from '../regions'
+  import { type MapComparison, mapLabels, initialCell } from '../regions'
   import type { Run } from '../schema'
   import RegionGrid from './RegionGrid.svelte'
   import Source from './Source.svelte'
@@ -10,12 +10,18 @@
   let selected = $state<Record<number, number>>({})
   let selectedCell = $state<number>()
   let ca = $derived(config.unit === '%Ctr-Cor')
-  let position = $derived(selectedCell ?? (ca ? 0 : 7))
   let columns = $derived(
     config.choices.map((choices, i) => {
       const index = selected[i] ?? config.defaults[i]
       return { index, current: choices[index], labels: mapLabels(choices) }
     }),
+  )
+  let position = $derived(
+    selectedCell ??
+      initialCell(
+        columns.flatMap((c) => (c.current ? [c.current] : [])),
+        ca ? 0 : 7,
+      ),
   )
   let values = $derived(
     columns.flatMap(({ current }) => current?.points.flatMap((p) => (p ? [p.value] : [])) ?? []),
@@ -31,7 +37,7 @@
 <section class="compare-row map-compare">
   <h3>
     画面分布 <span>/</span>
-    {ca ? '色差面积' : 'MTF50'} <small>{config.unit}</small>{#if different}<small class="attention">
+    {config.metric} <small>{config.unit}</small>{#if different}<small class="attention">
         工况不同
       </small>{/if}
   </h3>

@@ -787,3 +787,25 @@ test('map comparison finds the common mode and separates optical units', () => {
     0,
   )
 })
+
+test('MTF50P, MTF20P and MTF50 stay separate even at the same position, time and unit', () => {
+  const v = fixture('A', '2026-02-04', { mtf50: 1242 })
+  const m = v.devices[0].measurements[0]
+  m.roi = Array(60).fill(1546)
+  v.devices[0].measurements.push(
+    { ...m, values: {}, roiMetric: 'MTF50P', roi: parseRegion('29=1182 30=1047') },
+    { ...m, values: {}, roiMetric: 'MTF20P', roi: parseRegion('29=2074') },
+  )
+  const item = catalog(combine([v]))[0]
+  assert.deepEqual(
+    resolutionMaps(item.tests).map((r) => r.points[28]?.value),
+    [1546, 1182, 2074],
+  )
+  assert.deepEqual(
+    mapComparisons([item, item], false).map((m) => m.metric),
+    ['MTF50', 'MTF50P', 'MTF20P'],
+  )
+  assert.match(csv([item]), /MTF20P 第2行3列 上.*2074.*LW\/PH/)
+  v.devices[0].measurements[1].roiUnit = '图示值'
+  assert.throws(() => validate(v), /LW\/PH/)
+})

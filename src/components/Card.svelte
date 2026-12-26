@@ -1,6 +1,6 @@
 <script lang="ts">
   import Layers from '@lucide/svelte/icons/layers'
-  import { title, highlights, valueCount } from '../library'
+  import { title, highlights, valueCount, filterMap, regionId } from '../library'
   import type { Item } from '../schema'
   import { icons, type Selection } from './shared'
   import Photo from './Photo.svelte'
@@ -12,7 +12,16 @@
     index,
     metric,
   }: { item: Item; selection: Selection; index: number; metric?: string } = $props()
-  let href = $derived('#/device/' + item.id + (metric ? '?metric=' + encodeURIComponent(metric) : ''))
+  let target = $derived(metric?.startsWith('map:') ? filterMap(item, metric) : undefined)
+  let href = $derived(
+    '#/device/' +
+      item.id +
+      (target
+        ? '?map=' + encodeURIComponent(regionId(target))
+        : metric
+          ? '?metric=' + encodeURIComponent(metric)
+          : ''),
+  )
   let Icon = $derived(icons[item.category])
   let readings = $derived(highlights(item))
 </script>
