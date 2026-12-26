@@ -9,6 +9,7 @@ const time = z.number().int().nonnegative()
 const measurement = z
   .strictObject({
     at: time,
+    measuredOn: z.iso.date().optional(),
     label: text,
     conditions: z.record(text, text).optional(),
     values: z.record(slug, z.number().finite()),
@@ -32,6 +33,7 @@ const equipment = z.strictObject({
   batch: z.number().int().positive().default(1),
   measuredOn: z.iso.date().optional(),
   batchName: text.optional(),
+  reprint: z.boolean().optional(),
   type: text,
   aliases: z.array(text).optional(),
   cover: time.optional(),
@@ -84,7 +86,14 @@ export const videoSchema = z
 export type Video = z.infer<typeof videoSchema>
 export type Device = z.infer<typeof equipment>
 export type Measurement = z.infer<typeof measurement>
-export type Test = Measurement & { source: Video; date: string; runKey: string; batchName?: string }
+export type Test = Measurement & {
+  source: Video
+  date: string
+  runKey: string
+  batch: number
+  batchName?: string
+  reprint?: boolean
+}
 export type Run = Omit<Device, 'measurements' | 'notes'> & {
   source: Video
   key: string

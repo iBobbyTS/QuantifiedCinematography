@@ -11,6 +11,7 @@ type Line = {
   conditions: string
   metric: string
   raw: string
+  measuredOn?: string
   note?: string
   noteAt?: string
   at: string
@@ -105,6 +106,7 @@ export function Entry({
         if (!l.raw.trim() || !l.at.trim()) throw Error('各项须填写读数和来源秒数。')
         return {
           at: Number(l.at),
+          measuredOn: l.measuredOn || undefined,
           label: l.label.trim(),
           values: l.metric === 'roi' ? {} : { [l.metric]: Number(l.raw) },
           roi: l.metric === 'roi' ? parseRegion(l.raw) : undefined,
@@ -438,6 +440,15 @@ export function Entry({
                   </label>
                 )}
                 <label>
+                  本项实测日（可选）
+                  <input
+                    type="date"
+                    value={l.measuredOn ?? ''}
+                    onChange={(e) => patch(i, { measuredOn: e.target.value })}
+                  />
+                  <small>引用其他日期的测试图时单独填写。留空沿用本批次日期。</small>
+                </label>
+                <label>
                   读数备注（可选）
                   <input
                     value={l.note ?? ''}
@@ -538,6 +549,7 @@ export function Entry({
             <div className="note" key={i}>
               <Source at={t.at} source={result} />
               <span>
+                {t.measuredOn && t.measuredOn + ' 实测 · '}
                 {t.label} · {condition(t)} · {t.roi ? '画面分布测点' : metrics[lines[i].metric].name}　
                 {lines[i].raw} {t.roi ? 'LW/PH' : metrics[lines[i].metric].unit} {t.note}{' '}
                 {t.noteAt !== undefined && <Source at={t.noteAt} source={result} desc="读数备注" />}

@@ -24,6 +24,33 @@ const resolution = (name: string, detail: string) =>
 const lux = (name: string, detail: string) => spec(name, 'lx', '照度', detail, name, [0, 1e9])
 const color = (name: string, detail: string) => spec(name, '', '光色表现', detail, name, [-200, 100])
 export const metrics: Record<string, Metric> = {
+  highlightloss: dr(
+    '高光保留差值（损失）',
+    '同机对照时，高光保留档位比参照模式减少的数量。差值按原片表述记录。',
+  ),
+  smeariso: spec(
+    '明显涂抹时的感光度',
+    'ISO',
+    '低照度',
+    '作者在逐档感光度实拍中开始观察到明显涂抹的档位，受机内处理、素材与观看条件影响。',
+    '明显涂抹',
+    [1, 1e7],
+  ),
+  bitrate: spec(
+    '平均视频码率',
+    'Mb/s',
+    '录制文件',
+    '文件信息中列出的这段实拍素材的平均视频码率。场景、编码模式与时长会影响实际码率。',
+    '码率',
+    [0, 1e6],
+  ),
+  bitdensity: spec(
+    '每像素每帧位数',
+    'bit/(px·帧)',
+    '录制文件',
+    '以视频码率除以像素数和帧率得到的数据密度。这里照录原片的文件分析结果。',
+  ),
+  streamsize: spec('视频流大小', 'MiB', '录制文件', '仅指示例文件中的视频流大小，不含音频和封装。'),
   recordseen: spec(
     '已观察录制时长',
     's',
@@ -115,7 +142,7 @@ export const metrics: Record<string, Metric> = {
     'SMIA TV 畸变',
     '%',
     '畸变',
-    '保留 Imatest 输出的正负号。负数表示桶形，正数表示枕形。原片画面下方有时只标幅度。',
+    '保留 Imatest 输出的正负号。单一形态下负值常见于桶形，正值常见于枕形。若软件提示 Mustache，代表波浪形畸变，不能只看正负号。',
   ),
   dist3: spec(
     '三阶 k₁',

@@ -1195,7 +1195,7 @@ form label select,
 .plot {
   display: grid;
   align-items: center;
-  grid-template-columns: minmax(180px, 30%) 1fr minmax(124px, auto) 108px;
+  grid-template-columns: minmax(180px, 30%) 1fr minmax(124px, auto) 125px;
   gap: 22px;
   min-height: 73px;
   padding: 16px 0;
@@ -2602,4 +2602,13 @@ footer > div:first-child a {
   .map-grid button {
     padding-inline: 0;
   }
+}
+
+.review-refs {
+  margin-block: 10px;
+}
+.review-refs summary {
+  color: var(--accent);
+  font-size: 13px;
+  cursor: pointer;
 }

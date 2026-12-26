@@ -44,6 +44,18 @@ export function Videos({ videos }: { videos: Video[] }) {
       <div className="video-list">
         {results.map((v) => {
           const times = sourceTimes(v)
+          const linked = (reprint: boolean) =>
+            v.devices
+              .filter((d) => !!d.reprint === reprint)
+              .map((d) => (
+                <a key={d.id + ':' + d.batch} href={'#/device/' + d.id + '/' + v.bvid + '-' + d.batch}>
+                  {d.brand} {d.model}
+                  {v.devices.some((other) => other.id === d.id && other.batch !== d.batch) &&
+                    ' · ' + (d.batchName ?? '第 ' + d.batch + ' 组')}
+                  <ChevronRight size={13} />
+                </a>
+              ))
+          const refs = linked(true)
           return (
             <article key={v.bvid}>
               <div>
@@ -60,19 +72,15 @@ export function Videos({ videos }: { videos: Video[] }) {
                 {v.excluded ? (
                   <p>未录入 · {v.excluded}</p>
                 ) : (
-                  <div className="device-links">
-                    {v.devices.map((d) => (
-                      <a
-                        key={d.id + ':' + d.batch}
-                        href={'#/device/' + d.id + '/' + v.bvid + '-' + d.batch}
-                      >
-                        {d.brand} {d.model}
-                        {v.devices.some((other) => other.id === d.id && other.batch !== d.batch) &&
-                          ' · ' + (d.batchName ?? '第 ' + d.batch + ' 组')}
-                        <ChevronRight size={13} />
-                      </a>
-                    ))}
-                  </div>
+                  <>
+                    <div className="device-links">{linked(false)}</div>
+                    {refs.length > 0 && (
+                      <details className="review-refs" open={!!q.trim()}>
+                        <summary>片中引用的历史汇总 · {refs.length} 款</summary>
+                        <div className="device-links">{refs}</div>
+                      </details>
+                    )}
+                  </>
                 )}
                 <small>
                   {v.bvid}　·　{timestamp(v.duration)}

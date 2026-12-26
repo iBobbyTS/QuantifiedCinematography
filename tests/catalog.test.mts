@@ -317,3 +317,24 @@ test('crossed zoom series and partial reuse of STORM charts preserve their own s
   )
   assert.equal(byMetric(x, 'bare').find((m) => m.label === '5600 K')!.values.bare, 8030)
 })
+
+test('a reused older chart in a new episode cannot supersede a newer measurement', () => {
+  const current = fixture('recent', '2025-07-03', { snr2: 13 }, 5)
+  const later = fixture('archive', '2026-05-03', { snr1: 14, snr2: 10 }, 55)
+  const d = later.devices[0]
+  d.measuredOn = '2026-04-15'
+  d.measurements[0].measuredOn = '2023-10-21'
+  d.measurements.push({ ...d.measurements[0], measuredOn: undefined, values: { readout: 8 }, at: 75 })
+  const x = catalog(combine([later, current]))[0]
+  assert.deepEqual(
+    x.tests.map((t) => [t.date, t.values, t.at]),
+    [
+      ['2026-04-15', { readout: 8 }, 75],
+      ['2025-07-03', { snr2: 13 }, 5],
+      ['2023-10-21', { snr1: 14 }, 55],
+    ],
+  )
+  assert.match(csv([x]), /2023-10-21.*实测.*55/)
+  assert.match(csv([x]), /2025-07-03.*发布/)
+  assert.equal(selectRun(x, later.bvid + '-1').tests[0].values.snr2, 10)
+})

@@ -42,7 +42,9 @@ import {
 function Origin({ test }: { test: Test }) {
   return (
     <Source className="origin" at={test.at} source={test.source}>
-      <span>{test.date}</span>
+      <span>
+        {test.date} {test.measuredOn ? '实测' : '发布'}
+      </span>
       <b>
         {timestamp(test.at)}
         <ArrowUpRight size={14} />
@@ -135,7 +137,9 @@ function DataTable({ run, ids }: { run: Run; ids: string[] }) {
                       desc={metrics[id].name + ' ' + t.label}
                     >
                       <strong>{formatValue(t.values[id])}</strong>
-                      <small>{t.date}</small>
+                      <small>
+                        {t.date} {t.measuredOn ? '实测' : '发布'}
+                      </small>
                       <span>
                         {t.kind === 'voice' ? '口播 ' : t.kind === 'subtitle' ? '字幕 ' : ''}
                         {timestamp(t.at)}
@@ -307,7 +311,7 @@ export function Report({
     location.hash = '/device/' + item.id + (s ? '/' + s : '')
   }
   const sources = run === item ? item.runs : [run]
-  const primary = run === item ? item.runs[0] : run
+  const primary = run === item ? item.runs.find((r) => r.key === item.key)! : run
   const times = primary.summaryAt ?? [...new Set(primary.tests.map((t) => t.at))]
   const cover = run.cover !== undefined ? run : (item.runs.find((x) => x.cover !== undefined) ?? run)
   async function share() {
@@ -408,6 +412,8 @@ export function Report({
           ? '各指标按测试条件分别取最新值。新一轮未测的项目沿用历史记录，读数旁标明日期和原片时间。'
           : '仅显示选中批次的测量结果。'}{' '}
         未标明实测日期时使用发布日期。
+        {run.tests.some((t) => t.reprint) &&
+          ' 标为“历史汇总”的数据来自片中引用的表格，发布日期不代表复测日期。'}
       </p>
       <ReportData key={item.id + runKey} run={run} />
       <div className="supplement">

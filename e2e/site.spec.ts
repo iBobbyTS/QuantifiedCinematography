@@ -239,3 +239,20 @@ test('switch the probe lens chart between T stops and focal lengths', async ({ p
   await axis.selectOption({ label: 'T 值' })
   await expect(page.locator('.series-svg a')).toHaveCount(6)
 })
+
+test('past measurements shown in a compilation stay accessible separately from a new review', async ({
+  page,
+}) => {
+  await page.goto('/#/videos')
+  const p = page.locator('article').filter({ hasText: 'H.265 终于翻身' })
+  await p.locator('.review-refs summary').click()
+  await p.locator('.review-refs a').filter({ hasText: 'ALEXA 35' }).click()
+  const first = page.locator('.plot-value').first()
+  await expect(first).toHaveAttribute('href', /BV1D9ySzsEUg\/\?t=18$/)
+  await expect(page.locator('.plots .attention').first()).toContainText('历史汇总')
+  await page.goto('/#/device/nikon-zr')
+  await page.getByLabel('Nikon ZR 测试批次').selectOption('BV1D9ySzsEUg-2')
+  await expect(first).toHaveAttribute('href', /BV1D9ySzsEUg\/\?t=21$/)
+  await page.getByLabel('Nikon ZR 测试批次').selectOption('BV19KWkzQEq1-1')
+  await expect(first).toHaveAttribute('href', /BV19KWkzQEq1\/\?t=66$/)
+})

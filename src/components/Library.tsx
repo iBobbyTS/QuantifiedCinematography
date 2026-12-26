@@ -187,7 +187,10 @@ export function Library({
     (d) => (!brand || d.brand === brand) && (!metric || metricIds(d).includes(metric)),
   )
   const first = (d: Item) => byMetric(d, metric)[0].values[metric]
-  if (order === 'oldest') result.reverse()
+  if (order === 'oldest')
+    result.sort(
+      (a, b) => Number(Boolean(a.reprint)) - Number(Boolean(b.reprint)) || a.date.localeCompare(b.date),
+    )
   if (order === 'name') result.sort((a, b) => title(a).localeCompare(title(b)))
   if (metric && (order === 'high' || order === 'low'))
     result.sort((a, b) => (order === 'high' ? -1 : 1) * (first(a) - first(b)))

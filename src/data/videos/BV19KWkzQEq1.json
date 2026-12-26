@@ -1,0 +1,251 @@
+{
+  "bvid": "BV19KWkzQEq1",
+  "title": "NIKON ZR 测评：尼康视频之路的起航之作，究竟如何？",
+  "date": "2025-10-17",
+  "duration": 1029.29,
+  "category": "camera",
+  "devices": [
+    {
+      "id": "nikon-zr",
+      "brand": "Nikon",
+      "model": "ZR",
+      "type": "全画幅电影机",
+      "cover": 42,
+      "summary": "6K 50p、基准 ISO 800 下，NRAW 与 R3D NE 的 SNR=2 分别为 10.6 和 11.4 档。换成 4K 50p，两者分别为 12 和 12.8 档。",
+      "measurements": [
+        {
+          "at": 66,
+          "label": "6K NRAW N-Log",
+          "values": {
+            "snr2": 10.6,
+            "snr1": 12,
+            "slope": 14,
+            "drhigh": 7.89,
+            "drmedhigh": 9.46
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "帧率": "50p"
+          }
+        },
+        {
+          "at": 90,
+          "label": "6K NRAW N-Log",
+          "values": {
+            "snr2": 11.9,
+            "snr1": 13.1,
+            "slope": 14.6,
+            "drhigh": 9.04,
+            "drmedhigh": 10.7
+          },
+          "conditions": {
+            "ISO": "400",
+            "帧率": "50p"
+          },
+          "note": "机内的 Lo.1 档，对应 ISO 400。"
+        },
+        {
+          "at": 114,
+          "label": "6K R3D NE",
+          "values": {
+            "snr2": 11.4,
+            "snr1": 12.8,
+            "slope": 14.2,
+            "drhigh": 8.21,
+            "drmedhigh": 10.1
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "帧率": "50p"
+          },
+          "note": "图中标注 Maximum Detected Patch 为 ON。"
+        },
+        {
+          "at": 330,
+          "label": "6K NRAW 转 R3D",
+          "values": {
+            "snr2": 12,
+            "snr1": 13.3,
+            "slope": 15.1,
+            "drhigh": 8.84,
+            "drmedhigh": 10.7
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "帧率": "50p"
+          },
+          "note": "此处为原生 NRAW 的另一种解码处理，用于与机内 R3D NE 分开对比。",
+          "noteAt": 342
+        },
+        {
+          "at": 498,
+          "label": "4K NRAW N-Log",
+          "values": {
+            "snr2": 12,
+            "snr1": 13.1,
+            "slope": 13.8,
+            "drhigh": 9.33,
+            "drmedhigh": 10.6
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "帧率": "50p"
+          }
+        },
+        {
+          "at": 498,
+          "label": "4K R3D NE",
+          "values": {
+            "snr2": 12.8,
+            "snr1": 13.8,
+            "slope": 14.2,
+            "drhigh": 9.74,
+            "drmedhigh": 11.2
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "帧率": "50p"
+          }
+        },
+        {
+          "at": 175,
+          "label": "NRAW · 高光",
+          "values": {
+            "highlightmin": 5,
+            "highlightmax": 6
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "测光": "反射式"
+          },
+          "note": "作者在实拍中给出的高光拉回范围。",
+          "kind": "subtitle",
+          "noteAt": 176
+        },
+        {
+          "at": 198,
+          "label": "NRAW · 暗部",
+          "values": {
+            "pullminus": -2
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "测光": "反射式"
+          },
+          "note": "以作者认为的可接受极限为准。",
+          "kind": "subtitle"
+        },
+        {
+          "at": 191,
+          "label": "R3D NE · 高光",
+          "values": {
+            "highlightloss": 1
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "测光": "反射式"
+          },
+          "note": "与同机 NRAW 相比，高光保留能力减少约一档。",
+          "kind": "subtitle",
+          "noteAt": 183
+        },
+        {
+          "at": 851,
+          "label": "各模式约值",
+          "values": {
+            "readout": 9
+          },
+          "note": "作者对各模式的概述，未给出逐个格式的精确读出时间。",
+          "kind": "subtitle",
+          "noteAt": 848
+        }
+      ],
+      "notes": [
+        {
+          "at": 56,
+          "text": "原片使用 DSC Labs Xyla 21 标板。"
+        },
+        {
+          "at": 94,
+          "text": "画面同时列出 ZR 的基准 ISO 800、Lo.1 和 Z8 的基准 ISO 800。"
+        },
+        {
+          "at": 150,
+          "text": "NRAW 暗部可见的后续色块中，有相邻差值小于 0.075 的部分。作者说明没有计入。"
+        },
+        {
+          "at": 154,
+          "text": "实拍以反射式测光设定 0 EV。"
+        },
+        {
+          "at": 186,
+          "text": "R3D NE 过曝 5 档的表现与 NRAW 过曝 6 档相近。"
+        },
+        {
+          "at": 230,
+          "text": "NRAW 欠曝两档提亮后，画面展示暗部的闪烁。"
+        },
+        {
+          "at": 366,
+          "text": "三种解码路径转至 Camera RAW 709 后的人像肤色对照。"
+        },
+        {
+          "at": 501,
+          "text": "原图将 4K、6K 的两种编码放在同一张对照表。"
+        },
+        {
+          "at": 542,
+          "text": "4K 50p 的 H.265、ProRes 422 HQ、ProRes RAW 和 NRAW 的细节对照。"
+        }
+      ],
+      "aliases": [
+        "尼康"
+      ],
+      "batchName": "ZR 首次评测",
+      "summaryAt": [
+        66,
+        114,
+        498,
+        501
+      ],
+      "category": "camera"
+    },
+    {
+      "id": "nikon-z8",
+      "brand": "Nikon",
+      "model": "Z8",
+      "type": "全画幅无反相机",
+      "summary": "在与 ZR 的横向比较中，8K 25p、NRAW、基准 ISO 800 测得 SNR=1 为 13.3 档，SNR=2 为 11.3 档。",
+      "measurements": [
+        {
+          "at": 74,
+          "label": "8K NRAW N-Log",
+          "values": {
+            "snr2": 11.3,
+            "snr1": 13.3,
+            "slope": 14.2
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "帧率": "25p"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 94,
+          "text": "可回看 Z8 与两档感光度 ZR 的对照表。"
+        }
+      ],
+      "aliases": [
+        "尼康",
+        "Z 8"
+      ],
+      "batchName": "ZR 片中对照",
+      "summaryAt": [
+        74
+      ],
+      "category": "camera"
+    }
+  ]
+}

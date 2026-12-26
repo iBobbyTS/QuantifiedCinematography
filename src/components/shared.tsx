@@ -74,10 +74,10 @@ export function Source({
   )
 }
 export function ReadingNote({ test }: { test: Test }) {
-  if (!test.note) return null
+  if (!test.note && !test.reprint) return null
   return (
     <small className="attention">
-      {test.note}
+      {test.reprint && '历史汇总 · '} {test.note ?? '原片引用'}
       {test.noteAt !== undefined && (
         <>
           {' '}
@@ -109,7 +109,8 @@ export function MetaValue({ id, test, latest }: { id: string; test: Test; latest
       </strong>
       {latest && latest !== test.runKey && (
         <time className="earlier" dateTime={test.date}>
-          取自 {test.date}
+          {test.reprint ? '汇总 ' : '取自 '}
+          {test.date}
         </time>
       )}
     </Source>
@@ -224,7 +225,7 @@ export function Card({ item, selection, index }: { item: Item; selection: Select
             <Icon size={14} />
             {item.type}
           </span>
-          <time>{item.date.replaceAll('-', '.')}</time>
+          <time>{item.reprint ? '历史汇总' : item.date.replaceAll('-', '.')}</time>
         </div>
         <h3>
           <a href={'#/device/' + item.id}>{title(item)}</a>

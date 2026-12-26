@@ -17,7 +17,7 @@ export function sweeps(tests: Test[]) {
         .filter(([key]) => !omit.includes(key))
         .sort(([a], [b]) => a.localeCompare(b))
       const name = [fixed, ...conditions.map(([key, v]) => key + ' ' + v)].filter(Boolean).join(' · ')
-      const fingerprint = JSON.stringify([conditions, t.runKey, fixed])
+      const fingerprint = JSON.stringify([conditions, t.runKey, t.date, fixed])
       if (!groups.has(axis)) groups.set(axis, new Map())
       const series = groups.get(axis)!
       if (!series.has(fingerprint)) series.set(fingerprint, { caption: name || '实测', points: [] })

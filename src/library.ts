@@ -64,6 +64,7 @@ function keywords(d: Run | Device, tests: Measurement[]) {
     d.type,
     categories[d.category],
     d.batchName ?? '',
+    d.reprint ? '历史汇总 引用' : '',
     ...(d.aliases ?? []),
     ...labels,
     ...[...fields].flatMap((id) => [id, metrics[id].name, metrics[id].group, metrics[id].unit]),
@@ -100,28 +101,38 @@ export function measurementsByCondition(rows: Test[], ids: string[]) {
     if (!map.has(id)) map.set(id, { main: t, fields: {}, notes: new Map() })
     const line = map.get(id)!
     for (const k of keys) line.fields[k] = t
-    if (t.note) line.notes.set(JSON.stringify([t.source.bvid, t.noteAt, t.note]), t)
+    if (t.note || t.reprint) line.notes.set(JSON.stringify([t.source.bvid, t.noteAt, t.note]), t)
   }
   return [...map.values()]
 }
 function groupLatest(runs: Run[]) {
-  // Runs must be newest-first. Never move a value onto a different date or source.
+  // A recent episode may quote older footage alongside its own tests.
+  // Resolve dates before looking at any value, including individual grid points.
+  const ordered = runs
+    .flatMap((r) => r.tests)
+    .sort(
+      (a, b) =>
+        b.date.localeCompare(a.date) ||
+        b.source.date.localeCompare(a.source.date) ||
+        Number(Boolean(a.reprint)) - Number(Boolean(b.reprint)) ||
+        b.batch - a.batch ||
+        b.runKey.localeCompare(a.runKey),
+    )
   const seen = new Set<string>()
   const result: Test[] = []
-  for (const run of runs)
-    for (const test of run.tests) {
-      const key = conditionId(test)
-      const first = (field: string) => {
-        const identity = key + '|' + field
-        if (seen.has(identity)) return false
-        seen.add(identity)
-        return true
-      }
-      const values = Object.fromEntries(Object.entries(test.values).filter(([k]) => first(k)))
-      const points = test.roi?.map((v, j) => (v !== null && first('roi/' + j) ? v : null))
-      const roi = points?.some((v) => v !== null) ? points : undefined
-      if (roi || Object.keys(values).length) result.push({ ...test, values, roi })
+  for (const test of ordered) {
+    const key = conditionId(test)
+    const first = (field: string) => {
+      const identity = key + '|' + field
+      if (seen.has(identity)) return false
+      seen.add(identity)
+      return true
     }
+    const values = Object.fromEntries(Object.entries(test.values).filter(([k]) => first(k)))
+    const points = test.roi?.map((v, j) => (v !== null && first('roi/' + j) ? v : null))
+    const roi = points?.some((v) => v !== null) ? points : undefined
+    if (roi || Object.keys(values).length) result.push({ ...test, values, roi })
+  }
   return result
 }
 export function validate(input: unknown) {
@@ -189,7 +200,10 @@ export function catalog(videos: Video[]): Item[] {
       const tests = measurements.map((t) => ({
         ...t,
         source,
-        date,
+        date: t.measuredOn ?? date,
+        measuredOn: t.measuredOn ?? device.measuredOn,
+        batch: device.batch,
+        reprint: device.reprint,
         runKey: key,
         batchName: device.batchName,
       }))
@@ -207,10 +221,13 @@ export function catalog(videos: Video[]): Item[] {
         (a, b) =>
           b.date.localeCompare(a.date) ||
           b.source.date.localeCompare(a.source.date) ||
+          Number(Boolean(a.reprint)) - Number(Boolean(b.reprint)) ||
           b.batch - a.batch ||
           b.key.localeCompare(a.key),
       )
-      const current = runs[0]
+      // A compilation should not change the review photo, summary or the date on the card.
+      // The field-level view still includes readings and dates from all eligible sources.
+      const current = runs.find((r) => !r.reprint) ?? runs[0]
       return {
         ...current,
         aliases: [...new Set(runs.flatMap((r) => r.aliases ?? []))],
@@ -225,7 +242,9 @@ export function catalog(videos: Video[]): Item[] {
         runs,
       }
     })
-    .sort((a, b) => b.date.localeCompare(a.date))
+    .sort(
+      (a, b) => Number(Boolean(a.reprint)) - Number(Boolean(b.reprint)) || b.date.localeCompare(a.date),
+    )
 }
 // Each pair is considered by recency. Prefer two runs with at least one
 // measurement in exactly the same conditions, then a common metric.
@@ -267,7 +286,7 @@ export function runLabel(r: Run) {
   return [
     r.date,
     r.batchName ?? (r.batch > 1 ? '第 ' + r.batch + ' 组' : ''),
-    r.measuredOn ? '实测' : '发布',
+    r.measuredOn ? '实测' : r.reprint ? '汇总发布' : '发布',
   ]
     .filter(Boolean)
     .join(' · ')
@@ -335,9 +354,10 @@ export function csv(data: Run[]) {
           r.id,
           categories[r.category],
           t.date,
-          d.measuredOn ? '实测' : '发布',
+          t.measuredOn ? '实测' : t.reprint ? '汇总发布' : '发布',
           d.batch,
           d.batchName ?? '',
+          d.reprint ? '历史汇总 引用' : '',
           t.label,
           condition(t),
           name,
