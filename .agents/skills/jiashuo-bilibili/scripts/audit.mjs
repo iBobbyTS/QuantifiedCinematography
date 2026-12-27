@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Run from QuantifiedCinematography with Node 24. Read-only except for --template.
+// Run from QuantifiedCinematography with Node 24. Only --template and --worksheet create files in the work folder.
 import assert from 'node:assert/strict'
 import { createHash } from 'node:crypto'
 import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
@@ -13,7 +13,7 @@ const digest = (v) => createHash('sha256').update(JSON.stringify(v)).digest('hex
 const plain = (s) => typeof s === 'string' && s.trim().length > 0
 const bvPattern = /^BV[0-9a-zA-Z]{10}$/
 const intro =
-  'node --experimental-strip-types scripts/audit.mjs [--repo ROOT] [--template] [--existing | --replace] .video-work/BV…'
+  'node --experimental-strip-types scripts/audit.mjs [--repo ROOT] [--template | --worksheet] [--existing | --replace] .video-work/BV…'
 const splitReview =
   /勘[误誤]|口[误誤]|误标|[记記算打标標写寫说說][错錯]|有误|不一致|待核对|存疑|未纳入|不作交集|无法确认|另列|暂不收录|推算值|更正前|核对文件|整理者|疑似有误|按原图保留|https?:\/\/|www\./
 function checkText(s, where) {
@@ -167,6 +167,7 @@ async function main() {
     allowPositionals: true,
     options: {
       template: { type: 'boolean' },
+      worksheet: { type: 'boolean' },
       repo: { type: 'string' },
       existing: { type: 'boolean' },
       replace: { type: 'boolean' },
@@ -179,6 +180,7 @@ async function main() {
   }
   assert.equal(positionals.length, 1, intro)
   assert(!(values.existing && values.replace), intro)
+  assert(!(values.worksheet && values.template), intro)
   const dir = resolve(positionals[0]),
     root = resolve(values.repo ?? process.cwd())
   assert(
@@ -258,6 +260,11 @@ async function main() {
   if (values.template) {
     writeFileSync(path, JSON.stringify(template, null, 2) + '\n', { flag: 'wx' })
     console.log('待核对', path, evidence.length, '个出处组。不会自动标记已核对。')
+    return
+  }
+  if (values.worksheet) {
+    const { writeWorksheet } = await import('./worksheet.mjs')
+    writeWorksheet(dir, meta, v, template, read(path), read(join(root, 'data/metrics.json')))
     return
   }
   verifyLedger(template, read(path), v, meta)

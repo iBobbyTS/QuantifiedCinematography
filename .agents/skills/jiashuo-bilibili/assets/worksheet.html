@@ -1,0 +1,825 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src blob:; base-uri 'none'; form-action 'none';"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <title>原片核对 · 家硕实测</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      :root {
+        font:
+          15px/1.55 system-ui,
+          'PingFang SC',
+          'Microsoft YaHei',
+          sans-serif;
+        color-scheme: dark;
+        --bg: #101113;
+        --card: #1a1b1f;
+        --text: #f5f5f6;
+        --line: #35363b;
+        --soft: #b5b6c1;
+        --key: #ff835e;
+        --ok: #64dcca;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        padding-bottom: 3rem;
+      }
+      header,
+      main {
+        width: min(1450px, 94%);
+        margin: auto;
+      }
+      header {
+        padding: 24px 0 14px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      h1,
+      h2,
+      h3,
+      p,
+      ul {
+        margin: 0;
+      }
+      h1 {
+        font-size: clamp(18px, 1.6vw, 24px);
+        letter-spacing: 0.2px;
+        margin-top: 6px;
+      }
+      h2,
+      summary {
+        font-size: 16px;
+        font-weight: 650;
+      }
+      h3 {
+        font-size: 14px;
+      }
+      small,
+      .dim,
+      output {
+        color: var(--soft);
+        font-size: 13px;
+      }
+      kbd,
+      code,
+      time {
+        font:
+          14px/1.5 ui-monospace,
+          monospace;
+      }
+      a {
+        color: var(--key);
+        text-underline-offset: 4px;
+      }
+      button,
+      select,
+      input,
+      textarea,
+      .file {
+        background: var(--bg);
+        color: inherit;
+        font: inherit;
+        border: 1px solid var(--line);
+        border-radius: 7px;
+        padding: 8px 12px;
+        min-width: 0;
+        max-width: 100%;
+        font-size: 14px;
+      }
+      button,
+      .file,
+      select,
+      summary,
+      input[type='checkbox'] {
+        cursor: pointer;
+      }
+      button:hover,
+      .file:hover,
+      select:hover {
+        border-color: var(--key);
+      }
+      :focus-visible {
+        outline: 2px solid var(--key);
+        outline-offset: 2px;
+      }
+      button:disabled {
+        opacity: 0.45;
+        cursor: default;
+      }
+      .primary {
+        background: var(--key);
+        border-color: var(--key);
+        color: #161110;
+        font-weight: 700;
+      }
+      input[type='checkbox'] {
+        width: 18px;
+        height: 18px;
+        flex: none;
+        accent-color: var(--key);
+        margin: 1px;
+      }
+      label:has(input[type='checkbox']) {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+      }
+      textarea {
+        width: 100%;
+        resize: vertical;
+        min-height: 64px;
+      }
+      #progress {
+        color: var(--ok);
+        font-size: 14px;
+      }
+      #title {
+        max-width: 780px;
+      }
+      .bar {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+      .move {
+        margin-left: auto;
+      }
+      .card {
+        padding: 16px;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        background: var(--card);
+        min-width: 0;
+      }
+      .stack {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        min-width: 0;
+      }
+      main {
+        display: grid;
+        grid-template-columns: minmax(235px, 24%) minmax(0, 1fr);
+        gap: 14px;
+        align-items: start;
+      }
+      .workspace {
+        display: grid;
+        grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+        gap: 14px;
+        align-items: start;
+      }
+      nav {
+        position: sticky;
+        top: 12px;
+        max-height: calc(100vh - 24px);
+      }
+      #list {
+        display: grid;
+        gap: 6px;
+        overflow-y: auto;
+        min-height: 80px;
+        scrollbar-width: thin;
+        padding: 3px;
+      }
+      #list button {
+        display: grid;
+        grid-template-columns: auto 1fr auto;
+        gap: 4px 9px;
+        text-align: left;
+        width: 100%;
+        align-items: center;
+      }
+      #list button[aria-current='true'] {
+        background: #37231e;
+        border-color: var(--key);
+      }
+      #list button[aria-current='true'] time {
+        color: var(--key);
+      }
+      #list .what {
+        grid-column: 1/-1;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        overflow: hidden;
+      }
+      .ok {
+        color: var(--ok);
+      }
+      #marker {
+        font-size: 22px;
+        color: var(--key);
+      }
+      #rows {
+        padding-left: 1.3rem;
+        max-height: 50vh;
+        overflow: auto;
+      }
+      li {
+        overflow-wrap: anywhere;
+        padding: 5px 4px;
+      }
+      li + li {
+        border-top: 1px solid var(--line);
+      }
+      .caption {
+        padding: 10px 0;
+      }
+      .caption + .caption {
+        border-top: 1px solid var(--line);
+      }
+      .caption p {
+        margin-top: 6px;
+      }
+      .caption p.focus {
+        color: var(--text);
+        background: #383025;
+        border-left: 3px solid var(--key);
+        padding: 6px 8px;
+      }
+      .caption p:not(.focus) {
+        color: var(--soft);
+      }
+      .caption small {
+        margin-right: 6px;
+        font-variant-numeric: tabular-nums;
+      }
+      #sources p {
+        white-space: pre-wrap;
+        max-height: 240px;
+        overflow: auto;
+        overflow-wrap: anywhere;
+      }
+      details[open] > summary {
+        margin-bottom: 12px;
+      }
+      #checks {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px 14px;
+      }
+      video {
+        max-width: 100%;
+        width: 100%;
+        max-height: 44vh;
+        display: block;
+        background: #000;
+        border-radius: 6px;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      #issue {
+        color: #ffbc96;
+      }
+      #correctList:empty {
+        display: none;
+      }
+      #correctList {
+        display: grid;
+        gap: 8px;
+      }
+      #correctList label {
+        font-size: 14px;
+        overflow-wrap: anywhere;
+      }
+      #status,
+      #state {
+        min-width: 0;
+        overflow-wrap: anywhere;
+      }
+      @media (max-width: 970px) {
+        .workspace {
+          grid-template-columns: 1fr;
+        }
+        #checks {
+          grid-template-columns: 1fr;
+        }
+      }
+      @media (max-width: 660px) {
+        main {
+          grid-template-columns: 1fr;
+        }
+        nav {
+          position: static;
+          max-height: 300px;
+        }
+        header {
+          padding-top: 12px;
+        }
+        .card {
+          padding: 12px;
+        }
+        .move {
+          margin-left: 0;
+        }
+        .bar {
+          gap: 8px;
+        }
+        #list button {
+          padding: 6px 10px;
+        }
+        .stack {
+          gap: 11px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div id="title">
+        <div class="bar"><b>原片核对</b><code id="bv"></code><small id="date"></small></div>
+        <h1 id="name"></h1>
+      </div>
+      <div class="bar">
+        <output id="progress"></output><button id="resume">载入进度</button
+        ><input type="file" accept=".json,application/json" id="pick" hidden /><button
+          class="primary"
+          id="save"
+        >
+          导出核对清单
+        </button>
+      </div>
+    </header>
+    <main>
+      <nav class="card stack" aria-label="出处目录">
+        <div class="bar">
+          <h2>出处目录</h2>
+          <button id="next" class="move">下一处待核</button>
+        </div>
+        <input type="search" aria-label="查找出处" id="query" placeholder="时间、型号、指标或读数" />
+        <div id="list"></div>
+      </nav>
+      <div class="stack">
+        <output id="state" role="status"></output>
+        <div class="bar card">
+          <button id="previous" aria-label="上一组">←</button
+          ><button id="following" aria-label="下一组">→</button> <time id="marker"></time
+          ><b id="origin"></b>
+          <a id="link" rel="noopener noreferrer" target="_blank">B 站回看 ↗</a>
+          <label class="move"><input type="checkbox" id="done" />本组已逐项核对</label>
+        </div>
+        <div class="workspace">
+          <section class="stack">
+            <div class="card stack">
+              <div class="bar">
+                <h2>本地回看</h2>
+                <button id="load" class="move">选择原片或音频</button
+                ><input type="file" id="media" accept="video/*,audio/*,.mkv" hidden />
+              </div>
+              <video id="player" controls playsinline preload="metadata" hidden></video>
+              <p id="status" class="dim">
+                可选择同一时间轴的本机文件，或用上方链接打开 B 站。文件留在本机。
+              </p>
+              <div id="tools" class="bar" hidden>
+                <button id="back">−0.25 秒</button><button id="here">回到出处</button
+                ><button id="forward">+0.25 秒</button><button id="play">听前后 5 秒</button>
+              </div>
+            </div>
+            <div class="card">
+              <h2>Whisper 原稿</h2>
+              <div id="speech"></div>
+            </div>
+            <div class="card">
+              <h2>画面字幕 OCR</h2>
+              <div id="screen"></div>
+            </div>
+          </section>
+          <section class="stack">
+            <div class="card stack">
+              <div class="bar">
+                <h2>候选内容</h2>
+                <small id="amount" class="move"></small>
+              </div>
+              <ul id="rows"></ul>
+              <div id="correctList"></div>
+              <p class="dim">
+                请对照画面、表头和口播。作者有明确勘误字幕时，采用字幕。机器识别只帮助定位。读数有误时，先改候选并重建清单。
+              </p>
+            </div>
+            <details class="card" id="sources">
+              <summary>原片简介与作者置顶</summary>
+              <div class="stack">
+                <small id="meta"></small>
+                <h3>简介</h3>
+                <p id="desc"></p>
+                <h3 id="pinHeading"></h3>
+                <p id="pin"></p>
+              </div>
+            </details>
+          </section>
+        </div>
+        <section class="card stack">
+          <div class="bar">
+            <h2>整期复核</h2>
+            <label class="move"
+              >实测勘误
+              <select id="correction">
+                <option value="pending">尚未检查</option>
+                <option value="present">已采用作者勘误</option>
+                <option value="none">未发现相关勘误</option>
+              </select></label
+            >
+          </div>
+          <div id="selected" class="stack"></div>
+          <p id="issue" role="status"></p>
+          <label id="pinReason" hidden
+            >置顶未核实的原因<textarea id="reason" placeholder="记录实际尝试和限制"></textarea>
+          </label>
+          <div id="checks"></div>
+          <p class="dim">
+            可随时导出进度。页面不会改动原文件或网站。完成后把清单作为 review.json
+            放回本期工作目录，再运行 audit.mjs 校验。
+          </p>
+        </section>
+      </div>
+    </main>
+    <script id="source-data" type="application/json">
+      __WORKSHEET__
+    </script>
+    <script>
+      'use strict'
+      const $ = (id) => document.getElementById(id)
+      const put = (id, v) => ($(id).textContent = v)
+      const elem = (name, text, style) => {
+        const a = document.createElement(name)
+        if (text !== undefined) a.textContent = text
+        if (style) a.className = style
+        return a
+      }
+      const { source, record: base, choices, tracks } = JSON.parse($('source-data').textContent)
+      const checks = {
+        authorAndCredits: '投稿人、分工与区间',
+        descriptionRead: '已读原片简介',
+        pinStatusReviewed: '作者本人置顶状态',
+        concreteMeasurementsOnly: '具体器材与定量实测',
+        unitsAndConditions: '单位、测试条件和型号',
+        noEditorialText: '说明均来自原作者',
+        sourceFramesAndAudio: '实测画面和原声',
+        retestsAndReprints: '复测与旧图引用已区分',
+        wholeEpisodeDiff: '已核对整期差异',
+      }
+      const kinds = {
+        chart: '图表',
+        subtitle: '字幕',
+        voice: '口述',
+        cover: '封面',
+        pinned: '作者置顶',
+        video: '原片片段',
+        description: '原片简介',
+      }
+      const pinNames = {
+        unchecked: '未核实',
+        none: '未见公开置顶',
+        other: '置顶并非家硕本人发布',
+        author: '作者本人置顶',
+        unavailable: '未能访问',
+      }
+      const clock = (t) =>
+        [Math.floor(t / 60), Math.floor(t % 60)].map((n) => String(n).padStart(2, '0')).join(':')
+      const same = (a, b) =>
+        ['device', 'batch', 'row', 'field', 'at', 'kind', 'value'].every((k) => a[k] === b[k])
+      const key = (e) => JSON.stringify([e.at, e.origin, e.link, e.subjects])
+      let current = 0,
+        record = structuredClone(base),
+        changed = false
+      const player = $('player')
+      const start = source.part?.start ?? 0
+      const end = source.part?.end ?? source.duration
+      const limited = (t) => Math.max(start, Math.min(end - 0.01, t))
+      let playingUntil = 0,
+        local = ''
+      function mark() {
+        changed = true
+        put('state', '清单有未导出的更改')
+        summary()
+      }
+      function summary() {
+        const reviewed = record.evidence.filter((e) => e.checked).length
+        put('progress', reviewed + ' / ' + record.evidence.length + ' 组')
+        $('next').disabled = reviewed === record.evidence.length
+        $('correction').value = record.correctionStatus
+        const selected = $('selected')
+        selected.replaceChildren()
+        for (const c of record.corrections) {
+          const ref = choices.find((x) => same(c, x.entry))
+          const b = elem('button', clock(c.at) + ' · ' + (ref?.label ?? '候选已变化'))
+          b.addEventListener('click', () =>
+            show(record.evidence.findIndex((e) => e.at === c.at && e.origin === c.kind)),
+          )
+          selected.append(b)
+        }
+        const warnings = []
+        if (record.correctionStatus === 'pending') warnings.push('尚未核对作者勘误')
+        if (record.correctionStatus === 'present' && !record.corrections.length)
+          warnings.push('请打开勘误所在组，选中相应的最终字段')
+        if (record.correctionStatus === 'none' && record.corrections.length)
+          warnings.push('已登记勘误和整期选择不符')
+        if (!$('pinReason').hidden && !record.pinUnavailable.trim())
+          warnings.push('请记录置顶查询受限的原因')
+        put('issue', warnings.join('。'))
+        $('issue').hidden = !warnings.length
+      }
+      function index(center = false) {
+        const q = $('query').value.trim().toLowerCase().split(/\s+/)
+        const list = $('list')
+        const pos = list.scrollTop
+        list.replaceChildren()
+        for (const [i, e] of record.evidence.entries()) {
+          const text = [clock(e.at), e.at, kinds[e.origin], ...e.subjects].join(' ').toLowerCase()
+          if (!q.every((t) => text.includes(t))) continue
+          const b = elem('button')
+          b.setAttribute('aria-current', i === current ? 'true' : 'false')
+          b.append(
+            elem('time', clock(e.at)),
+            elem('span', kinds[e.origin]),
+            elem('small', e.checked ? '已核' : '待核', e.checked ? 'ok' : 'dim'),
+            elem('small', e.subjects[0], 'what'),
+          )
+          b.addEventListener('click', () => show(i))
+          list.append(b)
+        }
+        if (!list.childElementCount) list.append(elem('p', '没有匹配的出处', 'dim'))
+        list.scrollTop = pos
+        const active = list.querySelector('[aria-current=true]')
+        if (active && center) {
+          const { top, bottom } = active.getBoundingClientRect(),
+            box = list.getBoundingClientRect()
+          if (top < box.top || bottom > box.bottom) list.scrollTop += top - box.top - 12
+        }
+      }
+      function seek(t) {
+        if (player.readyState === 0 || $('tools').hidden) return
+        playingUntil = 0
+        player.pause()
+        player.currentTime = limited(t)
+      }
+      function cues(kind, at) {
+        const container = $(kind)
+        container.replaceChildren()
+        for (const track of tracks.filter((t) => t.kind === kind)) {
+          const lines = track.cues.filter(([a, b]) => b > at - 4 && a < at + 5)
+          if (!lines.length) continue
+          const block = elem('div', undefined, 'caption')
+          block.append(elem('small', track.name))
+          for (const [a, b, t] of lines) {
+            const p = elem('p', undefined, a <= at && b > at ? 'focus' : '')
+            p.append(elem('small', clock(a)), document.createTextNode(t))
+            block.append(p)
+          }
+          container.append(block)
+        }
+        if (!container.childElementCount)
+          container.append(elem('p', '该段没有可用的识别结果，请直接回看原片。', 'dim'))
+      }
+      function option(label, value, click) {
+        const l = elem('label'),
+          c = elem('input')
+        c.type = 'checkbox'
+        c.checked = value
+        c.addEventListener('change', () => {
+          click(c.checked)
+          mark()
+        })
+        l.append(c, document.createTextNode(label))
+        return l
+      }
+      function show(i) {
+        if (i < 0 || i >= record.evidence.length) return
+        current = i
+        const e = record.evidence[i]
+        put('origin', kinds[e.origin])
+        put('marker', clock(e.at))
+        put('amount', e.subjects.length + ' 条')
+        $('link').href = e.link
+        $('link').textContent = e.origin === 'pinned' ? 'B 站原片与置顶 ↗' : 'B 站回看 ↗'
+        $('done').checked = e.checked
+        $('previous').disabled = i === 0
+        $('following').disabled = i === record.evidence.length - 1
+        $('rows').replaceChildren(...e.subjects.map((s) => elem('li', s)))
+        $('rows').scrollTop = 0
+        if (['pinned', 'description'].includes(e.origin)) $('sources').open = true
+        cues('speech', e.at)
+        cues('screen', e.at)
+        const fields = $('correctList')
+        fields.replaceChildren()
+        for (const { label, entry } of choices.filter(
+          (c) => c.entry.at === e.at && c.entry.kind === e.origin,
+        )) {
+          if (!fields.childElementCount) fields.append(elem('h3', '若为作者明确勘误，勾选采用的字段'))
+          fields.append(
+            option(
+              label,
+              record.corrections.some((c) => same(c, entry)),
+              (on) => {
+                record.corrections = record.corrections.filter((c) => !same(c, entry))
+                if (on) {
+                  record.corrections.push(entry)
+                  record.correctionStatus = 'present'
+                } else if (!record.corrections.length) record.correctionStatus = 'pending'
+              },
+            ),
+          )
+        }
+        seek(e.at)
+        index(true)
+        summary()
+      }
+      function init() {
+        put('bv', record.bvid)
+        put('date', source.date)
+        put('name', source.title)
+        document.title = source.title + ' · 原片核对'
+        put('desc', source.description || '未取得简介正文')
+        put(
+          'meta',
+          '投稿 UID ' +
+            source.uid +
+            (source.part ? ' · 家硕章节 ' + clock(start) + ' 至 ' + clock(end) + ' 之前' : ''),
+        )
+        put('pinHeading', pinNames[source.pin] ?? '置顶未核实')
+        put('pin', source.pinText || '')
+        $('pinReason').hidden = !['unchecked', 'unavailable'].includes(source.pin)
+        $('reason').value = record.pinUnavailable
+        $('query').value = ''
+        $('checks').replaceChildren(
+          ...Object.keys(base.checks).map((k) =>
+            option(checks[k] || k, record.checks[k], (on) => (record.checks[k] = on)),
+          ),
+        )
+        show(
+          Math.max(
+            0,
+            record.evidence.findIndex((e) => !e.checked),
+          ),
+        )
+      }
+      $('previous').onclick = () => show(current - 1)
+      $('following').onclick = () => show(current + 1)
+      $('next').onclick = () => {
+        const n = record.evidence.length
+        for (let i = 1; i <= n; i++) {
+          const j = (current + i) % n
+          if (!record.evidence[j].checked) {
+            $('query').value = ''
+            show(j)
+            break
+          }
+        }
+      }
+      $('query').oninput = () => index()
+      $('done').onchange = () => {
+        record.evidence[current].checked = $('done').checked
+        mark()
+        index()
+      }
+      $('reason').oninput = () => {
+        record.pinUnavailable = $('reason').value
+        mark()
+      }
+      $('correction').onchange = () => {
+        record.correctionStatus = $('correction').value
+        mark()
+      }
+      $('load').onclick = () => $('media').click()
+      $('media').onchange = () => {
+        const file = $('media').files[0]
+        if (!file) return
+        if (local) URL.revokeObjectURL(local)
+        local = URL.createObjectURL(file)
+        player.src = local
+        player.hidden = true
+        $('tools').hidden = true
+        put('status', '正在读取本机媒体…')
+        player.onloadedmetadata = () => {
+          if (
+            !Number.isFinite(player.duration) ||
+            Math.abs(player.duration - source.duration) > 2.5 ||
+            (source.part && player.duration < end - 0.5) ||
+            player.duration <= record.evidence.at(-1).at
+          ) {
+            put(
+              'status',
+              '文件时长与本期原片不符，应约为 ' + clock(source.duration) + '。请确认 BV 号和时间轴。',
+            )
+            player.hidden = true
+            return
+          }
+          player.hidden = false
+          $('tools').hidden = false
+          put('status', file.name + ' · 请确认文件对应 ' + record.bvid)
+          seek(record.evidence[current].at)
+        }
+        player.onerror = () => {
+          put('status', '当前浏览器无法播放这个文件。可在本机播放器核对，或打开 B 站回看。')
+          $('tools').hidden = true
+          player.hidden = true
+        }
+      }
+      player.ontimeupdate = () => {
+        if ($('tools').hidden) return
+        if (source.part && player.currentTime < start - 0.01) return seek(start)
+        if (player.currentTime >= end) {
+          seek(end - 0.04)
+          return
+        }
+        if (playingUntil && player.currentTime >= playingUntil) {
+          player.pause()
+          playingUntil = 0
+        }
+      }
+      $('here').onclick = () => seek(record.evidence[current].at)
+      $('back').onclick = () => seek(player.currentTime - 0.25)
+      $('forward').onclick = () => seek(player.currentTime + 0.25)
+      $('play').onclick = () => {
+        const at = record.evidence[current].at
+        seek(at - 5)
+        playingUntil = limited(at + 5)
+        player.play().catch(() => put('status', '无法自动播放，请使用本机播放器核实。'))
+      }
+      $('save').onclick = () => {
+        const a = elem('a')
+        const file = new Blob([JSON.stringify(record, null, 2) + '\n'], { type: 'application/json' })
+        a.href = URL.createObjectURL(file)
+        a.download = 'review.json'
+        document.body.append(a)
+        a.click()
+        a.remove()
+        setTimeout(() => URL.revokeObjectURL(a.href), 30000)
+        changed = false
+        put('state', '已请求导出 review.json，请确认浏览器已保存。下载文件不会替换工作目录下的清单。')
+      }
+      $('resume').onclick = () => $('pick').click()
+      $('pick').onchange = async () => {
+        const f = $('pick').files[0]
+        if (!f) return
+        try {
+          const r = JSON.parse(await f.text())
+          const invalid = () => {
+            throw Error('来源、版本或字段不符')
+          }
+          if (
+            r.bvid !== base.bvid ||
+            r.mode !== base.mode ||
+            r.revision !== base.revision ||
+            r.evidence.length !== base.evidence.length
+          )
+            invalid()
+          if (
+            typeof r.pinUnavailable !== 'string' ||
+            !['pending', 'none', 'present'].includes(r.correctionStatus) ||
+            !Array.isArray(r.corrections)
+          )
+            invalid()
+          const copy = structuredClone(base)
+          for (const k of Object.keys(copy.checks)) {
+            if (typeof r.checks[k] !== 'boolean') invalid()
+            copy.checks[k] = r.checks[k]
+          }
+          for (const [i, e] of copy.evidence.entries()) {
+            const other = r.evidence[i]
+            if (key(e) !== key(other) || typeof other.checked !== 'boolean') invalid()
+            e.checked = other.checked
+          }
+          copy.corrections = r.corrections.map((c) => {
+            const item = choices.find((x) => same(c, x.entry))
+            if (!item) invalid()
+            return item.entry
+          })
+          copy.correctionStatus = r.correctionStatus
+          copy.pinUnavailable = r.pinUnavailable
+          if (changed && !confirm('载入的清单将替换本页尚未导出的标记。确认载入？')) return
+          record = copy
+          changed = false
+          init()
+          put('state', '已载入匹配本期与本次候选的进度。')
+        } catch {
+          put('state', '清单与本期版本或候选内容不符，保留当前进度。')
+        } finally {
+          $('pick').value = ''
+        }
+      }
+      window.addEventListener('beforeunload', (e) => {
+        if (changed) {
+          e.preventDefault()
+          e.returnValue = ''
+        }
+      })
+      init()
+    </script>
+  </body>
+</html>

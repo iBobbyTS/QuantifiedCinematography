@@ -113,7 +113,7 @@ docker compose -f docker-compose.prod.yml up -d --build
 
 ### 从新视频提取
 
-仓库内置 [家硕 B 站实测提取 Skill](.agents/skills/jiashuo-bilibili/SKILL.md)。在项目里使用 `$jiashuo-bilibili` 并提供 BV 号或原片链接。它覆盖相机及电影机、镜头、灯光、手机，提供限速采集、Whisper 转写、抽帧、复听、作者置顶核实和逐条审阅清单。可直接使用[操作手册](.agents/skills/jiashuo-bilibili/references/workflow.md)中的命令。清单由人逐条确认，脚本不会自动入库或推送。
+仓库内置 [家硕 B 站实测提取 Skill](.agents/skills/jiashuo-bilibili/SKILL.md)。在项目里使用 `$jiashuo-bilibili` 并提供 BV 号或原片链接。它覆盖相机及电影机、镜头、灯光、手机，提供限速采集、Whisper 转写、抽帧、复听、作者置顶核实和逐条审阅清单。可在生成清单后用 `--worksheet` 创建离线核对页，选取本地原片，同步查看候选读数、口播转写与画面字幕，导出进度后继续核对。可直接使用[操作手册](.agents/skills/jiashuo-bilibili/references/workflow.md)中的命令。清单由人逐条确认，脚本不会自动入库或推送。
 
 脚本仅在整理素材时使用。部署不需要 Python、FFmpeg 或 Whisper。在已执行 `npm ci` 且装有 Python 3.10+ 的环境下，可用 `npm run test:skill` 离线检查提取流程。
 

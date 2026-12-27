@@ -56,8 +56,70 @@ const fresh = (t, bvid = gfx) => {
     ok('--template', ...(mode ? [mode] : []))
     return file(form)
   }
-  return { data, meta, ok, fails, template, form }
+  return { dir, data, meta, ok, fails, template, form }
 }
+function sheet(dir) {
+  const html = readFileSync(join(dir, 'worksheet.html'), 'utf8')
+  const payload = JSON.parse(
+    html.match(/<script id="source-data" type="application\/json">([\s\S]*?)<\/script>/)[1],
+  )
+  return { html, payload }
+}
+test('离线工作页只带匹配的字幕和待核字段，不覆盖原稿或自动勾选', (t) => {
+  const { dir, meta, form, ok, fails, template } = fresh(t)
+  const hostile = '</script><script>unexpected()</script>$&'
+  meta.description = hostile
+  meta.video = join(dir, 'full.mp4')
+  meta.pin = { status: 'other', text: '不应展示的置顶' }
+  const r = template()
+  const track = { bvid: gfx, segments: [{ start: 512.5, end: 513.6, text: '28.25' }] }
+  save(join(dir, 'screen-500000-520000.json'), track)
+  save(join(dir, 'tokens.json'), { secret: '不属于本期的数据' })
+  const flags = ['--existing', '--worksheet']
+  fails(/--template/, ...flags, '--template')
+  ok(...flags)
+  const { html, payload } = sheet(dir)
+  assert.ok(!html.includes(hostile) && !html.includes(dir))
+  assert.doesNotMatch(html, /不应展示的置顶|不属于本期的数据/)
+  assert.equal(payload.source.description, hostile)
+  assert.deepEqual(
+    payload.tracks.map((s) => [s.kind, s.cues]),
+    [['screen', [[512.5, 513.6, '28.25']]]],
+  )
+  assert.ok(
+    payload.choices.some(({ entry: x }) => x.kind === 'subtitle' && x.value === 28.25 && x.at === 513),
+  )
+  assert.deepEqual(payload.record, r)
+  assert.ok(payload.record.evidence.every((e) => !e.checked))
+  assert.deepEqual(file(form), r)
+  fails(/EEXIST/, ...flags)
+  assert.equal(sheet(dir).html, html)
+  meta.description = '改了来源'
+  fails(/清单版本/, ...flags)
+})
+test('识别文件混入其他 BV 号或时间越界时不生成工作页', (t) => {
+  const { dir, fails, template, data } = fresh(t)
+  template()
+  const path = join(dir, 'whisper.json')
+  const flags = ['--existing', '--worksheet']
+  save(path, { bvid: 'BV1HM411X7sE', segments: [] })
+  fails(/其他 BV/, ...flags)
+  save(path, { bvid: gfx, segments: [{ start: 0, end: data.duration + 10, text: '无效时间' }] })
+  fails(/字幕时间/, ...flags)
+})
+test('置顶复测是实测出处，不默认视为勘误', (t) => {
+  const { dir, meta, template, ok } = fresh(t, 'BV1HM411X7sE')
+  meta.pin = { status: 'author', uid, rpid: '205906918368', text: '两个模组均在 ISO 800 获得最高信噪比' }
+  const r = template()
+  const entry = r.evidence.find((e) => e.origin === 'pinned')
+  assert.ok(entry.link.endsWith('?t=617#reply205906918368'))
+  assert.equal(entry.subjects.filter((s) => s.includes('snrpeakiso=800')).length, 2)
+  ok('--worksheet', '--existing')
+  const { payload } = sheet(dir)
+  assert.equal(payload.source.pinText, meta.pin.text)
+  assert.deepEqual(payload.record.corrections, [])
+  assert.equal(payload.record.correctionStatus, 'pending')
+})
 test('每类原片都生成未签核的清单，保留表内单位、秒数和读数', (t) => {
   for (const [id, sec, caption] of [
     ['BV1UcUCz3EMc', 325, 'snr2=12.6 档'],
@@ -171,7 +233,7 @@ test('同片追加和整期校订分开处理', (t) => {
   assert.ok(addition.evidence.some((e) => e.at === 513))
 })
 test('联合投稿不能跨出署名章节', (t) => {
-  const { data, meta, fails, template } = fresh(t, 'BV1Ri4y16722')
+  const { data, meta, fails, template, dir, ok } = fresh(t, 'BV1Ri4y16722')
   const record = data.devices[0].measurements[0]
   const time = record.at
   record.at = data.collaboration.end
@@ -182,6 +244,16 @@ test('联合投稿不能跨出署名章节', (t) => {
   fails(/未核实作者/, '--template', '--existing')
   meta.description = '00:50 @家硕_JiashuoMedia 技术测试'
   const report = template()
+  const segments = [
+    [30, 31, '其他作者'],
+    [49, 51, '跨入'],
+    [50, 53, '负责片段'],
+    [654, 658, '跨出'],
+    [657, 660, '他人测量'],
+  ].map(([start, end, text]) => ({ start, end, text }))
+  save(join(dir, 'whisper.json'), { bvid: data.bvid, segments })
+  ok('--worksheet', '--existing')
+  assert.deepEqual(sheet(dir).payload.tracks[0].cues, [[50, 53, '负责片段']])
   assert.ok(
     report.evidence.every((e) => e.at >= data.collaboration.start && e.at < data.collaboration.end),
   )
