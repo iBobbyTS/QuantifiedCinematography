@@ -304,6 +304,52 @@
       "category": "phone"
     },
     {
+      "id": "apple-iphone-15-pro-max",
+      "brand": "Apple",
+      "model": "iPhone 15 Pro Max",
+      "type": "影像手机",
+      "measurements": [
+        {
+          "at": 617,
+          "label": "超广角模组",
+          "values": {
+            "snrpeakiso": 800
+          },
+          "conditions": {
+            "判据": "SNR 1 和 Slopebase"
+          },
+          "kind": "pinned",
+          "rpid": "205906918368",
+          "note": "作者表示，这次复测没有测试 ISO 1100 这样的档位。",
+          "noteAt": 617,
+          "noteOrigin": "pinned"
+        },
+        {
+          "at": 617,
+          "label": "长焦模组",
+          "values": {
+            "snrpeakiso": 800
+          },
+          "conditions": {
+            "判据": "SNR 1 和 Slopebase"
+          },
+          "kind": "pinned",
+          "rpid": "205906918368",
+          "note": "作者表示，这次复测没有测试 ISO 1100 这样的档位。",
+          "noteAt": 617,
+          "noteOrigin": "pinned"
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "苹果",
+        "15PM"
+      ],
+      "batch": 2,
+      "batchName": "作者置顶复测",
+      "category": "phone"
+    },
+    {
       "id": "sony-fx3",
       "brand": "Sony",
       "model": "FX3",

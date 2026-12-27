@@ -1,5 +1,30 @@
 import { test, expect } from '@playwright/test'
 
+test('pinned retests keep both the video second and the comment in each view', async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 740 })
+  await page.goto('/#/device/apple-iphone-15-pro-max/BV1HM411X7sE-2?metric=snrpeakiso')
+  const url = 'https://www.bilibili.com/video/BV1HM411X7sE/?t=617#reply205906918368'
+  const links = page.locator('.report-data .plot-value')
+  await expect(links).toHaveCount(2)
+  await expect(links.first()).toContainText('800')
+  await expect(page.locator('.plot .author-note a')).toHaveCount(2)
+  await expect(page.locator('.plot .author-note').first()).toContainText('没有测试 ISO 1100')
+  for (const group of ['.citations', '.record', '.detail-intro p', '.plot']) {
+    const refs = page.locator(group + ' a[href*="bilibili.com/video/"]')
+    expect(await refs.count()).toBeGreaterThan(0)
+    for (const link of await refs.all()) await expect(link).toHaveAttribute('href', url)
+  }
+  await page.getByRole('button', { name: '数据表', exact: true }).click()
+  await expect(page.locator('.table-source').first()).toHaveAttribute('href', url)
+  await page.goto('/#/videos?clips=BV1HM411X7sE&find=ISO800%20置顶')
+  const dialog = page.getByRole('dialog', { name: '实测片段目录' })
+  await expect(dialog.locator('.clip-time')).toHaveAttribute('href', url)
+  await dialog.locator('.clip-list summary').click()
+  await expect(dialog.locator('.clip-item')).toHaveCount(2)
+  for (const link of await dialog.locator('.clip-item').all())
+    await expect(link).toHaveAttribute('href', url)
+})
+
 test('find author-corrected clips by field, keep the exact filter and return to the source list', async ({
   page,
 }, info) => {

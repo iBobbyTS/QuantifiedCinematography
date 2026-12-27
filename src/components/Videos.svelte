@@ -6,7 +6,7 @@
   import { type Video, type Category, categories } from '../schema'
   import type { ReportView } from '../reportView'
   import ClipIndex from './ClipIndex.svelte'
-  import { indexCSV, searchVideo, sourceTimes, timestamp } from '../library'
+  import { indexCSV, searchVideo, pinAt, sourceTimes, timestamp } from '../library'
   import { download } from './shared'
   import Collaboration from './Collaboration.svelte'
   import CategoryTabs from './CategoryTabs.svelte'
@@ -70,7 +70,9 @@
     <article>
       <div><time>{v.date}</time><small>{categories[v.category]}</small></div>
       <div>
-        <Source source={v} at={start}><h3>{v.title} <ArrowUpRight size={16} /></h3></Source>
+        <Source source={v} at={start} reply={pinAt(v, start)}>
+          <h3>{v.title} <ArrowUpRight size={16} /></h3>
+        </Source>
         <Collaboration {v} />
         {@render links(v, false)}
         {#if count}
@@ -81,7 +83,7 @@
         <small>{v.bvid}　·　{timestamp(v.duration)}</small>
       </div>
       <div class="times">
-        {#each times.slice(0, 4) as t}<Source at={t} source={v} />{/each}
+        {#each times.slice(0, 4) as t}<Source at={t} source={v} reply={pinAt(v, t)} />{/each}
         <button
           class="link open-clips"
           aria-haspopup="dialog"

@@ -4,7 +4,7 @@
   import ChevronLeft from '@lucide/svelte/icons/chevron-left'
   import ArrowUpRight from '@lucide/svelte/icons/arrow-up-right'
   import Play from '@lucide/svelte/icons/play'
-  import { title, highlights, still } from '../library'
+  import { title, highlights, still, pinAt } from '../library'
   import type { Pack } from '../data'
   import type { Item } from '../schema'
   import MetaValue from './MetaValue.svelte'
@@ -42,7 +42,12 @@
       </div>
       <div class="actions">
         <a class="button primary" href={'#/device/' + item.id}>查看实测 <ArrowRight size={17} /></a>
-        <Source source={run.source} at={run.summaryAt?.[0] ?? run.tests[0].at} class="video-cta">
+        <Source
+          source={run.source}
+          at={run.summaryAt?.[0] ?? run.tests[0].at}
+          class="video-cta"
+          reply={run.summaryAt?.length ? undefined : pinAt(run.tests, run.tests[0].at)}
+        >
           <Play size={13} fill="currentColor" /> 原片 <ArrowUpRight size={14} />
         </Source>
       </div>

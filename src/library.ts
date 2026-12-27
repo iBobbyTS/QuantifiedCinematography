@@ -26,6 +26,18 @@ export function readingURL(test: Test) {
   const { source, at, reply } = readingSource(test)
   return sourceURL(source, at, reply)
 }
+// A group time links to a comment only when every displayed measurement
+// at that second comes from the same pin. A mixed group keeps its frame link.
+export function pinAt(input: Measurement[] | Video, at: number) {
+  const rows = Array.isArray(input) ? input : input.devices.flatMap((d) => d.measurements)
+  let reply: string | undefined
+  for (const row of rows) {
+    if (row.at !== at) continue
+    if (row.kind !== 'pinned' || !row.rpid || (reply && reply !== row.rpid)) return undefined
+    reply = row.rpid
+  }
+  return reply
+}
 export function timestamp(at: number) {
   return [Math.floor(at / 60), Math.floor(at % 60)].map((x) => String(x).padStart(2, '0')).join(':')
 }
@@ -62,6 +74,7 @@ function keywords(d: Run | Device, tests: Measurement[]) {
   const fields = new Set<string>()
   for (const t of tests) {
     labels.add(t.label)
+    if (t.kind === 'pinned' || t.kind === 'description') labels.add(originLabels[t.kind])
     if (t.roi)
       labels.add(
         regionMetric(t) +
@@ -467,7 +480,9 @@ export function csv(data: Run[]) {
           readingURL(t),
           t.note ?? '',
           t.note ? originLabels[t.noteOrigin ?? 'video'] : '',
-          t.note ? sourceURL(t.source, t.noteAt ?? t.at) : '',
+          t.note
+            ? sourceURL(t.source, t.noteAt ?? t.at, t.noteOrigin === 'pinned' ? t.rpid : undefined)
+            : '',
           t.rpid
             ? sourceURL(t.source, t.noteOrigin === 'pinned' ? (t.noteAt ?? t.at) : t.at, t.rpid)
             : '',
@@ -512,6 +527,7 @@ export function sourceClips(video: Video) {
           metrics[id].short,
           n + metrics[id].unit,
           formatValue(n) + metrics[id].unit,
+          ...(metrics[id].unit === 'ISO' ? ['ISO' + n] : []),
         ]),
       ]
       const words = labels.map(clipTerm).join(' ')
@@ -556,7 +572,7 @@ export function indexCSV(videos: Video[]) {
           v.bvid,
           p?.uploader ?? '家硕_JiashuoMedia',
           [...new Set(v.devices.map((d) => title(d)))].join('、'),
-          sourceURL(v, times[0]),
+          sourceURL(v, times[0], pinAt(v, times[0])),
           times.join(' '),
           p ? timestamp(p.start) + '–' + timestamp(p.end) : '',
         ]

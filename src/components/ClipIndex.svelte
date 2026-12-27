@@ -3,6 +3,7 @@
   import {
     condition,
     filterClips,
+    pinAt,
     regionMetric,
     regionUnit,
     sourceClips,
@@ -61,7 +62,12 @@
 
 <Modal label="实测片段目录" close={() => view.update({ clips: undefined, find: undefined })}>
   <div class="clip-index">
-    <p><Source source={video} at={clips[0].at}>{video.title} <ArrowUpRight size={14} /></Source></p>
+    <p>
+      <Source source={video} at={clips[0].at} reply={pinAt(video, clips[0].at)}>
+        {video.title}
+        <ArrowUpRight size={14} />
+      </Source>
+    </p>
     <SearchField value={filter} set={change} placeholder="搜索本期型号、工况、指标或读数" focus />
     <div class="clip-count" aria-live="polite">
       {hits.length} / {clips.length} 个片段
@@ -69,7 +75,15 @@
     <div class="clip-list" bind:this={list}>
       {#each hits as { at, entries } (at)}
         <div class="clip">
-          <Source source={video} {at} class="clip-time">
+          <Source
+            source={video}
+            {at}
+            class="clip-time"
+            reply={pinAt(
+              entries.map((e) => e.row),
+              at,
+            )}
+          >
             {timestamp(at)}<ArrowUpRight size={12} />
           </Source>
           <div>

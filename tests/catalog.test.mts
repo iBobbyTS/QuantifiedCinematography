@@ -10,6 +10,7 @@ import {
   sourceURL,
   readingSource,
   readingURL,
+  pinAt,
   timestamp,
   validate,
   valueCount,
@@ -27,6 +28,67 @@ const all = combine(
     .map((p) => JSON.parse(readFileSync(root + p, 'utf8'))),
 )
 const items = catalog(all)
+test('the two iPhone modules were measured again in the author pin, separately from 1×', () => {
+  const phone = items.find((i) => i.id === 'apple-iphone-15-pro-max')!
+  const id = 'BV1HM411X7sE'
+  const { source, tests } = selectRun(phone, id + '-2')
+  const reply = '205906918368'
+  const url = 'https://www.bilibili.com/video/BV1HM411X7sE/?t=617#reply' + reply
+  assert.deepEqual(
+    tests.map((t) => [t.label, t.values.snrpeakiso, readingURL(t)]),
+    [
+      ['超广角模组', 800, url],
+      ['长焦模组', 800, url],
+    ],
+  )
+  assert.equal(pinAt(source, 617), reply)
+  assert.equal(pinAt(tests, 617), reply)
+  assert.equal(pinAt(tests, 135), undefined)
+  assert.equal(pinAt([...tests, { ...tests[0], kind: 'chart' }], 617), undefined)
+  assert.equal(pinAt([...tests, { ...tests[0], rpid: '112' }], 617), undefined)
+  assert.equal(
+    selectRun(phone, id + '-1').tests.some((t) => 'snrpeakiso' in t.values),
+    false,
+  )
+  assert.equal(phone.tests.filter((t) => 'snrpeakiso' in t.values).length, 2)
+  assert.ok(phone.tests.some((t) => t.label.includes('1×') && t.values.snr2 === 14.8))
+  assert.equal(csv([selectRun(phone, id + '-2')]).split(url).length - 1, 6)
+  const list = filterClips(sourceClips(source), '超广角 ISO800 置顶')
+  assert.equal(list.length, 1)
+  assert.equal(list[0].entries.length, 1)
+  assert.equal(list[0].at, 617)
+})
+test('Z6III high frame rate charts retain channel, seconds and sixty raw points per rate', () => {
+  const d = selectRun(
+    items.find((d) => d.id === 'nikon-z6-iii')!,
+    'BV1SE421N7Kt-1',
+  )
+  assert.deepEqual(
+    d.tests
+      .filter((t) => t.roi)
+      .map((t) => [
+        t.at,
+        t.conditions?.帧率,
+        t.conditions?.通道,
+        t.roiUnit,
+        t.roi!.filter((x) => x !== null).length,
+        t.roi!.slice(28, 32),
+      ]),
+    [
+      [904, '240p', 'L', '图示值', 60, [541, 672, 678, 537]],
+      [907, '100p', 'Y', '图示值', 60, [613, 835, 851, 598]],
+      [910, '50p', 'Y', '图示值', 60, [618, 835, 837, 599]],
+    ],
+  )
+  const r = selectRun(
+    items.find((d) => d.id === 'canon-r6-ii')!,
+    'BV1TT411m7uE-1',
+  )
+  const test = r.tests.find((t) => t.at === 456)!
+  assert.equal(test.conditions?.计算基准, '709')
+  assert.equal(test.values.snr2, 10.5)
+  assert.equal(test.values.slope, 13.4)
+})
 test('source notes accept only Bilibili ID anchors and retain the video position in all exports', () => {
   const d = items.find((i) => i.id === 'canon-c400')!
   const run = selectRun(d, 'BV1gb421p7kA-1')
@@ -600,10 +662,12 @@ test('CSV has one matching header per field for every batch, including charts an
   for (const row of data) {
     assert.equal(row.length, header.length)
     const at = (key: string) => row[header.indexOf(key)]
-    assert.equal(
-      at('原片链接'),
-      'https://www.bilibili.com/video/' + at('BV') + '/?t=' + at('时间（秒）'),
-    )
+    const link = 'https://www.bilibili.com/video/' + at('BV') + '/?t=' + at('时间（秒）')
+    if (at('出处') === 'pinned') {
+      assert.equal(at('原片链接'), at('作者置顶评论'))
+      assert.equal(at('原片链接').split('#')[0], link)
+      assert.match(at('原片链接'), /#reply[1-9]\d*$/)
+    } else assert.equal(at('原片链接'), link)
     assert.ok(Number.isFinite(Number(at('值'))))
     assert.ok(at('指标') && at('工况') && at('记录类型') && at('B 站发布者'))
     if (at('记录类型') === '同图引用') assert.match(at('同图首发片段'), /\/video\/BV\w{10}\/\?t=\d+$/)

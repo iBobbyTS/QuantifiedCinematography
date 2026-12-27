@@ -491,6 +491,26 @@
           "measuredOn": "2023-01-10"
         },
         {
+          "at": 456,
+          "label": "HD",
+          "values": {
+            "snr2": 10.5,
+            "snr1": 11.8,
+            "slope": 13.4,
+            "drhigh": 7.02,
+            "drmedhigh": 8.73
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "帧率": "25p",
+            "计算基准": "709",
+            "ISO": "800",
+            "标板": "DSC Labs Xyla 21",
+            "分析尺寸": "1920 × 1080"
+          },
+          "measuredOn": "2023-01-10"
+        },
+        {
           "at": 547,
           "label": "4K UHD",
           "values": {

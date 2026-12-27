@@ -272,7 +272,7 @@
       {/if}
       {#each checked.devices[0].measurements as t, i}
         <div class="note">
-          <Source at={t.at} source={checked} />
+          <Source at={t.at} source={checked} reply={t.kind === 'pinned' ? t.rpid : undefined} />
           <span>
             {t.measuredOn ? t.measuredOn + ' 实测 · ' : ''}{t.label} · {condition(t)} · {t.roi
               ? regionMetric(t) + ' 画面分布测点'

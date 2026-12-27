@@ -26,8 +26,8 @@
   class={'source ' + style}
   target="_blank"
   rel="noopener noreferrer"
-  title={source.title + ' · ' + label + (desc ? ' · ' + desc : '')}
+  title={source.title + ' · ' + label + (reply ? ' · 作者置顶评论' : '') + (desc ? ' · ' + desc : '')}
 >
   {#if children}{@render children()}{:else}<Play size={10} fill="currentColor" />{label}{/if}
-  <span class="sr-only"> B 站原片 {label} {desc}（新窗口）</span>
+  <span class="sr-only"> B 站{reply ? '作者置顶评论 · 相关片段' : '原片'} {label} {desc}（新窗口）</span>
 </a>

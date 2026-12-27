@@ -9,7 +9,7 @@
   import { historyHref } from '../compareView'
   import ShareLink from './ShareLink.svelte'
   import { categories, originLabels, type Item } from '../schema'
-  import { title, metricIds, runLabel, selectRun, valueCount, sourceURL, csv } from '../library'
+  import { title, metricIds, runLabel, selectRun, valueCount, sourceURL, pinAt, csv } from '../library'
   import type { ReportView } from '../reportView'
   import { type Selection, download } from './shared'
   import Photo from './Photo.svelte'
@@ -67,7 +67,7 @@
     <div class="eyebrow"><span class="signal"></span>{item.type}<i></i>{item.runs.length} 组记录</div>
     <h1>{title(item)}</h1>
     <p>
-      <Source source={primary.source} at={times[0]}>
+      <Source source={primary.source} at={times[0]} reply={pinAt(primary.tests, times[0])}>
         {primary.source.title}
         <ArrowUpRight size={14} />
       </Source>
@@ -83,6 +83,7 @@
       {#each times.slice(0, expanded ? undefined : 6) as t}<Source
           at={t}
           source={primary.source}
+          reply={pinAt(primary.tests, t)}
         />{/each}
       {#if times.length > 6}
         <button class="link" onclick={() => (expanded = !expanded)} aria-expanded={expanded}>
@@ -149,12 +150,14 @@
       {const start = $derived(Math.min(...r.tests.map((t) => t.at)))}
       <div class="record">
         <div>
-          <a href={sourceURL(r.source, start)} target="_blank" rel="noreferrer">{runLabel(r)}</a>
+          <a href={sourceURL(r.source, start, pinAt(r.tests, start))} target="_blank" rel="noreferrer">
+            {runLabel(r)}
+          </a>
           <button class="link" onclick={() => go(run === item ? r.key : '')}>
             {run === item ? '查看本次' : '返回逐项最新'}
           </button>
         </div>
-        <VideoLine v={r.source} at={start} />
+        <VideoLine v={r.source} at={start} reply={pinAt(r.tests, start)} />
       </div>
     {/each}
   </section>
