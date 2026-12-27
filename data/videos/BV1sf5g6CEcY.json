@@ -5438,6 +5438,16 @@
             "色温": "5500 K",
             "区间": "常规调光"
           }
+        },
+        {
+          "at": 548,
+          "label": "3200 K",
+          "values": {
+            "wave": 633
+          },
+          "kind": "subtitle",
+          "noteAt": 569,
+          "note": "作者指出，峰值波长越长，越容易被摄影机的红外截止滤镜截掉。峰值波长收缩一点，损失会更小。"
         }
       ],
       "notes": [],
@@ -5865,6 +5875,16 @@
           "values": {
             "ssi": 70
           }
+        },
+        {
+          "at": 552,
+          "label": "3200 K",
+          "values": {
+            "waveapprox": 640
+          },
+          "kind": "subtitle",
+          "noteAt": 551,
+          "note": "作者提到，INFINIBAR 与 TITAN 的峰值波长都在 640 nm 左右。"
         }
       ],
       "notes": [
@@ -6271,6 +6291,16 @@
           "values": {
             "ssi": 74
           }
+        },
+        {
+          "at": 552,
+          "label": "3200 K",
+          "values": {
+            "waveapprox": 640
+          },
+          "kind": "subtitle",
+          "noteAt": 551,
+          "note": "作者提到，INFINIBAR 与 TITAN 的峰值波长都在 640 nm 左右。"
         }
       ],
       "notes": [

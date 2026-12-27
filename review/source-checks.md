@@ -455,6 +455,7 @@
 - [01:10](https://www.bilibili.com/video/BV1dK411671P/?t=70)、[04:43](https://www.bilibili.com/video/BV1dK411671P/?t=283)　Aputure 600c Pro　照度页为 3188 K，白平衡页为 3173 K，后者偏移 −27 K。两页分开记录。
 - [01:10](https://www.bilibili.com/video/BV1dK411671P/?t=70)、[06:10](https://www.bilibili.com/video/BV1dK411671P/?t=370)　Aputure 600c Pro　色温汇总折线图在这里标成 6562 K。仪器表和白平衡页均为 6462 K。
 - [01:22](https://www.bilibili.com/video/BV1dK411671P/?t=82)　Aputure 600c Pro　4300 K 档未保存读数，表中留空。
+- [01:56](https://www.bilibili.com/video/BV1dK411671P/?t=116)、[01:58](https://www.bilibili.com/video/BV1dK411671P/?t=118)　ARRI Orbiter　4300 K 口播先说“两万零五千”，紧接着改为“两万零五百”。字幕和结果卡均为 20500 lx，按此收录。
 - [02:46](https://www.bilibili.com/video/BV1dK411671P/?t=166)　PROLYCHT Orion 675 FS　照度页最低色温标作 2300 K，但仪器也显示 1803 K。
 - [02:46](https://www.bilibili.com/video/BV1dK411671P/?t=166)、[05:34](https://www.bilibili.com/video/BV1dK411671P/?t=334)　PROLYCHT Orion 675 FS　照度页把最低档写成 2300 K，仪器读数为 1803 K。白平衡、显色图的档位标为 1800 K，保留两种标签。
 - [06:58](https://www.bilibili.com/video/BV1dK411671P/?t=418)、[07:58](https://www.bilibili.com/video/BV1dK411671P/?t=478)　Aputure 600c Pro　相邻分段图在同一设定下给出不同读数。按各图测量区间保留，详见原片。

@@ -107,6 +107,21 @@ test('exact third-stops retain the source fraction without converting nearby dec
   assert.equal(x.kind, 'subtitle')
   assert.equal(sourceURL(v, x.at), 'https://www.bilibili.com/video/BV1Bp4y1m7wy/?t=479')
 })
+test('peak wavelength keeps the two approximate tube readings distinct from the Omnibar result', () => {
+  const v = all.find((v) => v.bvid === 'BV1sf5g6CEcY')!
+  const tubes = v.devices.flatMap((d) =>
+    d.measurements
+      .filter((x) => x.values.wave != null || x.values.waveapprox != null)
+      .map((x) => [d.id, x.label, x.kind, x.at, x.values]),
+  )
+  assert.deepEqual(tubes, [
+    ['arri-omnibar', '3200 K', 'subtitle', 548, { wave: 633 }],
+    ['astera-titan-tube', '3200 K', 'subtitle', 552, { waveapprox: 640 }],
+    ['aputure-infinibar', '3200 K', 'subtitle', 552, { waveapprox: 640 }],
+  ])
+  assert.equal(metrics.waveapprox.unit, 'nm')
+  assert.match(metrics.waveapprox.short, /约/)
+})
 test('V-RAPTOR XE separates low-light delivery, highlight range and shadow criteria', () => {
   const v = all.find((v) => v.bvid === 'BV1CNKD6YEJu')!
   const rows = v.devices.find((d) => d.id === 'red-v-raptor-xe')!.measurements

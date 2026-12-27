@@ -191,6 +191,9 @@ class ScreenTests(unittest.TestCase):
         self.assertTrue(gap("5～6 EV", {"highlightmax": 6}))
         self.assertTrue(gap("+6或者+7EV", {"pullplus": 7}))
         self.assertFalse(gap("+6或者+7EV", {"pullplus": 7}, {"pullplus": 6}))
+        self.assertTrue(gap("都在 640 纳米左右", {"wave": 633}))
+        self.assertFalse(gap("都在 640 nm 左右", {"waveapprox": 640}))
+        self.assertFalse(gap("峰值波长是633纳米", {"wave": 633}))
         self.assertFalse(gap("ISO 1,600、3,200，4K 25p，两个档位"))
         self.assertFalse(gap("54,800 与 27,800 lx", {"bare": 54800}, {"bare": 27800}))
 

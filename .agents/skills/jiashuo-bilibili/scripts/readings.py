@@ -64,6 +64,7 @@ RULES = [
         (unit(r"EV"), EV),
         (unit(r"档(?!位)"), STOPS + " " + EV),
         (unit(r"lx|lux|勒克斯"), LUX),
+        (unit(r"nm|纳米"), "wave waveapprox"),
         (unit(r"LW\s*/\s*PH|线宽/图高"), LW),
         (unit(r"%"), PCT),
         (field(r"(?:Δ|D)[′’']?uv"), "duv"),

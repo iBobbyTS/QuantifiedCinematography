@@ -28,6 +28,8 @@
 
 ## 灯光 · light
 
+- [Omnibar 的峰值波长](https://www.bilibili.com/video/BV1sf5g6CEcY/?t=548)在 3200 K 下为 633 nm，用 `wave`。作者对 [INFINIBAR 和 TITAN](https://www.bilibili.com/video/BV1sf5g6CEcY/?t=551) 说的是[约 640 nm](https://www.bilibili.com/video/BV1sf5g6CEcY/?t=552)，两者都用 `waveapprox`。后面提到的相机红外截止波段是作者对现象的解释，不能当作另一盏灯的实测。
+
 - “应为”有时指理论值。先读整句并查原图，确认作者是否在改正同一项实测。[STORM XT52 · 21:04](https://www.bilibili.com/video/BV1ND7bzXEyM/?t=1264) 的 7750 lx 是按平方反比定律给出的预期值，只放进作者说明。[20 m 柱状图](https://www.bilibili.com/video/BV1ND7bzXEyM/?t=1268) 的平行光附件实测 9300 lx，菲涅尔实测 3940 lx。只有作者明确勘误时才用更正后的数字替换实测。
 - [STORM CS32 · 09:10](https://www.bilibili.com/video/BV1Pvba66E5G/?t=550) 同屏比较钨丝灯 xy 模拟和 CCT 3200 K，左上与左下分别记录 2983 K、3180 K，SSI T 分别为 94、92。右图是参照光源，3200 K 是设定值。
 - 分栏核实每盏灯、光源模式、距离、设定色温、亮度、单灯或组合、附件、供电和环境。裸灯 `bare`、标准罩 `reflector`、一般照度 `lux`、调光 `dimlux` 按图分开，均为 lx。不能由距离推算另一点。
