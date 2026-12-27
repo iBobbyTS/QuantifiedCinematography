@@ -107,6 +107,28 @@ test('exact third-stops retain the source fraction without converting nearby dec
   assert.equal(x.kind, 'subtitle')
   assert.equal(sourceURL(v, x.at), 'https://www.bilibili.com/video/BV1Bp4y1m7wy/?t=479')
 })
+test('FX30 709 reports with equal SNR readings retain separate charts and post-processing', () => {
+  const v = all.find((v) => v.bvid === 'BV1PG411L7Je')!
+  const rows = v.devices.find((d) => d.id === 'sony-fx30')!.measurements
+  assert.deepEqual(
+    rows
+      .filter((r) => [141, 162, 168].includes(r.at))
+      .map(({ at, conditions: c, values: m }) => [
+        at,
+        c?.['计算基准'],
+        c?.['后期处理'],
+        m.snr1,
+        m.snr2,
+        m.slope,
+        m.drhigh,
+      ]),
+    [
+      [141, '709', undefined, 12.6, 11.7, 13.4, 8.12],
+      [162, '709', 'LUT 还原', 12.6, 11.7, 13, 8.22],
+      [168, '709', '手动还原', 12.8, 11.5, 15.3, 8.39],
+    ],
+  )
+})
 test('motion charts retain the credited test segment, distinct frame rates and separate samples', () => {
   const v = all.find((v) => v.bvid === 'BV1PG411L7Je')!
   const tests = v.devices.flatMap((d) =>

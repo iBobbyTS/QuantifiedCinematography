@@ -483,6 +483,7 @@
 
 ### 14000块到底值不值？关于索尼FX30，你想知道的都在这！ · BV1PG411L7Je
 
+- [02:21](https://www.bilibili.com/video/BV1PG411L7Je/?t=141)、[02:42](https://www.bilibili.com/video/BV1PG411L7Je/?t=162)　Sony FX30　片中第一张 709 报告标有 17-Oct-2022，High 为 8.12、Slope 为 13.4。随后标有 20-Oct-2022 的 LUT 还原报告为 8.22、13。两张图的 SNR=1 和 2 相同，分别收录。
 - [06:49](https://www.bilibili.com/video/BV1PG411L7Je/?t=409)　Sony FX30 · 人像过曝拉回、Sony FX3 · 人像过曝拉回　口播说 5 档，画面标出「过曝 6 档（口误）」。按作者勘误记录，并保留口播差异。
 - [09:43](https://www.bilibili.com/video/BV1PG411L7Je/?t=583)　Sony FX30　片中先提到 120p，分析文件名及该帧字幕为 100p。
 - [10:42](https://www.bilibili.com/video/BV1PG411L7Je/?t=642)、[10:40](https://www.bilibili.com/video/BV1PG411L7Je/?t=640)　Sony FX3　这行结果卡写 4K 100P，之前说的是 120p。按结果卡记录。
