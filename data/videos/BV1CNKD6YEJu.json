@@ -38,6 +38,75 @@
             "ISO": "800"
           },
           "kind": "subtitle"
+        },
+        {
+          "at": 615,
+          "label": "8K 17:9 · 人像",
+          "conditions": {
+            "ISO": "800",
+            "拉回表现": "足够纯净"
+          },
+          "kind": "subtitle",
+          "values": {
+            "pullminus": -4
+          },
+          "noteAt": 617,
+          "note": "作者认为，−3、−4 EV 拉回后依然足够纯净。"
+        },
+        {
+          "at": 619,
+          "label": "8K 17:9 · 人像",
+          "conditions": {
+            "ISO": "800",
+            "拉回表现": "细节可辨"
+          },
+          "kind": "subtitle",
+          "values": {
+            "pullminus": -6
+          },
+          "noteAt": 626,
+          "note": "作者表示，−5、−6 EV 时细节依然清晰可辨。"
+        },
+        {
+          "at": 640,
+          "label": "低照度实拍",
+          "conditions": {
+            "格式": "8K 17:9 R3D"
+          },
+          "kind": "subtitle",
+          "values": {
+            "usableiso": 3200
+          },
+          "noteAt": 639,
+          "note": "作者认为，在绝大多数暗光场景下，ISO 1600、3200 几乎可以说是纯净可用的。"
+        },
+        {
+          "at": 644,
+          "label": "低照度实拍",
+          "conditions": {
+            "格式": "8K 17:9 R3D",
+            "交付": "4K"
+          },
+          "kind": "subtitle",
+          "values": {
+            "usableiso": 6400
+          },
+          "noteAt": 646,
+          "note": "作者表示，最终交付 4K 时可以使用 ISO 6400。"
+        },
+        {
+          "at": 669,
+          "label": "高光保护",
+          "conditions": {
+            "ISO": "1600、3200"
+          },
+          "kind": "subtitle",
+          "values": {
+            "highlightmin": 6,
+            "highlightmax": 7
+          },
+          "noteAt": 673,
+          "note": "作者提到，前提是信噪比足够高。"
         }
       ],
       "notes": [
@@ -76,6 +145,18 @@
         {
           "at": 630,
           "text": "8K 17:9、ISO 800，T16、1/400 s，欠曝 8 档的样片。"
+        },
+        {
+          "at": 635,
+          "text": "8K 17:9 R3D，ISO 1600 低照度实拍。"
+        },
+        {
+          "at": 638,
+          "text": "8K 17:9 R3D，ISO 3200 低照度实拍。"
+        },
+        {
+          "at": 668,
+          "text": "作者在高光对照中提到 ISO 1600 和 3200。"
         }
       ],
       "aliases": [

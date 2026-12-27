@@ -107,6 +107,30 @@ test('exact third-stops retain the source fraction without converting nearby dec
   assert.equal(x.kind, 'subtitle')
   assert.equal(sourceURL(v, x.at), 'https://www.bilibili.com/video/BV1Bp4y1m7wy/?t=479')
 })
+test('V-RAPTOR XE separates low-light delivery, highlight range and shadow criteria', () => {
+  const v = all.find((v) => v.bvid === 'BV1CNKD6YEJu')!
+  const rows = v.devices.find((d) => d.id === 'red-v-raptor-xe')!.measurements
+  const shadow = rows.filter((r) => r.values.pullminus != null)
+  assert.deepEqual(
+    shadow.map((r) => [r.at, r.noteAt, r.values.pullminus, r.conditions?.['拉回表现']]),
+    [
+      [615, 617, -4, '足够纯净'],
+      [619, 626, -6, '细节可辨'],
+    ],
+  )
+  const iso = rows.filter((r) => r.values.usableiso != null)
+  assert.deepEqual(
+    iso.map((r) => [r.at, r.noteAt, r.values.usableiso, r.conditions?.['交付']]),
+    [
+      [640, 639, 3200, undefined],
+      [644, 646, 6400, '4K'],
+    ],
+  )
+  const highlights = rows.find((r) => r.at === 669)!
+  assert.equal(highlights.conditions?.['ISO'], '1600、3200')
+  assert.deepEqual(highlights.values, { highlightmin: 6, highlightmax: 7 })
+  assert.equal(highlights.noteAt, 673)
+})
 test('FX30 709 reports with equal SNR readings retain separate charts and post-processing', () => {
   const v = all.find((v) => v.bvid === 'BV1PG411L7Je')!
   const rows = v.devices.find((d) => d.id === 'sony-fx30')!.measurements
