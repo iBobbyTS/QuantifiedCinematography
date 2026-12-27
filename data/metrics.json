@@ -1834,5 +1834,39 @@
       0,
       100
     ]
+  },
+  "enginepower": {
+    "name": "光引擎功耗",
+    "unit": "W",
+    "group": "功率",
+    "short": "光引擎功耗",
+    "range": [
+      0,
+      1000000
+    ]
+  },
+  "ledtemp": {
+    "name": "LED 驱动器温度",
+    "unit": "°C",
+    "group": "机内温度",
+    "short": "LED 驱动器温度"
+  },
+  "boardtemp": {
+    "name": "主板温度",
+    "unit": "°C",
+    "group": "机内温度",
+    "short": "主板温度"
+  },
+  "optictemp": {
+    "name": "光学附件温度",
+    "unit": "°C",
+    "group": "机内温度",
+    "short": "光学附件温度"
+  },
+  "cputemp": {
+    "name": "CPU 温度",
+    "unit": "°C",
+    "group": "机内温度",
+    "short": "CPU 温度"
   }
 }

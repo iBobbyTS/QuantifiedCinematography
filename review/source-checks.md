@@ -218,6 +218,7 @@
 
 ### 松下GH7首发评测：当性能不是问题之后，你会选择M43吗？ · BV1bz421q7NX
 
+- [07:00](https://www.bilibili.com/video/BV1bz421q7NX/?t=420)、[07:15](https://www.bilibili.com/video/BV1bz421q7NX/?t=435)　Panasonic GH7　LogC3、ISO 500。右侧软件图内 Slope-based DR 为 14.6 EV，左边作者标注和后续汇总图均为 14.8 EV。按作者标注及汇总图收录。
 - [10:00](https://www.bilibili.com/video/BV1bz421q7NX/?t=600)　Panasonic GH7 · 4.4K 4:3　左侧图注标 50P，右侧软件文件名包含 25P，帧率存疑。
 
 ### 尼康Z6 III开箱简评：离完美只差一步！ · BV1SE421N7Kt
@@ -389,6 +390,7 @@
 - [08:49](https://www.bilibili.com/video/BV1Az4y1773t/?t=529)　Sony α6700　四机汇总图将 4K 读出时间取到小数点后一位，标为 15.8 ms。
 - [21:39](https://www.bilibili.com/video/BV1Az4y1773t/?t=1299)　Sony FE 70–200mm F4 Macro G OSS II　焦距对照图中的 70 mm F5.6 与前一张光圈对照图为同一读数。
 - [21:44](https://www.bilibili.com/video/BV1Az4y1773t/?t=1304)、[21:39](https://www.bilibili.com/video/BV1Az4y1773t/?t=1299)　Sony FE 70–200mm F4 Macro G OSS II　图题为 200@f5.6，前一张焦距汇总表中 200 mm 的中心值为 2417 LW/PH，与此图中央格下方一致。EXIF 显示 70 mm，工况按图题记录。加权 MTF50 未显示。
+- [22:11](https://www.bilibili.com/video/BV1Az4y1773t/?t=1331)、[22:06](https://www.bilibili.com/video/BV1Az4y1773t/?t=1326)　Sony FE 70–200mm F4 Macro G OSS II　135 mm F8 的柱状图写的是 SMIA TV Distortion 指数 −0.000306。前面画面字幕写 −0.000306%。保留图表的指数和原始符号，不换算为百分数。
 
 ### 《这可能是2023年最复杂的机型！尼康Z8评测》 · BV1Pj411Q7Q4
 
@@ -481,6 +483,9 @@
 
 - [06:49](https://www.bilibili.com/video/BV1PG411L7Je/?t=409)　Sony FX30 · 人像过曝拉回、Sony FX3 · 人像过曝拉回　口播说 5 档，画面标出「过曝 6 档（口误）」。按作者勘误记录，并保留口播差异。
 - [09:43](https://www.bilibili.com/video/BV1PG411L7Je/?t=583)　Sony FX30　片中先提到 120p，分析文件名及该帧字幕为 100p。
+- [10:42](https://www.bilibili.com/video/BV1PG411L7Je/?t=642)、[10:40](https://www.bilibili.com/video/BV1PG411L7Je/?t=640)　Sony FX3　这行结果卡写 4K 100P，之前说的是 120p。按结果卡记录。
+- [11:01](https://www.bilibili.com/video/BV1PG411L7Je/?t=661)、[10:56](https://www.bilibili.com/video/BV1PG411L7Je/?t=656)　Sony α6600　同一画面下方字幕写 A6000，但上方结果卡和前文介绍均明确为 A6600。按结果卡录入。
+- [11:39](https://www.bilibili.com/video/BV1PG411L7Je/?t=699)　Canon EOS C70　结果卡为 4K 100P，底部字幕写 120p。按结果卡标示的 100P 记录。
 
 ### 岂止于大？RED RAPTOR XL全网首测 · BV1dT411N72u
 
@@ -497,6 +502,7 @@
 - [03:38](https://www.bilibili.com/video/BV1Z8411t7wx/?t=218)　RED KOMODO　字幕、第 4 档场记板与恢复画面相互印证。口播为第 3 档。
 - [03:48](https://www.bilibili.com/video/BV1Z8411t7wx/?t=228)、[03:51](https://www.bilibili.com/video/BV1Z8411t7wx/?t=231)　Sony FX6　口播说 3 档，字幕更正为 4 档。+4 EV 的场记板见后续画面。
 - [03:52](https://www.bilibili.com/video/BV1Z8411t7wx/?t=232)　Sony FX6　口播为第 4 档，按字幕和场记板更正为第 5 档。
+- [03:56](https://www.bilibili.com/video/BV1Z8411t7wx/?t=236)、[04:32](https://www.bilibili.com/video/BV1Z8411t7wx/?t=272)　RED KOMODO、Sony FX6　作者说明这段 Xyla 21 测试借用其他评测的数据。未并入自测。片中 FX6 的 14.3 档口误更正仍保留在校对字幕。
 
 ### 最强光效管灯！爱图仕MT-Pro凭什么卖这么贵? · BV1nG41157dA
 

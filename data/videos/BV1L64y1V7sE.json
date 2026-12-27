@@ -85,17 +85,22 @@
           "measuredOn": "2023-09-13"
         },
         {
-          "at": 282,
+          "at": 184,
           "label": "4K ProRes RAW",
           "values": {
             "snr2": 14.3,
-            "snr1": 15.4
+            "snr1": 15.4,
+            "slope": 16.7,
+            "drhigh": 9.98,
+            "drmedhigh": 12.7
           },
           "conditions": {
             "基准 ISO": "800",
             "标板": "DSC Labs Xyla 21",
-            "拓展动态范围": "开"
-          }
+            "拓展动态范围": "开",
+            "分析文件": "4096 × 2160"
+          },
+          "measuredOn": "2023-09-13"
         },
         {
           "at": 425,

@@ -11,6 +11,7 @@ import sys
 from pathlib import Path
 
 from collect import HOME, ensure, load, save, seconds, target, timestamp, url
+from readings import missing
 
 CONTEXT = {
     "camera": "动态范围，宽容度，信噪比，读出时间，基准感光度，曝光指数，过热，噪声。",
@@ -177,7 +178,7 @@ def screen(args, dst, meta):
 def candidates(dst, meta):
     candidate = load(dst / "candidate.json")
     ensure(candidate["bvid"] == meta["bvid"], "候选数据与原片不符")
-    return [r["at"] for d in candidate["devices"] for r in d["measurements"]]
+    return [r for d in candidate["devices"] for r in d["measurements"]]
 
 
 def find(args, dst, meta):
@@ -188,7 +189,12 @@ def find(args, dst, meta):
     ensure(sub["bvid"] == meta["bvid"], "字幕与原片不符")
     query = re.compile(args.pattern, re.IGNORECASE)
     near = getattr(args, "uncovered", None)
-    times = candidates(dst, meta) if near is not None else []
+    radius = getattr(args, "unmatched", None)
+    check = near is not None or radius is not None
+    rows = candidates(dst, meta) if check else []
+    times = [r["at"] for r in rows]
+    if radius is not None:
+        ensure(0 <= radius <= 120, "数值比对半径应在 0 至 120 秒内")
     if near is not None:
         ensure(0 <= near <= 120, "跳过已登记片段的半径应在 0 至 120 秒内")
     # Full-frame OCR returns one box per line. Do not hide a corrected
@@ -210,7 +216,12 @@ def find(args, dst, meta):
             and any(x["start"] - near <= t <= x["end"] + near for t in times)
         ):
             continue
-        if not query.search(x["text"]) and not (near is not None and correction):
+        if radius is not None and not correction:
+            if not missing(x, rows, radius):
+                continue
+            if args.pattern != DEFAULT and not query.search(x["text"]):
+                continue
+        elif not query.search(x["text"]) and not (check and correction):
             continue
         sec = math.floor(max(x["start"], a))
         print(
@@ -355,11 +366,18 @@ def main():
         if name == "find":
             c.add_argument("pattern", nargs="?", default=DEFAULT)
             c.add_argument("--track", default="whisper")
-            c.add_argument(
+            filters = c.add_mutually_exclusive_group()
+            filters.add_argument(
                 "--uncovered",
                 type=int,
                 metavar="SECONDS",
                 help="查找远离候选读数的片段，附近勘误也一并保留",
+            )
+            filters.add_argument(
+                "--unmatched",
+                type=int,
+                metavar="SECONDS",
+                help="按字段与原始数值排查连续测试中遗漏的项目，保留勘误",
             )
     args = p.parse_args()
     dst = args.work / args.bv

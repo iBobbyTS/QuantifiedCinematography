@@ -28,6 +28,59 @@ const all = combine(
     .map((p) => JSON.parse(readFileSync(root + p, 'utf8'))),
 )
 const items = catalog(all)
+test('motion charts retain the credited test segment, distinct frame rates and separate samples', () => {
+  const v = all.find((v) => v.bvid === 'BV1PG411L7Je')!
+  const tests = v.devices.flatMap((d) =>
+    d.measurements
+      .filter((m) => m.values.readout != null)
+      .map((m) => [d.id, m.at, m.conditions?.['帧率'], m.values.readout, m.noteAt]),
+  )
+  assert.deepEqual(tests, [
+    ['sony-fx30', 719, '25p', 15.11, 629],
+    ['sony-fx30', 722, '50p', 14.44, 629],
+    ['sony-fx30', 726, '100p', 7.97, 629],
+    ['sony-fx3', 638, '25p', 8.8, 629],
+    ['sony-fx3', 642, '100p', 7.8, 629],
+    ['canon-c70', 697, '25p', 15.6, 629],
+    ['canon-c70', 699, '100p', 7.7, 629],
+    ['sony-a6600', 661, '25p', 38.4, 629],
+    ['sony-a7-iv', 766, '25p', 26.8, undefined],
+  ])
+})
+test('Orbiter light engine measurements stay separate from input power and retain their own temperatures', () => {
+  const src = all.find((v) => v.bvid === 'BV1dK411671P')!
+  const lamp = src.devices.find((d) => d.id === 'arri-orbiter')!
+  const readings = lamp.measurements.filter((m) => m.values.enginepower != null)
+  assert.deepEqual(
+    readings.map((m) => [m.at, m.values]),
+    [
+      [134, { enginepower: 329, ledtemp: 34 }],
+      [135, { enginepower: 329, boardtemp: 40 }],
+      [136, { enginepower: 330, optictemp: 25 }],
+      [137, { enginepower: 331, optictemp: 25 }],
+      [138, { enginepower: 331, cputemp: 50 }],
+    ],
+  )
+  assert.ok(readings.every((m) => m.conditions?.['面板提示'] === '直流输入电压低'))
+  assert.equal(readings[0].noteAt, 136)
+})
+test('adjacent dynamic range charts stay distinct when noise reduction is unstated', () => {
+  for (const [bv, at, expected] of [
+    ['BV1cj411x7hK', 731, [14.5, 13.3, 16.3, 6.11, 11.8]],
+    ['BV17u4y1Z75L', 318, [15.2, 13.5, 16.7, 7.49, 11.3]],
+    ['BV1L64y1V7sE', 184, [15.4, 14.3, 16.7, 9.98, 12.7]],
+  ] as const) {
+    const v = all.find((v) => v.bvid === bv)!
+    const test = v.devices
+      .flatMap((d) => d.measurements)
+      .find((m) => m.at === at && m.values.snr2 != null)!
+    assert.deepEqual(
+      ['snr1', 'snr2', 'slope', 'drhigh', 'drmedhigh'].map((key) => test.values[key]),
+      expected,
+    )
+    assert.equal(test.conditions?.['降噪'], undefined)
+  }
+})
 test('eSFR footer readings preserve signs, separate samples, and share the correct aperture frame', () => {
   const select = (id: string, metric: string) =>
     byMetric(

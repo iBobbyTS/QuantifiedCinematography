@@ -107,9 +107,15 @@ python "$S/scripts/evidence.py" find "$BV" '勘误|刊误|口误|毫秒' --track
 ```sh
 python "$S/scripts/evidence.py" find "$BV" --uncovered 12
 python "$S/scripts/evidence.py" find "$BV" --track screen --uncovered 12
+python "$S/scripts/evidence.py" find "$BV" --unmatched 12
+python "$S/scripts/evidence.py" find "$BV" --track screen --unmatched 12
 ```
 
-`--uncovered 12` 重点列出与任何已登记读数相隔超过 12 秒的命中句，已登记处附近的勘误提示仍会列出。距离只用于排查遗漏。附近的图表仍可能多出工况、行或列，需要逐项看图。没有画面索引时只运行第一条并直接复查完整影片。画面索引和检索不会改动 `candidate.json`。
+`--uncovered 12` 重点列出与任何已登记读数相隔超过 12 秒的命中句，已登记处附近的勘误提示仍会列出。距离只用于排查遗漏。附近的图表仍可能多出工况、行或列，需要逐项看图。没有画面索引时跳过带 `--track screen` 的命令，直接复查完整影片。画面索引和检索不会改动 `candidate.json`。
+
+`--unmatched 12` 在前后 12 秒内按指标或同单位字段与候选值逐项核对。即使附近已有实测，也列出未匹配的句子和勘误。例如 GFX100 II 的 [12:00](https://www.bilibili.com/video/BV1cj411x7hK/?t=720) 和 [12:11](https://www.bilibili.com/video/BV1cj411x7hK/?t=731) 分别关闭和开启动态范围优先，后者的 SNR=2 为 13.3 档。仅录入第一组时仍能搜到第二组。还可以用正则缩小范围，如 `find "$BV" 'SNR|毫秒' --unmatched 12`。
+
+该命令覆盖常见的 SNR、斜率法、读出时间、LW/PH、照度、百分数、D′uv、TLCI、SSI、Ra 和色温标注。它只筛选带明确数字的文字，可能把测试条件、口播约数或 OCR 错字列入。同值不同条件、分散到多行的读数、图中无口播的行列仍需人工检查。不得从命中结果直接入库。
 
 ## 4. 逐项核对
 

@@ -9,6 +9,7 @@
 - [SIGMA FP2 · 05:25](https://www.bilibili.com/video/BV1UcUCz3EMc/?t=325) 的 4K L-Log H.265、ISO 1250、25p 图为 `snr2 = 12.6`、`snr1 = 13.8`、`slope = 15.9`。图例还有 `drhigh = 10.2` 和 `drmedhigh = 11.6`，均按原图抄录。对应 `data/videos/BV1UcUCz3EMc.json`。
 - 同一个曝光量可以有不同结论。[URSA Cine 17K 开启高光恢复](https://www.bilibili.com/video/BV19LuGzAEBr/?t=634) 的 +6 EV 用 `pullplus`，[关闭高光恢复](https://www.bilibili.com/video/BV19LuGzAEBr/?t=647) 时同样的 +6 EV 用 `pullfail`。只在作者明确说无法正常还原时记录失败档位。单纯展示素材用 `pullshown`。细节明显丢失的起点可用 `clipplus`。
 - [FUJIFILM GFX100 II · 08:33](https://www.bilibili.com/video/BV1cj411x7hK/?t=513) 的 Premista 5.4K 17:9 采用画面勘误字幕的 `readout = 28.25`。不在展示页附冲突说明。
+- 同一场测试中，区分作者组织的测试与转述别处的测评。比如 [FX30 4K 25p 的 15.11 ms](https://www.bilibili.com/video/BV1PG411L7Je/?t=719) 来自本期组织的频闪测试，作者说明[由 86 号片场完成](https://www.bilibili.com/video/BV1PG411L7Je/?t=629)。用两个秒数。其他媒体的测评引用不作为家硕的自测结果。
 - [Nikon Z8 · 14:55](https://www.bilibili.com/video/BV1Pj411Q7Q4/?t=895) 用后出的字幕卡，40 °C 下 8K NRAW 25p 与 50p 分别为 20 和 16 分钟。用两个 `thermalmins`，均标 `kind: "subtitle"`。没有说停机就不要填过热停机时间。
 - [SIGMA BF · 07:31](https://www.bilibili.com/video/BV1NCjEz9ETW/?t=451) 机背显示充电电量 59%，录入 `chargelevel`。保留起始电量约 3%–4%、充电不到一小时和充电方式。作者[估计的拍摄张数](https://www.bilibili.com/video/BV1NCjEz9ETW/?t=432)仅作口述说明，不推算完全充满所需时间或额定续航。
 - [Pocket 4P · 10:33](https://www.bilibili.com/video/BV17GJg6CE6N/?t=633) 把慢动作的 1× 100p、1× 240p、3× 100p、3× 200p 分开。图表给出了四个值，不能只抄作者念出的两项。

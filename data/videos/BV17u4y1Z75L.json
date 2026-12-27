@@ -227,6 +227,26 @@
           }
         },
         {
+          "at": 318,
+          "label": "8K R3D HQ",
+          "values": {
+            "snr2": 13.5,
+            "snr1": 15.2,
+            "slope": 16.7,
+            "drhigh": 7.49,
+            "drmedhigh": 11.3
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21",
+            "帧率": "25p",
+            "基准 ISO": "800",
+            "曲线": "Log3G10"
+          },
+          "measuredOn": "2023-06-03",
+          "note": "作者认为，成绩的差距一方面来自传感器型号，另一方面也源于全域快门对动态范围的影响。",
+          "noteAt": 320
+        },
+        {
           "at": 389,
           "label": "人像高光拉回",
           "values": {

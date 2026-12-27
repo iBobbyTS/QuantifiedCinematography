@@ -117,6 +117,58 @@ class ScreenTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.run_search()
 
+    def test_unmatched_reports_new_values_near_other_tests(self):
+        texts = [
+            "SNR=1 14 SNR=2 12.4",
+            "SNR=114.5 SNR=2 13.3",
+            "SNR = 1 12.4",
+            "28.25毫秒",
+            "读出速度28.28 ms",
+            "SNR = 1",
+            "28.25 毫秒（勘误）",
+            "ISO 800",
+        ]
+        rows = [
+            {"start": 510 + n, "end": 511 + n, "text": s} for n, s in enumerate(texts)
+        ]
+        collect.save(self.dst / "screen.json", {"bvid": BV, "segments": rows})
+        sample = {"at": 513, "values": {"snr1": 14, "snr2": 12.4, "readout": 28.25}}
+        collect.save(self.candidate, {"bvid": BV, "devices": [{"measurements": [sample]}]})
+        before = self.candidate.read_bytes()
+        self.args.pattern = evidence.DEFAULT
+        self.args.uncovered = None
+        self.args.unmatched = 12
+        found = self.run_search()
+        for n in [0, 3, 5, 7]:
+            self.assertNotIn("?t=" + str(510 + n), found)
+        for n in [1, 2, 4, 6]:
+            self.assertIn("?t=" + str(510 + n), found)
+        self.args.pattern = "SNR"
+        self.assertNotIn("?t=514", self.run_search())
+        self.assertIn("?t=516", self.run_search())
+        self.assertEqual(before, self.candidate.read_bytes())
+        self.args.unmatched = 121
+        with self.assertRaises(ValueError):
+            self.run_search()
+
+    def test_unmatched_units_and_signs(self):
+        from readings import missing
+
+        nearby = [
+            {"at": 10, "values": {"smia": -0.00306, "ssi": 90, "lux": 54800}},
+            {"at": 11, "values": {"center": 3000, "chargelevel": 59}, "roi": [None, 1902]},
+        ]
+
+        def gap(text, radius=1):
+            return missing({"start": 11, "end": 12, "text": text}, nearby, radius)
+
+        for text in ("MTF503000LW/PH", "1902 LW/PH", "−０．００３０６％", "59%", "SSI 90", "54,800 lux"):
+            self.assertFalse(gap(text), text)
+        for text in ("MTF502000LW/PH", "0 LW/PH", "+0.00306%", "58％", "SSI 89", "56,800 lx", "3000 勒克斯", "D′uv −0.001"):
+            self.assertTrue(gap(text), text)
+        self.assertTrue(gap("54,800 lux", 0))
+        self.assertFalse(gap("ISO 100、F2.0、4K 25p"))
+
     def test_screen_clip_reuse_and_no_whisper_overwrite(self):
         original = self.dst / "whisper.json"
         collect.save(original, {"example": "test"})

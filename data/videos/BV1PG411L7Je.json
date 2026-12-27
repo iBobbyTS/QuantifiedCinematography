@@ -222,6 +222,45 @@
             "测光": "人脸右侧按 18% 灰曝光"
           },
           "kind": "subtitle"
+        },
+        {
+          "at": 719,
+          "label": "4K",
+          "values": {
+            "readout": 15.11
+          },
+          "conditions": {
+            "帧率": "25p",
+            "测试方法": "频闪灯"
+          },
+          "note": "作者说明，这次频闪灯测试由 86 号片场代为完成。",
+          "noteAt": 629
+        },
+        {
+          "at": 722,
+          "label": "4K",
+          "values": {
+            "readout": 14.44
+          },
+          "conditions": {
+            "帧率": "50p",
+            "测试方法": "频闪灯"
+          },
+          "note": "作者说明，这次频闪灯测试由 86 号片场代为完成。",
+          "noteAt": 629
+        },
+        {
+          "at": 726,
+          "label": "4K",
+          "values": {
+            "readout": 7.97
+          },
+          "conditions": {
+            "帧率": "100p",
+            "测试方法": "频闪灯"
+          },
+          "note": "作者说明，这次频闪灯测试由 86 号片场代为完成。",
+          "noteAt": 629
         }
       ],
       "notes": [
@@ -356,6 +395,32 @@
             "测光": "人脸右侧按 18% 灰曝光"
           },
           "kind": "subtitle"
+        },
+        {
+          "at": 638,
+          "label": "4K",
+          "values": {
+            "readout": 8.8
+          },
+          "conditions": {
+            "帧率": "25p",
+            "测试方法": "频闪灯"
+          },
+          "note": "作者说明，这次频闪灯测试由 86 号片场代为完成。",
+          "noteAt": 629
+        },
+        {
+          "at": 642,
+          "label": "4K",
+          "values": {
+            "readout": 7.8
+          },
+          "conditions": {
+            "帧率": "100p",
+            "测试方法": "频闪灯"
+          },
+          "note": "作者说明，这次频闪灯测试由 86 号片场代为完成。",
+          "noteAt": 629
         }
       ],
       "notes": [
@@ -373,6 +438,7 @@
         "ILME-FX3"
       ],
       "batchName": "FX30 片中对照",
+      "cover": 619,
       "category": "camera"
     },
     {
@@ -394,6 +460,32 @@
           "conditions": {
             "标板": "DSC Labs Xyla 21"
           }
+        },
+        {
+          "at": 697,
+          "label": "4K",
+          "values": {
+            "readout": 15.6
+          },
+          "conditions": {
+            "帧率": "25p",
+            "测试方法": "频闪灯"
+          },
+          "note": "作者说明，这次频闪灯测试由 86 号片场代为完成。",
+          "noteAt": 629
+        },
+        {
+          "at": 699,
+          "label": "4K",
+          "values": {
+            "readout": 7.7
+          },
+          "conditions": {
+            "帧率": "100p",
+            "测试方法": "频闪灯"
+          },
+          "note": "作者说明，这次频闪灯测试由 86 号片场代为完成。",
+          "noteAt": 629
         }
       ],
       "notes": [
@@ -405,6 +497,65 @@
       "aliases": [
         "佳能",
         "C70"
+      ],
+      "batchName": "FX30 片中对照",
+      "cover": 624,
+      "category": "camera"
+    },
+    {
+      "id": "sony-a6600",
+      "brand": "Sony",
+      "model": "α6600",
+      "type": "APS-C 无反相机",
+      "cover": 623,
+      "measurements": [
+        {
+          "at": 661,
+          "label": "4K",
+          "values": {
+            "readout": 38.4
+          },
+          "conditions": {
+            "帧率": "25p",
+            "测试方法": "频闪灯"
+          },
+          "note": "作者说明，这次频闪灯测试由 86 号片场代为完成。",
+          "noteAt": 629
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "索尼",
+        "A6600",
+        "ILCE-6600"
+      ],
+      "batchName": "FX30 片中对照",
+      "category": "camera"
+    },
+    {
+      "id": "sony-a7-iv",
+      "brand": "Sony",
+      "model": "α7 IV",
+      "type": "全画幅无反相机",
+      "measurements": [
+        {
+          "at": 766,
+          "label": "4K",
+          "values": {
+            "readout": 26.8
+          },
+          "conditions": {
+            "画幅": "全画幅",
+            "帧率": "25p"
+          },
+          "kind": "subtitle"
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "索尼",
+        "A7 IV",
+        "A7M4"
       ],
       "batchName": "FX30 片中对照",
       "category": "camera"
