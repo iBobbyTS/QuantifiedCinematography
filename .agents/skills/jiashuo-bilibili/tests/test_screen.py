@@ -169,6 +169,49 @@ class ScreenTests(unittest.TestCase):
         self.assertTrue(gap("54,800 lux", 0))
         self.assertFalse(gap("ISO 100、F2.0、4K 25p"))
 
+    def test_shared_units_require_each_distinct_value(self):
+        from readings import missing
+
+        def gap(text, *values):
+            return missing(
+                {"start": 1280, "end": 1283, "text": text},
+                [{"at": 1276, "values": row} for row in values],
+                12,
+            )
+
+        lights = "可达到 10.6 和 18.2 lux 的亮度"
+        self.assertTrue(gap(lights, {"dimlux": 18.2}))
+        self.assertFalse(gap(lights, {"dimlux": 18.2}, {"dimlux": 10.6}))
+        self.assertFalse(gap("11.36、28.25ms", {"readout": 11.36}, {"readout": 28.25}))
+        self.assertTrue(gap("−5、−6 EV", {"pullminus": -6}))
+        self.assertFalse(gap("−5、−6 EV", {"underlow": -6, "underhigh": -5}))
+        self.assertFalse(gap("高光 6 和 7 档", {"highlightmin": 6, "highlightmax": 7}))
+        self.assertTrue(gap("高光 6 和 7 档", {"highlightmax": 7}))
+        self.assertFalse(gap("5～6 EV", {"highlightmin": 5, "highlightmax": 6}))
+        self.assertTrue(gap("5～6 EV", {"highlightmax": 6}))
+        self.assertTrue(gap("+6或者+7EV", {"pullplus": 7}))
+        self.assertFalse(gap("+6或者+7EV", {"pullplus": 7}, {"pullplus": 6}))
+        self.assertFalse(gap("ISO 1,600、3,200，4K 25p，两个档位"))
+        self.assertFalse(gap("54,800 与 27,800 lx", {"bare": 54800}, {"bare": 27800}))
+
+    def test_thirds_and_chart_fields_keep_precision_and_sign(self):
+        from readings import missing
+
+        rows = [
+            {"at": 479, "values": {"pullplus": 26 / 3, "pullminus": -7 / 3}},
+            {"at": 479, "values": {"drhigh": 8.12, "drmedhigh": 10.1}},
+        ]
+
+        def gap(text):
+            return missing({"start": 479, "end": 480, "text": text}, rows, 0)
+
+        for s in ("+8⅔ EV", "＋８ 又 ２／３ ＥＶ", "8 2/3档", "−2 ⅓ EV 拉回",
+                  "High: 8.12", "Med-High: 10.1", "M-H: 10.1"):
+            self.assertFalse(gap(s), s)
+            self.assertTrue(missing({"start": 479, "end": 480, "text": s}, [], 0), s)
+        for s in ("−8⅔ EV", "8.667 EV", "+2 1/3 EV", "High: 8.22", "M-H: 8.12"):
+            self.assertTrue(gap(s), s)
+
     def test_screen_clip_reuse_and_no_whisper_overwrite(self):
         original = self.dst / "whisper.json"
         collect.save(original, {"example": "test"})

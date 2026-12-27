@@ -115,7 +115,9 @@ python "$S/scripts/evidence.py" find "$BV" --track screen --unmatched 12
 
 `--unmatched 12` 在前后 12 秒内按指标或同单位字段与候选值逐项核对。即使附近已有实测，也列出未匹配的句子和勘误。例如 GFX100 II 的 [12:00](https://www.bilibili.com/video/BV1cj411x7hK/?t=720) 和 [12:11](https://www.bilibili.com/video/BV1cj411x7hK/?t=731) 分别关闭和开启动态范围优先，后者的 SNR=2 为 13.3 档。仅录入第一组时仍能搜到第二组。还可以用正则缩小范围，如 `find "$BV" 'SNR|毫秒' --unmatched 12`。
 
-该命令覆盖常见的 SNR、斜率法、读出时间、LW/PH、照度、百分数、D′uv、TLCI、SSI、Ra 和色温标注。它只筛选带明确数字的文字，可能把测试条件、口播约数或 OCR 错字列入。同值不同条件、分散到多行的读数、图中无口播的行列仍需人工检查。不得从命中结果直接入库。
+该命令覆盖常见的 SNR、斜率法、High 与 M-H、读出时间、EV、档、LW/PH、照度、百分数、D′uv、TLCI、SSI、Ra 和色温标注。相邻数值以顿号、和、及、与、至或到分隔时可共用尾部的单位。例如“10.6 和 18.2 lux”应同时核对 [3200 K](https://www.bilibili.com/video/BV18t4y1W7zQ/?t=1276) 和 [5600 K](https://www.bilibili.com/video/BV18t4y1W7zQ/?t=1266) 两张图。保留每张图自己的秒数。曝光分数 `+8⅔ EV`、`+8 又 2/3 EV`、`+8 2/3 EV` 均能识别成同一读数，像 [RAPTOR-X 的 07:59](https://www.bilibili.com/video/BV1Bp4y1m7wy/?t=479)。
+
+筛查只处理写出数字的文字，可能把测试条件、口播约数、光圈变化或 OCR 错字列入。同值不同条件、分散到多行的读数、图中无口播的行列仍需人工检查。若多个档位和多个读数连续出现，核对作者是否逐项配对。不得从命中结果直接入库。
 
 ## 4. 逐项核对
 

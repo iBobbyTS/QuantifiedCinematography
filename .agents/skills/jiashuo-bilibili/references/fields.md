@@ -5,6 +5,8 @@
 ## 相机与电影机 · camera
 
 - 遇到同型机对照时，逐一比对图表文件名、软件报告时间、工况和所有读数。可对照 [α6700 评测里的 FX30 图](https://www.bilibili.com/video/BV1Az4y1773t/?t=280) 与 [FX30 原片](https://www.bilibili.com/video/BV1PG411L7Je/?t=90)。两张图的报告时间、五项读数都相同，引用记录用 `original` 指向原片。另一个例子是 EOS R6 III 在 [01:14](https://www.bilibili.com/video/BV1ceUdBEEre/?t=74) 和 [14:45](https://www.bilibili.com/video/BV1ceUdBEEre/?t=885) 的 ISO 800，图中 SNR=2 分别为 10.3 与 10.4 档，两组都保留。
+- 同一报告中两项 SNR 相同，也要看其余列。FX30 在 [02:21](https://www.bilibili.com/video/BV1PG411L7Je/?t=141) 与 [02:42](https://www.bilibili.com/video/BV1PG411L7Je/?t=162) 中的 High 分别为 8.12 和 8.22 档，斜率法分别为 13.4 和 13 档。第二张有 LUT 标识，另有[手动还原的结果](https://www.bilibili.com/video/BV1PG411L7Je/?t=168)。三者分别保留。
+- 作者对可用性的条件要随读数保存。[V-RAPTOR XE 的 ISO 6400](https://www.bilibili.com/video/BV1CNKD6YEJu/?t=644) 只在[交付 4K 的限定](https://www.bilibili.com/video/BV1CNKD6YEJu/?t=646)下讨论。另段作者把 [ISO 1600、3200](https://www.bilibili.com/video/BV1CNKD6YEJu/?t=668) 和 [6、7 档高光](https://www.bilibili.com/video/BV1CNKD6YEJu/?t=669)一起说，未明确给出一一对应关系。保留两档 ISO 的共同条件和高光范围，不拆成两项推测的单点。
 - 用机内图表复核口语缩写。比如 [GH7 的 05:08](https://www.bilibili.com/video/BV1bz421q7NX/?t=308) 字幕明确写 ISO 500 到 ISO 3200。Whisper 可能把口语“三千二”写成 32。若没有明确数字，保留疑点并逐句复听。
 - 以机身、传感器窗口、画幅、分辨率、编码、Log、帧率、基准 ISO / EI、固件等区分条件。ISO、EI 和曝光档数不可互换。外录、内录、降噪及不同过热选项要分开。
 - 动态范围常见 `snr2`、`snr1`、`slope`。只抄对应列。宽容度测试按作者的基准和终点选 `pullplus`、`pullminus`、`highlight` 等，不能用动态范围代替。逐模式读出时间用 `readout`，单位 ms。感光度、散热、连拍、自动对焦、码率等也须有实际测试，区分报警、停机和复录。
