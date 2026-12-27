@@ -661,6 +661,43 @@
       "category": "camera"
     },
     {
+      "id": "sony-fx30",
+      "brand": "Sony",
+      "model": "FX30",
+      "type": "APS-C 电影机",
+      "measurements": [
+        {
+          "at": 280,
+          "label": "4K",
+          "values": {
+            "snr2": 12.6,
+            "snr1": 13.8,
+            "slope": 15.5,
+            "drhigh": 9.4,
+            "drmedhigh": 11.1
+          },
+          "conditions": {
+            "帧率": "25p",
+            "标板": "DSC Labs Xyla 21",
+            "基准 ISO": "800",
+            "计算基准": "Log"
+          },
+          "original": {
+            "bvid": "BV1PG411L7Je",
+            "at": 90
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "索尼",
+        "ILME-FX30"
+      ],
+      "batchName": "α6700 片中对照",
+      "reprint": true,
+      "category": "camera"
+    },
+    {
       "id": "sony-fe-70-200-f4-macro-g-ii",
       "brand": "Sony",
       "model": "FE 70–200mm F4 Macro G OSS II",

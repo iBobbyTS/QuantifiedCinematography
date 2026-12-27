@@ -664,8 +664,9 @@ test('a missing or foreign comparison never substitutes unrelated saved equipmen
     assert.ok(selection.entries.length < 3)
   }
 })
-test('charts repeated during PB70 and Ray retain both seconds but do not become new tests', () => {
+test('repeat appearances of a source chart retain both seconds without becoming new tests', () => {
   for (const [id, copy, source, at, original, n] of [
+    ['sony-fx30', 'BV1Az4y1773t', 'BV1PG411L7Je', 280, 90, 1],
     ['aputure-storm-xt52', 'BV1C31LBFEn4', 'BV1ND7bzXEyM', 210, 676, 12],
     ['godox-mg1200bi', 'BV1C31LBFEn4', 'BV1SZpqeMEez', 218, 898, 5],
     ['aputure-storm-1200x', 'BV1yz6YBKEZg', 'BV18eznYUEyg', 102, 650, 1],
