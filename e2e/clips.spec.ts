@@ -1,5 +1,20 @@
 import { test, expect } from '@playwright/test'
 
+test('search a third-stop reading by the corrected caption and open its own source second', async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 360, height: 768 })
+  await page.goto('/#/videos?clips=BV1Bp4y1m7wy&find=8%202%2F3%20EV')
+  const dialog = page.getByRole('dialog', { name: '实测片段目录' })
+  const item = dialog.locator('.clip-item')
+  await expect(item).toHaveCount(1)
+  await expect(item).toContainText('8 2/3 EV')
+  await expect(item).toHaveAttribute('href', 'https://www.bilibili.com/video/BV1Bp4y1m7wy/?t=479')
+  await page.reload()
+  await expect(item).toContainText('8 2/3 EV')
+  expect(await dialog.evaluate((el) => el.scrollWidth <= el.clientWidth)).toBe(true)
+})
+
 test('find an author explanation by its text, pin or its own second, then return to the reading', async ({
   page,
 }, info) => {

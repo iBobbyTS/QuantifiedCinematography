@@ -146,7 +146,7 @@
               [
                 labels?.[index],
                 p.label,
-                formatValue(value(p)) + ' ' + m.unit,
+                formatValue(value(p), m.unit) + ' ' + m.unit,
                 condition(p.test),
                 p.test.date,
                 timestamp(p.test.at),

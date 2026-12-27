@@ -324,6 +324,32 @@
             1015
           ],
           "roiUnit": "图示值"
+        },
+        {
+          "label": "人像高光拉回",
+          "conditions": {
+            "基准": "右侧脸颊反射式测光"
+          },
+          "at": 525,
+          "values": {
+            "pullloss": 6
+          },
+          "kind": "subtitle",
+          "noteAt": 529,
+          "note": "作者指出左侧脸颊和鼻翼有一定细节损失，测光点的细节仍得到很好的保护。"
+        },
+        {
+          "label": "人像高光拉回",
+          "conditions": {
+            "基准": "右侧脸颊反射式测光"
+          },
+          "at": 538,
+          "values": {
+            "clipplus": 7
+          },
+          "kind": "subtitle",
+          "noteAt": 537,
+          "note": "整个人物出现明显的大量细节损失。"
         }
       ],
       "notes": [
@@ -469,6 +495,16 @@
           "note": "作者认为此时的噪声比 C400 更低。",
           "kind": "subtitle",
           "noteAt": 608
+        },
+        {
+          "label": "人像高光拉回",
+          "at": 558,
+          "values": {
+            "pullloss": 6
+          },
+          "kind": "subtitle",
+          "noteAt": 560,
+          "note": "作者指出，损失已经很明显，甚至有色彩溢出。"
         }
       ],
       "notes": [

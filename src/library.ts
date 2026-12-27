@@ -531,7 +531,7 @@ export function sourceClips(video: Video) {
         ...Object.entries(row.values).flatMap(([id, n]) => [
           metrics[id].short,
           n + metrics[id].unit,
-          formatValue(n) + metrics[id].unit,
+          formatValue(n, metrics[id].unit) + metrics[id].unit,
           ...(metrics[id].unit === 'ISO' ? ['ISO' + n] : []),
         ]),
       ]

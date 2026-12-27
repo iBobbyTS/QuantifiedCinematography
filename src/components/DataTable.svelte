@@ -38,7 +38,7 @@
                   {...readingSource(t)}
                   desc={metrics[id].name + ' ' + t.label}
                 >
-                  <strong>{formatValue(t.values[id])}</strong>
+                  <strong>{formatValue(t.values[id], metrics[id].unit)}</strong>
                   {#if durationLabel(metrics[id].unit, t.values[id])}<small class="duration-label">
                       {durationLabel(metrics[id].unit, t.values[id])}
                     </small>{/if}

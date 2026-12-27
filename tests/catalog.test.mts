@@ -19,7 +19,7 @@ import {
   searchItem,
   searchVideo,
 } from '../src/library.ts'
-import { metrics } from '../src/metrics.ts'
+import { metrics, formatValue } from '../src/metrics.ts'
 import { type Video } from '../src/schema.ts'
 const root = 'data/videos/'
 const all = combine(
@@ -28,6 +28,17 @@ const all = combine(
     .map((p) => JSON.parse(readFileSync(root + p, 'utf8'))),
 )
 const items = catalog(all)
+test('exact third-stops retain the source fraction without converting nearby decimals or other units', () => {
+  assert.equal(formatValue(1 / 3, 'EV'), '1/3')
+  assert.equal(formatValue(-7 / 3, '档'), '−2 1/3')
+  assert.equal(formatValue(8.667, 'EV'), '8.667')
+  assert.equal(formatValue(1 / 3, 's'), '0.3333333')
+  const v = all.find((v) => v.bvid === 'BV1Bp4y1m7wy')!
+  const x = v.devices.find((d) => d.id === 'red-v-raptor-x')!.measurements.find((m) => m.at === 479)!
+  assert.equal(formatValue(x.values.pullplus, metrics.pullplus.unit), '8 2/3')
+  assert.equal(x.kind, 'subtitle')
+  assert.equal(sourceURL(v, x.at), 'https://www.bilibili.com/video/BV1Bp4y1m7wy/?t=479')
+})
 test('motion charts retain the credited test segment, distinct frame rates and separate samples', () => {
   const v = all.find((v) => v.bvid === 'BV1PG411L7Je')!
   const tests = v.devices.flatMap((d) =>

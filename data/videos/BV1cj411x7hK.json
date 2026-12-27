@@ -552,6 +552,36 @@
           "note": "作者认为降噪归零时 ISO 12800 的效果仍可接受。",
           "kind": "voice",
           "noteAt": 993
+        },
+        {
+          "label": "4K 人像过曝",
+          "conditions": {
+            "画幅": "GF",
+            "F-Log2 动态范围优先": "关",
+            "判据": "皮肤细节"
+          },
+          "at": 888,
+          "values": {
+            "pullloss": 6
+          },
+          "kind": "subtitle",
+          "noteAt": 890,
+          "note": "作者指出，大部分细节丢失，出现明显的白切现象。"
+        },
+        {
+          "label": "4K 人像过曝",
+          "conditions": {
+            "画幅": "GF",
+            "F-Log2 动态范围优先": "开",
+            "判据": "皮肤细节"
+          },
+          "at": 908,
+          "values": {
+            "pullfail": 6
+          },
+          "kind": "subtitle",
+          "noteAt": 908,
+          "note": "作者指出，+6 EV 下依然无法还原皮肤细节。"
         }
       ],
       "notes": [

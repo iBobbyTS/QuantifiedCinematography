@@ -1868,5 +1868,17 @@
     "unit": "°C",
     "group": "机内温度",
     "short": "CPU 温度"
+  },
+  "pullloss": {
+    "name": "过曝拉回后有细节损失",
+    "unit": "EV",
+    "group": "实拍宽容度",
+    "short": "细节有损"
+  },
+  "pullclean": {
+    "name": "过曝拉回后完整还原",
+    "unit": "EV",
+    "group": "实拍宽容度",
+    "short": "完整还原"
   }
 }

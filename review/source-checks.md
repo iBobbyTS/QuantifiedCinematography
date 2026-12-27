@@ -291,8 +291,9 @@
 
 ### 20档动态范围的怪物有多强？！RED RAPTOR-X首发评测 · BV1Bp4y1m7wy
 
+- [03:40](https://www.bilibili.com/video/BV1Bp4y1m7wy/?t=220)、[03:33](https://www.bilibili.com/video/BV1Bp4y1m7wy/?t=213)　RED V-RAPTOR　作者认为表现与 V-RAPTOR [X] 一致。这里的 V-RAPTOR 场记板对应 +5 EV，直接收录这档画面。+4 EV 的样片为 V-RAPTOR [X]。
 - [06:35](https://www.bilibili.com/video/BV1Bp4y1m7wy/?t=395)、[06:33](https://www.bilibili.com/video/BV1Bp4y1m7wy/?t=393)　ARRI ALEXA Mini　画面标 3.2K ProRes 4444 XQ，原图文件为 3840 × 2160。采用图片 EXIF 日期，分析图生成于 2023 年 6 月 3 日。
-- [07:59](https://www.bilibili.com/video/BV1Bp4y1m7wy/?t=479)、[07:55](https://www.bilibili.com/video/BV1Bp4y1m7wy/?t=475)　RED V-RAPTOR [X]　原片手写板写 +9 EV，作者明确修正为 +8 又 2/3 EV。保留三位小数用于绘图。
+- [07:59](https://www.bilibili.com/video/BV1Bp4y1m7wy/?t=479)、[07:55](https://www.bilibili.com/video/BV1Bp4y1m7wy/?t=475)　RED V-RAPTOR [X]　原片手写板写 +9 EV，作者明确修正为 +8 又 2/3 EV。页面沿用分数写法。
 
 ### 世界首款全域快门全画幅微单相机，真的够强吗？索尼A93首发评测 · BV1Lb4y1N7Lt
 
@@ -474,6 +475,7 @@
 
 ### 预⻅未来！索尼A7R5评测报告 · BV1rW4y1s77J
 
+- [09:58](https://www.bilibili.com/video/BV1rW4y1s77J/?t=598)、[09:34](https://www.bilibili.com/video/BV1rW4y1s77J/?t=574)　Sony α7R V　作者将相对 R5 C 的宽容度差值更正为 2.2 档。作者说明对照机型的测试数据借自其他评测。这句勘误保留在校对版字幕中，不将外部测试或基于它的差值录为自测。
 - [11:39](https://www.bilibili.com/video/BV1rW4y1s77J/?t=699)　Sony α7R V　作者口述 S35 模式宽容度为 13.4 和 13.2 档。709 部分和原图的 Med 项有出入。
 - [11:42](https://www.bilibili.com/video/BV1rW4y1s77J/?t=702)、[11:54](https://www.bilibili.com/video/BV1rW4y1s77J/?t=714)　Sony α7R V　口播和汇总图将 709 的宽容度标为 13.2 档。Imatest 的 Low 为 13.2、Med 为 12.3 档，按图例分列。
 - [12:21](https://www.bilibili.com/video/BV1rW4y1s77J/?t=741)、[12:20](https://www.bilibili.com/video/BV1rW4y1s77J/?t=740)　Sony α7R V　这里记录左下角演示的 0 至 +5 EV。口播称中灰上方 5 档、肤色上方 4 档，字幕为 6 档和 5 档。两者不一致，未把任一组当成高光上限。

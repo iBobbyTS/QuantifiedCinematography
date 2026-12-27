@@ -276,6 +276,20 @@
             "noiseei": 6400
           },
           "kind": "subtitle"
+        },
+        {
+          "label": "人像高光拉回",
+          "conditions": {
+            "基准": "右侧脸颊反射式测光",
+            "判据": "皮肤细节"
+          },
+          "at": 976,
+          "values": {
+            "pullloss": 6
+          },
+          "kind": "subtitle",
+          "noteAt": 977,
+          "note": "作者认为，开始出现很微弱的损失，感觉刚刚白切。"
         }
       ],
       "notes": [

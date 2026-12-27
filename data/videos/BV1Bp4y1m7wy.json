@@ -86,13 +86,29 @@
           "at": 479,
           "label": "人像高光拉回",
           "values": {
-            "pullplus": 8.667
+            "pullplus": 8.666666666666666
           },
           "conditions": {
             "高光扩展": "开",
             "ISO": "800"
           },
-          "kind": "subtitle"
+          "kind": "subtitle",
+          "note": "作者将这一档明确为 +8 又 2/3 EV，可以完全恢复高光细节。",
+          "noteAt": 479
+        },
+        {
+          "label": "人像高光拉回",
+          "conditions": {
+            "高光扩展": "关",
+            "ISO": "800"
+          },
+          "at": 216,
+          "values": {
+            "pullloss": 5
+          },
+          "kind": "subtitle",
+          "noteAt": 217,
+          "note": "作者指出，关闭高光扩展时出现了一些细节损失。"
         }
       ],
       "notes": [
@@ -182,11 +198,14 @@
           "at": 220,
           "label": "人像高光拉回",
           "values": {
-            "pullplus": 4
+            "pullloss": 5
           },
-          "note": "作者认为与 V-RAPTOR [X] 未开高光扩展的表现一致，+4 EV 能恢复皮肤细节，+5 EV 有损失。",
+          "note": "作者说，这个表现和 V-RAPTOR [X] 未开高光扩展时完全一致。",
           "kind": "subtitle",
-          "noteAt": 213
+          "noteAt": 220,
+          "conditions": {
+            "ISO": "800"
+          }
         }
       ],
       "notes": [
@@ -231,7 +250,7 @@
           "measuredOn": "2024-01-27"
         },
         {
-          "at": 469,
+          "at": 467,
           "label": "人像高光拉回",
           "values": {
             "pullplus": 8
@@ -242,6 +261,19 @@
           "note": "作者称 +8 EV 为本次测试的极限，+9 EV 时出现明显细节损失。",
           "kind": "subtitle",
           "noteAt": 472
+        },
+        {
+          "label": "人像高光拉回",
+          "conditions": {
+            "EI": "800"
+          },
+          "at": 472,
+          "values": {
+            "pullloss": 9
+          },
+          "kind": "subtitle",
+          "noteAt": 471,
+          "note": "作者指出，ALEXA 35 在这一档出现明显的细节损失。"
         }
       ],
       "notes": [

@@ -192,6 +192,45 @@
           "note": "作者认为勉强可以接受。",
           "kind": "subtitle",
           "noteAt": 733
+        },
+        {
+          "label": "人像高光拉回",
+          "conditions": {
+            "基准": "右侧脸颊反射式测光"
+          },
+          "at": 576,
+          "values": {
+            "pullclean": 4
+          },
+          "kind": "subtitle",
+          "noteAt": 576,
+          "note": "作者指出，+4 EV 时可完整还原。"
+        },
+        {
+          "label": "人像高光拉回",
+          "conditions": {
+            "基准": "右侧脸颊反射式测光"
+          },
+          "at": 582,
+          "values": {
+            "pullloss": 5
+          },
+          "kind": "subtitle",
+          "noteAt": 581,
+          "note": "可以还原，脸部信息有一定损失。"
+        },
+        {
+          "label": "人像高光拉回",
+          "conditions": {
+            "基准": "右侧脸颊反射式测光"
+          },
+          "at": 585,
+          "values": {
+            "pullfail": 6
+          },
+          "kind": "subtitle",
+          "noteAt": 585,
+          "note": "作者表示，+6 EV 时完全无法还原。"
         }
       ],
       "notes": [
@@ -405,6 +444,19 @@
           "note": "ISO 6400 时作者未观察到明显偏绿。",
           "kind": "voice",
           "noteAt": 757
+        },
+        {
+          "label": "人像高光拉回",
+          "conditions": {
+            "基准": "右侧脸颊反射式测光"
+          },
+          "at": 603,
+          "values": {
+            "pullloss": 7
+          },
+          "kind": "subtitle",
+          "noteAt": 602,
+          "note": "作者指出，+7 EV 时整体细节丢失严重。"
         }
       ],
       "notes": [
@@ -602,6 +654,32 @@
           "note": "作者认为可以尝试使用，但也指出中心细节涂抹较重。",
           "kind": "subtitle",
           "noteAt": 825
+        },
+        {
+          "label": "人像高光拉回",
+          "conditions": {
+            "基准": "右侧脸颊反射式测光"
+          },
+          "at": 615,
+          "values": {
+            "pullloss": 5
+          },
+          "kind": "subtitle",
+          "noteAt": 617,
+          "note": "人物画面有明显的信息丢失和大量红色溢出。"
+        },
+        {
+          "label": "人像高光拉回",
+          "conditions": {
+            "基准": "右侧脸颊反射式测光"
+          },
+          "at": 608,
+          "values": {
+            "pullfail": 6
+          },
+          "kind": "subtitle",
+          "noteAt": 608,
+          "note": "作者表示，在 +6 EV 下细节完全丢失。"
         }
       ],
       "notes": [

@@ -238,7 +238,7 @@
           "kind": "subtitle"
         },
         {
-          "at": 557,
+          "at": 555,
           "label": "Apple Log · 过曝",
           "values": {
             "highlight": 4
@@ -260,6 +260,19 @@
           "note": "+5 EV 仍可还原，作者也提示这一档噪声明显。",
           "kind": "subtitle",
           "noteAt": 578
+        },
+        {
+          "label": "Apple Log · 过曝",
+          "conditions": {
+            "ISO": "1600"
+          },
+          "at": 559,
+          "values": {
+            "pullloss": 5
+          },
+          "kind": "subtitle",
+          "noteAt": 561,
+          "note": "作者指出，直到 +5 EV 才出现明显的画面细节损失。"
         }
       ],
       "notes": [

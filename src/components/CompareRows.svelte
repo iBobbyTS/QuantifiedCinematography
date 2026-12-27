@@ -109,7 +109,7 @@
               <div class="cell">
                 <small>{columnLabel(runs, i)}</small>
                 <Source {...readingSource(t)} class="value">
-                  {formatValue(v)} <small>{m.unit}</small>
+                  {formatValue(v, m.unit)} <small>{m.unit}</small>
                   {#if durationLabel(m.unit, v)}<small class="duration-label">
                       {durationLabel(m.unit, v)}
                     </small>{/if}

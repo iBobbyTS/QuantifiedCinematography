@@ -7,7 +7,16 @@ export type Metric = {
   range?: number[]
 }
 export const metrics: Record<string, Metric> = definitions
-export function formatValue(v: number) {
+export function formatValue(v: number, unit = '') {
+  // Preserve exact third-stop settings. A rounded decimal from another
+  // chart must remain that decimal, even if it is close to a third.
+  if ((unit === 'EV' || unit === '档') && !Number.isInteger(v)) {
+    const thirds = Math.round(Math.abs(v) * 3)
+    if (Number.isSafeInteger(thirds) && thirds / 3 === Math.abs(v)) {
+      const whole = Math.floor(thirds / 3)
+      return (v < 0 ? '−' : '') + (whole ? whole + ' ' : '') + (thirds % 3) + '/3'
+    }
+  }
   return v.toLocaleString('en-US', { maximumFractionDigits: 7, useGrouping: v >= 10000 })
 }
 

@@ -35,10 +35,10 @@
           },
           "note": "作者认为 EI 2560 至 3200 看起来很纯净。",
           "kind": "voice",
-          "noteAt": 423
+          "noteAt": 441
         },
         {
-          "at": 444,
+          "at": 441,
           "label": "人像实拍 · EI 3200",
           "values": {
             "cleanei": 3200
@@ -49,7 +49,7 @@
           },
           "note": "作者认为 EI 2560 至 3200 看起来很纯净。",
           "kind": "voice",
-          "noteAt": 456
+          "noteAt": 441
         },
         {
           "at": 447,
@@ -63,10 +63,10 @@
           },
           "note": "作者提到 EI 4800 和 6400 噪声较多，但比普通模式少。",
           "kind": "voice",
-          "noteAt": 453
+          "noteAt": 448
         },
         {
-          "at": 450,
+          "at": 448,
           "label": "人像实拍 · EI 6400",
           "values": {
             "noiseei": 6400

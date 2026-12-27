@@ -82,7 +82,7 @@
           "noteAt": 410
         },
         {
-          "at": 545,
+          "at": 543,
           "label": "低照度实拍",
           "values": {
             "usableiso": 12800
@@ -114,6 +114,19 @@
           "note": "作者强调 −7 EV 下彩色噪声尤其明显。",
           "kind": "subtitle",
           "noteAt": 612
+        },
+        {
+          "label": "人像高光拉回",
+          "conditions": {
+            "基准": "右侧脸颊反射式测光"
+          },
+          "at": 402,
+          "values": {
+            "pullloss": 5
+          },
+          "kind": "subtitle",
+          "noteAt": 410,
+          "note": "作者认为，到 +5 EV 时较难评价。人物面部出现了一些明显的细节损失。"
         }
       ],
       "notes": [
@@ -199,6 +212,19 @@
             "处理": "不降噪"
           },
           "kind": "subtitle"
+        },
+        {
+          "label": "人像高光拉回",
+          "conditions": {
+            "基准": "右侧脸颊反射式测光"
+          },
+          "at": 402,
+          "values": {
+            "pullloss": 5
+          },
+          "kind": "subtitle",
+          "noteAt": 410,
+          "note": "作者认为，到 +5 EV 时较难评价。人物面部出现了一些明显的细节损失。"
         }
       ],
       "notes": [
@@ -268,6 +294,19 @@
           "note": "作者指出此档的颜色明显变淡。",
           "kind": "subtitle",
           "noteAt": 567
+        },
+        {
+          "label": "人像高光拉回",
+          "conditions": {
+            "基准": "右侧脸颊反射式测光"
+          },
+          "at": 402,
+          "values": {
+            "pullloss": 5
+          },
+          "kind": "subtitle",
+          "noteAt": 410,
+          "note": "作者认为，到 +5 EV 时较难评价。人物面部出现了一些明显的细节损失。"
         }
       ],
       "notes": [

@@ -113,7 +113,7 @@
                   {...readingSource(p.test)}
                   desc={labels[i] + ' ' + m.name + ' ' + p.label}
                 >
-                  <strong>{formatValue(p.test.values[item.metric])} {m.unit}</strong>
+                  <strong>{formatValue(p.test.values[item.metric], m.unit)} {m.unit}</strong>
                   <small>{timestamp(p.test.at)}<ArrowUpRight size={12} /></small>
                 </Source>
               {:else}

@@ -27,7 +27,7 @@
       </div>
       <Track value={n} {low} {high} />
       <Source class="plot-value" {...readingSource(t)} desc={m.name + ' ' + t.label}>
-        {formatValue(n)} <small>{m.unit}</small>
+        {formatValue(n, m.unit)} <small>{m.unit}</small>
         {#if durationLabel(m.unit, n)}<small class="duration-label">
             {durationLabel(m.unit, n)}
           </small>{/if}

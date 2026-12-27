@@ -94,7 +94,7 @@
         {#each line.points as p, i}<option value={i}>{p.label}</option>{/each}
       </select>
       <Source {...readingSource(point.test)} class="series-value">
-        {formatValue(value(point)) + ' ' + m.unit}
+        {formatValue(value(point), m.unit) + ' ' + m.unit}
         {#if point.test.conditions?.['参照样本']}<small>
             参照样本 {point.test.conditions['参照样本']}
           </small>{/if}

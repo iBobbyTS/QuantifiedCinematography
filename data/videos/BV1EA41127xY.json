@@ -197,6 +197,19 @@
           "note": "对照 EI 1600 和 3200 的彩色噪声后，作者建议优先保持基准 EI。",
           "kind": "subtitle",
           "noteAt": 742
+        },
+        {
+          "label": "人像高光拉回",
+          "conditions": {
+            "基准": "右侧脸颊反射式测光"
+          },
+          "at": 425,
+          "values": {
+            "pullloss": 7
+          },
+          "kind": "subtitle",
+          "noteAt": 429,
+          "note": "额头和鼻梁部分已有明显裁切，右脸颊测光点的信息仍可还原。"
         }
       ],
       "notes": [
@@ -312,7 +325,7 @@
           "kind": "voice"
         },
         {
-          "at": 571,
+          "at": 565,
           "label": "人像欠曝拉回",
           "values": {
             "recovercolor": -3

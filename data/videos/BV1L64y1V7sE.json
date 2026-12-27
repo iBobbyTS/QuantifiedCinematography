@@ -121,7 +121,7 @@
           "measuredOn": "2023-09-13"
         },
         {
-          "at": 313,
+          "at": 309,
           "label": "人像高光拉回",
           "values": {
             "pullplus": 6
@@ -134,7 +134,7 @@
           },
           "note": "作者判断 +6 EV 可还原皮肤细节，+7 EV 有明显损失。",
           "kind": "subtitle",
-          "noteAt": 316
+          "noteAt": 315
         },
         {
           "at": 362,
@@ -208,6 +208,38 @@
           "note": "原片认为基准 ISO 1600 可满足大多数夜景拍摄需求。",
           "kind": "subtitle",
           "noteAt": 455
+        },
+        {
+          "label": "人像高光拉回",
+          "conditions": {
+            "EI": "800",
+            "帧率": "25p",
+            "拓展动态范围": "开",
+            "编码": "ProRes RAW"
+          },
+          "at": 315,
+          "values": {
+            "pullloss": 7
+          },
+          "kind": "subtitle",
+          "noteAt": 316,
+          "note": "作者指出，+7 EV 有明显的细节损失。"
+        },
+        {
+          "label": "人像高光拉回",
+          "conditions": {
+            "EI": "320",
+            "帧率": "50p",
+            "拓展动态范围": "关",
+            "编码": "ProRes RAW"
+          },
+          "at": 365,
+          "values": {
+            "pullloss": 6
+          },
+          "kind": "subtitle",
+          "noteAt": 365,
+          "note": "在 +6 EV 下有一些细节损失。"
         }
       ],
       "notes": [

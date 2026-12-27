@@ -90,7 +90,7 @@
       </span>
       <span class="clip-values">
         {#each Object.entries(r.values) as [key, n]}
-          <span>{metrics[key].name} <b>{formatValue(n)} {metrics[key].unit}</b></span>
+          <span>{metrics[key].name} <b>{formatValue(n, metrics[key].unit)} {metrics[key].unit}</b></span>
         {/each}
         {#if r.roi}
           <span>{regionMetric(r)} · 画面分布 · {regionUnit(r)}</span>
