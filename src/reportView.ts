@@ -27,6 +27,6 @@ export function reportView(hash: string, replace: (href: string) => void) {
     const target = base + (next.size ? '?' + next.toString() : '')
     if (target !== hash) replace(target)
   }
-  return { params, update }
+  return { params, update, hash }
 }
 export type ReportView = ReturnType<typeof reportView>

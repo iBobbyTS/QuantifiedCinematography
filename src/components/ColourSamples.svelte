@@ -1,13 +1,13 @@
 <script lang="ts">
   import ArrowUpRight from '@lucide/svelte/icons/arrow-up-right'
   import { colourSamples, swatch, type ColourReading } from '../colour'
-  import { readingSource, condition, title, timestamp } from '../library'
+  import { readingSource, condition, timestamp } from '../library'
   import { formatValue } from '../metrics'
   import type { Run, Test } from '../schema'
   import Source from './Source.svelte'
   let { runs, all = true, selected }: { runs: Run[]; all?: boolean; selected?: Test[] } = $props()
   let rows = $derived(colourSamples(runs, all, selected))
-  let same = $derived(runs.length > 1 && runs.every((x) => x.id === runs[0].id))
+  import { columnLabel } from '../compareView'
 </script>
 
 {#snippet reading(cell?: ColourReading)}
@@ -40,9 +40,8 @@
         <thead>
           <tr>
             <th>目标样本</th>
-            {#each runs as r, i}<th>
-                {title(r)}{#if same}
-                  · 第 {i + 1} 列{/if}
+            {#each runs as _, i}<th>
+                {columnLabel(runs, i)}
               </th>{/each}
           </tr>
         </thead>

@@ -1,15 +1,7 @@
 <script lang="ts">
   import ArrowUpRight from '@lucide/svelte/icons/arrow-up-right'
   import Info from '@lucide/svelte/icons/info'
-  import {
-    readingSource,
-    conditionId,
-    byMetric,
-    metricIds,
-    title,
-    condition,
-    timestamp,
-  } from '../library'
+  import { readingSource, conditionId, byMetric, metricIds, condition, timestamp } from '../library'
   import { durationLabel, metrics, formatValue } from '../metrics'
   import type { Run, Test } from '../schema'
   import { mapComparisons } from '../regions'
@@ -21,10 +13,11 @@
   import ReadingNote from './ReadingNote.svelte'
   import Track from './Track.svelte'
   import Source from './Source.svelte'
-  let { runs, all }: { runs: Run[]; all: boolean } = $props()
-  let settings = $state<Record<string, number>>({})
-  let group = $state('')
-  let splitCri = $state(false)
+  import type { ReportView } from '../reportView'
+  import { columnLabel } from '../compareView'
+  let { runs, all, view }: { runs: Run[]; all: boolean; view: ReportView } = $props()
+  let group = $derived(view.params.get('group') ?? '')
+  let splitCri = $derived(view.params.get('split') === '1')
   let ids = $derived([...new Set(runs.flatMap(metricIds))])
   let available = $derived(all ? ids : ids.filter((k) => runs.every((r) => byMetric(r, k).length)))
   let maps = $derived(mapComparisons(runs, all))
@@ -42,10 +35,11 @@
       .map(conditionId)
       .find((c) => tests.every((rows) => rows.some((t) => conditionId(t) === c)))
     const options = tests.map((choices, i) => {
-      const r = runs[i]
-      const key = id + ':' + r.id + ':' + r.key + ':' + i
-      const common = matched ? choices.findIndex((t) => conditionId(t) === matched) : 0
-      const index = settings[key] ?? common
+      const key = 'field.' + id + '.' + i
+      const requested = view.params.get(key)
+      const target = choices.findIndex((t) => conditionId(t) === requested)
+      const index =
+        target >= 0 ? target : matched ? choices.findIndex((t) => conditionId(t) === matched) : 0
       const t: Test | undefined = choices[index] ?? choices[0]
       return { key, choices, index, t }
     })
@@ -74,7 +68,7 @@
         {#each ['', ...groups] as g}<button
             type="button"
             aria-pressed={active === g}
-            onclick={() => (group = g)}
+            onclick={() => view.update({ group: g })}
           >
             {g || '全部分类'}
           </button>{/each}
@@ -82,15 +76,19 @@
     {/if}
     {#if !active || active === '画面分布'}
       {#each maps as config (config.key)}
-        <CompareMaps {runs} {config} />
+        <CompareMaps {runs} {config} {view} />
       {/each}
     {/if}
     {#if keys.some((k) => k === 'hue' || k === 'sat')}<ColourSamples {runs} {all} />{/if}
     {#if keys.includes('ciex') && keys.includes('ciey')}<Chromaticity {runs} {all} />{/if}
     {#if profiles}
-      <Rendering {runs} {keys} />
+      <Rendering {runs} {keys} {view} />
       <label class="check">
-        <input type="checkbox" bind:checked={splitCri} />逐项选择显色指数的对比工况
+        <input
+          type="checkbox"
+          checked={splitCri}
+          onchange={(e) => view.update({ split: e.currentTarget.checked ? '1' : undefined })}
+        />逐项选择显色指数的对比工况
       </label>
     {/if}
     {#each separate as id (id)}
@@ -107,7 +105,7 @@
             {:else}
               {const v = $derived(t.values[id])}
               <div class="cell">
-                <small>{title(runs[i])}</small>
+                <small>{columnLabel(runs, i)}</small>
                 <Source {...readingSource(t)} class="value">
                   {formatValue(v)} <small>{m.unit}</small>
                   {#if durationLabel(m.unit, v)}<small class="duration-label">
@@ -117,8 +115,9 @@
                 <Track value={v} {low} {high} />
                 <select
                   value={index}
-                  aria-label={title(runs[i]) + ' ' + m.name + ' 条件'}
-                  onchange={(e) => (settings[key] = Number(e.currentTarget.value))}
+                  aria-label={columnLabel(runs, i) + ' ' + m.name + ' 条件'}
+                  onchange={(e) =>
+                    view.update({ [key]: conditionId(choices[Number(e.currentTarget.value)]) })}
                 >
                   {#each choices as x, j}<option value={j}>{x.label} {condition(x)}</option>{/each}
                 </select>

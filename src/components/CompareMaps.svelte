@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { readingSource, condition, conditionId, title, timestamp } from '../library'
+  import { readingSource, condition, conditionId, timestamp } from '../library'
   import { type MapComparison, mapLabels, initialCell, regionDirections, sides } from '../regions'
   import MapDirection from './MapDirection.svelte'
   import type { Run } from '../schema'
@@ -7,13 +7,20 @@
   import Source from './Source.svelte'
   import ReadingNote from './ReadingNote.svelte'
 
-  let { runs, config }: { runs: Run[]; config: MapComparison } = $props()
-  let selected = $state<Record<number, number>>({})
-  let selectedCell = $state<number>()
+  import type { ReportView } from '../reportView'
+  import { columnLabel, runHref } from '../compareView'
+  let { runs, config, view }: { runs: Run[]; config: MapComparison; view: ReportView } = $props()
+  let key = $derived(config.key)
+  let selectedCell = $derived.by(() => {
+    const cell = view.params.get('cell.' + key)
+    return cell && /^(?:[0-9]|1[0-4])$/.test(cell) ? Number(cell) : undefined
+  })
   let ca = $derived(config.unit === '%Ctr-Cor')
   let columns = $derived(
     config.choices.map((choices, i) => {
-      const index = selected[i] ?? config.defaults[i]
+      const requested = view.params.get(key + '.' + i)
+      const found = choices.findIndex((row) => conditionId(row.main) === requested)
+      const index = found < 0 ? config.defaults[i] : found
       return { index, current: choices[index], labels: mapLabels(choices) }
     }),
   )
@@ -32,7 +39,7 @@
   let different = $derived(
     new Set(columns.flatMap(({ current }) => (current ? [conditionId(current.main)] : []))).size > 1,
   )
-  let side = $state<string>()
+  let side = $derived(view.params.get('side.' + key))
   let directions = $derived(
     regionDirections(
       columns.flatMap((c) => (c.current ? [c.current] : [])),
@@ -49,18 +56,21 @@
       </small>{/if}
   </h3>
   <p class="map-help">切换测点或点选方格，同步查看各机型同一位置的读数。星号表示测点来自不同批次。</p>
-  <MapDirection {directions} select={(s) => (side = s)} />
+  <MapDirection {directions} select={(s) => view.update({ ['side.' + key]: s })} />
   <div class="compare-grid">
     {#each columns as { index, current, labels }, i}
       {#if !current}
-        <div class="missing">{title(runs[i])} · 该批次未测</div>
+        <div class="missing">{columnLabel(runs, i)} · 该批次未测</div>
       {:else}
         <div class={['cell', { ca }]}>
-          <h4><a href={'#/device/' + runs[i].id}>{title(runs[i])}</a></h4>
+          <h4><a href={runHref(runs[i])}>{columnLabel(runs, i)}</a></h4>
           <select
             value={index}
-            aria-label={title(runs[i]) + ' 画面分布条件'}
-            onchange={(e) => (selected[i] = Number(e.currentTarget.value))}
+            aria-label={columnLabel(runs, i) + ' 画面分布条件'}
+            onchange={(e) =>
+              view.update({
+                [key + '.' + i]: conditionId(config.choices[i][Number(e.currentTarget.value)].main),
+              })}
           >
             {#each labels as label, n}
               <option value={n}>{label}</option>
@@ -73,7 +83,7 @@
             direction={directions.current}
             {min}
             {max}
-            change={(n) => (selectedCell = n)}
+            change={(n) => view.update({ ['cell.' + key]: String(n) })}
           />
           <h5>第 {Math.floor(position / 5) + 1} 行，第 {(position % 5) + 1} 列</h5>
           <div class="region-details">

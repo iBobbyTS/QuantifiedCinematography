@@ -318,6 +318,71 @@ test('each sparse resolution reading inherits independently and exports its own 
 })
 
 import { historyPair } from '../src/library.ts'
+import { comparisonView, comparisonHref, columnLabel, historyHref } from '../src/compareView.ts'
+test('separate Viltrox A and B samples retain 60 points each and merge per field', () => {
+  const item = items.find((i) => i.id === 'viltrox-evo-35')!
+  const params = new URLSearchParams(historyHref(item).split('?')[1])
+  const { runs, linked, invalid } = comparisonView(params, items, [])
+  assert.ok(linked && !invalid)
+  assert.deepEqual(
+    runs.map((r) => r.batchName),
+    ['样本 A', '样本 B'],
+  )
+  assert.deepEqual(
+    runs.map((r) => r.tests[0].roi?.length),
+    [60, 60],
+  )
+  assert.deepEqual(
+    runs.map((r) => r.tests[0].roi?.[28]),
+    [3247, 1713],
+  )
+  assert.deepEqual(
+    byMetric(item, 'mtf50').map((t) => t.values.mtf50),
+    [2384, 2484, 3206, 3285],
+  )
+  assert.equal(byMetric(item, 'mtf20res')[0].at, 397)
+  assert.equal(byMetric(item, 'mtf20res')[0].values.mtf20res, 4312)
+  assert.ok(columnLabel(runs, 1).endsWith('样本 B'))
+  assert.equal(comparisonHref(params, runs), historyHref(item))
+})
+test('a missing or foreign comparison never substitutes unrelated saved equipment', () => {
+  for (const query of [
+    'items=missing',
+    'items=sony-fx3,sony-fx3',
+    'history=no-such-model',
+    'items=sony-fx3&run0=BV1sJdhBKEmX-2',
+  ]) {
+    const selection = comparisonView(new URLSearchParams(query), items, items.slice(0, 3))
+    assert.ok(selection.invalid)
+    assert.ok(selection.entries.length < 3)
+  }
+})
+test('charts repeated during PB70 and Ray retain both seconds but do not become new tests', () => {
+  for (const [id, copy, source, at, original, n] of [
+    ['aputure-storm-xt52', 'BV1C31LBFEn4', 'BV1ND7bzXEyM', 210, 676, 12],
+    ['godox-mg1200bi', 'BV1C31LBFEn4', 'BV1SZpqeMEez', 218, 898, 5],
+    ['aputure-storm-1200x', 'BV1yz6YBKEZg', 'BV18eznYUEyg', 102, 650, 1],
+  ] as const) {
+    const d = items.find((i) => i.id === id)!
+    const repeated = d.runs.find((r) => r.source.bvid === copy && r.reprint)!
+    assert.equal(repeated.tests.length, n)
+    assert.ok(
+      repeated.tests.every(
+        (t) => t.at === at && t.original?.bvid === source && t.original.at === original,
+      ),
+    )
+    assert.ok(!d.tests.some((t) => t.original))
+  }
+})
+test('Pocket 4P high and medium-high values keep the same chart and setting', () => {
+  const d = items.find((i) => i.id === 'dji-pocket-4p')!
+  assert.equal(byMetric(d, 'drhigh').length, 27)
+  const t = byMetric(d, 'drmedhigh').find((x) => x.label === 'ISO 1600' && x.at === 246)!
+  assert.deepEqual(
+    [t.values.drhigh, t.values.drmedhigh, t.values.snr2, t.values.snr1],
+    [11.2, 13.2, 16.5, 17.4],
+  )
+})
 test('same video samples are distinct and latest values retain the later citation', () => {
   const device = items.find((i) => i.id === 'xiaomi-14-ultra')!
   const pair = historyPair(device)

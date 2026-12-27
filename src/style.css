@@ -1152,6 +1152,22 @@ form label select,
 .report-tools {
   margin-top: 36px;
 }
+.batch-compare {
+  padding: 8px 0;
+  white-space: nowrap;
+}
+.compare-top,
+.compare-grid,
+.compare-switch,
+.crumbs {
+  overflow-wrap: anywhere;
+}
+.crumbs {
+  flex-wrap: wrap;
+}
+.compare-switch button {
+  white-space: normal;
+}
 .report-tools > div {
   gap: 14px;
   font-size: 14px;

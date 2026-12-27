@@ -1,6 +1,6 @@
 <script lang="ts">
   import { xyReadings, rgbSets, series, type XYReading } from '../colour'
-  import { readingSource, condition, title, timestamp, readingURL } from '../library'
+  import { readingSource, condition, timestamp, readingURL } from '../library'
   import { formatValue } from '../metrics'
   import type { Run, Test } from '../schema'
   import Source from './Source.svelte'
@@ -21,11 +21,9 @@
   let ticks = $derived(Array.from({ length: Math.round(10 * extent) + 1 }, (_, i) => i / 10))
   const x = (n: number) => 36 + (300 * n) / extent
   const y = (n: number) => 320 - (300 * n) / extent
+  import { columnLabel } from '../compareView'
   function label(i: number) {
-    return (
-      title(runs[i]) +
-      (runs.filter((r) => r.id === runs[i].id).length > 1 ? ' · 第 ' + (i + 1) + ' 列' : '')
-    )
+    return columnLabel(runs, i)
   }
   function name(p: XYReading) {
     return label(p.index) + ' · ' + p.main.label + ' ' + condition(p.main)

@@ -1,5 +1,6 @@
 <script lang="ts">
   import ArrowUpRight from '@lucide/svelte/icons/arrow-up-right'
+  import { columnLabel } from '../compareView'
   import { rendering, renderingProfiles } from '../colour'
   import { readingSource, condition, title, timestamp } from '../library'
   import { formatValue, metrics } from '../metrics'
@@ -26,7 +27,7 @@
   let comparing = $derived(runs.length > 1)
   let columns = $derived(
     profiles.choices.map((choices, i) => {
-      const key = view ? view.params.get('cri') : selections[i]
+      const key = view ? view.params.get(comparing ? 'cri.' + i : 'cri') : selections[i]
       const row = choices.find((x) => x.key === key) ?? profiles.defaults[i]
       const sources: Test[] = []
       for (const item of Object.values(row?.fields ?? {})) {
@@ -48,7 +49,7 @@
     ),
   )
   function select(i: number, key: string) {
-    if (view) view.update({ cri: key })
+    if (view) view.update({ [comparing ? 'cri.' + i : 'cri']: key })
     else selections[i] = key
   }
 </script>
@@ -63,7 +64,7 @@
     <div class="profile-grid" style:--profiles={columns.length}>
       {#each columns as { choices, row, sources }, i}
         <div class="cri-column">
-          {#if comparing}<strong>{title(runs[i])}</strong>{/if}
+          {#if comparing}<strong>{columnLabel(runs, i)}</strong>{/if}
           {#if row}
             {#if choices.length > 1}
               <select

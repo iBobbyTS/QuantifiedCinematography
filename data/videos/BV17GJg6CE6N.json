@@ -18,7 +18,9 @@
           "values": {
             "snr2": 13.2,
             "snr1": 14.2,
-            "slope": 15.3
+            "slope": 15.3,
+            "drhigh": 8.38,
+            "drmedhigh": 12.1
           },
           "conditions": {
             "镜头": "1×",
@@ -32,7 +34,9 @@
           "values": {
             "snr2": 13.9,
             "snr1": 15,
-            "slope": 16.5
+            "slope": 16.5,
+            "drhigh": 4.61,
+            "drmedhigh": 12.6
           },
           "conditions": {
             "镜头": "1×",
@@ -46,7 +50,9 @@
           "values": {
             "snr2": 15.1,
             "snr1": 16.2,
-            "slope": 17.7
+            "slope": 17.7,
+            "drhigh": 6.84,
+            "drmedhigh": 13.6
           },
           "conditions": {
             "镜头": "1×",
@@ -60,13 +66,17 @@
           "values": {
             "snr2": 16.2,
             "snr1": 17.1,
-            "slope": 18.1
+            "slope": 18.1,
+            "drhigh": 9.64,
+            "drmedhigh": 14.2
           },
           "conditions": {
             "镜头": "1×",
             "模式": "D-Log 2",
             "降噪": "-2"
-          }
+          },
+          "note": "作者认为 ISO 800 很适合作为 D-Log 2 的基准 ISO。",
+          "noteAt": 257
         },
         {
           "at": 246,
@@ -74,13 +84,17 @@
           "values": {
             "snr2": 16.5,
             "snr1": 17.4,
-            "slope": 18.1
+            "slope": 18.1,
+            "drhigh": 11.2,
+            "drmedhigh": 13.2
           },
           "conditions": {
             "镜头": "1×",
             "模式": "D-Log 2",
             "降噪": "-2"
-          }
+          },
+          "note": "作者指出，这是 D-Log 2 动态范围的峰值。",
+          "noteAt": 251
         },
         {
           "at": 246,
@@ -88,7 +102,9 @@
           "values": {
             "snr2": 16,
             "snr1": 17.1,
-            "slope": 17.9
+            "slope": 17.9,
+            "drhigh": 11.2,
+            "drmedhigh": 12.5
           },
           "conditions": {
             "镜头": "1×",
@@ -102,7 +118,9 @@
           "values": {
             "snr2": 16.1,
             "snr1": 17.1,
-            "slope": 18.1
+            "slope": 18.1,
+            "drhigh": 11,
+            "drmedhigh": 14.9
           },
           "conditions": {
             "镜头": "1×",
@@ -116,7 +134,9 @@
           "values": {
             "snr2": 14.2,
             "snr1": 15.2,
-            "slope": 15.9
+            "slope": 15.9,
+            "drhigh": 9.09,
+            "drmedhigh": 13
           },
           "conditions": {
             "镜头": "1×",
@@ -130,7 +150,9 @@
           "values": {
             "snr2": 14.3,
             "snr1": 15.2,
-            "slope": 16.1
+            "slope": 16.1,
+            "drhigh": 8.39,
+            "drmedhigh": 13.1
           },
           "conditions": {
             "镜头": "1×",
@@ -144,7 +166,9 @@
           "values": {
             "snr2": 13.8,
             "snr1": 15,
-            "slope": 15.5
+            "slope": 15.5,
+            "drhigh": 7.25,
+            "drmedhigh": 11.7
           },
           "conditions": {
             "镜头": "1×",
@@ -158,7 +182,9 @@
           "values": {
             "snr2": 13.9,
             "snr1": 14.9,
-            "slope": 15.7
+            "slope": 15.7,
+            "drhigh": 8.22,
+            "drmedhigh": 12
           },
           "conditions": {
             "镜头": "1×",
@@ -172,7 +198,9 @@
           "values": {
             "snr2": 13.4,
             "snr1": 14.4,
-            "slope": 15.5
+            "slope": 15.5,
+            "drhigh": 8.35,
+            "drmedhigh": 11.6
           },
           "conditions": {
             "镜头": "1×",
@@ -186,7 +214,9 @@
           "values": {
             "snr2": 14.3,
             "snr1": 15.3,
-            "slope": 16.3
+            "slope": 16.3,
+            "drhigh": 9.73,
+            "drmedhigh": 13.2
           },
           "conditions": {
             "镜头": "1×",
@@ -200,7 +230,9 @@
           "values": {
             "snr2": 14.2,
             "snr1": 15.4,
-            "slope": 16.5
+            "slope": 16.5,
+            "drhigh": 9.52,
+            "drmedhigh": 13.1
           },
           "conditions": {
             "镜头": "1×",
@@ -214,7 +246,9 @@
           "values": {
             "snr2": 14.1,
             "snr1": 15.1,
-            "slope": 15.3
+            "slope": 15.3,
+            "drhigh": 9.11,
+            "drmedhigh": 12.9
           },
           "conditions": {
             "镜头": "1×",
@@ -228,7 +262,9 @@
           "values": {
             "snr2": 14.4,
             "snr1": 15.4,
-            "slope": 15.9
+            "slope": 15.9,
+            "drhigh": 9.47,
+            "drmedhigh": 13.2
           },
           "conditions": {
             "镜头": "1×",
@@ -242,7 +278,9 @@
           "values": {
             "snr2": 14.3,
             "snr1": 15.2,
-            "slope": 16.1
+            "slope": 16.1,
+            "drhigh": 10.3,
+            "drmedhigh": 13.1
           },
           "conditions": {
             "镜头": "1×",
@@ -256,7 +294,9 @@
           "values": {
             "snr2": 11.3,
             "snr1": 13,
-            "slope": 15.3
+            "slope": 15.3,
+            "drhigh": 8.46,
+            "drmedhigh": 9.77
           },
           "conditions": {
             "镜头": "3×",
@@ -270,7 +310,9 @@
           "values": {
             "snr2": 11.1,
             "snr1": 13,
-            "slope": 15.1
+            "slope": 15.1,
+            "drhigh": 8.01,
+            "drmedhigh": 9.52
           },
           "conditions": {
             "镜头": "3×",
@@ -284,7 +326,9 @@
           "values": {
             "snr2": 10.2,
             "snr1": 12.2,
-            "slope": 14.7
+            "slope": 14.7,
+            "drhigh": 6.76,
+            "drmedhigh": 8.64
           },
           "conditions": {
             "镜头": "3×",
@@ -298,7 +342,9 @@
           "values": {
             "snr2": 9.64,
             "snr1": 11.7,
-            "slope": 14.7
+            "slope": 14.7,
+            "drhigh": 7.23,
+            "drmedhigh": 8.44
           },
           "conditions": {
             "镜头": "3×",
@@ -312,7 +358,9 @@
           "values": {
             "snr2": 9.03,
             "snr1": 10.7,
-            "slope": 15.3
+            "slope": 15.3,
+            "drhigh": 6.96,
+            "drmedhigh": 7.99
           },
           "conditions": {
             "镜头": "3×",
@@ -326,7 +374,9 @@
           "values": {
             "snr2": 13.1,
             "snr1": 14.1,
-            "slope": 15.5
+            "slope": 15.5,
+            "drhigh": 9.62,
+            "drmedhigh": 12
           },
           "conditions": {
             "镜头": "3×",
@@ -340,7 +390,9 @@
           "values": {
             "snr2": 13,
             "snr1": 14,
-            "slope": 15.5
+            "slope": 15.5,
+            "drhigh": 8.97,
+            "drmedhigh": 11.4
           },
           "conditions": {
             "镜头": "3×",
@@ -354,7 +406,9 @@
           "values": {
             "snr2": 12.9,
             "snr1": 13.9,
-            "slope": 14.9
+            "slope": 14.9,
+            "drhigh": 8.69,
+            "drmedhigh": 10.7
           },
           "conditions": {
             "镜头": "3×",
@@ -368,7 +422,9 @@
           "values": {
             "snr2": 12.4,
             "snr1": 13.6,
-            "slope": 15.5
+            "slope": 15.5,
+            "drhigh": 8.37,
+            "drmedhigh": 10.5
           },
           "conditions": {
             "镜头": "3×",
@@ -382,7 +438,9 @@
           "values": {
             "snr2": 11,
             "snr1": 12.6,
-            "slope": 14.9
+            "slope": 14.9,
+            "drhigh": 7.86,
+            "drmedhigh": 9.11
           },
           "conditions": {
             "镜头": "3×",

@@ -31,6 +31,7 @@
 
 ### 大疆 Pocket 4P 动态影像评测：D-Log2 强势登场，17 档是真是假？ · BV17GJg6CE6N
 
+- [08:16](https://www.bilibili.com/video/BV17GJg6CE6N/?t=496)　DJI Pocket 4P　3× D-Log 降噪 0、ISO 3200 的图下方标注 SNR=1 为 13.6 EV，软件图内 Low 为 13.5。按成片 SNR=1 专项标注记录。
 - [08:18](https://www.bilibili.com/video/BV17GJg6CE6N/?t=498)　DJI Pocket 4P　右侧 3× 图下方写 ISO 400，文件名显示 ISO 800。该图读数也与后面的 ISO 800 一致，不作为另一条 ISO 400 记录。
 
 ### ARRI Omnibar 评测：百年大厂+中国制造=版本答案？ · BV1sf5g6CEcY
@@ -42,6 +43,10 @@
 ### 索尼 a7 色彩进化论：从 A7M1 到 A7M5 ，索尼的色彩有多大变化？ · BV1hV9aBGEjZ
 
 - [12:38](https://www.bilibili.com/video/BV1hV9aBGEjZ/?t=758)　待确认　RGB 纯色光光谱文件名以 1200x-RGBACL 开头。蓝光、绿光、红光峰值分别为 452、509、635 nm，绿光色温显示为 6440 K。无法确定具体品牌及型号，未归给相机或灯具。
+
+### 唯卓仕 35/55 EVO 评测：APO 可喜可贺，但在性能之上的是什么？ · BV1sJdhBKEmX
+
+- [06:37](https://www.bilibili.com/video/BV1sJdhBKEmX/?t=397)、[02:47](https://www.bilibili.com/video/BV1sJdhBKEmX/?t=167)　Viltrox AF 35mm F1.8 EVO　换货对照左图 A 的加权 MTF50、60 个测点和主评测的 35 mm F1.8 图一致。右图 B 单列一组，角落加权色差数字较小，暂留空。
 
 ### 松下 S1 II 评测：用户体验一马当先，公版传感器的调教范本 · BV1qmcfzEE88
 
@@ -299,6 +304,7 @@
 
 ### 改版三次！历经争议！全网首套量产版DZOFILM PAVO变形宽银幕镜头评测 · BV1dC4y197iH
 
+- [02:41](https://www.bilibili.com/video/BV1dC4y197iH/?t=161)　DZOFILM PAVO　作者以字幕更正为整套 21 万左右。这是售价，非光学实测数据，保留在字幕中。
 - [06:10](https://www.bilibili.com/video/BV1dC4y197iH/?t=370)、[06:06](https://www.bilibili.com/video/BV1dC4y197iH/?t=366)　DZOFILM PAVO 2× 28mm T2.1　柱状图列 981 LW/PH。同光圈分布图中心下方测点为 891，两处数字不同，按原图分开记录。
 
 ### Vlog相机画质天花板？iPhone15 Pro VS 大疆Pocket3正面对决！ · BV1VM411Z7Wz

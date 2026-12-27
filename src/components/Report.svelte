@@ -3,11 +3,11 @@
   import ChevronRight from '@lucide/svelte/icons/chevron-right'
   import Bookmark from '@lucide/svelte/icons/bookmark'
   import History from '@lucide/svelte/icons/rotate-ccw-clock'
-  import Link2 from '@lucide/svelte/icons/link-horizontal'
-  import Check from '@lucide/svelte/icons/check'
+  import Columns2 from '@lucide/svelte/icons/columns-2'
   import Download from '@lucide/svelte/icons/download'
   import ArrowUpRight from '@lucide/svelte/icons/arrow-up-right'
-  import { onDestroy } from 'svelte'
+  import { historyHref } from '../compareView'
+  import ShareLink from './ShareLink.svelte'
   import { categories, originLabels, type Item } from '../schema'
   import { title, metricIds, runLabel, selectRun, valueCount, sourceURL, csv } from '../library'
   import type { ReportView } from '../reportView'
@@ -34,11 +34,7 @@
     mark: () => void
   } = $props()
   let run = $derived(selectRun(item, runKey))
-  let copied = $state(false),
-    expanded = $state(false),
-    copyError = $state(false)
-  let timeout: ReturnType<typeof setTimeout>
-  onDestroy(() => clearTimeout(timeout))
+  let expanded = $state(false)
   function go(s: string) {
     const target = selectRun(item, s)
     const key = view.params.get('metric')
@@ -53,17 +49,6 @@
   let cover = $derived(
     run.cover !== undefined ? run : (item.runs.find((x) => x.cover !== undefined) ?? run),
   )
-  async function share() {
-    try {
-      await navigator.clipboard.writeText(location.href)
-      copyError = false
-      copied = true
-      clearTimeout(timeout)
-      timeout = setTimeout(() => (copied = false), 2000)
-    } catch {
-      copyError = true
-    }
-  }
 </script>
 
 <div class="crumbs">
@@ -115,23 +100,11 @@
       >
         <Bookmark fill={saved ? 'currentColor' : 'none'} />
       </button>
-      <button
-        type="button"
-        class="icon border"
-        aria-label="复制页面链接"
-        title="复制页面链接"
-        onclick={share}
-      >
-        {#if copied}<Check />{:else}<Link2 />{/if}
-      </button>
-      {#if copied}<small role="status">已复制</small>{/if}
+      <ShareLink href={view.hash} label="复制页面链接" />
+      {#if item.runs.length > 1}
+        <a class="link batch-compare" href={historyHref(item, run)}><Columns2 size={16} />对比批次</a>
+      {/if}
     </div>
-    {#if copyError}{#key view}<input
-          readonly
-          value={location.href}
-          onfocus={(e) => e.currentTarget.select()}
-          aria-label="复制此链接"
-        />{/key}{/if}
   </div>
 </header>
 <div id="results" class="report-tools">

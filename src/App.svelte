@@ -234,7 +234,7 @@
         <Report {item} {runKey} {view} selection={actions} saved={saved.includes(id)} {mark} />
       {/key}
     {:else if page === 'compare'}
-      <Compare {chosen} selection={actions} {items} clear={() => change([])} />
+      <Compare personal={chosen} selection={actions} {items} {view} clear={() => change([])} />
     {:else if page === 'videos'}
       <Videos {videos} {view} />
     {:else if page === 'entry'}
