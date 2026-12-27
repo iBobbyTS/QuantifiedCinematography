@@ -205,6 +205,66 @@
       ],
       "batchName": "开箱实测 · 6K 与 4K N-RAW",
       "category": "camera"
+    },
+    {
+      "id": "nikon-z8",
+      "brand": "Nikon",
+      "model": "Z8",
+      "type": "全画幅无反相机",
+      "measurements": [
+        {
+          "at": 635,
+          "label": "Z8 / Z9",
+          "values": {
+            "snr2": 11.3,
+            "snr1": 13.3,
+            "slope": 14.2
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21"
+          },
+          "note": "作者表示，Z6 III 的动态范围与 Z8、Z9 的整体水平差不多。",
+          "noteAt": 630
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "尼康",
+        "Z 8"
+      ],
+      "reprint": true,
+      "batchName": "Z6 III 片中对照 · Z8 / Z9",
+      "category": "camera"
+    },
+    {
+      "id": "nikon-z9",
+      "brand": "Nikon",
+      "model": "Z9",
+      "type": "全画幅无反相机",
+      "measurements": [
+        {
+          "at": 635,
+          "label": "Z8 / Z9",
+          "values": {
+            "snr2": 11.3,
+            "snr1": 13.3,
+            "slope": 14.2
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21"
+          },
+          "note": "作者表示，Z6 III 的动态范围与 Z8、Z9 的整体水平差不多。",
+          "noteAt": 630
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "尼康",
+        "Z 9"
+      ],
+      "reprint": true,
+      "batchName": "Z6 III 片中对照 · Z8 / Z9",
+      "category": "camera"
     }
   ]
 }

@@ -229,114 +229,6 @@
           }
         },
         {
-          "at": 846,
-          "label": "LOW",
-          "values": {
-            "lux": 28900
-          },
-          "conditions": {
-            "距离": "3 m",
-            "附件": "9°",
-            "模式": "BlackBody"
-          }
-        },
-        {
-          "at": 846,
-          "label": "2500 K",
-          "values": {
-            "lux": 39600
-          },
-          "conditions": {
-            "距离": "3 m",
-            "附件": "9°",
-            "模式": "BlackBody"
-          }
-        },
-        {
-          "at": 846,
-          "label": "3200 K",
-          "values": {
-            "lux": 50300
-          },
-          "conditions": {
-            "距离": "3 m",
-            "附件": "9°",
-            "模式": "BlackBody"
-          }
-        },
-        {
-          "at": 846,
-          "label": "4300 K",
-          "values": {
-            "lux": 54400
-          },
-          "conditions": {
-            "距离": "3 m",
-            "附件": "9°",
-            "模式": "BlackBody"
-          }
-        },
-        {
-          "at": 846,
-          "label": "5600 K",
-          "values": {
-            "lux": 54800
-          },
-          "conditions": {
-            "距离": "3 m",
-            "附件": "9°",
-            "模式": "BlackBody"
-          }
-        },
-        {
-          "at": 846,
-          "label": "6500 K",
-          "values": {
-            "lux": 54000
-          },
-          "conditions": {
-            "距离": "3 m",
-            "附件": "9°",
-            "模式": "BlackBody"
-          }
-        },
-        {
-          "at": 846,
-          "label": "7500 K",
-          "values": {
-            "lux": 52600
-          },
-          "conditions": {
-            "距离": "3 m",
-            "附件": "9°",
-            "模式": "BlackBody"
-          }
-        },
-        {
-          "at": 846,
-          "label": "10000 K",
-          "values": {
-            "lux": 52100
-          },
-          "conditions": {
-            "距离": "3 m",
-            "附件": "9°",
-            "模式": "BlackBody"
-          }
-        },
-        {
-          "at": 846,
-          "label": "20000 K",
-          "values": {
-            "lux": 49000
-          },
-          "conditions": {
-            "距离": "3 m",
-            "附件": "9°",
-            "模式": "BlackBody"
-          }
-        },
-        {
           "at": 222,
           "label": "2500 K",
           "values": {
@@ -672,6 +564,141 @@
         "2x1"
       ],
       "batchName": "NOVA II 横评",
+      "category": "light"
+    },
+    {
+      "id": "aputure-nova-9-2x1",
+      "brand": "Aputure",
+      "model": "NOVA 9° 2×1",
+      "type": "全彩 LED 平板灯",
+      "cover": 799,
+      "measurements": [
+        {
+          "at": 846,
+          "label": "LOW",
+          "values": {
+            "bare": 28900
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 846,
+          "label": "2500 K",
+          "values": {
+            "bare": 39600
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 846,
+          "label": "3200 K",
+          "values": {
+            "bare": 50300
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 846,
+          "label": "4300 K",
+          "values": {
+            "bare": 54400
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 846,
+          "label": "5600 K",
+          "values": {
+            "bare": 54800
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 846,
+          "label": "6500 K",
+          "values": {
+            "bare": 54000
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 846,
+          "label": "7500 K",
+          "values": {
+            "bare": 52600
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 846,
+          "label": "10000 K",
+          "values": {
+            "bare": 52100
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "模式": "BlackBody"
+          }
+        },
+        {
+          "at": 846,
+          "label": "20000 K",
+          "values": {
+            "bare": 49000
+          },
+          "conditions": {
+            "距离": "3 m",
+            "附件": "裸灯",
+            "模式": "BlackBody"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 789,
+          "text": "作者指出，NOVA 9° 是独立产品。"
+        },
+        {
+          "at": 794,
+          "text": "NOVA 9° 将 NOVA II 的 35° 出光角度收拢至 9°，在每组灯珠阵列前设置反光碗。"
+        }
+      ],
+      "aliases": [
+        "爱图仕",
+        "NOVA II 9°",
+        "NOVA 9 2x1",
+        "NOVA 9度"
+      ],
+      "batchName": "NOVA II 同图对照",
       "category": "light"
     },
     {

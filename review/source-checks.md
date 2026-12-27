@@ -15,6 +15,7 @@
 
 ### OPPO Find X10 Pro Max：不需要 Lofic，依然影像旗舰 · BV1yVnm6hEhz
 
+- [03:01](https://www.bilibili.com/video/BV1yVnm6hEhz/?t=181)　OPPO Find X10 Pro Max　1× ISO 3200、6400 两格的 High 数字太小，不能确认全部数位。暂留空。
 - [08:28](https://www.bilibili.com/video/BV1yVnm6hEhz/?t=508)　OPPO Find X10 Pro Max　原片将两列 3× 读出时间都标为 4K 30p，分别为 32.52 和 9.96 ms。帧率对应关系不明确，两项暂不参与对比。
 
 ### 爱图仕 CS32 评测：当 LED 灯具越来越准，下一步，往哪走？ · BV1Pvba66E5G
@@ -23,6 +24,7 @@
 
 ### SONY FX 5 评测：下一个五年的开始 · BV1F4g66VERt
 
+- [17:04](https://www.bilibili.com/video/BV1F4g66VERt/?t=1024)、[17:20](https://www.bilibili.com/video/BV1F4g66VERt/?t=1040)　Sony FX5　5K 16:9 X-OCN LT、降噪关，图下方的斜率法数字是 14.7 EV。图内和后面汇总表均为 14.4 EV，按汇总表记录。
 - [17:06](https://www.bilibili.com/video/BV1F4g66VERt/?t=1026)　Sony FX5　5K 16:9、X-OCN LT 关闭降噪时，单张对照图的 Slope-based DR 为 14.7 档，与后续汇总图的 14.4 档有出入。对比表统一采用汇总图。
 
 ### RED RAPTOR XE 评测：RED 究竟带给了 Nikon 什么？ · BV1CNKD6YEJu
@@ -67,6 +69,7 @@
 
 - [03:46](https://www.bilibili.com/video/BV15EvpBGEVK/?t=226)、[03:42](https://www.bilibili.com/video/BV15EvpBGEVK/?t=222)　Creamsource Vortex8、Godox P1200R Hard　原片偏移图与实测色温图的数值无法相互换算，两图按原值分列。
 - [11:18](https://www.bilibili.com/video/BV15EvpBGEVK/?t=678)　Aputure NOVA II 2×1　光谱图仅标注 NOVA II，未区分 1×1 与 2×1。图示相关色温 5649 K、峰值波长 451 nm、UV-A 辐照度 128.44 mW/m²，未归入具体尺寸的数值对比。
+- [13:10](https://www.bilibili.com/video/BV15EvpBGEVK/?t=790)、[14:06](https://www.bilibili.com/video/BV15EvpBGEVK/?t=846)　Aputure NOVA 9° 2×1　图例写 NOVA II 9°。机身铭牌写 NOVA 9° 2×1，作者说明为独立产品。按铭牌归档。
 - [14:06](https://www.bilibili.com/video/BV15EvpBGEVK/?t=846)、[02:50](https://www.bilibili.com/video/BV15EvpBGEVK/?t=170)　Laysion L8、Creamsource Vortex8　硬光附件对比图中再次列出该灯裸灯照度，和前一张裸灯图的标注有差异。
 
 ### 索尼 A7M5 评测：新世代的开始 · BV1o8qpBDEro
@@ -203,6 +206,10 @@
 ### 松下GH7首发评测：当性能不是问题之后，你会选择M43吗？ · BV1bz421q7NX
 
 - [10:00](https://www.bilibili.com/video/BV1bz421q7NX/?t=600)　Panasonic GH7 · 4.4K 4:3　左侧图注标 50P，右侧软件文件名包含 25P，帧率存疑。
+
+### 尼康Z6 III开箱简评：离完美只差一步！ · BV1SE421N7Kt
+
+- [10:35](https://www.bilibili.com/video/BV1SE421N7Kt/?t=635)　Nikon Z8 / Z9　图中 Z8 与 Z9 共用一组结果，两个型号指向同一条对照柱。图上没有单独标明 Z8 / Z9 的拍摄参数，未据相似读数合并其他批次。
 
 ### 佳能C400首发评测：后来者居上的“完美”摄影机？ · BV1gb421p7kA
 

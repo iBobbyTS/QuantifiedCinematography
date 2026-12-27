@@ -18,7 +18,9 @@
           "values": {
             "snr2": 12.6,
             "snr1": 13.8,
-            "slope": 15.9
+            "slope": 15.9,
+            "drhigh": 10.2,
+            "drmedhigh": 11.6
           },
           "conditions": {
             "基准 ISO": "1250",
@@ -32,7 +34,9 @@
           "values": {
             "snr2": 12.5,
             "snr1": 13.7,
-            "slope": 15.9
+            "slope": 15.9,
+            "drhigh": 10,
+            "drmedhigh": 11.3
           },
           "conditions": {
             "基准 ISO": "1250",
@@ -46,7 +50,9 @@
           "values": {
             "snr2": 11.1,
             "snr1": 12.5,
-            "slope": 15.7
+            "slope": 15.7,
+            "drhigh": 8.05,
+            "drmedhigh": 9.78
           },
           "conditions": {
             "基准 ISO": "1250",

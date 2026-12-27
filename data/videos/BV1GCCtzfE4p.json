@@ -422,6 +422,45 @@
       "batchName": "D-Log 2 片中引用",
       "reprint": true,
       "category": "camera"
+    },
+    {
+      "id": "red-v-raptor-x",
+      "brand": "RED",
+      "model": "V-RAPTOR [X]",
+      "type": "数字电影机",
+      "measurements": [
+        {
+          "at": 1506,
+          "label": "8K R3D HQ",
+          "values": {
+            "snr2": 16.7,
+            "snr1": 18.1,
+            "slope": 19.9,
+            "drhigh": 8.4,
+            "drmedhigh": 12.7
+          },
+          "conditions": {
+            "标板": "DSC Labs Xyla 21",
+            "帧率": "25p",
+            "基准 ISO": "800",
+            "高光扩展": "开"
+          },
+          "original": {
+            "bvid": "BV1Bp4y1m7wy",
+            "at": 295
+          }
+        }
+      ],
+      "notes": [],
+      "aliases": [
+        "RED Raptor X",
+        "V-RAPTOR-X",
+        "猛禽"
+      ],
+      "measuredOn": "2024-01-28",
+      "batchName": "D-Log 2 片中引用",
+      "reprint": true,
+      "category": "camera"
     }
   ]
 }

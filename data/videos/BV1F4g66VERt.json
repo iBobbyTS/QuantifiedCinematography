@@ -455,6 +455,71 @@
           "kind": "subtitle",
           "note": "作者认为开启 DCG 时，在 −5 至 −6 EV 下仍能保证很高的暗部纯净度。",
           "noteAt": 1191
+        },
+        {
+          "at": 957,
+          "label": "全画幅 5K 3:2 Open Gate · X-OCN LT",
+          "values": {
+            "drhigh": 8.94,
+            "drmedhigh": 10.6
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "关",
+            "降噪": "关"
+          }
+        },
+        {
+          "at": 957,
+          "label": "全画幅 5K 3:2 Open Gate · X-OCN LT",
+          "values": {
+            "drhigh": 9.48,
+            "drmedhigh": 12.9
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "开",
+            "降噪": "关"
+          }
+        },
+        {
+          "at": 997,
+          "label": "全画幅 5K 16:9 · X-OCN LT",
+          "values": {
+            "drhigh": 9.52,
+            "drmedhigh": 12.9
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "开",
+            "降噪": "关"
+          }
+        },
+        {
+          "at": 1024,
+          "label": "全画幅 5K 16:9 · X-OCN LT",
+          "values": {
+            "drhigh": 8.86,
+            "drmedhigh": 10.5
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "关",
+            "降噪": "关"
+          }
+        },
+        {
+          "at": 1024,
+          "label": "全画幅 5K 16:9 · 4K XAVC S-I",
+          "values": {
+            "drhigh": 9.24,
+            "drmedhigh": 10.9
+          },
+          "conditions": {
+            "基准 ISO": "800",
+            "DCG": "关",
+            "降噪": "关"
+          }
         }
       ],
       "notes": [

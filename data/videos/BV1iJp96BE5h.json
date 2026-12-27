@@ -18,7 +18,9 @@
           "values": {
             "snr2": 13.1,
             "snr1": 13.9,
-            "slope": 14
+            "slope": 14,
+            "drhigh": 10.9,
+            "drmedhigh": 12.3
           },
           "conditions": {
             "模式": "UltraRAW",
@@ -31,7 +33,9 @@
           "values": {
             "snr2": 13.3,
             "snr1": 14.1,
-            "slope": 14.7
+            "slope": 14.7,
+            "drhigh": 11.1,
+            "drmedhigh": 12.5
           },
           "conditions": {
             "模式": "UltraRAW",
@@ -44,7 +48,9 @@
           "values": {
             "snr2": 13.7,
             "snr1": 14.4,
-            "slope": 15.9
+            "slope": 15.9,
+            "drhigh": 11.6,
+            "drmedhigh": 12.6
           },
           "conditions": {
             "模式": "UltraRAW",
@@ -57,7 +63,9 @@
           "values": {
             "snr2": 14,
             "snr1": 14.5,
-            "slope": 15.3
+            "slope": 15.3,
+            "drhigh": 10.8,
+            "drmedhigh": 12.6
           },
           "conditions": {
             "模式": "UltraRAW",
@@ -70,7 +78,9 @@
           "values": {
             "snr2": 13.6,
             "snr1": 14.5,
-            "slope": 17.5
+            "slope": 17.5,
+            "drhigh": 10.7,
+            "drmedhigh": 12.4
           },
           "conditions": {
             "模式": "UltraRAW",
@@ -83,7 +93,9 @@
           "values": {
             "snr2": 12,
             "snr1": 13.6,
-            "slope": 15.1
+            "slope": 15.1,
+            "drhigh": 10.9,
+            "drmedhigh": 11.3
           },
           "conditions": {
             "ISO": "自动",

@@ -18,7 +18,9 @@
           "values": {
             "snr2": 13,
             "snr1": 15.9,
-            "slope": 15.9
+            "slope": 15.9,
+            "drmedhigh": 11.4,
+            "drhigh": 8.23
           },
           "conditions": {
             "摄像头": "1×",
@@ -34,7 +36,9 @@
           "values": {
             "snr2": 14.9,
             "snr1": 15.7,
-            "slope": 16.3
+            "slope": 16.3,
+            "drmedhigh": 13.9,
+            "drhigh": 11.4
           },
           "conditions": {
             "摄像头": "1×",
@@ -50,7 +54,9 @@
           "values": {
             "snr2": 13.4,
             "snr1": 15.1,
-            "slope": 15.1
+            "slope": 15.1,
+            "drmedhigh": 12.1,
+            "drhigh": 8.6
           },
           "conditions": {
             "摄像头": "1×",
@@ -66,7 +72,9 @@
           "values": {
             "snr2": 13.1,
             "snr1": 15.5,
-            "slope": 15.5
+            "slope": 15.5,
+            "drmedhigh": 11.8,
+            "drhigh": 8.65
           },
           "conditions": {
             "摄像头": "1×",
@@ -82,7 +90,9 @@
           "values": {
             "snr2": 13.1,
             "snr1": 15.9,
-            "slope": 15.9
+            "slope": 15.9,
+            "drmedhigh": 11.7,
+            "drhigh": 8.14
           },
           "conditions": {
             "摄像头": "1×",
@@ -98,7 +108,9 @@
           "values": {
             "snr2": 13.6,
             "snr1": 15.5,
-            "slope": 15.5
+            "slope": 15.5,
+            "drmedhigh": 11.3,
+            "drhigh": 8.02
           },
           "conditions": {
             "摄像头": "1×",
@@ -114,7 +126,8 @@
           "values": {
             "snr2": 14.5,
             "snr1": 15.3,
-            "slope": 15.5
+            "slope": 15.5,
+            "drmedhigh": 13
           },
           "conditions": {
             "摄像头": "1×",
@@ -130,7 +143,8 @@
           "values": {
             "snr2": 13.9,
             "snr1": 14.8,
-            "slope": 15.1
+            "slope": 15.1,
+            "drmedhigh": 12.8
           },
           "conditions": {
             "摄像头": "1×",
@@ -146,7 +160,9 @@
           "values": {
             "snr2": 15.4,
             "snr1": 16,
-            "slope": 16.1
+            "slope": 16.1,
+            "drhigh": 8.55,
+            "drmedhigh": 14.7
           },
           "conditions": {
             "摄像头": "3×",
@@ -162,7 +178,9 @@
           "values": {
             "snr2": 13.2,
             "snr1": 14.3,
-            "slope": 14.4
+            "slope": 14.4,
+            "drhigh": 7.03,
+            "drmedhigh": 8.94
           },
           "conditions": {
             "摄像头": "3×",
@@ -178,7 +196,9 @@
           "values": {
             "snr2": 15.6,
             "snr1": 15.7,
-            "slope": 15.7
+            "slope": 15.7,
+            "drhigh": 12.3,
+            "drmedhigh": 14.7
           },
           "conditions": {
             "摄像头": "0.5×",
@@ -194,7 +214,9 @@
           "values": {
             "snr2": 13.7,
             "snr1": 14.2,
-            "slope": 14.4
+            "slope": 14.4,
+            "drhigh": 8.59,
+            "drmedhigh": 12.5
           },
           "conditions": {
             "摄像头": "0.5×",
