@@ -552,7 +552,9 @@
           "values": {
             "mtf50": 1389,
             "mtf20res": 2749,
-            "caarea": 0.0525
+            "caarea": 0.0525,
+            "asymx": -1.4,
+            "asymy": -20.1
           },
           "conditions": {
             "标板": "ISO 12233:2017 eSFR",
@@ -660,7 +662,9 @@
           "values": {
             "mtf50": 1835,
             "mtf20res": 3318,
-            "caarea": 0.0716
+            "caarea": 0.0716,
+            "asymx": 1,
+            "asymy": -22.8
           },
           "conditions": {
             "标板": "ISO 12233:2017 eSFR",
@@ -768,7 +772,9 @@
           "values": {
             "mtf50": 2079,
             "mtf20res": 3798,
-            "caarea": 0.0812
+            "caarea": 0.0812,
+            "asymx": 4.9,
+            "asymy": -24.6
           },
           "conditions": {
             "标板": "ISO 12233:2017 eSFR",
@@ -876,7 +882,9 @@
           "values": {
             "mtf50": 2122,
             "mtf20res": 3812,
-            "caarea": 0.0843
+            "caarea": 0.0843,
+            "asymx": 4.1,
+            "asymy": -18.5
           },
           "conditions": {
             "标板": "ISO 12233:2017 eSFR",
@@ -984,7 +992,9 @@
           "values": {
             "mtf50": 2014,
             "mtf20res": 3719,
-            "caarea": 0.0851
+            "caarea": 0.0851,
+            "asymx": 0.4,
+            "asymy": -10.9
           },
           "conditions": {
             "标板": "ISO 12233:2017 eSFR",
@@ -1092,7 +1102,9 @@
           "values": {
             "mtf50": 1911,
             "mtf20res": 3531,
-            "caarea": 0.0847
+            "caarea": 0.0847,
+            "asymx": -1.1,
+            "asymy": -6.4
           },
           "conditions": {
             "标板": "ISO 12233:2017 eSFR",
@@ -1200,7 +1212,9 @@
           "values": {
             "mtf50": 1648,
             "mtf20res": 3062,
-            "caarea": 0.0842
+            "caarea": 0.0842,
+            "asymx": -1.2,
+            "asymy": -3.7
           },
           "conditions": {
             "标板": "ISO 12233:2017 eSFR",

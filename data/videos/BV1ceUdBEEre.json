@@ -333,7 +333,9 @@
           "values": {
             "mtf50": 1601,
             "mtf20res": 2177,
-            "caarea": 0.0055
+            "caarea": 0.0055,
+            "asymx": -0.8,
+            "asymy": -0.1
           },
           "conditions": {
             "帧率": "25p",
@@ -409,7 +411,9 @@
           "values": {
             "mtf50": 776.7,
             "mtf20res": 1175,
-            "caarea": 0.0057
+            "caarea": 0.0057,
+            "asymx": -0.2,
+            "asymy": -0.6
           },
           "conditions": {
             "帧率": "25p",

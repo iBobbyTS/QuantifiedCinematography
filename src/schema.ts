@@ -98,6 +98,8 @@ export const videoSchema = z
     for (const d of v.devices) {
       if (ids.has(d.id + ':' + d.batch)) error('Duplicate device in video: ' + d.id)
       ids.add(d.id + ':' + d.batch)
+      if (Boolean(d.summary) !== Boolean(d.summaryAt))
+        error(d.model + ' 的作者说明和对应的原片秒数必须同时填写')
       for (const t of [
         d.cover,
         ...(d.summaryAt ?? []),

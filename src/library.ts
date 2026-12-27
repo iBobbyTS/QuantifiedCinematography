@@ -28,12 +28,14 @@ export function readingURL(test: Test) {
 }
 // A group time links to a comment only when every displayed measurement
 // at that second comes from the same pin. A mixed group keeps its frame link.
-export function pinAt(input: Measurement[] | Video, at: number) {
+type AuthorNote = Device['notes'][number]
+export function pinAt(input: (Measurement | AuthorNote)[] | Video, at: number) {
   const rows = Array.isArray(input) ? input : input.devices.flatMap((d) => d.measurements)
   let reply: string | undefined
   for (const row of rows) {
     if (row.at !== at) continue
-    if (row.kind !== 'pinned' || !row.rpid || (reply && reply !== row.rpid)) return undefined
+    const origin = 'kind' in row ? row.kind : row.origin
+    if (origin !== 'pinned' || !row.rpid || (reply && reply !== row.rpid)) return undefined
     reply = row.rpid
   }
   return reply
@@ -110,7 +112,10 @@ export function searchVideo(v: Video, q: string) {
     v.bvid,
     v.title,
     v.collaboration ? '联合投稿 ' + v.collaboration.uploader : '',
-    ...v.devices.flatMap((d) => keywords(d, d.measurements)),
+    ...v.devices.flatMap((d) => [
+      ...keywords(d, d.measurements),
+      ...authorNotes(d).flatMap(({ note }) => [note.text, originLabels[note.origin ?? 'video']]),
+    ]),
   ])
 }
 export function still(r: Run) {
@@ -537,6 +542,50 @@ export function sourceClips(video: Video) {
   }
   return [...index].sort(([a], [b]) => a - b).map(([at, entries]) => ({ at, entries }))
 }
+// The explanation can be in another part of the episode, or in a pinned
+// reply. Its text and link must stay separate from the measurement itself.
+function authorNotes(device: Device) {
+  const list: { note: AuthorNote; row?: Measurement }[] = device.notes.map((note) => ({ note }))
+  if (device.summary)
+    for (const at of device.summaryAt ?? []) list.push({ note: { at, text: device.summary } })
+  for (const row of device.measurements) {
+    if (!row.note) continue
+    list.push({
+      note: {
+        at: row.noteAt ?? row.at,
+        text: row.note,
+        origin: row.noteOrigin,
+        rpid: row.noteOrigin === 'pinned' ? row.rpid : undefined,
+      },
+      row,
+    })
+  }
+  return list
+}
+export function sourceNotes(video: Video) {
+  const index = new Map<
+    number,
+    { device: Device; row?: Measurement; note: AuthorNote; words: string }[]
+  >()
+  for (const device of video.devices) {
+    for (const { note, row } of authorNotes(device)) {
+      const { at } = note
+      const words = [
+        ...keywords(device, row ? [row] : []),
+        note.text,
+        originLabels[note.origin ?? 'video'],
+        timestamp(at),
+        at + 's',
+        at + '秒',
+      ]
+        .map(clipTerm)
+        .join(' ')
+      if (!index.has(at)) index.set(at, [])
+      index.get(at)!.push({ device, row, note, words })
+    }
+  }
+  return [...index].sort(([a], [b]) => a - b).map(([at, entries]) => ({ at, entries }))
+}
 function clipTerm(text: string) {
   // Preserve decimal points, times and exposure signs. Model names still
   // accept full-width forms, mixed case, spacing and the multiplication sign.
@@ -547,7 +596,10 @@ function clipTerm(text: string) {
     .replace(/[–—−]/g, '-')
     .replace(/[\s·_]/g, '')
 }
-export function filterClips(clips: ReturnType<typeof sourceClips>, query: string) {
+export function filterClips<T extends { words: string }>(
+  clips: { at: number; entries: T[] }[],
+  query: string,
+) {
   const terms = query.trim().split(/\s+/).map(clipTerm).filter(Boolean)
   if (!terms.length) return clips
   return clips

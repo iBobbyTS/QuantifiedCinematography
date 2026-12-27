@@ -18,7 +18,8 @@
 
 - 分开同系列的焦距、样本、倍率、机身、测试距离、焦点、画幅、F 值与 T 值。变焦镜头各焦段独立，标明矫正开关。核对横纵方向、中心与边缘、加权与单点、像高与线对及图中单位。
 - `mtf50` 为加权 MTF50（LW/PH），`center`、`edge` 与 `local50` 分别为中心、边缘、局部读数。`mtf10`、`mtf30` 等为对应频率下的 MTF，不能错填成分辨率。另有 `smia`、`caarea` 等，保留标明的符号与单位。没有明确读数的呼吸、眩光与焦外示例不估值。
-- [NiSi T1 Prime 50mm · 10:24](https://www.bilibili.com/video/BV1rDaw6ZEt6/?t=624) 在 Sony ILCE-1M2、50 mm、T1 的加权 `mtf50 = 1274`。不要填到单一画面位置。对应 `data/videos/BV1rDaw6ZEt6.json`。
+- 检查标板图底部的 MTF asymmetry x,y 两项。左右为 `asymx`，上下为 `asymy`，按图中百分数抄录，保留负号与小数位。不能用分布图推算这两个数。显示 NaN、提示测点不足或字被裁掉时留空。异常读数应核实邻帧、小数点、单位和作者勘误，疑点只写入独立核对记录。
+- [NiSi T1 Prime 50mm · 10:24](https://www.bilibili.com/video/BV1rDaw6ZEt6/?t=624) 在 Sony ILCE-1M2、50 mm、T1 的加权 `mtf50 = 1274`。不要填到单一画面位置。原图左下角的不对称度分别为 `asymx = -11.3`、`asymy = -2.2`。对应 `data/videos/BV1rDaw6ZEt6.json`。
 
 ## 灯光 · light
 

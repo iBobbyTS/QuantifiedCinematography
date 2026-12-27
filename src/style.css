@@ -1552,6 +1552,22 @@ td:hover {
   margin-block: 14px 8px;
   font-size: 12px;
   color: var(--muted);
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.clip-count button {
+  font: inherit;
+}
+.clip-related {
+  display: inline-flex;
+  gap: 4px;
+  margin-top: 7px;
+  align-items: center;
+  font-size: 12px;
+  color: var(--accent);
 }
 .clip-list {
   max-height: min(42dvh, 510px);

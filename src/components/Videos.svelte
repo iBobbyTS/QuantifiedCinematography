@@ -6,7 +6,16 @@
   import { type Video, type Category, categories } from '../schema'
   import type { ReportView } from '../reportView'
   import ClipIndex from './ClipIndex.svelte'
-  import { indexCSV, searchVideo, pinAt, sourceTimes, timestamp } from '../library'
+  import {
+    indexCSV,
+    searchVideo,
+    pinAt,
+    sourceTimes,
+    timestamp,
+    filterClips,
+    sourceClips,
+    sourceNotes,
+  } from '../library'
   import { download } from './shared'
   import Collaboration from './Collaboration.svelte'
   import CategoryTabs from './CategoryTabs.svelte'
@@ -28,6 +37,17 @@
         searchVideo(v, q),
     ),
   )
+  function openIndex(v: Video) {
+    const query = q.trim()
+    const focusNote = Boolean(
+      query && !filterClips(sourceClips(v), query).length && filterClips(sourceNotes(v), query).length,
+    )
+    view.update({
+      clips: v.bvid,
+      find: focusNote ? query : undefined,
+      track: focusNote ? 'notes' : undefined,
+    })
+  }
 </script>
 
 {#snippet links(v: Video, ref: boolean)}
@@ -48,7 +68,11 @@
 </div>
 <div class="toolbar source-filters">
   <CategoryTabs {category} setCategory={(c) => view.update({ category: c })} />
-  <SearchField value={q} set={(v) => view.update({ q: v })} placeholder="标题、型号、条件或 BV 号" />
+  <SearchField
+    value={q}
+    set={(v) => view.update({ q: v })}
+    placeholder="标题、型号、条件、说明或 BV 号"
+  />
 </div>
 <div class="between">
   <div class="index-actions">
@@ -88,7 +112,7 @@
           class="link open-clips"
           aria-haspopup="dialog"
           aria-label={'片段目录 · ' + v.title}
-          onclick={() => view.update({ clips: v.bvid, find: undefined })}
+          onclick={() => openIndex(v)}
         >
           <ListVideo size={16} />片段目录 · {times.length}
         </button>

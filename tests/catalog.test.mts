@@ -28,6 +28,49 @@ const all = combine(
     .map((p) => JSON.parse(readFileSync(root + p, 'utf8'))),
 )
 const items = catalog(all)
+test('eSFR footer readings preserve signs, separate samples, and share the correct aperture frame', () => {
+  const select = (id: string, metric: string) =>
+    byMetric(
+      items.find((r) => r.id === id)!,
+      metric,
+    )
+  const t = select('nisi-t1-prime-50', 'asymx')
+  assert.deepEqual(
+    t.map((r) => [r.label, r.at, r.values.asymx, r.values.asymy]),
+    [
+      ['T1', 624, -11.3, -2.2],
+      ['T1.4', 629, -11.5, -5.9],
+      ['T2', 634, -9, -8.1],
+      ['T2.8', 639, -11.5, -3.8],
+      ['T4', 644, -11.1, -1.3],
+      ['T5.6', 649, -10.6, 0.7],
+    ],
+  )
+  assert.equal(
+    select('dallmeyer-septac-silver', 'asymy').find((r) => r.label === 'F4')!.values.asymy,
+    6540.4,
+  )
+  assert.deepEqual(
+    select('canon-r6-iii', 'asymx').map((t) => [t.at, t.values.mtf50, t.values.asymx, t.values.asymy]),
+    [
+      [1034, 1601, -0.8, -0.1],
+      [1034, 776.7, -0.2, -0.6],
+    ],
+  )
+  const a = items.find((i) => i.id === 'viltrox-evo-35')!
+  assert.deepEqual(
+    a.runs.flatMap((r) =>
+      byMetric(r, 'asymx')
+        .filter((t) => t.label === 'F1.8')
+        .map((t) => [t.at, t.values.asymx]),
+    ),
+    [
+      [167, -2.1],
+      [397, -8.7],
+    ],
+  )
+  assert.equal(select('atlas-mercury-36', 'asymx').length, 0)
+})
 test('short inserts retain lens distortion, resolution maps and the unexpanded EI reading', () => {
   function read(id: string, key: string, second: number) {
     return selectRun(
@@ -232,6 +275,7 @@ const fixture = (
         category: 'camera',
         type: 'Camera',
         summary: 'example',
+        summaryAt: [at],
         batch,
         measurements: [{ at, label: '4K', conditions, values }],
       },
@@ -543,7 +587,57 @@ test('review-only notes stay out of the catalog and exports, and author notes re
   assert.throws(() => validate(invalid))
 })
 
-import { indexCSV, sourceTimes, sourceClips, filterClips } from '../src/library.ts'
+import { indexCSV, sourceTimes, sourceClips, sourceNotes, filterClips } from '../src/library.ts'
+
+test('episode annotations retain every sourced device and reading note on its own timeline', () => {
+  for (const v of all) {
+    const index = sourceNotes(v)
+    const entries = index.flatMap(({ at, entries }) => entries.map((e) => ({ at, ...e })))
+    const expected = v.devices.reduce(
+      (n, d) =>
+        n + d.notes.length + (d.summaryAt?.length ?? 0) + d.measurements.filter((r) => r.note).length,
+      0,
+    )
+    assert.equal(entries.length, expected, v.bvid)
+    for (const { at, note, row } of entries) {
+      assert.equal(at, note.at)
+      assert.equal(note.origin === 'pinned', Boolean(note.rpid))
+      if (row) {
+        assert.equal(note.text, row.note)
+        assert.equal(at, row.noteAt ?? row.at)
+      }
+      assert.equal(pinAt([note], at), note.rpid)
+      assert.doesNotThrow(() => sourceURL(v, at, note.rpid))
+    }
+  }
+  const v = all.find((v) => v.bvid === 'BV1UcUCz3EMc')!
+  const [group] = filterClips(sourceNotes(v), 'fp2 高光 六档 06:09')
+  assert.equal(group.at, 369)
+  assert.equal(group.entries[0].row?.at, 372)
+  assert.deepEqual(filterClips(sourceNotes(v), '六档 06:12'), [])
+  const s5 = all.find((v) => v.bvid === 'BV1TT411m7uE')!
+  assert.ok(searchVideo(s5, '更可能采用像素合并'))
+  const [pinned] = filterClips(sourceNotes(s5), '1080p 置顶 更可能 418秒')
+  assert.equal(pinned.at, 418)
+  assert.equal(
+    pinAt(
+      pinned.entries.map((e) => e.note),
+      418,
+    ),
+    '147089486496',
+  )
+})
+
+test('author summaries must travel with one or more seconds, including local imports', () => {
+  const v = fixture('note', '2026-02-01', { snr1: 12 }, 0)
+  const d = v.devices[0]
+  for (const missing of [{ summary: undefined }, { summaryAt: undefined }])
+    assert.throws(() => validate({ ...v, devices: [{ ...d, ...missing }] }), /作者说明/)
+  assert.deepEqual(
+    sourceNotes(validate({ ...v, devices: [{ ...d, summaryAt: [27, 0] }] })).map((s) => s.at),
+    [0, 27],
+  )
+})
 
 test('clip index retains all Bilibili timecodes and rows, including multiple devices on one frame', () => {
   for (const video of all) {

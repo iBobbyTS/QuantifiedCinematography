@@ -35,9 +35,6 @@ const files = readdirSync(new URL('../data/videos', import.meta.url))
 const videos = combine(files.map((f) => read('videos/' + f)))
 for (const v of videos) {
   if (v.excluded || !v.devices.length) throw Error('待核对的片目应放在 review/ 目录 ' + v.bvid)
-  for (const device of v.devices) {
-    if (device.summary && !device.summaryAt?.length) throw Error('作者说明须定位到具体秒数 ' + device.id)
-  }
 }
 const items = catalog(videos)
 if (!items.length) throw Error('器材库为空')

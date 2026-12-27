@@ -18,7 +18,9 @@
           "values": {
             "mtf50": 2384,
             "mtf10": 0.9172,
-            "mtf30": 0.628
+            "mtf30": 0.628,
+            "asymx": -2.1,
+            "asymy": -3.1
           },
           "conditions": {
             "机身": "Sony α7R V",
@@ -109,7 +111,9 @@
           "values": {
             "mtf50": 2484,
             "mtf10": 0.9201,
-            "mtf30": 0.6419
+            "mtf30": 0.6419,
+            "asymx": -1.7,
+            "asymy": -3.3
           },
           "conditions": {
             "机身": "Sony α7R V",
@@ -200,7 +204,9 @@
           "values": {
             "mtf50": 3206,
             "mtf10": 0.9436,
-            "mtf30": 0.7506
+            "mtf30": 0.7506,
+            "asymx": -2.2,
+            "asymy": -9
           },
           "conditions": {
             "机身": "Sony α7R V",
@@ -291,7 +297,9 @@
           "values": {
             "mtf50": 3285,
             "mtf10": 0.9404,
-            "mtf30": 0.7607
+            "mtf30": 0.7607,
+            "asymx": -0.5,
+            "asymy": -6.3
           },
           "conditions": {
             "机身": "Sony α7R V",
@@ -408,7 +416,9 @@
           "values": {
             "mtf50": 2387,
             "mtf10": 0.934,
-            "mtf30": 0.6959
+            "mtf30": 0.6959,
+            "asymx": -9.2,
+            "asymy": 50.1
           },
           "conditions": {
             "机身": "Sony α7R V",
@@ -499,7 +509,9 @@
           "values": {
             "mtf50": 2468,
             "mtf10": 0.9383,
-            "mtf30": 0.7054
+            "mtf30": 0.7054,
+            "asymx": -7.3,
+            "asymy": 46.5
           },
           "conditions": {
             "机身": "Sony α7R V",
@@ -590,7 +602,9 @@
           "values": {
             "mtf50": 2764,
             "mtf10": 0.946,
-            "mtf30": 0.7493
+            "mtf30": 0.7493,
+            "asymx": 2.2,
+            "asymy": -26.8
           },
           "conditions": {
             "机身": "Sony α7R V",
@@ -681,7 +695,9 @@
           "values": {
             "mtf50": 2912,
             "mtf10": 0.9454,
-            "mtf30": 0.7691
+            "mtf30": 0.7691,
+            "asymx": 6.2,
+            "asymy": -15.6
           },
           "conditions": {
             "机身": "Sony α7R V",
@@ -785,7 +801,9 @@
           "label": "F1.8",
           "values": {
             "mtf50": 2012,
-            "mtf20res": 4312
+            "mtf20res": 4312,
+            "asymx": -8.7,
+            "asymy": -12.5
           },
           "conditions": {
             "机身": "Sony α7R V",

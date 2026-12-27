@@ -102,7 +102,9 @@
           "values": {
             "mtf50": 1672,
             "mtf20res": 2186,
-            "caarea": 0.0251
+            "caarea": 0.0251,
+            "asymx": -0.2,
+            "asymy": -1.6
           },
           "conditions": {
             "机身": "ARRI ALEXA Mini LF",
@@ -353,7 +355,9 @@
           "values": {
             "mtf50": 1679,
             "mtf20res": 2183,
-            "caarea": 0.0133
+            "caarea": 0.0133,
+            "asymx": 2.3,
+            "asymy": -3.3
           },
           "conditions": {
             "机身": "ARRI ALEXA Mini LF",
@@ -636,7 +640,9 @@
           "values": {
             "mtf50": 1644,
             "mtf20res": 2158,
-            "caarea": 0.0229
+            "caarea": 0.0229,
+            "asymx": -2.2,
+            "asymy": -4.6
           },
           "conditions": {
             "机身": "ARRI ALEXA Mini LF",
@@ -903,7 +909,9 @@
           "values": {
             "mtf50": 1671,
             "mtf20res": 2177,
-            "caarea": 0.0239
+            "caarea": 0.0239,
+            "asymx": -1.3,
+            "asymy": -0.6
           },
           "conditions": {
             "机身": "ARRI ALEXA Mini LF",
@@ -1154,7 +1162,9 @@
           "values": {
             "mtf50": 1710,
             "mtf20res": 2201,
-            "caarea": 0.0223
+            "caarea": 0.0223,
+            "asymx": -1.4,
+            "asymy": -1.5
           },
           "conditions": {
             "机身": "ARRI ALEXA Mini LF",
@@ -1405,7 +1415,9 @@
           "values": {
             "mtf50": 1640,
             "mtf20res": 2150,
-            "caarea": 0.0192
+            "caarea": 0.0192,
+            "asymx": -0.1,
+            "asymy": -3.1
           },
           "conditions": {
             "机身": "ARRI ALEXA Mini LF",
@@ -1604,7 +1616,9 @@
           "values": {
             "mtf50": 1417,
             "mtf20res": 1950,
-            "caarea": 0.0161
+            "caarea": 0.0161,
+            "asymx": 6.7,
+            "asymy": -1.8
           },
           "conditions": {
             "机身": "ARRI ALEXA Mini LF",

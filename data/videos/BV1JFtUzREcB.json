@@ -19,7 +19,9 @@
             "extreme": 1175,
             "mtf50": 659.3,
             "mtf20res": 1622,
-            "caarea": 0.0408
+            "caarea": 0.0408,
+            "asymx": -6,
+            "asymy": -48.6
           },
           "conditions": {
             "机身": "Leica M10-R",
@@ -128,7 +130,9 @@
             "extreme": 2289,
             "mtf50": 1085,
             "mtf20res": 2005,
-            "caarea": 0.0394
+            "caarea": 0.0394,
+            "asymx": -45.7,
+            "asymy": 30.6
           },
           "conditions": {
             "机身": "Leica M10-R",
@@ -237,7 +241,9 @@
             "extreme": 2551,
             "mtf50": 1469,
             "mtf20res": 2619,
-            "caarea": 0.0336
+            "caarea": 0.0336,
+            "asymx": -54.8,
+            "asymy": 44.2
           },
           "conditions": {
             "机身": "Leica M10-R",
@@ -346,7 +352,9 @@
             "extreme": 3029,
             "mtf50": 1633,
             "mtf20res": 2798,
-            "caarea": 0.0308
+            "caarea": 0.0308,
+            "asymx": -36.8,
+            "asymy": 6540.4
           },
           "conditions": {
             "机身": "Leica M10-R",
@@ -455,7 +463,9 @@
             "extreme": 2870,
             "mtf50": 1588,
             "mtf20res": 2707,
-            "caarea": 0.0284
+            "caarea": 0.0284,
+            "asymx": -14.4,
+            "asymy": -139.2
           },
           "conditions": {
             "机身": "Leica M10-R",
@@ -564,7 +574,9 @@
             "extreme": 2635,
             "mtf50": 1771,
             "mtf20res": 3143,
-            "caarea": 0.0268
+            "caarea": 0.0268,
+            "asymx": -8.1,
+            "asymy": -44.2
           },
           "conditions": {
             "机身": "Leica M10-R",
@@ -673,7 +685,9 @@
             "extreme": 2206,
             "mtf50": 1813,
             "mtf20res": 3357,
-            "caarea": 0.0255
+            "caarea": 0.0255,
+            "asymx": -3.5,
+            "asymy": -9.7
           },
           "conditions": {
             "机身": "Leica M10-R",
@@ -804,7 +818,9 @@
             "extreme": 1120,
             "mtf50": 559.5,
             "mtf20res": 1431,
-            "caarea": 0.0225
+            "caarea": 0.0225,
+            "asymx": -4.4,
+            "asymy": 57.1
           },
           "conditions": {
             "机身": "Leica M10-R",
@@ -913,7 +929,9 @@
             "extreme": 1921,
             "mtf50": 816.5,
             "mtf20res": 1640,
-            "caarea": 0.0235
+            "caarea": 0.0235,
+            "asymx": -16.6,
+            "asymy": -62.4
           },
           "conditions": {
             "机身": "Leica M10-R",
@@ -1022,7 +1040,9 @@
             "extreme": 2293,
             "mtf50": 1105,
             "mtf20res": 2064,
-            "caarea": 0.03
+            "caarea": 0.03,
+            "asymx": 125,
+            "asymy": -32.8
           },
           "conditions": {
             "机身": "Leica M10-R",
@@ -1131,7 +1151,9 @@
             "extreme": 2502,
             "mtf50": 1329,
             "mtf20res": 2345,
-            "caarea": 0.0407
+            "caarea": 0.0407,
+            "asymx": -54.8,
+            "asymy": -202.7
           },
           "conditions": {
             "机身": "Leica M10-R",
@@ -1240,7 +1262,9 @@
             "extreme": 2877,
             "mtf50": 1486,
             "mtf20res": 2552,
-            "caarea": 0.0524
+            "caarea": 0.0524,
+            "asymx": -11.8,
+            "asymy": 18.3
           },
           "conditions": {
             "机身": "Leica M10-R",
@@ -1349,7 +1373,9 @@
             "extreme": 2938,
             "mtf50": 1640,
             "mtf20res": 2798,
-            "caarea": 0.0616
+            "caarea": 0.0616,
+            "asymx": -5.2,
+            "asymy": 0.5
           },
           "conditions": {
             "机身": "Leica M10-R",
@@ -1458,7 +1484,9 @@
             "extreme": 2803,
             "mtf50": 1772,
             "mtf20res": 3093,
-            "caarea": 0.067
+            "caarea": 0.067,
+            "asymx": -4.3,
+            "asymy": -0.1
           },
           "conditions": {
             "机身": "Leica M10-R",
@@ -1567,7 +1595,9 @@
             "extreme": 2321,
             "mtf50": 1774,
             "mtf20res": 3171,
-            "caarea": 0.0707
+            "caarea": 0.0707,
+            "asymx": -1.1,
+            "asymy": -0.1
           },
           "conditions": {
             "机身": "Leica M10-R",
@@ -1703,7 +1733,9 @@
             "extreme": 905,
             "mtf50": 529.6,
             "mtf20res": 1457,
-            "caarea": 0.0244
+            "caarea": 0.0244,
+            "asymx": 15.5,
+            "asymy": -13.3
           },
           "conditions": {
             "机身": "Leica M10-R",
@@ -1812,7 +1844,9 @@
             "extreme": 2187,
             "mtf50": 901.1,
             "mtf20res": 1734,
-            "caarea": 0.0234
+            "caarea": 0.0234,
+            "asymx": 76.7,
+            "asymy": 202.4
           },
           "conditions": {
             "机身": "Leica M10-R",
@@ -1903,7 +1937,9 @@
             "extreme": 2987,
             "mtf50": 1233,
             "mtf20res": 2196,
-            "caarea": 0.0215
+            "caarea": 0.0215,
+            "asymx": 232.5,
+            "asymy": 48.9
           },
           "conditions": {
             "机身": "Leica M10-R",
@@ -2012,7 +2048,9 @@
             "extreme": 3163,
             "mtf50": 1563,
             "mtf20res": 2638,
-            "caarea": 0.0246
+            "caarea": 0.0246,
+            "asymx": 219.6,
+            "asymy": 82.2
           },
           "conditions": {
             "机身": "Leica M10-R",
@@ -2121,7 +2159,9 @@
             "extreme": 2944,
             "mtf50": 1694,
             "mtf20res": 2869,
-            "caarea": 0.0289
+            "caarea": 0.0289,
+            "asymx": 69.4,
+            "asymy": -84.9
           },
           "conditions": {
             "机身": "Leica M10-R",
@@ -2230,7 +2270,9 @@
             "extreme": 2632,
             "mtf50": 1771,
             "mtf20res": 3070,
-            "caarea": 0.0311
+            "caarea": 0.0311,
+            "asymx": 40.4,
+            "asymy": -24.2
           },
           "conditions": {
             "机身": "Leica M10-R",
@@ -2339,7 +2381,9 @@
             "extreme": 2206,
             "mtf50": 1716,
             "mtf20res": 3080,
-            "caarea": 0.0324
+            "caarea": 0.0324,
+            "asymx": 22.4,
+            "asymy": -8.6
           },
           "conditions": {
             "机身": "Leica M10-R",

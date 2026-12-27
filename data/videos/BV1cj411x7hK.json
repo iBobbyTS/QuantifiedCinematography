@@ -424,6 +424,24 @@
           "measuredOn": "2023-09-23"
         },
         {
+          "at": 731,
+          "label": "4K 25p ProRes 422 HQ",
+          "values": {
+            "snr2": 13.3,
+            "snr1": 14.5,
+            "slope": 16.3,
+            "drhigh": 6.11,
+            "drmedhigh": 11.8
+          },
+          "conditions": {
+            "画幅": "GF",
+            "基准 ISO": "800",
+            "F-Log2 动态范围优先": "开",
+            "分析文件": "3840 × 2160"
+          },
+          "measuredOn": "2023-09-23"
+        },
+        {
           "at": 750,
           "label": "4K 25p ProRes 422 HQ",
           "values": {

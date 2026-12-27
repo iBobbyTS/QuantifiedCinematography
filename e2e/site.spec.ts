@@ -94,6 +94,7 @@ test('restores a validated local backup and rejects its duplicate', async ({ pag
         type: 'prime',
         category: 'lens',
         summary: 'Sample',
+        summaryAt: [9],
         measurements: [{ at: 7, label: 'F2', values: { mtf50: 2000 } }],
       },
     ],
@@ -111,6 +112,7 @@ test('restores a validated local backup and rejects its duplicate', async ({ pag
   await page.goto('/#/device/import-lens')
   await page.reload()
   await expect(page.locator('.plot-value')).toHaveAttribute('href', /BV1234567876\/\?t=7$/)
+  await expect(page.locator('.author-summary a')).toHaveAttribute('href', /BV1234567876\/\?t=9$/)
 })
 
 test('ZR keeps the autofocus reference and firmware 2.0 report independently traceable', async ({
@@ -172,7 +174,7 @@ test('the correction episode links to both samples and the two can be compared d
   page,
 }) => {
   await page.goto('/#/videos')
-  await page.getByPlaceholder('标题、型号、条件或 BV 号').fill('BV1jE421G7dj')
+  await page.getByPlaceholder('标题、型号、条件、说明或 BV 号').fill('BV1jE421G7dj')
   const chips = page.locator('.device-links a').filter({ hasText: '14 Ultra' })
   await expect(chips).toHaveCount(2)
   await expect(chips.first()).toContainText('新样机')

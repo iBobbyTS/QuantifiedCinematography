@@ -51,6 +51,7 @@
 
 ### 唯卓仕 35/55 EVO 评测：APO 可喜可贺，但在性能之上的是什么？ · BV1sJdhBKEmX
 
+- [06:37](https://www.bilibili.com/video/BV1sJdhBKEmX/?t=397)　唯卓仕 AF 35mm F1.8 EVO · 样本 B　右侧原图角落加权色差的末位难以分辨，保留空缺。
 - [06:37](https://www.bilibili.com/video/BV1sJdhBKEmX/?t=397)、[02:47](https://www.bilibili.com/video/BV1sJdhBKEmX/?t=167)　Viltrox AF 35mm F1.8 EVO　换货对照左图 A 的加权 MTF50、60 个测点和主评测的 35 mm F1.8 图一致。右图 B 单列一组，角落加权色差数字较小，暂留空。
 
 ### 松下 S1 II 评测：用户体验一马当先，公版传感器的调教范本 · BV1qmcfzEE88
@@ -95,6 +96,10 @@
 
 - [04:02](https://www.bilibili.com/video/BV1C31LBFEn4/?t=242)　NANLUX EVOKE 5000B　原片增益图在此距离的标值与两张照度表相除所得有明显差异，按原图保留。
 
+### 东正光学玄蜂2镜头评测：当国产电影镜头开始迭代，我们距离老牌大厂还有多远？ · BV1gFahziEvY
+
+- [08:14](https://www.bilibili.com/video/BV1gFahziEvY/?t=494)　DZOFILM VESPID 25mm　原片上排中央图表底部的 MTF asymmetry y 为 3886.3%。多帧核对后照录原值，不移小数点。
+
 ### 过曝LED全系评测：两三千搞定650w双色温+400w全彩，是工业垃圾还是性价比之神？ · BV1DaezzYEmu
 
 - [02:18](https://www.bilibili.com/video/BV1DaezzYEmu/?t=138)　Aputure 600c Pro II　对照机型在图中写作 Aputure Strom 600C Pro II。
@@ -119,6 +124,7 @@
 
 - [03:38](https://www.bilibili.com/video/BV1JFtUzREcB/?t=218)　Dallmeyer Septac 银色细纹、DK-Optic Impasto、Dallmeyer Septac 斑马　三组测试的 EXIF 镜头信息均显示 Tri-Elmar-M。采用原片的镜头与光圈标注，机身和快门等条件查自测试图。
 - [03:50](https://www.bilibili.com/video/BV1JFtUzREcB/?t=230)　Dallmeyer Septac 斑马　F2 斑马版位置的 MTF 曲线文件名和图例均与银色版相同，因此未将该曲线的六项均值计入斑马版。
+- [04:05](https://www.bilibili.com/video/BV1JFtUzREcB/?t=245)　Dallmeyer Septac 银色版 · F4　左图的 MTF asymmetry y 为 6540.4%。按原图录入，未以其他光圈或型号替换。
 - [04:11](https://www.bilibili.com/video/BV1JFtUzREcB/?t=251)　Dallmeyer Septac 银色细纹　图下注明极限分辨率 2870 LW/PH，同帧中央格左侧的最大测点为 2876 LW/PH，分别保留。
 
 ### BMD URSA Cine 17K 65首发评测：电影摄影迎来大幅面普及时代的开端 · BV19LuGzAEBr
@@ -438,6 +444,7 @@
 ### 五万一只不亏？！ATLAS MERCURY “水星” 变形宽银幕镜头评测 · BV1VW4y1L77y
 
 - [04:50](https://www.bilibili.com/video/BV1VW4y1L77y/?t=290)　Atlas Lens Co. Mercury 36mm T2.2 1.5×　原片上下两排选区多处落在黑边，标签重叠并含 NaN。仅收录中排能核对的测点。
+- [04:50](https://www.bilibili.com/video/BV1VW4y1L77y/?t=290)　Atlas Mercury 36mm　图表底部 MTF asymmetry x、y 都显示 NaN，未录为 0。
 - [04:53](https://www.bilibili.com/video/BV1VW4y1L77y/?t=293)　Atlas Lens Co. Mercury 36mm T2.2 1.5×　字幕以 1490 LW/PH 概述，放大图中中央格左边为 1487。
 
 ### 【下集】贵的就一定好？顶级LED灯具の世纪对决！ · BV1dK411671P

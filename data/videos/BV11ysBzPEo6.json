@@ -18,7 +18,9 @@
           "values": {
             "mtf50": 2458,
             "mtf20res": 4835,
-            "caarea": 0.0215
+            "caarea": 0.0215,
+            "asymx": 2.2,
+            "asymy": 5
           },
           "conditions": {
             "机身": "Sony α7R V",
@@ -93,7 +95,9 @@
           "values": {
             "mtf50": 3190,
             "mtf20res": 5682,
-            "caarea": 0.0205
+            "caarea": 0.0205,
+            "asymx": 4.1,
+            "asymy": -6.1
           },
           "conditions": {
             "机身": "Sony α7R V",
@@ -168,7 +172,9 @@
           "values": {
             "mtf50": 3131,
             "mtf20res": 5520,
-            "caarea": 0.0172
+            "caarea": 0.0172,
+            "asymx": 2.9,
+            "asymy": -4.1
           },
           "conditions": {
             "机身": "Sony α7R V",
@@ -243,7 +249,9 @@
           "values": {
             "mtf50": 3049,
             "mtf20res": 5513,
-            "caarea": 0.0163
+            "caarea": 0.0163,
+            "asymx": 2.5,
+            "asymy": -1.4
           },
           "conditions": {
             "机身": "Sony α7R V",
@@ -318,7 +326,9 @@
           "values": {
             "mtf50": 2474,
             "mtf20res": 4360,
-            "caarea": 0.0165
+            "caarea": 0.0165,
+            "asymx": 2.5,
+            "asymy": -1.5
           },
           "conditions": {
             "机身": "Sony α7R V",
@@ -393,7 +403,9 @@
           "values": {
             "mtf50": 2166,
             "mtf20res": 3884,
-            "caarea": 0.0161
+            "caarea": 0.0161,
+            "asymx": 1.4,
+            "asymy": -1
           },
           "conditions": {
             "机身": "Sony α7R V",
@@ -533,7 +545,9 @@
           "values": {
             "mtf50": 1631,
             "mtf20res": 3059,
-            "caarea": 0.0348
+            "caarea": 0.0348,
+            "asymx": 53,
+            "asymy": -6.6
           },
           "conditions": {
             "机身": "Sony α7R V",
@@ -608,7 +622,9 @@
           "values": {
             "mtf50": 1705,
             "mtf20res": 3201,
-            "caarea": 0.0374
+            "caarea": 0.0374,
+            "asymx": 54.1,
+            "asymy": -8.9
           },
           "conditions": {
             "机身": "Sony α7R V",
@@ -683,7 +699,9 @@
           "values": {
             "mtf50": 2210,
             "mtf20res": 4132,
-            "caarea": 0.0423
+            "caarea": 0.0423,
+            "asymx": 56.8,
+            "asymy": -15.5
           },
           "conditions": {
             "机身": "Sony α7R V",
@@ -758,7 +776,9 @@
           "values": {
             "mtf50": 2494,
             "mtf20res": 4625,
-            "caarea": 0.0435
+            "caarea": 0.0435,
+            "asymx": 38.5,
+            "asymy": -9.5
           },
           "conditions": {
             "机身": "Sony α7R V",
@@ -833,7 +853,9 @@
           "values": {
             "mtf50": 2388,
             "mtf20res": 4260,
-            "caarea": 0.0446
+            "caarea": 0.0446,
+            "asymx": 19.8,
+            "asymy": -1
           },
           "conditions": {
             "机身": "Sony α7R V",
@@ -908,7 +930,9 @@
           "values": {
             "mtf50": 2243,
             "mtf20res": 4052,
-            "caarea": 0.0448
+            "caarea": 0.0448,
+            "asymx": 8.1,
+            "asymy": -1.4
           },
           "conditions": {
             "机身": "Sony α7R V",
@@ -983,7 +1007,9 @@
           "values": {
             "mtf50": 1963,
             "mtf20res": 3526,
-            "caarea": 0.0446
+            "caarea": 0.0446,
+            "asymx": 1.6,
+            "asymy": -1.5
           },
           "conditions": {
             "机身": "Sony α7R V",

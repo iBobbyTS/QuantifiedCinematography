@@ -105,6 +105,7 @@ const sample = {
       model: 'Test',
       type: '定焦',
       summary: 'Worker test',
+      summaryAt: [13],
       measurements: [{ at: 13, label: 'F2', values: { mtf50: 1890 } }],
     },
   ],
@@ -128,6 +129,7 @@ const quotation = {
       category: device.category,
       type: device.type,
       summary: '引用校验',
+      summaryAt: [24],
       measuredOn: row.measuredOn ?? device.measuredOn ?? first.date,
       reprint: true,
       measurements: [
@@ -166,6 +168,9 @@ try {
     assert.equal((await post(get, 'A'.repeat(262145))).status, 413)
     assert.equal((await post(get, '{')).status, 400)
     assert.equal((await post(get, { ...sample, duration: 13 })).status, 400)
+    const missingTime = structuredClone(sample)
+    delete missingTime.devices[0].summaryAt
+    assert.equal((await post(get, missingTime)).status, 400)
     const duplicate = { ...first, devices: [{ ...device, cover: undefined }] }
     assert.equal((await post(get, duplicate)).status, 400)
     const concurrent = await Promise.all([post(get, sample), post(get, sample)])
