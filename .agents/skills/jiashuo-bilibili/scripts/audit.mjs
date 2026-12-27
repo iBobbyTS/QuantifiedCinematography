@@ -15,7 +15,7 @@ const bvPattern = /^BV[0-9a-zA-Z]{10}$/
 const intro =
   'node --experimental-strip-types scripts/audit.mjs [--repo ROOT] [--template | --worksheet] [--existing | --replace] .video-work/BV…'
 const splitReview =
-  /勘[误誤]|口[误誤]|误标|[记記算打标標写寫说說][错錯]|有误|不一致|待核对|存疑|未纳入|不作交集|无法确认|另列|暂不收录|推算值|更正前|核对文件|整理者|疑似有误|按原图保留|https?:\/\/|www\./
+  /[勘刊][误誤]|口[误誤]|误标|[记記算打标標写寫说說][错錯]|有误|不一致|待核对|存疑|未纳入|不作交集|无法确认|另列|暂不收录|推算值|更正前|核对文件|整理者|疑似有误|按原图保留|https?:\/\/|www\./
 function checkText(s, where) {
   if (!s) return
   assert(!splitReview.test(s), where + ' 含校勘、外链或整理者用语，请移至 review/ 后复核')
@@ -117,13 +117,34 @@ function requiredEvidence(v, meta, sourceURL, byBV, metrics) {
 function checkCorrection(v, c) {
   const d = v.devices.find((d) => d.id === c.device && d.batch === c.batch)
   assert(d, '勘误未对应到具体器材及批次')
+  assert(Number.isSafeInteger(c.row) && c.row >= 0, '勘误必须对应原片中的一行')
+  const deviceNote = c.field === '@deviceNote'
+  if (c.field === '@note' || deviceNote) {
+    const target = deviceNote ? d.notes[c.row] : d.measurements[c.row]
+    assert(target && plain(c.value), '勘误未对应到说明')
+    const origin = deviceNote ? target.origin : target.noteOrigin
+    assert.equal(c.kind, !origin || origin === 'video' ? 'subtitle' : origin, '说明勘误与作者来源不符')
+    assert.equal(c.at, deviceNote ? target.at : target.noteAt, '说明勘误与所用原片秒数不符')
+    assert.equal(c.value, deviceNote ? target.text : target.note, '说明勘误未落实到生产候选')
+    return
+  }
   const r = d.measurements[c.row]
-  assert(r && Number.isSafeInteger(c.row) && c.row >= 0, '勘误未对应到读数行')
+  assert(r, '勘误未对应到读数行')
   assert.equal(r.at, c.at, '勘误与所用原片秒数不符')
   assert(
     ['subtitle', 'description', 'pinned'].includes(c.kind) && r.kind === c.kind,
     '勘误字幕采用 subtitle，其他作者书面勘误据实填写',
   )
+  if (c.field === '@label' || (plain(c.field) && c.field.startsWith('@condition.'))) {
+    const key = c.field.slice('@condition.'.length)
+    assert(plain(c.value), '工况勘误缺少文本')
+    assert.equal(
+      c.value,
+      c.field === '@label' ? r.label : r.conditions?.[key],
+      '工况勘误未落实到生产候选',
+    )
+    return
+  }
   assert(plain(c.field) && Number.isFinite(c.value), '勘误缺少字段或数值')
   const point = /^roi\.([1-9]|[1-5][0-9]|60)$/.exec(c.field)
   const n = point ? r.roi?.[Number(point[1]) - 1] : r.values[c.field]

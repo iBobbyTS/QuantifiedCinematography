@@ -749,6 +749,7 @@
       "brand": "Canon",
       "model": "CN-E 35mm T1.5",
       "type": "EF 卡口电影定焦镜头",
+      "cover": 68,
       "measurements": [
         {
           "at": 190,
@@ -1301,7 +1302,7 @@
       "brand": "Canon",
       "model": "Sumire Prime 35mm T1.5",
       "type": "PL 卡口电影定焦镜头",
-      "cover": 74,
+      "cover": 79,
       "measurements": [
         {
           "at": 190,

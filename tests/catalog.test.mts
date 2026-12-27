@@ -517,6 +517,23 @@ test('review-only notes stay out of the catalog and exports, and author notes re
     'BV1TT411m7uE-1',
   )
   assert.match(csv([observed]), /超采样.*t=416/)
+  const hd = observed.tests.filter((t) => t.at === 426 || t.at === 434)
+  assert.equal(hd.length, 2)
+  for (const h of hd) {
+    assert.equal(h.noteAt, 418)
+    assert.match(h.note!, /很可能采用像素合并/)
+  }
+  const hdPin = observed.remarks.find((n) => n.origin === 'pinned')!
+  assert.equal(
+    sourceURL(observed.source, hdPin.at, hdPin.rpid),
+    'https://www.bilibili.com/video/BV1TT411m7uE/?t=418#reply147089486496',
+  )
+  const exposure = all
+    .find((v) => v.bvid === 'BV1EA41127xY')!
+    .devices.find((d) => d.id === 'dji-ronin-4d-6k')!
+  const advice = exposure.notes.find((n) => n.origin === 'pinned')!
+  assert.deepEqual([advice.at, advice.rpid], [576, '152727804352'])
+  assert.match(advice.text, /EI 640 和 EI 4000/)
   const invalid = structuredClone(observed.source)
   const source = invalid.devices.flatMap((d) => d.measurements).find((t) => t.noteAt === 416)!
   source.noteAt = Math.ceil(invalid.duration)
@@ -1432,6 +1449,22 @@ test('named comparator ARRI M40 keeps the two chart positions without borrowing 
   assert.deepEqual(byMetric(m40, 'r12'), [])
   const lamp = items.find((i) => i.id === 'aputure-storm-cs32')!
   assert.ok(!byMetric(lamp, 'r12').some((t) => t.label === 'LED 98 °C'))
+})
+test('author tolerances remain comments, separate from the three Duv series', () => {
+  const v = all.find((v) => v.bvid === 'BV1dK411671P')!
+  assert.equal(v.devices.length, 3)
+  for (const lamp of v.devices) {
+    const note = lamp.notes.find((note) => note.origin === 'pinned')!
+    assert.equal(
+      sourceURL(v, note.at, note.rpid),
+      'https://www.bilibili.com/video/BV1dK411671P/?t=925#reply141431349984',
+    )
+    assert.match(note.text, /±0\.006.*±0\.003.*±0\.005.*±0\.0016/)
+    assert.ok(!lamp.measurements.some((r) => r.at === 925))
+  }
+  const orbiter = v.devices.find((d) => d.id === 'arri-orbiter')!
+  const value = orbiter.measurements.find((t) => t.label === '5600 K' && t.values.duv != null)!
+  assert.deepEqual([value.at, value.values.duv], [118, 0.0024])
 })
 test('SIGMA BF links a displayed charge level and keeps the rough shot count as a separate observation', () => {
   const bf = items.find((d) => d.id === 'sigma-bf')!

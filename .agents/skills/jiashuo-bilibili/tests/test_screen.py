@@ -55,6 +55,59 @@ class ScreenTests(unittest.TestCase):
         self.assertNotIn("勘误", self.run_search())
         self.assertIn("?t=516", self.run_search())
 
+    def test_full_frame_keeps_other_boxes_with_correction_headline(self):
+        rows = [
+            {"start": 512, "end": 513, "text": "刊误"},
+            {"start": 512, "end": 513, "text": "4K 超采样"},
+            {"start": 513, "end": 514, "text": "其他页"},
+        ]
+        with (
+            patch.object(screen, "scan_full", return_value=rows) as reader,
+            redirect_stdout(StringIO()),
+        ):
+            for _ in range(2):
+                screen.run(self.dst, META, 510, 515, False, full=True)
+            reader.assert_called_once_with("example.mp4", 510, 515)
+            for settings in ({"line": 0.86}, {"italic": True}):
+                with self.assertRaises(ValueError):
+                    screen.run(self.dst, META, 510, 515, False, full=True, **settings)
+        self.args.track = "screen-full-510000-515000"
+        data = collect.load(self.dst / (self.args.track + ".json"))
+        self.assertEqual(data["canvas"], [1280, 720])
+        self.assertEqual(data["step"], 1)
+        result = self.run_search()
+        self.assertIn("刊误", result)
+        self.assertIn("4K 超采样", result)
+        self.assertNotIn("其他页", result)
+        self.assertIn("?t=512", result)
+        self.assertEqual(collect.load(self.dst / "screen.json")["segments"], ROWS)
+        self.args.uncovered = None
+        self.assertNotIn("4K 超采样", self.run_search())
+
+    def test_search_includes_battery_observations_and_caption_variants(self):
+        import re
+
+        for text in (
+            "勘误",
+            "刊误",
+            "口誤",
+            "记错了",
+            "圖已更換",
+            "以字幕为准",
+            "修正",
+        ):
+            self.assertRegex(text, evidence.CORRECTION)
+        for text in (
+            "电量",
+            "充电",
+            "续航",
+            "拍了两千张",
+            "D′uv",
+            "450 nm",
+            "不足一小时，59%",
+        ):
+            self.assertRegex(text, re.compile(evidence.DEFAULT, re.IGNORECASE))
+
     def test_candidate_bv_and_range(self):
         self.args.uncovered = -1
         with self.assertRaises(ValueError):

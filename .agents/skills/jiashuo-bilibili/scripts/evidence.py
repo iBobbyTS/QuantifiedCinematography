@@ -18,10 +18,10 @@ CONTEXT = {
     "light": "照度，调光，色温，光谱，显色指数，SSI，TLCI，勒克斯，瓦。",
     "phone": "超广角，主摄，长焦，影像，光圈，分辨率，信噪比，动态范围，显示屏。",
 }
-CORRECTION = r"勘[误誤]|更正|口[误誤]|[记記算打标標写寫说說][错錯]|[误誤]植|以(?:字幕|图表|圖表|画面|畫面)[为為][准準]|[纠糾]正|有[误誤]|[计計]算[错錯][误誤]"
+CORRECTION = r"[勘刊][误誤]|更正|訂正|订正|口[误誤]|[实實][际際][应應][为為]|修正|[图圖]已[更替][换換]|[图圖]素材已|[数數][据據]有[误誤]|[记記算打标標写寫说說][错錯]|[误誤]植|以(?:字幕|图表|圖表|画面|畫面)[为為][准準]|[纠糾]正|有[误誤]|[计計]算[错錯][误誤]"
 DEFAULT = (
     CORRECTION
-    + r"|实测|测下来|我们测|色温|照度|显色|分辨率|动态范围|信噪|宽容度|噪声|读出|毫秒|畸变|拉回|[档檔]|色差|过热|ISO|SNR|MTF|CRI|SSI|lux|[0-9]\s*(?:[Ee][Vv]|ms|lx|[分秒度倍米瓦帧])"
+    + r"|实测|测下来|我们测|色温|照度|显色|分辨率|动态范围|信噪|宽容度|噪声|读出|毫秒|续航|充电|电量|拍了[一两二三四五六七八九十\d]+(?:百|千|张)|D[′’\x27]?uv|均匀度|[\d.]+\s*(?:nm|%|小时|mins?|fps)|畸变|拉回|[档檔]|色差|过热|ISO|SNR|MTF|CRI|SSI|lux|[0-9]\s*(?:[Ee][Vv]|ms|lx|[分秒度倍米瓦帧])"
 )
 
 
@@ -170,6 +170,7 @@ def screen(args, dst, meta):
         (a, b) == interval(meta),
         getattr(args, "line", None),
         getattr(args, "italic", False),
+        getattr(args, "full", False),
     )
 
 
@@ -190,10 +191,19 @@ def find(args, dst, meta):
     times = candidates(dst, meta) if near is not None else []
     if near is not None:
         ensure(0 <= near <= 120, "跳过已登记片段的半径应在 0 至 120 秒内")
+    # Full-frame OCR returns one box per line. Do not hide a corrected
+    # number merely because the word 勘误 occupies a separate box.
+    notices = (
+        {x["start"] for x in sub["segments"] if re.search(CORRECTION, x["text"])}
+        if sub.get("engine") == "rapidocr-1.4.4-full"
+        else set()
+    )
     for x in sub["segments"]:
         if x["end"] <= a or x["start"] >= b:
             continue
-        correction = re.search(CORRECTION, x["text"]) is not None
+        correction = (
+            x["start"] in notices or re.search(CORRECTION, x["text"]) is not None
+        )
         if (
             near is not None
             and not correction
@@ -320,6 +330,11 @@ def main():
         if name == "boards":
             c.add_argument("--step", type=int, default=10)
         if name == "screen":
+            c.add_argument(
+                "--full",
+                action="store_true",
+                help="每秒识别一次整个画面，含顶部、侧边和红字说明。耗时较长，建议限定时间段",
+            )
             c.add_argument(
                 "--line",
                 type=float,

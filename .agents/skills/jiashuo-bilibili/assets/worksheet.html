@@ -238,6 +238,22 @@
       }
       .caption {
         padding: 10px 0;
+        overflow-wrap: anywhere;
+      }
+      .caption .frame {
+        margin-top: 6px;
+      }
+      .frame section {
+        max-height: 260px;
+        overflow: auto;
+        padding-right: 4px;
+      }
+      .frame .notice {
+        color: var(--key);
+        font-weight: 650;
+      }
+      .frame summary {
+        font-variant-numeric: tabular-nums;
       }
       .caption + .caption {
         border-top: 1px solid var(--line);
@@ -427,7 +443,7 @@
           <div class="bar">
             <h2>整期复核</h2>
             <label class="move"
-              >实测勘误
+              >读数与说明勘误
               <select id="correction">
                 <option value="pending">尚未检查</option>
                 <option value="present">已采用作者勘误</option>
@@ -519,7 +535,9 @@
           const ref = choices.find((x) => same(c, x.entry))
           const b = elem('button', clock(c.at) + ' · ' + (ref?.label ?? '候选已变化'))
           b.addEventListener('click', () =>
-            show(record.evidence.findIndex((e) => e.at === c.at && e.origin === c.kind)),
+            show(
+              record.evidence.findIndex((e) => e.at === c.at && e.origin === (ref?.origin ?? c.kind)),
+            ),
           )
           selected.append(b)
         }
@@ -576,6 +594,27 @@
           if (!lines.length) continue
           const block = elem('div', undefined, 'caption')
           block.append(elem('small', track.name))
+          if (track.name.startsWith('screen-full')) {
+            const frames = new Map()
+            for (const [a, b, t] of lines) {
+              if (!frames.has(a)) frames.set(a, { lines: [], active: a <= at && b > at })
+              frames.get(a).lines.push(t)
+            }
+            for (const [a, frame] of frames) {
+              const group = elem('details', undefined, 'frame')
+              const text = elem('section')
+              const mention = /[勘刊口][误誤]|更正|[记記说說标標写寫][错錯]|修正|有[误誤]|[纠糾]正/
+              const found = frame.lines.some((t) => mention.test(t))
+              group.open = frame.active
+              const headline =
+                clock(a) + ' · ' + frame.lines.length + ' 处文字' + (found ? ' · 更正提示' : '')
+              group.append(elem('summary', headline, found ? 'notice' : ''), text)
+              for (const t of frame.lines) text.append(elem('p', t, mention.test(t) ? 'focus' : ''))
+              block.append(group)
+            }
+            container.append(block)
+            continue
+          }
           for (const [a, b, t] of lines) {
             const p = elem('p', undefined, a <= at && b > at ? 'focus' : '')
             p.append(elem('small', clock(a)), document.createTextNode(t))
@@ -618,7 +657,7 @@
         const fields = $('correctList')
         fields.replaceChildren()
         for (const { label, entry } of choices.filter(
-          (c) => c.entry.at === e.at && c.entry.kind === e.origin,
+          (c) => c.entry.at === e.at && (c.origin ?? c.entry.kind) === e.origin,
         )) {
           if (!fields.childElementCount) fields.append(elem('h3', '若为作者明确勘误，勾选采用的字段'))
           fields.append(

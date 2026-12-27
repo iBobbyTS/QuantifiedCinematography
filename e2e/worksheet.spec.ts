@@ -30,6 +30,15 @@ test('offline review distinguishes transcription from corrected subtitle and rej
     ['screen-504000-525000', '28.25（勘误）'],
   ])
     write(name, { bvid: bv, segments: [{ start: 512, end: 514, text }] })
+  write('screen-full-512000-515000', {
+    bvid: bv,
+    segments: [
+      { start: 512, end: 513, text: '5.4K 17:9' },
+      { start: 513, end: 514, text: '28.28 ms' },
+      { start: 513, end: 514, text: '28.25 毫秒（勘误）' },
+      { start: 514, end: 515, text: '其他行' },
+    ],
+  })
   for (const flag of ['--template', '--worksheet'])
     execFileSync(process.execPath, [
       '--experimental-strip-types',
@@ -54,6 +63,11 @@ test('offline review distinguishes transcription from corrected subtitle and rej
   )
   await expect(page.locator('#speech')).toContainText('38.83')
   await expect(page.locator('#screen')).toContainText('28.25')
+  await expect(page.locator('#screen .frame')).toHaveCount(3)
+  await expect(page.locator('#screen .frame[open]')).toHaveCount(1)
+  await expect(page.locator('#screen .frame[open] summary')).toHaveText('08:33 · 2 处文字 · 更正提示')
+  await expect(page.locator('#screen .frame[open] section')).toContainText('28.28 ms')
+  await expect(page.locator('#screen .frame[open] p.focus')).toHaveText('28.25 毫秒（勘误）')
   await expect(page.locator('#rows')).toContainText('28.25')
   await expect(page.locator('#correction')).toHaveValue('pending')
   await expect(page.locator('#done')).not.toBeChecked()
@@ -82,13 +96,11 @@ test('offline review distinguishes transcription from corrected subtitle and rej
   await page.setViewportSize({ width: 1260, height: 866 })
   await page.setContent(html)
   const load = (r: unknown) =>
-    page
-      .locator('#pick')
-      .setInputFiles({
-        name: 'review.json',
-        mimeType: 'application/json',
-        buffer: Buffer.from(JSON.stringify(r)),
-      })
+    page.locator('#pick').setInputFiles({
+      name: 'review.json',
+      mimeType: 'application/json',
+      buffer: Buffer.from(JSON.stringify(r)),
+    })
   for (const wrong of [
     { ...ledger, revision: 'old' },
     { ...ledger, bvid: 'BV1HM411X7sE' },

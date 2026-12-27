@@ -1,12 +1,12 @@
 """Offline tests only. Input objects are fixtures, never publication evidence."""
 
 import argparse
-from contextlib import redirect_stdout
-from io import StringIO
-from pathlib import Path
 import sys
 import tempfile
 import unittest
+from contextlib import redirect_stdout
+from io import StringIO
+from pathlib import Path
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
@@ -108,7 +108,12 @@ class SourceTests(unittest.TestCase):
         pin = c.extract_pin(meta, envelope(entry))
         self.assertEqual(
             pin,
-            dict(status="author", uid=c.UID, rpid="9007199254740993", text="本人原文"),
+            {
+                "status": "author",
+                "uid": c.UID,
+                "rpid": "9007199254740993",
+                "text": "本人原文",
+            },
         )
         self.assertEqual(c.extract_pin(meta, envelope(None)), {"status": "none"})
         self.assertEqual(
@@ -159,14 +164,11 @@ class SourceTests(unittest.TestCase):
             redirect_stdout(StringIO()),
         ):
             where = Path(td)
-            with c.rate_limit(where):
-                with self.assertRaises(ValueError):
-                    with c.rate_limit(where):
-                        self.fail()
+            with c.rate_limit(where), self.assertRaises(ValueError), c.rate_limit(where):
+                self.fail()
             self.assertEqual(c.load(where / "requests.json")["next"], 1105)
-            with self.assertRaises(OSError):
-                with c.rate_limit(where):
-                    raise OSError("interrupted")
+            with self.assertRaises(OSError), c.rate_limit(where):
+                raise OSError("interrupted")
             sleep.assert_called_once_with(105)
             self.assertEqual(c.load(where / "requests.json")["next"], 1900)
             self.assertFalse((where / ".request-lock").exists())

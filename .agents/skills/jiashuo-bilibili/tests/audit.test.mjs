@@ -190,6 +190,68 @@ test('明确勘误字幕优先，冲突的画面或口播数值必须拒绝', (t
   save(form, original)
   assert.match(ok('--existing'), /未写入站点/)
 })
+test('作者书面勘误可只更新工况名或测试条件，不能改动读数', (t) => {
+  const { template, dir, ok, fails, form } = fresh(t)
+  const r = template()
+  ok('--existing', '--worksheet')
+  const { choices } = sheet(dir).payload
+  const selected = choices
+    .map((x) => x.entry)
+    .filter((c) => c.at === 513 && c.field.startsWith('@') && c.row === 1)
+  assert.ok(selected.some((c) => c.field === '@condition.画幅' && c.value === 'Premista'))
+  assert.ok(selected.some((c) => c.field === '@label' && c.value === '5.4K 17:9'))
+  const ledger = {
+    ...r,
+    checks: Object.fromEntries(Object.keys(r.checks).map((k) => [k, true])),
+    evidence: r.evidence.map((x) => ({ ...x, checked: true })),
+    correctionStatus: 'present',
+    corrections: selected,
+  }
+  save(form, ledger)
+  ok('--existing')
+  for (const c of selected.filter((x) => x.field.startsWith('@condition.') || x.field === '@label')) {
+    save(form, { ...ledger, corrections: [{ ...c, value: '其他工况' }] })
+    fails(/工况勘误未落实/, '--existing')
+  }
+})
+test('S5 II 字幕更正说明与作者置顶各用自己的片段，与图表秒数分离', (t) => {
+  const { meta, data, template, dir, ok, fails, form } = fresh(t, 'BV1TT411m7uE')
+  meta.pin = { status: 'author', uid, rpid: '147089486496', text: '1080P像素合并的可能性更大一点。' }
+  const r = template()
+  save(join(dir, 'screen-full-415000-419000.json'), {
+    bvid: data.bvid,
+    segments: [{ start: 416, end: 417, text: '刊误' }],
+  })
+  ok('--existing', '--worksheet')
+  const { choices, tracks } = sheet(dir).payload
+  assert.equal(tracks[0].kind, 'screen')
+  assert.equal(tracks[0].cues[0][2], '刊误')
+  const corrected = choices.find((c) => c.entry.at === 416 && c.entry.field === '@note')
+  const pinned = choices.find((c) => c.entry.at === 418 && c.entry.field === '@deviceNote')
+  assert.equal(corrected.origin, 'video')
+  assert.equal(corrected.entry.kind, 'subtitle')
+  assert.match(corrected.entry.value, /4K 使用超采样/)
+  assert.equal(pinned.entry.kind, 'pinned')
+  assert.match(pinned.entry.value, /更可能采用像素合并/)
+  const ledger = {
+    ...r,
+    checks: Object.fromEntries(Object.keys(r.checks).map((k) => [k, true])),
+    evidence: r.evidence.map((x) => ({ ...x, checked: true })),
+    correctionStatus: 'present',
+    corrections: [corrected.entry, pinned.entry],
+  }
+  save(form, ledger)
+  ok('--existing')
+  for (const [c, change] of [
+    [corrected.entry, { value: '不是超采样' }],
+    [corrected.entry, { at: 404 }],
+    [pinned.entry, { kind: 'subtitle' }],
+    [pinned.entry, { value: '确定采用像素合并' }],
+  ]) {
+    save(form, { ...ledger, corrections: [{ ...c, ...change }] })
+    fails(/说明勘误/, '--existing')
+  }
+})
 test('置顶说明需要本人、相同评论 ID 和准确跳转', (t) => {
   const { meta, template, fails } = fresh(t, 'BV1gb421p7kA')
   fails(/没有已核实/, '--existing', '--template')

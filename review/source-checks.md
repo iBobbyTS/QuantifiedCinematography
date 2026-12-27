@@ -426,6 +426,10 @@
 - [08:38](https://www.bilibili.com/video/BV18D4y1u7iW/?t=518)　Aputure INFINIBAR PB6　1%–10% 调光照度曲线首点为 3.3 lx。
 - [08:38](https://www.bilibili.com/video/BV18D4y1u7iW/?t=518)、[08:29](https://www.bilibili.com/video/BV18D4y1u7iW/?t=509)　Aputure INFINIBAR PB6　两张曲线在交界处均标 3.3 lx。口播称 1% 时一米外测不到光，与图不符。
 
+### 从0到1的第一步！如影4D全剖析 · BV1EA41127xY
+
+- [11:36](https://www.bilibili.com/video/BV1EA41127xY/?t=696)、[09:36](https://www.bilibili.com/video/BV1EA41127xY/?t=576)　DJI Ronin 4D 6K　EI 动态范围分配示意图用于说明档位与标定，未当作 DSC Labs Xyla 21 实测读数。置顶中 EI 640 和 4000 是作者的使用建议。
+
 ### 自动对焦真能“救”松下？S5MK2&A7M4&R6MK2横评 · BV1TT411m7uE
 
 - [06:44](https://www.bilibili.com/video/BV1TT411m7uE/?t=404)、[06:56](https://www.bilibili.com/video/BV1TT411m7uE/?t=416)　Panasonic S5 II　全画幅 4K 使用超采样，按作者勘误字幕记录。
@@ -450,12 +454,14 @@
 - [07:58](https://www.bilibili.com/video/BV1dK411671P/?t=478)、[09:34](https://www.bilibili.com/video/BV1dK411671P/?t=574)　Aputure 600c Pro　相邻分段图在同一设定下给出不同读数。按各图测量区间保留，详见原片。
 - [08:02](https://www.bilibili.com/video/BV1dK411671P/?t=482)、[09:34](https://www.bilibili.com/video/BV1dK411671P/?t=574)　ARRI Orbiter　相邻分段图在同一设定下给出不同读数。按各图测量区间保留，详见原片。
 - [12:02](https://www.bilibili.com/video/BV1dK411671P/?t=722)　ARRI Orbiter　High CRI 模式下，2800 K、3200 K、5600 K 的 R12 标签在相邻帧均难以辨清。三项留空，不用柱长估算。
+- [15:25](https://www.bilibili.com/video/BV1dK411671P/?t=925)、[15:57](https://www.bilibili.com/video/BV1dK411671P/?t=957)　Aputure LS 600c Pro、ARRI Orbiter、PROLYCHT Orion 675 FS　作者置顶更正了口播中人眼对 D′uv 的敏感度，单列作者采用的合格标准与他对现有资料的说明。不据此改动仪表读数，也不据此给灯具评级。
 - [16:50](https://www.bilibili.com/video/BV1dK411671P/?t=1010)　ARRI Orbiter　20000 K 档的 TM-30 显示 Over，未录为数字。
 - [18:50](https://www.bilibili.com/video/BV1dK411671P/?t=1130)　Aputure 600c Pro　本机 SSI 图题写的是 Wide Beam，其余表格大多为 Hyper Reflector，按图分别标记。
 
 ### 【上集】顶级全彩LED到底好在哪？正面硬刚的对比测试带你揭晓！ · BV1hK41167dG
 
 - [03:50](https://www.bilibili.com/video/BV1hK41167dG/?t=230)　待确认　ThunderOne Pro 5600 K 的 TLCI 2012 报告显示色温 5605 K、TLCI 100。该图在厂商介绍内，作者 242 秒说明该段为宣传性质，未核实为本人实测，不纳入光学读数。
+- [15:33](https://www.bilibili.com/video/BV1hK41167dG/?t=933)、[16:01](https://www.bilibili.com/video/BV1hK41167dG/?t=961)　Aputure LS 600c Pro、ARRI Orbiter、PROLYCHT Orion 675 FS　片中演示电池供电，提及 1.2 小时、超过 2 小时等可供电时间。未见实测经过时间、计时过程或作者说明这些是实测值。
 
 ### 预⻅未来！索尼A7R5评测报告 · BV1rW4y1s77J
 

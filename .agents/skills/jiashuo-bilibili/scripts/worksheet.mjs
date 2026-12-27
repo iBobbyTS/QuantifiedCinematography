@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 const read = (f) => JSON.parse(readFileSync(f, 'utf8').replace(/^\uFEFF/, ''))
-const track = /^(?:whisper|clip-\d+-\d+|screen(?:-line\d+)?(?:-italic)?(?:-\d+-\d+)?)\.json$/
+const track = /^(?:whisper|clip-\d+-\d+|screen(?:-full|-line\d+)?(?:-italic)?(?:-\d+-\d+)?)\.json$/
 
 function transcripts(dir, v) {
   const all = []
@@ -34,8 +34,28 @@ function transcripts(dir, v) {
 }
 function candidates(v, metrics) {
   const list = []
-  for (const d of v.devices)
+  for (const d of v.devices) {
+    const device = [d.brand, d.model, '#' + d.batch].join(' · ')
+    function addNote(row, field, value, at, origin = 'video') {
+      if (!value) return
+      list.push({
+        label: device + ' · ' + (field === '@note' ? '读数说明' : '器材说明') + ' · ' + value,
+        origin,
+        entry: {
+          device: d.id,
+          batch: d.batch,
+          row,
+          field,
+          at,
+          kind: origin === 'video' ? 'subtitle' : origin,
+          value,
+        },
+      })
+    }
+    for (const [row, note] of d.notes.entries())
+      addNote(row, '@deviceNote', note.text, note.at, note.origin)
     for (const [row, r] of d.measurements.entries()) {
+      addNote(row, '@note', r.note, r.noteAt, r.noteOrigin)
       if (!['subtitle', 'pinned', 'description'].includes(r.kind)) continue
       const add = (field, value, name) => {
         if (value === null) return
@@ -55,7 +75,11 @@ function candidates(v, metrics) {
         add(k, n, metrics[k].name + ' ' + n + ' ' + metrics[k].unit)
       for (const [i, n] of (r.roi ?? []).entries())
         add('roi.' + (i + 1), n, '测点 ' + (i + 1) + ' = ' + n + ' ' + (r.roiUnit ?? 'LW/PH'))
+      add('@label', r.label, '工况名')
+      for (const [k, t] of Object.entries(r.conditions ?? {}))
+        add('@condition.' + k, t, '测试条件 · ' + k)
     }
+  }
   return list
 }
 export function writeWorksheet(dir, meta, v, template, record, metrics) {

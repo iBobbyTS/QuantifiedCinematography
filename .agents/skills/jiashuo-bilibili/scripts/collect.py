@@ -74,12 +74,7 @@ def save(path, data):
 
 def timestamp(s):
     n = round(float(s) * 1000)
-    return "%02d:%02d:%02d,%03d" % (
-        n // 3600000,
-        n // 60000 % 60,
-        n // 1000 % 60,
-        n % 1000,
-    )
+    return f"{n // 3600000:02d}:{n // 60000 % 60:02d}:{n // 1000 % 60:02d},{n % 1000:03d}"
 
 
 def seconds(value):
@@ -114,18 +109,18 @@ def manifest(raw, bv, cat, collab=None):
     if ident.endswith("_p1"):
         title = re.sub(r"^(.+?) p0?1(?:\s.*)?$", r"\1", title, flags=re.IGNORECASE)
     desc = str(raw.get("description") or "")
-    data = dict(
-        bvid=bv,
-        url=url(bv),
-        title=title,
-        date=date,
-        duration=dur,
-        category=cat,
-        uploader=person,
-        uid=owner,
-        description=desc,
-        pin={"status": "unchecked"},
-    )
+    data = {
+        "bvid": bv,
+        "url": url(bv),
+        "title": title,
+        "date": date,
+        "duration": dur,
+        "category": cat,
+        "uploader": person,
+        "uid": owner,
+        "description": desc,
+        "pin": {"status": "unchecked"},
+    }
     if owner != UID:
         ensure(
             collab and len(collab) == 3 and str(collab[0]) == owner,
@@ -133,7 +128,7 @@ def manifest(raw, bv, cat, collab=None):
         )
         lo, hi = map(int, collab[1:])
         ensure(0 <= lo < hi <= dur and "家硕" in desc, "联合投稿缺少署名或时间段无效")
-        data["collaboration"] = dict(uploader=person, start=lo, end=hi)
+        data["collaboration"] = {"uploader": person, "start": lo, "end": hi}
     elif collab:
         raise ValueError("本人投稿无需联合投稿参数")
     aid = raw.get("aid")
@@ -321,7 +316,7 @@ def extract_pin(meta, envelope):
     rid = str(entry.get("rpid_str") or entry.get("rpid") or "")
     text = str((entry.get("content") or {}).get("message") or "").strip()
     ensure(re.fullmatch(r"[1-9][0-9]{0,23}", rid) and text, "无法核实评论 ID 或正文")
-    return dict(status="author", uid=UID, rpid=rid, text=text)
+    return {"status": "author", "uid": UID, "rpid": rid, "text": text}
 
 
 def pin(args, dst):

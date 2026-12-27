@@ -1,4 +1,4 @@
-"""Optional local OCR for white or amber subtitles printed on the Bilibili video.
+"""Optional local OCR for white or amber subtitles and full-frame corrections.
 
 A half-second scan estimates the time of a line. It is not an authoritative
 timestamp or a chart reader. No recognized number is added to a candidate.
@@ -15,6 +15,8 @@ from collect import ensure, load, save
 WIDTH, HEIGHT = 1280, 104
 LINE_WIDTH, LINE_HEIGHT = 1920, 80
 STEP = 0.5
+FULL_WIDTH, FULL_HEIGHT = 1280, 720
+FULL_STEP = 1
 
 
 def white(gray, cv, np):
@@ -136,6 +138,10 @@ def strips(video, a, b, line=None):
             f"fps=2,crop=iw:min(iw/24\\,ih*0.08):0:ih*{line}-oh/2:exact=1,"
             f"scale={LINE_WIDTH}:{LINE_HEIGHT}:flags=bilinear,format=gray"
         )
+    yield from stream(video, a, b, filters, size, STEP)
+
+
+def stream(video, a, b, filters, size, step):
     cmd = [
         "ffmpeg",
         "-nostdin",
@@ -170,9 +176,9 @@ def strips(video, a, b, line=None):
             n = 0
             while raw := process.stdout.read(size):
                 ensure(len(raw) == size, "字幕画面读取不完整")
-                start = a + n * STEP
+                start = a + n * step
                 if start < b:
-                    yield start, min(start + STEP, b), raw
+                    yield start, min(start + step, b), raw
                 n += 1
             ensure(process.wait() == 0 and n > 0, "请确认有可解码的画面或延长时间窗口")
         finally:
@@ -254,9 +260,55 @@ def scan(video, a, b, line=None, italic=False):
     )
 
 
-def run(dst, meta, a, b, whole, line=None, italic=False):
+def full_segments(frames, reader, np):
+    """One OCR row per text box, retaining its location in the letterboxed preview."""
+    rows = []
+    for start, end, raw in frames:
+        img = np.frombuffer(raw, dtype=np.uint8).reshape(FULL_HEIGHT, FULL_WIDTH, 3)
+        lines, _ = reader(img)
+        for polygon, text, confidence in lines or []:
+            if not text.strip():
+                continue
+            x, y = zip(*polygon)
+            rows.append(
+                {
+                    "start": start,
+                    "end": end,
+                    "text": text.strip(),
+                    "box": [round(float(p)) for p in (min(x), min(y), max(x), max(y))],
+                    "score": round(float(confidence), 4),
+                }
+            )
+    return rows
+
+
+def scan_full(video, a, b):
+    import cv2
+    import numpy as np
+    from rapidocr_onnxruntime import RapidOCR
+
+    cv2.setNumThreads(1)
+    reader = RapidOCR(
+        intra_op_num_threads=1,
+        inter_op_num_threads=1,
+        use_cls=False,
+        det_limit_side_len=640,
+        det_limit_type="min",
+    )
+    filters = (
+        f"fps=1:round=up,scale={FULL_WIDTH}:{FULL_HEIGHT}:force_original_aspect_ratio=decrease,"
+        f"pad={FULL_WIDTH}:{FULL_HEIGHT}:(ow-iw)/2:(oh-ih)/2,format=bgr24"
+    )
+    size = FULL_WIDTH * FULL_HEIGHT * 3
+    return full_segments(stream(video, a, b, filters, size, FULL_STEP), reader, np)
+
+
+def run(dst, meta, a, b, whole, line=None, italic=False, full=False):
+    ensure(
+        not full or (line is None and not italic), "--full 与 --line、--italic 不能合用"
+    )
     ensure(line is not None or not italic, "--italic 需要指定 --line")
-    stem = "screen"
+    stem = "screen-full" if full else "screen"
     if line is not None:
         ensure(
             math.isfinite(line) and 0.04 <= line <= 0.96 and round(line, 3) == line,
@@ -273,6 +325,12 @@ def run(dst, meta, a, b, whole, line=None, italic=False):
         "step": STEP,
         "engine": "rapidocr-1.4.4-subtitles",
     }
+    if full:
+        settings.update(
+            engine="rapidocr-1.4.4-full",
+            step=FULL_STEP,
+            canvas=[FULL_WIDTH, FULL_HEIGHT],
+        )
     if line is not None:
         settings.update(line=line, italic=italic)
     if file.exists():
@@ -284,12 +342,13 @@ def run(dst, meta, a, b, whole, line=None, italic=False):
         )
         print("复用画面索引", file)
         return
-    rows = (
-        scan(meta["video"], a, b, line, italic)
-        if line is not None
-        else scan(meta["video"], a, b)
-    )
+    if full:
+        rows = scan_full(meta["video"], a, b)
+    elif line is not None:
+        rows = scan(meta["video"], a, b, line, italic)
+    else:
+        rows = scan(meta["video"], a, b)
     save(file, dict(**settings, segments=rows))
     print(file, len(rows), "条，仅作定位，须查原帧。")
     if not rows:
-        print("未识别出底部字幕。仍须检查画面、图表与勘误。")
+        print("未识别出文字。仍须检查画面、图表与勘误。")

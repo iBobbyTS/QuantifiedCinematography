@@ -10,6 +10,7 @@
 - 同一个曝光量可以有不同结论。[URSA Cine 17K 开启高光恢复](https://www.bilibili.com/video/BV19LuGzAEBr/?t=634) 的 +6 EV 用 `pullplus`，[关闭高光恢复](https://www.bilibili.com/video/BV19LuGzAEBr/?t=647) 时同样的 +6 EV 用 `pullfail`。只在作者明确说无法正常还原时记录失败档位。单纯展示素材用 `pullshown`。细节明显丢失的起点可用 `clipplus`。
 - [FUJIFILM GFX100 II · 08:33](https://www.bilibili.com/video/BV1cj411x7hK/?t=513) 的 Premista 5.4K 17:9 采用画面勘误字幕的 `readout = 28.25`。不在展示页附冲突说明。
 - [Nikon Z8 · 14:55](https://www.bilibili.com/video/BV1Pj411Q7Q4/?t=895) 用后出的字幕卡，40 °C 下 8K NRAW 25p 与 50p 分别为 20 和 16 分钟。用两个 `thermalmins`，均标 `kind: "subtitle"`。没有说停机就不要填过热停机时间。
+- [SIGMA BF · 07:31](https://www.bilibili.com/video/BV1NCjEz9ETW/?t=451) 机背显示充电电量 59%，录入 `chargelevel`。保留起始电量约 3%–4%、充电不到一小时和充电方式。作者[估计的拍摄张数](https://www.bilibili.com/video/BV1NCjEz9ETW/?t=432)仅作口述说明，不推算完全充满所需时间或额定续航。
 - [Pocket 4P · 10:33](https://www.bilibili.com/video/BV17GJg6CE6N/?t=633) 把慢动作的 1× 100p、1× 240p、3× 100p、3× 200p 分开。图表给出了四个值，不能只抄作者念出的两项。
 - 口述区间按本片分开录入。例如 [FX5 · 19:41](https://www.bilibili.com/video/BV1F4g66VERt/?t=1181) 欠曝约 −3 到 −4 EV，下界 `underlow = -4`、上界 `underhigh = -3`。注意负号和大小关系，禁止取平均。过曝可拉回、细节损失起点、偏色和噪声起点分别用 `pullplus`、`clipplus`、`shadowtint` 和 `shadowgrain`。
 
@@ -25,6 +26,7 @@
 - 横评里单独标明型号的参照灯也要建档。以 [照度对照图](https://www.bilibili.com/video/BV1Pvba66E5G/?t=209) 和 [SSI 图](https://www.bilibili.com/video/BV1Pvba66E5G/?t=454) 为例，ARRI M40 有自己的一列，不能沿用另外两盏灯的附件角度。仅写 Tungsten 的一列没有具体型号，不能当成某一台钨丝灯。辨不清柱内数字时查相邻帧，不能按柱长或同类灯具估数。
 - 设定值属于条件。实测色温 `cct`、偏移量 `cctoffset`、`duv`、`ra`、`r1` 至 `r15`、`tlci`、`ssi`、`tm30rf`、`tm30rg` 各自抄录。核实 SSI 参照光源。色相和饱和度区分目标与读数。供电、功耗、声压、续航以作者实测为限。
 - [STORM CS32 与 MG4KR · 03:16](https://www.bilibili.com/video/BV1Pvba66E5G/?t=196) 在 1800 K、3 m 裸灯条件下分别为 8120 和 2260 lx。两个设备独立建行，不能颠倒图例。对应 `data/videos/BV1Pvba66E5G.json`。
+- [三灯对照的作者置顶](https://www.bilibili.com/video/BV1dK411671P/?t=925#reply141431349984)更正了 D′uv 敏感度的说明。合格与更高标准作为作者说明，仪表读数仍按各灯、色温和图表位置归档。不要给器材附加评级。
 - 对照铭牌、作者介绍和图例，区分新灯与同灯的附件。例见 [NOVA 9° 2×1 的铭牌](https://www.bilibili.com/video/BV15EvpBGEVK/?t=789) 和 [14:06 照度表](https://www.bilibili.com/video/BV15EvpBGEVK/?t=846)。NOVA 9° 2×1 是独立灯具，9° 不应填到 NOVA II 的附件栏。
 - [五款灯棒 · 18:50](https://www.bilibili.com/video/BV18t4y1W7zQ/?t=1130) 的 `tlmf` 逐台逐格读取。将仪表中的对照灯写入 `conditions.参照`，同一设定下有多份参照记录时，以 `conditions.参照样本` 保存仪表编号。3200 K 的 T2c 对比 FS300-06，其他四款对比 FS300-03。不要将左右顺序、参照灯自身色温或 TLCI 误填为 TLMF。
 

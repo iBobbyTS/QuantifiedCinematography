@@ -93,6 +93,15 @@ python "$S/scripts/evidence.py" find BV18t4y1W7zQ 口误 --track screen-line860-
 
 对于中心在 94.5% 处的窄体斜白字，可试 `screen "$BV" --line 0.945 --italic`。如果同一期有多种位置或字体，分时间段扫，保留含更正的所有索引。不要用后一次的识别覆盖原始字幕。
 
+顶部、侧边、红字或整页更正通常不在底部字幕范围。先从拼图选时间段，再用 `--full` 每秒采样一次完整画面。该选项与 `--line` 和 `--italic` 互斥，耗时随画面中文字数量增加。全画面索引独立保留识别框在 1280 × 720 等比预览中的左、上、右、下坐标和识别分数。每个文字框单列，分数只供定位。小字、短暂出现的说明和小数点可能被漏掉，须逐帧复查。
+
+```sh
+python "$S/scripts/evidence.py" screen "$BV" --full --start 8:32 --end 8:35
+python "$S/scripts/evidence.py" find "$BV" '勘误|刊误|口误|毫秒' --track screen-full-512000-515000
+```
+
+以[松下 S5 II · 06:56](https://www.bilibili.com/video/BV1TT411m7uE/?t=416)为例，画面上方的更正标题写作「刊误」，底部字幕仍保留原先的说法。查 `--uncovered` 时若同帧任意一行命中更正提示，保留这一帧的全部文字框。检索命中后要看标题、对象、正文和原表，区分确定结论与作者推测。
+
 初步整理完 `candidate.json` 再检索一次。
 
 ```sh
@@ -143,6 +152,13 @@ node --experimental-strip-types "$S/scripts/audit.mjs" --worksheet "$D"
 ```sh
 node --experimental-strip-types "$S/scripts/audit.mjs" "$D"
 ```
+
+文字勘误也要能追到原位。离线核对页提供下列选项，只有作者明确改正了相应内容才勾选。
+
+- `@note` 对应读数旁的 `note`。秒数用 `noteAt`，保留原始实测值的 `at`。例如 S5 II 的 4K 测试图在 [06:44](https://www.bilibili.com/video/BV1TT411m7uE/?t=404)，作者对采样方式的解释在 [06:56](https://www.bilibili.com/video/BV1TT411m7uE/?t=416)。
+- `@deviceNote` 对应器材说明，`row` 是 `notes` 数组从零开始的下标，`at` 为该说明的秒数。置顶补充还需在候选中保留正确的 `rpid`。
+- 若作者在同一条书面标注里修正工况，选 `@label` 或 `@condition.条件名`。不同秒数的补充说明应独立引用。
+- 文字字段的 `value` 是候选中采用的完整文字。仅画面明确勘误的原片说明记为 `kind: "subtitle"`，简介与作者置顶分别记为 `description`、`pinned`。读数之外的更正不会生成新的测量点。
 
 来源、置顶、数据或模式变更后，归档旧清单，重新生成并核对。校验失败先读错误、回片检查再修改。不能靠更改审核结果使错误读数通过。
 
