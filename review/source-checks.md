@@ -517,6 +517,7 @@
 - [10:10](https://www.bilibili.com/video/BV13g411f7EH/?t=610)　Canon EOS R5 C　屏幕已熄灭，外部计时器仍在走。
 - [10:14](https://www.bilibili.com/video/BV13g411f7EH/?t=614)　Canon EOS R5 C　计时板最终定格在 00:55:29:06，晚于机身熄屏。
 - [20:08](https://www.bilibili.com/video/BV13g411f7EH/?t=1208)、[20:00](https://www.bilibili.com/video/BV13g411f7EH/?t=1200)　Canon EOS C70　场记板显示两段的编码、光圈和快门角不同，画面差异不能全部归因于曲线。
+- [20:08](https://www.bilibili.com/video/BV13g411f7EH/?t=1208)、[20:12](https://www.bilibili.com/video/BV13g411f7EH/?t=1212)　Canon EOS C70　作者把 C-Log2 和 C-Log3 拉回画面的英文标注从 pushback 更正为 pulldown。两张图均为 +4 EV。 [作者置顶](https://www.bilibili.com/video/BV13g411f7EH/?t=1208#reply120108685840)
 - [20:12](https://www.bilibili.com/video/BV13g411f7EH/?t=1212)、[20:04](https://www.bilibili.com/video/BV13g411f7EH/?t=1204)　Canon EOS C70　场记板显示两段的编码、光圈和快门角不同，画面差异不能全部归因于曲线。
 
 ### 《Alexa35全方位技术测试！20分钟告诉你这台摄影机到底有多强 》 · BV1iL4y1P71Q
@@ -525,6 +526,7 @@
 - [09:19](https://www.bilibili.com/video/BV1iL4y1P71Q/?t=559)、[09:08](https://www.bilibili.com/video/BV1iL4y1P71Q/?t=548)　ARRI ALEXA LF　画面标注 +6 EV，口播称 7 档。作者指出左右光比不同，人物左脸有部分细节损失。本行保留实际演示档位。
 - [09:22](https://www.bilibili.com/video/BV1iL4y1P71Q/?t=562)、[09:08](https://www.bilibili.com/video/BV1iL4y1P71Q/?t=548)　ARRI ALEXA Mini　画面标注 +6 EV，口播称 7 档。作者指出左右光比不同，人物左脸有部分细节损失。本行保留实际演示档位。
 - [09:55](https://www.bilibili.com/video/BV1iL4y1P71Q/?t=595)、[09:53](https://www.bilibili.com/video/BV1iL4y1P71Q/?t=593)　ARRI ALEXA 35　最终拉回画面标为 +8 EV。口播称加 9 档后接近 LF 和 Mini 的表现，原片未显示对应的 +9 EV 角标。
+- [13:09](https://www.bilibili.com/video/BV1iL4y1P71Q/?t=789)　ARRI ALEXA 35　作者更正，12G SDI 最高为 4K 60p。口播为 4K 120 帧。该项为监看接口规格，不作实测入库。 [作者置顶](https://www.bilibili.com/video/BV1iL4y1P71Q/?t=789#reply118446472848)
 
 ### 【首发上手】白嫖ARRI是一种什么体验？ARRI Alexa35全网首测！ · BV1eB4y1S7Pr
 
