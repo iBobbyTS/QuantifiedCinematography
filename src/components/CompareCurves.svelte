@@ -93,6 +93,7 @@
         axis={choice.axis}
         ticks={chart.ticks}
         point={selected}
+        selection={chart.current[0]}
         {labels}
         preview={(next) => (peek = next)}
       />
@@ -131,8 +132,11 @@
               </select>
             {/if}
             <small>
-              {line.caption} · {line.points[0].test.date}
-              {line.points[0].test.measuredOn ? '实测' : '发布'}
+              {line.caption} ·
+              <span class="curve-date">
+                {line.points[0].test.date}
+                {line.points[0].test.measuredOn ? '实测' : '发布'}
+              </span>
             </small>
           </div>
         {/each}
@@ -198,6 +202,9 @@
   .curve-detail > small {
     line-height: 1.55;
     color: var(--muted);
+  }
+  .curve-date {
+    white-space: nowrap;
   }
   .curve-detail select {
     font-size: 13px;

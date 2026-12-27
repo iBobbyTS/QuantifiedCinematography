@@ -1284,3 +1284,35 @@ test('camera failures and successful recovery have separate source readings', ()
   assert.equal(off.at, 647)
   assert.equal(on.at, 634)
 })
+
+test('curve matching looks for a shared point and a shared condition together before falling back', () => {
+  const lamp = items.find((d) => d.id === 'aputure-nova-ii-2x1')!
+  const make = (a: string, b: string) => ({
+    ...lamp,
+    tests: [a, b].flatMap((mode, i) =>
+      byMetric(lamp, 'bare')
+        .filter((t) => /^\d+ K$/.test(t.label))
+        .slice(i * 3, i * 3 + 3)
+        .map((t) => ({ ...t, conditions: { 模式: mode } })),
+    ),
+  })
+  const [left, right] = [make('A', 'B'), make('C', 'B')]
+  right.tests.push(...make('C', 'A').tests.slice(3))
+  const choice = curveChoices([left, right], ['bare'])[0].axes[0]
+  const chart = alignCurves(choice, new URLSearchParams())
+  assert.equal(chart.different, false)
+  assert.ok(chart.selected.every((s) => s.caption === '模式 B'))
+  assert.ok(chart.at(chart.current[0]).every(Boolean))
+})
+test('Find X7 Ultra and 14 Ultra keep the same author note with the correct 10 lx section', () => {
+  const source = all.find((s) => s.bvid === 'BV161421R7Wo')!
+  assert.equal(source.devices.length, 2)
+  for (const device of source.devices) {
+    const note = device.notes?.find((n) => n.origin === 'pinned')!
+    assert.equal(
+      sourceURL(source, note.at, note.rpid),
+      'https://www.bilibili.com/video/BV161421R7Wo/?t=744#reply218359773504',
+    )
+    assert.match(note.text, /约 F11.*约 F12.*不考虑工艺损耗与转换效率/)
+  }
+})

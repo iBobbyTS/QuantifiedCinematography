@@ -27,10 +27,10 @@
     ),
   )
   let line = $derived(list[peek?.[0] ?? active] ?? list[active])
-  let point = $derived(
-    (peek ? line?.points[peek[1]] : line?.points.find((p) => p.label === view.params.get('point'))) ??
-      line?.points[0],
+  let selected = $derived(
+    list[active]?.points.find((p) => p.label === view.params.get('point')) ?? list[active]?.points[0],
   )
+  let point = $derived((peek ? line?.points[peek[1]] : selected) ?? line?.points[0])
   function select(id: number, spot: number) {
     peek = null
     view.update({ axis: graph.axis, line: lineId(list[id]), point: list[id].points[spot].label })
@@ -73,6 +73,7 @@
       {ticks}
       active={list.indexOf(line)}
       point={point.n}
+      selection={selected.n}
       {focus}
       preview={(next) => (peek = next)}
     />

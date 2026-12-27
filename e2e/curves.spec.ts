@@ -62,3 +62,61 @@ test('TLMF curves retain the exact reference file and preserve independent refer
   await expect(plot).not.toContainText('FS300-06')
   await expect(plot.locator('.curve-source').first()).toContainText('12')
 })
+
+test('a narrow shared link reveals its chosen point and pins the scale as the plot scrolls', async ({
+  page,
+}, info) => {
+  await page.setViewportSize({ width: 320, height: 700 })
+  const path = '/#/compare?items=aputure-nova-ii-2x1,aputure-nova-9-2x1&trend=bare&tick=20000'
+  await page.goto(path)
+  const plot = page.locator('.compare-curves')
+  const scroll = plot.locator('.series-svg')
+  await expect(plot.locator('circle.cursor-point')).toHaveCount(2)
+  const visible = () =>
+    scroll.evaluate((e) => {
+      const { left, right } = e.getBoundingClientRect()
+      return [...e.querySelectorAll('.cursor-point')].every((c) => {
+        const b = c.getBoundingClientRect()
+        return b.left >= left && b.right <= right
+      })
+    })
+  await expect.poll(visible).toBe(true)
+  const axis = plot.locator('.curve-scale')
+  const x = (await axis.boundingBox())!.x
+  expect(await scroll.evaluate((e) => e.scrollLeft)).toBeGreaterThan(0)
+  expect(
+    await scroll.evaluate((e) => {
+      const box = e.getBoundingClientRect()
+      return [...e.querySelectorAll('text')].every((t) => {
+        const a = t.getBoundingClientRect()
+        return a.right <= box.left || a.left >= box.right || (a.left >= box.left && a.right <= box.right)
+      })
+    }),
+  ).toBe(true)
+  if (process.env.CAPTURE) await plot.screenshot({ path: info.outputPath('curves-scroll.png') })
+  await plot.getByLabel('对比曲线测点').selectOption('2500')
+  await expect.poll(visible).toBe(true)
+  await expect.poll(() => scroll.evaluate((e) => e.scrollLeft)).toBe(0)
+  expect((await axis.boundingBox())!.x).toBe(x)
+  await plot.getByLabel('对比曲线测点').selectOption('7500')
+  await page.reload()
+  await expect(plot.locator('circle.cursor-point')).toHaveCount(2)
+  await expect.poll(visible).toBe(true)
+  const before = await scroll.evaluate((e) => e.scrollLeft)
+  const el = plot.locator('.series-svg a').nth(5)
+  await el.hover()
+  expect(await scroll.evaluate((e) => e.scrollLeft)).toBe(before)
+  await expect(page).toHaveURL(/tick=7500/)
+})
+test('the selected point also scrolls into view in a single report', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 730 })
+  await page.goto('/#/device/nisi-t1-prime-50?metric=mtf50&point=T5.6')
+  const value = page.locator('.series-value')
+  await expect(value).toContainText('2608')
+  await expect(value).toHaveAttribute('href', /BV1rDaw6ZEt6\/\?t=649$/)
+  const viewport = page.locator('.series-svg')
+  await expect.poll(() => viewport.evaluate((e) => e.scrollLeft)).toBeGreaterThan(0)
+  await page.getByLabel('曲线测点', { exact: true }).selectOption({ label: 'T1' })
+  await expect.poll(() => viewport.evaluate((e) => e.scrollLeft)).toBe(0)
+  await expect(value).toContainText('1274')
+})

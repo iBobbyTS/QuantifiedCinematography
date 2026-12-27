@@ -13,11 +13,19 @@ export type MetricChoice = { metric: string; axes: AxisChoice[] }
 function defaults(choices: Series[][]) {
   // Prefer identical fixed conditions. If none exist, start on a real point
   // shared by every column and make the differing settings visible.
-  const same = choices[0].find((s) => choices.every((list) => list.some((l) => l.fixed === s.fixed)))
-  if (same) {
-    const lines = choices.map((list) => list.find((s) => s.fixed === same.fixed)!)
-    if (lines[0].points.some(({ n }) => lines.every((s) => s.points.some((p) => p.n === n))))
-      return lines
+  const fixed = choices.map((list) => {
+    const result = new Map<string, Map<number, Series>>()
+    for (const line of list) {
+      const points = result.get(line.fixed) ?? new Map<number, Series>()
+      result.set(line.fixed, points)
+      for (const p of line.points) if (!points.has(p.n)) points.set(p.n, line)
+    }
+    return result
+  })
+  for (const [key, points] of fixed[0]) {
+    for (const n of points.keys()) {
+      if (fixed.every((set) => set.get(key)?.has(n))) return fixed.map((set) => set.get(key)!.get(n)!)
+    }
   }
   const available = choices.map((list) => {
     const result = new Map<number, Series>()

@@ -2503,19 +2503,28 @@ footer > div:first-child a {
 .series-head .check {
   margin-left: auto;
 }
+.curve-frame {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  margin-block: 12px;
+}
 .series-svg {
   overflow: auto;
   overscroll-behavior-inline: contain;
-  margin-block: 12px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line-strong) transparent;
 }
 .series-svg svg {
   display: block;
   width: 100%;
-  max-height: 310px;
+  height: 244px;
 }
-.series-svg text {
+.curve-frame text {
   fill: var(--muted);
   font: 12px var(--mono);
+}
+.series-svg a:focus-visible circle {
+  stroke: var(--fg);
 }
 .series-read select,
 .series-head select,
