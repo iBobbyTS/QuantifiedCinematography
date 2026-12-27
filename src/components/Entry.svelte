@@ -5,10 +5,10 @@
   import Download from '@lucide/svelte/icons/download'
   import Check from '@lucide/svelte/icons/check'
   import { categories, type Category, type Item, type Video } from '../schema'
-  import { metrics } from '../metrics'
+  import { metrics, formatValue } from '../metrics'
   import { title, validate, combine, catalog, condition, regionMetric, regionUnit } from '../library'
   import { download } from './shared'
-  import { blank, measurement, extractVideo, type Line } from './entryHelpers'
+  import { blank, measurement, extractVideo, sourceSecond, type Line } from './entryHelpers'
   import Source from './Source.svelte'
   import Collaboration from './Collaboration.svelte'
   import Backup from './Backup.svelte'
@@ -38,8 +38,6 @@
     shared = $state(false)
   let current = $derived(items.find((r) => r.id === device))
   let src = $derived(videos.find((v) => v.bvid === bvid))
-  let minSec = $derived(src?.collaboration?.start ?? 0)
-  let maxSec = $derived(src ? Math.ceil(src.collaboration?.end ?? src.duration) - 1 : undefined)
   let batch = $derived(
     Math.max(0, ...(src?.devices.filter((d) => d.id === device).map((d) => d.batch) ?? [])) + 1,
   )
@@ -65,11 +63,28 @@
     const fields = new FormData(e.currentTarget)
     const text = (k: string) => String(fields.get(k) ?? '').trim()
     try {
+      const duration = src?.duration ?? Number(text('duration'))
+      const start = src?.collaboration?.start ?? 0
+      const end = src?.collaboration?.end ?? duration
+      const checkAt = (at: number, label: string) => {
+        if (at < start || at >= end)
+          throw Error(
+            label +
+              '超出' +
+              (src?.collaboration ? '家硕的测试片段' : '原片范围') +
+              '，可填 ' +
+              start +
+              ' 至 ' +
+              (Math.ceil(end) - 1) +
+              ' 秒。',
+          )
+        return at
+      }
       const input = validate({
         bvid,
         title: src?.title ?? text('title'),
         date: src?.date ?? text('published'),
-        duration: src?.duration ?? Number(text('duration')),
+        duration,
         category: src?.category ?? category,
         collaboration: src?.collaboration,
         devices: [
@@ -83,8 +98,21 @@
             measuredOn: text('date') || undefined,
             batch,
             summary: text('summary') || undefined,
-            summaryAt: text('summary') ? [Number(text('summaryAt') || lines[0].at)] : undefined,
-            measurements: lines.map(measurement),
+            summaryAt: text('summary')
+              ? [checkAt(sourceSecond(text('summaryAt') || lines[0].at, bvid), '作者说明位置')]
+              : undefined,
+            measurements: lines.map((line, index) => {
+              try {
+                const data = measurement(line, bvid)
+                checkAt(data.at, '读数位置')
+                if (data.noteAt !== undefined) checkAt(data.noteAt, '说明位置')
+                return data
+              } catch (error) {
+                throw Error(
+                  '读数 ' + (index + 1) + ' · ' + (error instanceof Error ? error.message : '格式无效'),
+                )
+              }
+            }),
           },
         ],
       })
@@ -225,14 +253,14 @@
     </section>
     <section class="panel">
       <h2>实测读数</h2>
-      <p class="muted">同一工况复测时沿用原工况名和条件。每一项都须填写能看到或听到该读数的秒数。</p>
+      <p class="muted">
+        复测时沿用原工况名和条件。每条读数和说明都可填整秒、分:秒、时:分:秒，或粘贴这期原片的带时间链接。
+      </p>
       {#each lines as l, i}
         <EntryLine
           {l}
           index={i}
           {current}
-          {minSec}
-          {maxSec}
           patch={(p) => replace(lines.map((x, j) => (j === i ? { ...x, ...p } : x)))}
           copy={() =>
             replace([
@@ -249,13 +277,7 @@
         作者说明（可选）<textarea name="summary" placeholder="只填作者发布的说明，保留原意。"></textarea>
       </label>
       <label>
-        说明对应秒数（默认首项读数）<input
-          name="summaryAt"
-          type="number"
-          min={minSec}
-          max={maxSec}
-          step="1"
-        />
+        说明对应秒数（默认首项读数）<input name="summaryAt" placeholder="秒数、时间码或原片链接" />
       </label>
       <button type="submit" class="button primary">检查并预览</button>
     </section>
@@ -277,7 +299,9 @@
             {t.measuredOn ? t.measuredOn + ' 实测 · ' : ''}{t.label} · {condition(t)} · {t.roi
               ? regionMetric(t) + ' 画面分布测点'
               : metrics[lines[i].metric].name}　
-            {lines[i].raw}
+            {t.roi
+              ? lines[i].raw
+              : formatValue(t.values[lines[i].metric], metrics[lines[i].metric].unit)}
             {t.roi ? regionUnit(t) : metrics[lines[i].metric].unit}
             {t.note ?? ''}
             {#if t.noteAt !== undefined}<Source

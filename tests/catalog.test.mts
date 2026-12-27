@@ -20,6 +20,7 @@ import {
   searchVideo,
 } from '../src/library.ts'
 import { metrics, formatValue } from '../src/metrics.ts'
+import { blank, extractVideo, measurement, sourceSecond } from '../src/components/entryHelpers.ts'
 import { type Video } from '../src/schema.ts'
 const root = 'data/videos/'
 const all = combine(
@@ -28,6 +29,73 @@ const all = combine(
     .map((p) => JSON.parse(readFileSync(root + p, 'utf8'))),
 )
 const items = catalog(all)
+test('entry times resolve to whole seconds on the selected Bilibili upload only', () => {
+  const bv = 'BV1cj411x7hK'
+  for (const [s, n] of [
+    ['0', 0],
+    ['08:33', 513],
+    ['8：33', 513],
+    ['01:03:05', 3785],
+    ['63:05', 3785],
+    ['https://m.bilibili.com/video/' + bv + '?p=1&t=513#reply1234', 513],
+  ] as const) {
+    assert.equal(sourceSecond(s, bv), n)
+  }
+  const link = 'https://www.bilibili.com/video/' + bv + '/'
+  for (const value of [
+    '',
+    '1.2',
+    '-1',
+    '+2',
+    '01:2',
+    '10:60',
+    '1:60:00',
+    '1:04:03:02',
+    '0xA',
+    '1e3',
+    link,
+    link + '?t=1.5',
+    link + '?p=2&t=50',
+    link + '?t=2&t=3',
+    'https://example.org/video/' + bv + '?t=513',
+  ]) {
+    assert.throws(() => sourceSecond(value, bv))
+  }
+  assert.throws(() => sourceSecond(link + '?t=513', 'BV1Az4y1773t'), /BV/)
+  assert.deepEqual(extractVideo(link + '?t=513'), { bvid: bv, at: '513' })
+  const line = {
+    ...blank('camera'),
+    label: '5.4K 17:9',
+    metric: 'readout',
+    at: '08:33',
+    raw: '28.25',
+    note: 'Premista',
+    noteAt: link + '?t=512',
+  }
+  const r = measurement(line, bv)
+  assert.equal(r.at, 513)
+  assert.equal(r.noteAt, 512)
+  assert.equal(measurement({ ...line, noteAt: '' }, bv).noteAt, 513)
+  assert.throws(
+    () => measurement({ ...line, noteAt: link.replace(bv, 'BV1Az4y1773t') + '?t=513' }, bv),
+    /BV/,
+  )
+})
+test('third-stop entry preserves exact fractions, signs and source decimals', () => {
+  const get = (raw: string, metric = 'pullplus') =>
+    measurement({ ...blank('camera'), at: '07:59', label: '高光', metric, raw }, 'BV1cj411x7hK').values[
+      metric
+    ]
+  for (const s of ['8 2/3', '+8 2/3', '8又2/3', '8 又 2/3', '8⅔', '8 ⅔']) assert.equal(get(s), 26 / 3)
+  assert.equal(get('−1/3', 'pullminus'), -1 / 3)
+  assert.equal(get('−8⅓', 'pullminus'), -25 / 3)
+  assert.equal(get('1/3', 'snr1'), 1 / 3)
+  assert.equal(get('+8.667'), 8.667)
+  assert.equal(get('−0.000306', 'smia'), -0.000306)
+  for (const s of ['3/3', '8 2/4', '8/0', '82/3', '8 2/3EV', '0xA', 'Infinity', '1.1.2'])
+    assert.throws(() => get(s))
+  assert.throws(() => get('8 2/3', 'readout'))
+})
 test('exact third-stops retain the source fraction without converting nearby decimals or other units', () => {
   assert.equal(formatValue(1 / 3, 'EV'), '1/3')
   assert.equal(formatValue(-7 / 3, '档'), '−2 1/3')

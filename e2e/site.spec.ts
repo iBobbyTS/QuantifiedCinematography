@@ -392,6 +392,39 @@ test('camera MTF50 chart labels unscaled values and links partial regions', asyn
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(360)
 })
 
+test('mobile entry verifies the upload, source clocks and author fractions before saving', async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 360, height: 800 })
+  await page.goto('/#/entry')
+  await page.getByRole('combobox', { name: '器材', exact: true }).selectOption('red-v-raptor-x')
+  await page.locator('input[list=bv]').fill('BV1Bp4y1m7wy')
+  await page.getByLabel('工况名').fill('人像高光')
+  await page.getByRole('combobox', { name: '指标', exact: true }).selectOption('pullplus')
+  await page.getByLabel(/实测值/).fill('8⅔')
+  await page.getByLabel('依据').selectOption('subtitle')
+  const at = page.getByLabel('来源秒数', { exact: true })
+  const preview = page.getByText('检查并预览')
+  await at.fill('https://www.bilibili.com/video/BV1cj411x7hK/?t=513')
+  await preview.click()
+  await expect(page.locator('.entry [role=alert]')).toContainText('BV 号不一致')
+  await at.fill('1:00:00')
+  await preview.click()
+  await expect(page.locator('.entry [role=alert]')).toContainText('超出原片范围')
+  await at.fill('07：59')
+  await page.getByLabel(/作者对该读数的说明/).fill('高光细节')
+  await page.getByLabel(/备注对应秒数/).fill('https://www.bilibili.com/video/BV1Bp4y1m7wy/?t=479')
+  await page.locator('textarea[name=summary]').fill('高光拉回')
+  await page.locator('[name=summaryAt]').fill('07:58')
+  await preview.click()
+  const note = page.locator('.entry .note')
+  await expect(note).toContainText('8 2/3')
+  await expect(note.locator('a.source')).toHaveCount(2)
+  for (const link of await note.locator('a.source').all())
+    await expect(link).toHaveAttribute('href', 'https://www.bilibili.com/video/BV1Bp4y1m7wy/?t=479')
+  await expect(page.locator('.entry p a.source')).toHaveAttribute('href', /BV1Bp4y1m7wy\/\?t=478$/)
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(360)
+})
 test('new equipment keeps pasted Bilibili seconds, rejects duplicate fields and preserves two citations', async ({
   page,
 }) => {

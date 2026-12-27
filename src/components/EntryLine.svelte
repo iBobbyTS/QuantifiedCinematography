@@ -4,13 +4,11 @@
   import { metrics } from '../metrics'
   import { condition, regionUnit, regionMetric } from '../library'
   import type { Item } from '../schema'
-  import { type Line, isMap, mapTypes } from './entryHelpers'
+  import { type Line, isMap, mapTypes, acceptsStops } from './entryHelpers'
   let {
     l,
     index,
     current,
-    minSec,
-    maxSec,
     copy,
     remove,
     patch,
@@ -18,8 +16,6 @@
     l: Line
     index: number
     current?: Item
-    minSec: number
-    maxSec?: number
     copy: () => void
     remove?: () => void
     patch: (p: Partial<Line>) => void
@@ -105,8 +101,9 @@
       <label>
         实测值 {metrics[l.metric].unit}
         <input
-          type="number"
-          step="any"
+          type={acceptsStops(l.metric) ? 'text' : 'number'}
+          step={acceptsStops(l.metric) ? undefined : 'any'}
+          placeholder={acceptsStops(l.metric) ? '小数或分数，如 8 2/3' : undefined}
           value={l.raw}
           required
           oninput={(e) => patch({ raw: e.currentTarget.value })}
@@ -145,10 +142,6 @@
       <label>
         备注对应秒数（可选）
         <input
-          type="number"
-          min={minSec}
-          step="1"
-          max={maxSec}
           value={l.noteAt}
           oninput={(e) => patch({ noteAt: e.currentTarget.value })}
           placeholder="与读数出处不同时填写"
@@ -157,10 +150,7 @@
     {/if}
     <label>
       来源秒数<input
-        type="number"
-        step="1"
-        min={minSec}
-        max={maxSec}
+        placeholder="秒数、时间码或原片链接"
         value={l.at}
         oninput={(e) => patch({ at: e.currentTarget.value })}
         required
