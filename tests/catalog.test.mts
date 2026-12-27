@@ -135,6 +135,23 @@ test('eSFR footer readings preserve signs, separate samples, and share the corre
   )
   assert.equal(select('atlas-mercury-36', 'asymx').length, 0)
 })
+test('XT52 inverse-square predictions are source notes only, outside the lux series', () => {
+  const run = selectRun(
+    items.find((d) => d.id === 'aputure-storm-xt52')!,
+    'BV1ND7bzXEyM-1',
+  )
+  const probes = byMetric(run, 'lux').filter((t) => t.at === 1268 && t.label === '20 m')
+  assert.equal(probes.length, 2)
+  for (const [attachment, value, expected, at] of [
+    ['Parallel Beam 70', 9300, 7750, 1264],
+    ['菲涅尔', 3940, 4110, 1267],
+  ] as const) {
+    const r = probes.find((r) => r.conditions?.附件 === attachment)!
+    assert.deepEqual(r.values, { lux: value })
+    assert.ok(r.note?.includes(String(expected)))
+    assert.equal(r.noteAt, at)
+  }
+})
 test('STORM CS32 optical simulations keep the metered CCT and the target separate', () => {
   const cs = selectRun(
     items.find((d) => d.id === 'aputure-storm-cs32')!,

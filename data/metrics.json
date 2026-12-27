@@ -1880,5 +1880,25 @@
     "unit": "EV",
     "group": "实拍宽容度",
     "short": "完整还原"
+  },
+  "cctgapmin": {
+    "name": "作者估计色温差下界",
+    "unit": "K",
+    "group": "光色表现",
+    "short": "色温差下界",
+    "range": [
+      0,
+      100000
+    ]
+  },
+  "cctgapmax": {
+    "name": "作者估计色温差上界",
+    "unit": "K",
+    "group": "光色表现",
+    "short": "色温差上界",
+    "range": [
+      0,
+      100000
+    ]
   }
 }

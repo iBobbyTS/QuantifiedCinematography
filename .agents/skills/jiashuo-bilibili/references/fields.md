@@ -24,6 +24,8 @@
 
 ## 灯光 · light
 
+- “应为”有时指理论值。先读整句并查原图，确认作者是否在改正同一项实测。[STORM XT52 · 21:04](https://www.bilibili.com/video/BV1ND7bzXEyM/?t=1264) 的 7750 lx 是按平方反比定律给出的预期值，只放进作者说明。[20 m 柱状图](https://www.bilibili.com/video/BV1ND7bzXEyM/?t=1268) 的平行光附件实测 9300 lx，菲涅尔实测 3940 lx。只有作者明确勘误时才用更正后的数字替换实测。
+- [STORM CS32 · 09:10](https://www.bilibili.com/video/BV1Pvba66E5G/?t=550) 同屏比较钨丝灯 xy 模拟和 CCT 3200 K，左上与左下分别记录 2983 K、3180 K，SSI T 分别为 94、92。右图是参照光源，3200 K 是设定值。
 - 分栏核实每盏灯、光源模式、距离、设定色温、亮度、单灯或组合、附件、供电和环境。裸灯 `bare`、标准罩 `reflector`、一般照度 `lux`、调光 `dimlux` 按图分开，均为 lx。不能由距离推算另一点。
 - 横评里单独标明型号的参照灯也要建档。以 [照度对照图](https://www.bilibili.com/video/BV1Pvba66E5G/?t=209) 和 [SSI 图](https://www.bilibili.com/video/BV1Pvba66E5G/?t=454) 为例，ARRI M40 有自己的一列，不能沿用另外两盏灯的附件角度。仅写 Tungsten 的一列没有具体型号，不能当成某一台钨丝灯。辨不清柱内数字时查相邻帧，不能按柱长或同类灯具估数。
 - 设定值属于条件。实测色温 `cct`、偏移量 `cctoffset`、`duv`、`ra`、`r1` 至 `r15`、`tlci`、`ssi`、`tm30rf`、`tm30rg` 各自抄录。核实 SSI 参照光源。色相和饱和度区分目标与读数。供电、功耗、声压、续航以作者实测为限。

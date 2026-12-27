@@ -187,31 +187,25 @@
           "at": 498,
           "label": "人像高光拉回",
           "values": {
-            "highlight": 5,
-            "pullplus": 4
+            "highlight": 5
           },
           "conditions": {
             "曲线": "V-Log",
             "基准": "脸颊反射式测光"
           },
-          "note": "作者以右脸颊的测光区域为准，+5 EV 有极轻微的细节损失，+4 EV 可完整恢复。",
-          "kind": "subtitle",
-          "noteAt": 498
+          "kind": "subtitle"
         },
         {
           "at": 514,
           "label": "人像高光拉回",
           "values": {
-            "highlight": 4,
-            "pullplus": 4
+            "highlight": 4
           },
           "conditions": {
             "曲线": "LogC3",
             "基准": "脸颊反射式测光"
           },
-          "note": "作者判断 +5 EV 的人像细节损失严重。",
-          "kind": "subtitle",
-          "noteAt": 514
+          "kind": "subtitle"
         },
         {
           "at": 506,
@@ -223,7 +217,96 @@
             "曲线": "LogC3",
             "基准": "脸颊反射式测光"
           },
-          "kind": "subtitle"
+          "kind": "subtitle",
+          "noteAt": 508,
+          "note": "作者表示，整体的细节损失非常严重。"
+        },
+        {
+          "at": 308,
+          "label": "低照度实拍",
+          "conditions": {
+            "曲线": "V-Log",
+            "格式": "5.8K Open Gate"
+          },
+          "kind": "subtitle",
+          "values": {
+            "usableiso": 3200
+          },
+          "noteAt": 309,
+          "note": "作者认为，从 ISO 500 到 ISO 3200，画面一直保持了相当好的可用程度。"
+        },
+        {
+          "at": 329,
+          "label": "低照度实拍",
+          "conditions": {
+            "曲线": "V-Log",
+            "格式": "5.8K Open Gate"
+          },
+          "kind": "subtitle",
+          "values": {
+            "noiseiso": 6400
+          },
+          "noteAt": 331,
+          "note": "作者表示，直到 ISO 6400 和 ISO 12800 才能明显感知到噪声。"
+        },
+        {
+          "at": 695,
+          "label": "固定色温对照",
+          "conditions": {
+            "色温设置": "5600 K",
+            "曲线": "LogC3",
+            "对照": "ARRI ALEXA Mini LF",
+            "镜头": "NiSi 雅典娜 25 mm"
+          },
+          "kind": "subtitle",
+          "values": {
+            "cctgapmin": 600,
+            "cctgapmax": 700
+          },
+          "noteAt": 691,
+          "note": "作者认为，GH7 的画面偏冷。"
+        },
+        {
+          "label": "人像高光拉回",
+          "conditions": {
+            "曲线": "V-Log",
+            "基准": "脸颊反射式测光"
+          },
+          "at": 487,
+          "values": {
+            "pullloss": 5
+          },
+          "kind": "subtitle",
+          "noteAt": 491,
+          "note": "作者指出，右侧脸颊测光区域出现了一点点极其微弱的细节损失。"
+        },
+        {
+          "label": "人像高光拉回",
+          "conditions": {
+            "曲线": "V-Log",
+            "基准": "脸颊反射式测光"
+          },
+          "at": 494,
+          "values": {
+            "pullplus": 4
+          },
+          "kind": "subtitle",
+          "noteAt": 495,
+          "note": "作者表示，在 +4 EV 下可以完整保留所有细节。"
+        },
+        {
+          "label": "人像高光拉回",
+          "conditions": {
+            "曲线": "LogC3",
+            "基准": "脸颊反射式测光"
+          },
+          "at": 511,
+          "values": {
+            "pullplus": 4
+          },
+          "kind": "subtitle",
+          "noteAt": 513,
+          "note": "作者以 +4 EV 下的表现作为最终高光档位。"
         }
       ],
       "notes": [
@@ -236,16 +319,16 @@
           "text": "ISO 1600 色卡对照中，V-Log 经 CST 转至 LogC3 并补偿 +0.94 EV。"
         },
         {
-          "at": 487,
-          "text": "展示 V-Log 的 +5 EV 人像拉回。"
-        },
-        {
-          "at": 506,
-          "text": "展示 LogC3 的 +5 EV 人像拉回。"
-        },
-        {
           "at": 564,
           "text": "常速 C4K 由 5.7K 超采。"
+        },
+        {
+          "at": 686,
+          "text": "两个机器都使用 5600 K 固定色温。"
+        },
+        {
+          "at": 699,
+          "text": "作者指出，GH7 还存在一定的泛绿情况。"
         },
         {
           "at": 720,
