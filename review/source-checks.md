@@ -155,6 +155,10 @@
 - [14:54](https://www.bilibili.com/video/BV1ND7bzXEyM/?t=894)、[14:50](https://www.bilibili.com/video/BV1ND7bzXEyM/?t=890)　Godox MG6K　原片偏移图的标值和实测色温减设定色温的结果不一致。两图的数值分别照录。
 - [15:02](https://www.bilibili.com/video/BV1ND7bzXEyM/?t=902)、[14:58](https://www.bilibili.com/video/BV1ND7bzXEyM/?t=898)　NANLUX EVOKE 5000B、Godox MG6K　原片偏移图的标值和实测色温减设定色温的结果不一致。两图的数值分别照录。
 
+### 扫街日记ep4：SIGMA BF，徒有其表？ · BV1NCjEz9ETW
+
+- [07:08](https://www.bilibili.com/video/BV1NCjEz9ETW/?t=428)、[07:12](https://www.bilibili.com/video/BV1NCjEz9ETW/?t=432)　SIGMA BF　作者先说两千五百张，随后改口为「两千张不到」「也就两千张照片」。仅保留后一句的约数作口述说明，未作为单次满电续航读数。充电显示电量 59% 的画面与口述相符。
+
 ### 大疆Mavic 4 Pro评测：扶摇直上，无远弗届 · BV1BcEFztEsS
 
 - [05:50](https://www.bilibili.com/video/BV1BcEFztEsS/?t=350)　ARRI ALEXA 65　原图文件名为 65 EI 800_1.5.1.tif，画面标 ALEV3。口播提到 Mini，未将本图当成 Mini 的独立读数。
@@ -378,6 +382,7 @@
 - [06:49](https://www.bilibili.com/video/BV1Az4y1773t/?t=409)　Sony α6700　按左侧标注录入 XAVC S-I 4K 100p，图顶分析文件名中另有 HS4K 字样，编码标注存在差异。
 - [08:49](https://www.bilibili.com/video/BV1Az4y1773t/?t=529)　Sony α6700　四机汇总图将 4K 读出时间取到小数点后一位，标为 15.8 ms。
 - [21:39](https://www.bilibili.com/video/BV1Az4y1773t/?t=1299)　Sony FE 70–200mm F4 Macro G OSS II　焦距对照图中的 70 mm F5.6 与前一张光圈对照图为同一读数。
+- [21:44](https://www.bilibili.com/video/BV1Az4y1773t/?t=1304)、[21:39](https://www.bilibili.com/video/BV1Az4y1773t/?t=1299)　Sony FE 70–200mm F4 Macro G OSS II　图题为 200@f5.6，前一张焦距汇总表中 200 mm 的中心值为 2417 LW/PH，与此图中央格下方一致。EXIF 显示 70 mm，工况按图题记录。加权 MTF50 未显示。
 
 ### 《这可能是2023年最复杂的机型！尼康Z8评测》 · BV1Pj411Q7Q4
 
@@ -387,6 +392,7 @@
 - [07:27](https://www.bilibili.com/video/BV1Pj411Q7Q4/?t=447)　Nikon Z8　图中 EXIF 标为 70 mm，实拍标板角标写作 NIKKOR Z 50 F1.2，故未将焦距列为确定条件。
 - [07:54](https://www.bilibili.com/video/BV1Pj411Q7Q4/?t=474)　Nikon Z8　图中 EXIF 标为 70 mm，实拍标板角标写作 NIKKOR Z 50 F1.2，故未将焦距列为确定条件。
 - [09:03](https://www.bilibili.com/video/BV1Pj411Q7Q4/?t=543)　Nikon Z8、待确认　4K 25p H.265 原图左侧写 Z8，分析文件名为 Z9。图例为 SNR=1 13.4、SNR=2 12.6、High 8、M-H 10.8、斜率法 13.4 档。机型存疑，未并入两机的数值。
+- [09:18](https://www.bilibili.com/video/BV1Pj411Q7Q4/?t=558)　Nikon Z8　图中 EXIF 标为 70 mm，实拍标板角标写作 NIKKOR Z 50 F1.2，故未将焦距列为确定条件。
 - [14:55](https://www.bilibili.com/video/BV1Pj411Q7Q4/?t=895)、[14:50](https://www.bilibili.com/video/BV1Pj411Q7Q4/?t=890)　Nikon Z8　前段口播把 25p 说成 15 至 20 分钟，字幕标注「记错了」。按紧随其后的过热测试结果字幕，40 °C 下 8K NRAW 25p 为 20 分钟，50p 为 16 分钟。
 
 ### 多花两万值不值？RED KOMODO-X首发评测 · BV17u4y1Z75L
@@ -524,7 +530,6 @@
 ## 未进入实测库的候选片
 
 - [12:14](https://www.bilibili.com/video/BV1hV9aBGEjZ/?t=734)　索尼 a7 色彩进化论：从 A7M1 到 A7M5 ，索尼的色彩有多大变化？　五代相机的色卡与矢量图用于目视比较，未列出机身量化色差。片中的光谱图没有明确灯具型号。
-- [21:18](https://www.bilibili.com/video/BV1NCjEz9ETW/?t=1278)　扫街日记ep4：SIGMA BF，徒有其表？　SIGMA BF 扫街体验。对焦速度为主观体验，未见可定位的定量实测结果。
 - [04:57](https://www.bilibili.com/video/BV1PV6JYME45/?t=297)　扫街日记ep1：青岛老城区的光影，随富士X100VI和铁头复古套件一起感受　富士 X100VI 实拍及区域对焦讲解。光圈、拍摄距离是拍摄设置，未见具体器材的量化测试结果。
 - [00:32](https://www.bilibili.com/video/BV1BcypY2EmU/?t=32)　关于vivo X200 Pro眩光问题，没有哪边是无辜的　手机和镜头的眩光实拍对比，画面显示了焦段和拍摄设置，未发现可核对的眩光量化读数。
 - [13:13](https://www.bilibili.com/video/BV1nM4y1b7VW/?t=793)　超多干货！如影4D镜头搭配&色彩处理流程详解　如影 4D 镜头适配与色彩流程。与 ALEXA Mini LF 合拍色卡后展示的是匹配 LUT 的曲线，未给出两台相机各自可辨认的量化读数。后段转码耗时对应后期流程。

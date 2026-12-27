@@ -1,0 +1,48 @@
+{
+  "bvid": "BV1NCjEz9ETW",
+  "title": "扫街日记ep4：SIGMA BF，徒有其表？",
+  "date": "2025-05-23",
+  "duration": 1494.62,
+  "category": "camera",
+  "devices": [
+    {
+      "id": "sigma-bf",
+      "brand": "SIGMA",
+      "model": "BF",
+      "type": "全画幅无反相机",
+      "cover": 451,
+      "measurements": [
+        {
+          "at": 451,
+          "label": "车内充电",
+          "values": {
+            "chargelevel": 59
+          },
+          "conditions": {
+            "充电方式": "USB Type-C",
+            "起始电量": "约 3%–4%",
+            "已充时间": "不到 1 小时"
+          },
+          "note": "作者说，充了不到一小时，个人感觉速度并没有特别快。",
+          "noteAt": 448
+        }
+      ],
+      "notes": [
+        {
+          "at": 416,
+          "text": "作者说，这天早晨从约四点拍到六点多。"
+        },
+        {
+          "at": 432,
+          "text": "作者估计，这次拍了约两千张照片，相机就没电了。"
+        }
+      ],
+      "aliases": [
+        "适马",
+        "适马 BF"
+      ],
+      "batchName": "扫街实拍 · 电池表现",
+      "category": "camera"
+    }
+  ]
+}

@@ -28,6 +28,45 @@ const all = combine(
     .map((p) => JSON.parse(readFileSync(root + p, 'utf8'))),
 )
 const items = catalog(all)
+test('short inserts retain lens distortion, resolution maps and the unexpanded EI reading', () => {
+  function read(id: string, key: string, second: number) {
+    return selectRun(
+      items.find((d) => d.id === id)!,
+      key + '-1',
+    ).tests.find((t) => t.at === second)!
+  }
+  const lens = (id: string) => read(id, 'BV11ysBzPEo6', 498)
+  assert.deepEqual(lens('viltrox-evo-85').values, {
+    smia: 0.705,
+    dist3: -0.01208,
+    dist51: -0.03239,
+    dist52: 0.0176,
+    atan: -0.0195,
+  })
+  assert.deepEqual(lens('viltrox-af-85-ii-fe').values, {
+    smia: 1.61,
+    dist3: -0.02375,
+    dist51: -0.03598,
+    dist52: 0.0102,
+    atan: -0.0276,
+  })
+  for (const [t, focus, point] of [
+    [1289, '70 mm', 2563],
+    [1304, '200 mm', 2417],
+  ] as const) {
+    const d = read('sony-fe-70-200-f4-macro-g-ii', 'BV1Az4y1773t', t)
+    assert.equal(d.roi?.[31], point)
+    assert.equal(d.conditions?.焦距, focus)
+    if (t === 1304) assert.equal(d.values.mtf50, undefined)
+  }
+  const z8 = read('nikon-z8', 'BV1Pj411Q7Q4', 558)
+  assert.equal(z8.roi?.[28], 1948)
+  assert.equal(z8.values.mtf20res, 2838)
+  const rig = read('dji-ronin-4d-8k', 'BV1L64y1V7sE', 204)
+  assert.equal(rig.conditions?.EI, '800')
+  assert.equal(rig.conditions?.拓展动态范围, '关')
+  assert.deepEqual(rig.values, { snr2: 12.5, snr1: 13.6, slope: 15.1, drhigh: 8.66, drmedhigh: 11 })
+})
 test('the two iPhone modules were measured again in the author pin, separately from 1×', () => {
   const phone = items.find((i) => i.id === 'apple-iphone-15-pro-max')!
   const id = 'BV1HM411X7sE'
@@ -1393,6 +1432,23 @@ test('named comparator ARRI M40 keeps the two chart positions without borrowing 
   assert.deepEqual(byMetric(m40, 'r12'), [])
   const lamp = items.find((i) => i.id === 'aputure-storm-cs32')!
   assert.ok(!byMetric(lamp, 'r12').some((t) => t.label === 'LED 98 °C'))
+})
+test('SIGMA BF links a displayed charge level and keeps the rough shot count as a separate observation', () => {
+  const bf = items.find((d) => d.id === 'sigma-bf')!
+  const [level] = byMetric(bf, 'chargelevel')
+  assert.deepEqual(level.values, { chargelevel: 59 })
+  assert.deepEqual(level.conditions, {
+    充电方式: 'USB Type-C',
+    起始电量: '约 3%–4%',
+    已充时间: '不到 1 小时',
+  })
+  assert.equal(readingURL(level), 'https://www.bilibili.com/video/BV1NCjEz9ETW/?t=451')
+  assert.equal(level.noteAt, 448)
+  assert.ok(
+    all
+      .find((v) => v.bvid === 'BV1NCjEz9ETW')!
+      .devices[0].notes.some((n) => n.at === 432 && n.text.includes('约两千张')),
+  )
 })
 test('Fujifilm 4-point reports scope both measured values and visible zeros to the tested region', () => {
   const run = selectRun(
