@@ -1209,3 +1209,78 @@ test('MTF50P, MTF20P and MTF50 stay separate even at the same position, time and
   v.devices[0].measurements[1].roiUnit = '图示值'
   assert.throws(() => validate(v), /LW\/PH/)
 })
+
+import { curveChoices, alignCurves } from '../src/compareCurves.ts'
+import { lineId } from '../src/sweep.ts'
+test('NOVA 9° has an independent bare-light curve with eight numeric CCT settings and LOW', () => {
+  const lamps = ['aputure-nova-ii-2x1', 'aputure-nova-9-2x1'].map((id) =>
+    items.find((d) => d.id === id)!,
+  )
+  const { axes } = curveChoices(lamps, ['bare'])[0]
+  const match = alignCurves(axes[0], new URLSearchParams('tick=5600'))
+  assert.equal(match.different, false)
+  assert.equal(match.current[1], '5600 K')
+  assert.equal(match.ticks.length, 8)
+  assert.deepEqual(
+    match.at(5600).map((p) => [p!.test.values.bare, p!.test.at]),
+    [
+      [27800, 170],
+      [54800, 846],
+    ],
+  )
+  assert.equal(byMetric(lamps[1], 'bare').find((t) => t.label === 'LOW')!.values.bare, 28900)
+  assert.ok(!lamps[0].tests.some((t) => t.conditions?.['附件'] === '9°'))
+})
+test('lens comparisons preserve original aperture settings and do not infer the missing F1.8 value', () => {
+  const lenses = ['viltrox-evo-85', 'viltrox-af-85-ii-fe'].map((id) => items.find((d) => d.id === id)!)
+  assert.deepEqual(curveChoices([lenses[0]], ['mtf50']), [])
+  const axis = curveChoices(lenses, ['mtf50'])[0].axes[0]
+  const chart = alignCurves(axis, new URLSearchParams('tick=missing'))
+  assert.equal(chart.current[0], 2)
+  assert.equal(chart.at(1.8)[0], undefined)
+  assert.equal(chart.at(1.8)[1]!.test.values.mtf50, 1631)
+  assert.deepEqual(
+    chart.at(2.8).map((p) => p!.test.values.mtf50),
+    [3190, 2210],
+  )
+  assert.equal(chart.at(2.8)[1]!.test.at, 202)
+  const other = {
+    ...lenses[1],
+    tests: lenses[1].tests.map((t) => ({ ...t, label: 'T' + t.label.slice(1) })),
+  }
+  assert.deepEqual(curveChoices([lenses[0], other], ['mtf50']), [])
+})
+test('TLMF keeps the target, reference instrument samples and selected reference lights distinct', () => {
+  const tubes = ['godox-tl60', 'amaran-t2c'].map((id) => items.find((d) => d.id === id)!)
+  const [axis] = curveChoices(tubes, ['tlmf'])[0].axes
+  const c = alignCurves(axis, new URLSearchParams('tick=3200'))
+  const sample = c
+    .at(3200)
+    .map((p) => [p!.test.values.tlmf, p!.test.at, p!.test.conditions?.['参照样本']])
+  assert.deepEqual(sample, [
+    [12, 1130, 'FS300-03'],
+    [42, 1130, 'FS300-06'],
+  ])
+  assert.deepEqual(
+    c.ticks.map(([n]) => n),
+    [2800, 3200, 4300, 4800, 5600],
+  )
+  const target = axis.choices[1].find((s) => s.caption.includes('S60'))!
+  const second = alignCurves(axis, new URLSearchParams({ 'series.1': lineId(target) }))
+  assert.ok(second.different)
+  assert.deepEqual(
+    second.at(4300).map((p) => p!.test.values.tlmf),
+    [20, 50],
+  )
+})
+test('camera failures and successful recovery have separate source readings', () => {
+  const cam = items.find((d) => d.id === 'bmd-ursa-cine-17k')!
+  const off = byMetric(cam, 'pullfail')[0],
+    on = byMetric(cam, 'pullplus')[0]
+  assert.equal(on.values.pullplus, 6)
+  assert.equal(off.values.pullfail, 6)
+  assert.equal(off.conditions?.['高光恢复'], '关')
+  assert.equal(on.conditions?.['高光恢复'], '开')
+  assert.equal(off.at, 647)
+  assert.equal(on.at, 634)
+})

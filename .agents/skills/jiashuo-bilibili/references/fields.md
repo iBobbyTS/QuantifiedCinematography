@@ -6,7 +6,8 @@
 
 - 以机身、传感器窗口、画幅、分辨率、编码、Log、帧率、基准 ISO / EI、固件等区分条件。ISO、EI 和曝光档数不可互换。外录、内录、降噪及不同过热选项要分开。
 - 动态范围常见 `snr2`、`snr1`、`slope`。只抄对应列。宽容度测试按作者的基准和终点选 `pullplus`、`pullminus`、`highlight` 等，不能用动态范围代替。逐模式读出时间用 `readout`，单位 ms。感光度、散热、连拍、自动对焦、码率等也须有实际测试，区分报警、停机和复录。
-- [SIGMA FP2 · 05:25](https://www.bilibili.com/video/BV1UcUCz3EMc/?t=325) 的 4K L-Log H.265、ISO 1250、25p 图为 `snr2 = 12.6`、`snr1 = 13.8`、`slope = 15.9`。对应 `data/videos/BV1UcUCz3EMc.json`。
+- [SIGMA FP2 · 05:25](https://www.bilibili.com/video/BV1UcUCz3EMc/?t=325) 的 4K L-Log H.265、ISO 1250、25p 图为 `snr2 = 12.6`、`snr1 = 13.8`、`slope = 15.9`。图例还有 `drhigh = 10.2` 和 `drmedhigh = 11.6`，均按原图抄录。对应 `data/videos/BV1UcUCz3EMc.json`。
+- 同一个曝光量可以有不同结论。[URSA Cine 17K 开启高光恢复](https://www.bilibili.com/video/BV19LuGzAEBr/?t=634) 的 +6 EV 用 `pullplus`，[关闭高光恢复](https://www.bilibili.com/video/BV19LuGzAEBr/?t=647) 时同样的 +6 EV 用 `pullfail`。只在作者明确说无法正常还原时记录失败档位。单纯展示素材用 `pullshown`。细节明显丢失的起点可用 `clipplus`。
 - [FUJIFILM GFX100 II · 08:33](https://www.bilibili.com/video/BV1cj411x7hK/?t=513) 的 Premista 5.4K 17:9 采用画面勘误字幕的 `readout = 28.25`。不在展示页附冲突说明。
 - [Nikon Z8 · 14:55](https://www.bilibili.com/video/BV1Pj411Q7Q4/?t=895) 用后出的字幕卡，40 °C 下 8K NRAW 25p 与 50p 分别为 20 和 16 分钟。用两个 `thermalmins`，均标 `kind: "subtitle"`。没有说停机就不要填过热停机时间。
 - [Pocket 4P · 10:33](https://www.bilibili.com/video/BV17GJg6CE6N/?t=633) 把慢动作的 1× 100p、1× 240p、3× 100p、3× 200p 分开。图表给出了四个值，不能只抄作者念出的两项。
@@ -23,12 +24,15 @@
 - 分栏核实每盏灯、光源模式、距离、设定色温、亮度、单灯或组合、附件、供电和环境。裸灯 `bare`、标准罩 `reflector`、一般照度 `lux`、调光 `dimlux` 按图分开，均为 lx。不能由距离推算另一点。
 - 设定值属于条件。实测色温 `cct`、偏移量 `cctoffset`、`duv`、`ra`、`r1` 至 `r15`、`tlci`、`ssi`、`tm30rf`、`tm30rg` 各自抄录。核实 SSI 参照光源。色相和饱和度区分目标与读数。供电、功耗、声压、续航以作者实测为限。
 - [STORM CS32 与 MG4KR · 03:16](https://www.bilibili.com/video/BV1Pvba66E5G/?t=196) 在 1800 K、3 m 裸灯条件下分别为 8120 和 2260 lx。两个设备独立建行，不能颠倒图例。对应 `data/videos/BV1Pvba66E5G.json`。
+- 对照铭牌、作者介绍和图例，区分新灯与同灯的附件。例见 [NOVA 9° 2×1 的铭牌](https://www.bilibili.com/video/BV15EvpBGEVK/?t=789) 和 [14:06 照度表](https://www.bilibili.com/video/BV15EvpBGEVK/?t=846)。NOVA 9° 2×1 是独立灯具，9° 不应填到 NOVA II 的附件栏。
+- [五款灯棒 · 18:50](https://www.bilibili.com/video/BV18t4y1W7zQ/?t=1130) 的 `tlmf` 逐台逐格读取。将仪表中的对照灯写入 `conditions.参照`，同一设定下有多份参照记录时，以 `conditions.参照样本` 保存仪表编号。3200 K 的 T2c 对比 FS300-06，其他四款对比 FS300-03。不要将左右顺序、参照灯自身色温或 TLCI 误填为 TLMF。
 
 ## 手机 · phone
 
 - 以手机具体版本为设备，主摄、超广角、长焦、倍率或等效焦距为条件。另记 App、系统、格式、曝光模式、Log/HDR、ISO、分辨率和帧率等有证据的条件。同型号不同样机独立批次。
 - 逐摄像头核对 `snr2`、`snr1`、`slope`、`readout`、细节、宽容度等。屏幕色域、色度、灰阶和校准前后分开记录，不能把显示测量当成相机测量。像素数和厂商宣称不作实测。
 - [OPPO Find X10 Pro Max · 03:08](https://www.bilibili.com/video/BV1yVnm6hEhz/?t=188) 的 1×、ISO 500、O-Log 2 Open Gate、30p 图为 `snr2 = 13`。对应 `data/videos/BV1yVnm6hEhz.json`。
+- [同片 03:29 的人像](https://www.bilibili.com/video/BV1yVnm6hEhz/?t=209) 中，作者给出约 +7 EV，记录为 `highlight = 7`。这次实拍未明示感光度，不得沿用前一张图的 ISO。
 
 ## JSON 与多次测试
 

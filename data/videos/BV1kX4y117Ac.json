@@ -267,6 +267,19 @@
           "kind": "subtitle"
         },
         {
+          "at": 1425,
+          "label": "8.1K ProRes RAW · 高光",
+          "values": {
+            "pullfail": 7
+          },
+          "conditions": {
+            "帧率": "25p",
+            "基准 ISO": "800",
+            "测光": "右侧脸颊反射式"
+          },
+          "kind": "subtitle"
+        },
+        {
           "at": 1630,
           "label": "8.1K ProRes RAW · 高光",
           "values": {
@@ -278,6 +291,21 @@
             "测光": "右侧脸颊反射式"
           },
           "kind": "subtitle"
+        },
+        {
+          "at": 1626,
+          "label": "8.1K ProRes RAW · 高光",
+          "values": {
+            "clipplus": 6
+          },
+          "conditions": {
+            "帧率": "50p",
+            "基准 ISO": "320",
+            "测光": "右侧脸颊反射式"
+          },
+          "kind": "subtitle",
+          "note": "作者观察到，原本能正常还原的 +6 EV 在此设置下出现明显的细节损失。",
+          "noteAt": 1621
         },
         {
           "at": 1652,
@@ -293,6 +321,19 @@
           "note": "EI 800 下 +5 EV 恢复较勉强，作者以 +4 EV 为正常。",
           "kind": "subtitle",
           "noteAt": 1647
+        },
+        {
+          "at": 1645,
+          "label": "8.1K ProRes RAW · 高光",
+          "values": {
+            "pullfail": 6
+          },
+          "conditions": {
+            "帧率": "50p",
+            "EI": "800",
+            "测光": "右侧脸颊反射式"
+          },
+          "kind": "subtitle"
         },
         {
           "at": 1430,

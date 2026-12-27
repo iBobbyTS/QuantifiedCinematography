@@ -49,6 +49,19 @@
           }
         },
         {
+          "at": 209,
+          "label": "人像高光拉回",
+          "values": {
+            "highlight": 7
+          },
+          "conditions": {
+            "0 EV 基准": "反射式测光"
+          },
+          "kind": "subtitle",
+          "note": "作者以反射式测光为 0 EV，给出的高光拉回结果约为 +7 EV。",
+          "noteAt": 203
+        },
+        {
           "at": 181,
           "label": "1× · ISO 160",
           "values": {

@@ -1,7 +1,10 @@
 import type { Test } from './schema.ts'
 
-type Point = { label: string; n: number; test: Test }
-type Series = { caption: string; points: Point[] }
+export type Point = { label: string; n: number; test: Test }
+export type Series = { caption: string; fixed: string; points: Point[] }
+export const plotColors = ['var(--accent)', 'var(--aqua)', 'var(--violet)', 'var(--gold)', 'var(--blue)']
+export const lineId = (s: Series) =>
+  [s.points[0].test.runKey, s.points[0].test.date, s.caption].join(' ')
 
 // A category axis avoids implying equal numerical steps (aperture, ISO, CCT).
 // A curve never crosses a change of source, batch, camera, optic or mode.
@@ -20,11 +23,22 @@ export function sweeps(tests: Test[]) {
       const fingerprint = JSON.stringify([conditions, t.runKey, t.date, fixed])
       if (!groups.has(axis)) groups.set(axis, new Map())
       const series = groups.get(axis)!
-      if (!series.has(fingerprint)) series.set(fingerprint, { caption: name || '实测', points: [] })
+      if (!series.has(fingerprint))
+        series.set(fingerprint, {
+          caption: name || '实测',
+          fixed: JSON.stringify([fixed, conditions]),
+          points: [],
+        })
       series.get(fingerprint)!.points.push({ n, label, test: t })
     }
     if (m) add(m[1].toUpperCase() + ' 值', Number(m[2]), t.label, '', ['快门'])
-    if (k) add(k[2] === 'K' ? '设定色温' : k[2] === 'm' ? '距离' : '亮度', Number(k[1]), t.label, '', [])
+    if (k) {
+      // On a reference-light sweep the instrument assigns a file ID to each
+      // temperature. Preserve it on the point, keep the reference lamp fixed.
+      // Never omit an actual specimen, mode or tested-device identifier.
+      const omit = k[2] === 'K' && t.conditions?.['参照'] ? ['参照样本'] : []
+      add(k[2] === 'K' ? '设定色温' : k[2] === 'm' ? '距离' : '亮度', Number(k[1]), t.label, '', omit)
+    }
     if (iso)
       add('ISO', Number(iso[1]), 'ISO ' + iso[1], t.label.split(/ISO/i)[0].replace(/\s*·\s*$/, ''), [
         'ISO',

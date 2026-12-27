@@ -118,6 +118,19 @@
           "kind": "subtitle"
         },
         {
+          "at": 647,
+          "label": "实拍 · 高光",
+          "values": {
+            "pullfail": 6
+          },
+          "conditions": {
+            "高光恢复": "关",
+            "软件": "DaVinci Resolve",
+            "基准": "右侧脸颊反射式测光"
+          },
+          "kind": "subtitle"
+        },
+        {
           "at": 634,
           "label": "实拍 · 高光",
           "values": {

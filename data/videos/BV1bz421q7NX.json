@@ -212,6 +212,18 @@
           "note": "作者判断 +5 EV 的人像细节损失严重。",
           "kind": "subtitle",
           "noteAt": 514
+        },
+        {
+          "at": 506,
+          "label": "人像高光拉回",
+          "values": {
+            "clipplus": 5
+          },
+          "conditions": {
+            "曲线": "LogC3",
+            "基准": "脸颊反射式测光"
+          },
+          "kind": "subtitle"
         }
       ],
       "notes": [

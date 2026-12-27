@@ -30,6 +30,7 @@
 ### RED RAPTOR XE 评测：RED 究竟带给了 Nikon 什么？ · BV1CNKD6YEJu
 
 - [01:39](https://www.bilibili.com/video/BV1CNKD6YEJu/?t=99)　RED V-RAPTOR XE　此处的 8K R3D HQ 动态范围引用 V-RAPTOR-X 旧测，并非 XE。开启拓展高光时，SNR=1 为 18.1 档，SNR=2 为 16.7 档。
+- [01:45](https://www.bilibili.com/video/BV1CNKD6YEJu/?t=105)　RED V-RAPTOR [X]　复述此前测试时使用 +9 EV，原测试中作者明确修正为 +8 又 2/3 EV。保留原测试的更正结果。
 
 ### 大疆 Pocket 4P 动态影像评测：D-Log2 强势登场，17 档是真是假？ · BV17GJg6CE6N
 
@@ -504,6 +505,8 @@
 - [16:41](https://www.bilibili.com/video/BV18t4y1W7zQ/?t=1001)　Nanlite 15C　本格左右仪表的顺序与其他四款相反，按各仪表上显示的参照光源归类。本格使用的参照样本是 FS300-05（4317 K）。
 - [16:44](https://www.bilibili.com/video/BV18t4y1W7zQ/?t=1004)　Godox TL60　作者明确说明本灯 5600 K 测试的第二个标准光源设错了。
 - [16:53](https://www.bilibili.com/video/BV18t4y1W7zQ/?t=1013)、[16:44](https://www.bilibili.com/video/BV18t4y1W7zQ/?t=1004)　Godox TL60　作者指出参照光源误设为 6500 K。仪表显示 CIE D 6500 K，不能与其他灯的 CIE D 5600 K 直接比较。
+- [18:50](https://www.bilibili.com/video/BV18t4y1W7zQ/?t=1130)、[18:52](https://www.bilibili.com/video/BV18t4y1W7zQ/?t=1132)　PROLYCHT Orion 300 FS　3200 K 的 TLMF 图中，amaran T2c 左图参照 FS300-06，其余四灯参照 FS300-03。4300 K 组也有两个参考样本，按每个仪表的样本名归档。
+- [19:23](https://www.bilibili.com/video/BV18t4y1W7zQ/?t=1163)　ARRI SkyPanel S60　S60-CG-06 的仪表显示 6467 K、Δuv 0.0003，画面没有把该编号与设置色温明确对应，按编号单独记录。
 - [20:35](https://www.bilibili.com/video/BV18t4y1W7zQ/?t=1235)　Nanlite 15C　图上色温数字与照度值重叠，只取可确认的照度。
 - [21:25](https://www.bilibili.com/video/BV18t4y1W7zQ/?t=1285)、[21:35](https://www.bilibili.com/video/BV18t4y1W7zQ/?t=1295)　利帅 T60　口播说错品牌，画面字幕更正为利帅。最低亮度 36.3 lx 另见 21:35 的 3200 K 调光图。
 - [22:42](https://www.bilibili.com/video/BV18t4y1W7zQ/?t=1362)　利帅 T60　与 300FS 比较的 SSI 在仪表上显示 Under，摘要写成 0。未将超出量程的显示计为精确值。

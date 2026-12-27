@@ -558,6 +558,108 @@
           }
         },
         {
+          "at": 1127,
+          "label": "2800 K",
+          "values": {
+            "tlmf": 30
+          },
+          "conditions": {
+            "参照": "300FS"
+          }
+        },
+        {
+          "at": 1127,
+          "label": "2800 K",
+          "values": {
+            "tlmf": 21
+          },
+          "conditions": {
+            "参照": "S60"
+          }
+        },
+        {
+          "at": 1130,
+          "label": "3200 K",
+          "values": {
+            "tlmf": 42
+          },
+          "conditions": {
+            "参照": "300FS",
+            "参照样本": "FS300-06"
+          }
+        },
+        {
+          "at": 1130,
+          "label": "3200 K",
+          "values": {
+            "tlmf": 31
+          },
+          "conditions": {
+            "参照": "S60"
+          }
+        },
+        {
+          "at": 1132,
+          "label": "4300 K",
+          "values": {
+            "tlmf": 59
+          },
+          "conditions": {
+            "参照": "300FS",
+            "参照样本": "FS300-05"
+          }
+        },
+        {
+          "at": 1132,
+          "label": "4300 K",
+          "values": {
+            "tlmf": 50
+          },
+          "conditions": {
+            "参照": "S60"
+          }
+        },
+        {
+          "at": 1135,
+          "label": "4800 K",
+          "values": {
+            "tlmf": 83
+          },
+          "conditions": {
+            "参照": "300FS"
+          }
+        },
+        {
+          "at": 1135,
+          "label": "4800 K",
+          "values": {
+            "tlmf": 78
+          },
+          "conditions": {
+            "参照": "S60"
+          }
+        },
+        {
+          "at": 1137,
+          "label": "5600 K",
+          "values": {
+            "tlmf": 91
+          },
+          "conditions": {
+            "参照": "300FS"
+          }
+        },
+        {
+          "at": 1137,
+          "label": "5600 K",
+          "values": {
+            "tlmf": 79
+          },
+          "conditions": {
+            "参照": "S60"
+          }
+        },
+        {
           "at": 1179,
           "label": "10%",
           "values": {
@@ -975,6 +1077,14 @@
         {
           "at": 958,
           "text": "SSI 的两个实灯参照为 ARRI SkyPanel S60 与万源光引 300FS。"
+        },
+        {
+          "at": 1126,
+          "text": "作者用 300FS 和 S60 作参照，指出 TLMF 越大，光谱吻合性越好。"
+        },
+        {
+          "at": 1141,
+          "text": "作者指出 TLMF 得分受 UV 值影响很大，这里指灯光当前色温与黑体轨迹的偏移程度。"
         },
         {
           "at": 1501,
@@ -1550,6 +1660,108 @@
           }
         },
         {
+          "at": 1127,
+          "label": "2800 K",
+          "values": {
+            "tlmf": 6
+          },
+          "conditions": {
+            "参照": "300FS"
+          }
+        },
+        {
+          "at": 1127,
+          "label": "2800 K",
+          "values": {
+            "tlmf": 5
+          },
+          "conditions": {
+            "参照": "S60"
+          }
+        },
+        {
+          "at": 1130,
+          "label": "3200 K",
+          "values": {
+            "tlmf": 5
+          },
+          "conditions": {
+            "参照": "300FS",
+            "参照样本": "FS300-03"
+          }
+        },
+        {
+          "at": 1130,
+          "label": "3200 K",
+          "values": {
+            "tlmf": 4
+          },
+          "conditions": {
+            "参照": "S60"
+          }
+        },
+        {
+          "at": 1132,
+          "label": "4300 K",
+          "values": {
+            "tlmf": 7
+          },
+          "conditions": {
+            "参照": "300FS",
+            "参照样本": "FS300-05"
+          }
+        },
+        {
+          "at": 1132,
+          "label": "4300 K",
+          "values": {
+            "tlmf": 6
+          },
+          "conditions": {
+            "参照": "S60"
+          }
+        },
+        {
+          "at": 1135,
+          "label": "4800 K",
+          "values": {
+            "tlmf": 9
+          },
+          "conditions": {
+            "参照": "300FS"
+          }
+        },
+        {
+          "at": 1135,
+          "label": "4800 K",
+          "values": {
+            "tlmf": 7
+          },
+          "conditions": {
+            "参照": "S60"
+          }
+        },
+        {
+          "at": 1137,
+          "label": "5600 K",
+          "values": {
+            "tlmf": 14
+          },
+          "conditions": {
+            "参照": "300FS"
+          }
+        },
+        {
+          "at": 1137,
+          "label": "5600 K",
+          "values": {
+            "tlmf": 11
+          },
+          "conditions": {
+            "参照": "S60"
+          }
+        },
+        {
           "at": 1209,
           "label": "10%",
           "values": {
@@ -1957,6 +2169,14 @@
         {
           "at": 958,
           "text": "SSI 的两个实灯参照为 ARRI SkyPanel S60 与万源光引 300FS。"
+        },
+        {
+          "at": 1126,
+          "text": "作者用 300FS 和 S60 作参照，指出 TLMF 越大，光谱吻合性越好。"
+        },
+        {
+          "at": 1141,
+          "text": "作者指出 TLMF 得分受 UV 值影响很大，这里指灯光当前色温与黑体轨迹的偏移程度。"
         },
         {
           "at": 1294,
@@ -2511,6 +2731,108 @@
           }
         },
         {
+          "at": 1127,
+          "label": "2800 K",
+          "values": {
+            "tlmf": 22
+          },
+          "conditions": {
+            "参照": "300FS"
+          }
+        },
+        {
+          "at": 1127,
+          "label": "2800 K",
+          "values": {
+            "tlmf": 16
+          },
+          "conditions": {
+            "参照": "S60"
+          }
+        },
+        {
+          "at": 1130,
+          "label": "3200 K",
+          "values": {
+            "tlmf": 16
+          },
+          "conditions": {
+            "参照": "300FS",
+            "参照样本": "FS300-03"
+          }
+        },
+        {
+          "at": 1130,
+          "label": "3200 K",
+          "values": {
+            "tlmf": 13
+          },
+          "conditions": {
+            "参照": "S60"
+          }
+        },
+        {
+          "at": 1132,
+          "label": "4300 K",
+          "values": {
+            "tlmf": 16
+          },
+          "conditions": {
+            "参照": "300FS",
+            "参照样本": "FS300-04"
+          }
+        },
+        {
+          "at": 1132,
+          "label": "4300 K",
+          "values": {
+            "tlmf": 14
+          },
+          "conditions": {
+            "参照": "S60"
+          }
+        },
+        {
+          "at": 1135,
+          "label": "4800 K",
+          "values": {
+            "tlmf": 21
+          },
+          "conditions": {
+            "参照": "300FS"
+          }
+        },
+        {
+          "at": 1135,
+          "label": "4800 K",
+          "values": {
+            "tlmf": 16
+          },
+          "conditions": {
+            "参照": "S60"
+          }
+        },
+        {
+          "at": 1137,
+          "label": "5600 K",
+          "values": {
+            "tlmf": 40
+          },
+          "conditions": {
+            "参照": "300FS"
+          }
+        },
+        {
+          "at": 1137,
+          "label": "5600 K",
+          "values": {
+            "tlmf": 27
+          },
+          "conditions": {
+            "参照": "S60"
+          }
+        },
+        {
           "at": 1200,
           "label": "10%",
           "values": {
@@ -2987,6 +3309,14 @@
         {
           "at": 958,
           "text": "SSI 的两个实灯参照为 ARRI SkyPanel S60 与万源光引 300FS。"
+        },
+        {
+          "at": 1126,
+          "text": "作者用 300FS 和 S60 作参照，指出 TLMF 越大，光谱吻合性越好。"
+        },
+        {
+          "at": 1141,
+          "text": "作者指出 TLMF 得分受 UV 值影响很大，这里指灯光当前色温与黑体轨迹的偏移程度。"
         },
         {
           "at": 1501,
@@ -3527,6 +3857,108 @@
           }
         },
         {
+          "at": 1127,
+          "label": "2800 K",
+          "values": {
+            "tlmf": 17
+          },
+          "conditions": {
+            "参照": "300FS"
+          }
+        },
+        {
+          "at": 1127,
+          "label": "2800 K",
+          "values": {
+            "tlmf": 12
+          },
+          "conditions": {
+            "参照": "S60"
+          }
+        },
+        {
+          "at": 1130,
+          "label": "3200 K",
+          "values": {
+            "tlmf": 12
+          },
+          "conditions": {
+            "参照": "300FS",
+            "参照样本": "FS300-03"
+          }
+        },
+        {
+          "at": 1130,
+          "label": "3200 K",
+          "values": {
+            "tlmf": 10
+          },
+          "conditions": {
+            "参照": "S60"
+          }
+        },
+        {
+          "at": 1132,
+          "label": "4300 K",
+          "values": {
+            "tlmf": 20
+          },
+          "conditions": {
+            "参照": "300FS",
+            "参照样本": "FS300-04"
+          }
+        },
+        {
+          "at": 1132,
+          "label": "4300 K",
+          "values": {
+            "tlmf": 16
+          },
+          "conditions": {
+            "参照": "S60"
+          }
+        },
+        {
+          "at": 1135,
+          "label": "4800 K",
+          "values": {
+            "tlmf": 38
+          },
+          "conditions": {
+            "参照": "300FS"
+          }
+        },
+        {
+          "at": 1135,
+          "label": "4800 K",
+          "values": {
+            "tlmf": 25
+          },
+          "conditions": {
+            "参照": "S60"
+          }
+        },
+        {
+          "at": 1137,
+          "label": "5600 K",
+          "values": {
+            "tlmf": 86
+          },
+          "conditions": {
+            "参照": "300FS"
+          }
+        },
+        {
+          "at": 1137,
+          "label": "5600 K",
+          "values": {
+            "tlmf": 58
+          },
+          "conditions": {
+            "参照": "S60"
+          }
+        },
+        {
           "at": 1182,
           "label": "10%",
           "values": {
@@ -3824,6 +4256,14 @@
         {
           "at": 958,
           "text": "SSI 的两个实灯参照为 ARRI SkyPanel S60 与万源光引 300FS。"
+        },
+        {
+          "at": 1126,
+          "text": "作者用 300FS 和 S60 作参照，指出 TLMF 越大，光谱吻合性越好。"
+        },
+        {
+          "at": 1141,
+          "text": "作者指出 TLMF 得分受 UV 值影响很大，这里指灯光当前色温与黑体轨迹的偏移程度。"
         },
         {
           "at": 1501,
@@ -4430,6 +4870,108 @@
           }
         },
         {
+          "at": 1127,
+          "label": "2800 K",
+          "values": {
+            "tlmf": 34
+          },
+          "conditions": {
+            "参照": "300FS"
+          }
+        },
+        {
+          "at": 1127,
+          "label": "2800 K",
+          "values": {
+            "tlmf": 39
+          },
+          "conditions": {
+            "参照": "S60"
+          }
+        },
+        {
+          "at": 1130,
+          "label": "3200 K",
+          "values": {
+            "tlmf": 59
+          },
+          "conditions": {
+            "参照": "300FS",
+            "参照样本": "FS300-03"
+          }
+        },
+        {
+          "at": 1130,
+          "label": "3200 K",
+          "values": {
+            "tlmf": 41
+          },
+          "conditions": {
+            "参照": "S60"
+          }
+        },
+        {
+          "at": 1132,
+          "label": "4300 K",
+          "values": {
+            "tlmf": 59
+          },
+          "conditions": {
+            "参照": "300FS",
+            "参照样本": "FS300-04"
+          }
+        },
+        {
+          "at": 1132,
+          "label": "4300 K",
+          "values": {
+            "tlmf": 49
+          },
+          "conditions": {
+            "参照": "S60"
+          }
+        },
+        {
+          "at": 1135,
+          "label": "4800 K",
+          "values": {
+            "tlmf": 86
+          },
+          "conditions": {
+            "参照": "300FS"
+          }
+        },
+        {
+          "at": 1135,
+          "label": "4800 K",
+          "values": {
+            "tlmf": 69
+          },
+          "conditions": {
+            "参照": "S60"
+          }
+        },
+        {
+          "at": 1137,
+          "label": "5600 K",
+          "values": {
+            "tlmf": 85
+          },
+          "conditions": {
+            "参照": "300FS"
+          }
+        },
+        {
+          "at": 1137,
+          "label": "5600 K",
+          "values": {
+            "tlmf": 93
+          },
+          "conditions": {
+            "参照": "S60"
+          }
+        },
+        {
           "at": 1188,
           "label": "10%",
           "values": {
@@ -4853,6 +5395,14 @@
           "text": "SSI 的两个实灯参照为 ARRI SkyPanel S60 与万源光引 300FS。"
         },
         {
+          "at": 1126,
+          "text": "作者用 300FS 和 S60 作参照，指出 TLMF 越大，光谱吻合性越好。"
+        },
+        {
+          "at": 1141,
+          "text": "作者指出 TLMF 得分受 UV 值影响很大，这里指灯光当前色温与黑体轨迹的偏移程度。"
+        },
+        {
           "at": 1501,
           "text": "先把电量用尽，再同时接入电源。"
         },
@@ -4944,6 +5494,30 @@
           "conditions": {
             "用途": "SSI 参照"
           }
+        },
+        {
+          "at": 1130,
+          "label": "3200 K",
+          "values": {
+            "cct": 3189,
+            "duv": 0.0006
+          },
+          "conditions": {
+            "用途": "TLMF 参照",
+            "样本": "FS300-06"
+          }
+        },
+        {
+          "at": 1130,
+          "label": "3200 K",
+          "values": {
+            "cct": 3183,
+            "duv": 0.0006
+          },
+          "conditions": {
+            "用途": "TLMF 参照",
+            "样本": "FS300-03"
+          }
         }
       ],
       "notes": [
@@ -5020,6 +5594,14 @@
           },
           "conditions": {
             "用途": "SSI 参照"
+          }
+        },
+        {
+          "at": 1163,
+          "label": "S60-CG-06",
+          "values": {
+            "cct": 6467,
+            "duv": 0.0003
           }
         }
       ],

@@ -6,6 +6,7 @@
   import type { Run, Test } from '../schema'
   import { mapComparisons } from '../regions'
   import CompareMaps from './CompareMaps.svelte'
+  import CompareCurves from './CompareCurves.svelte'
   import ColourSamples from './ColourSamples.svelte'
   import Rendering from './Rendering.svelte'
   import Chromaticity from './Chromaticity.svelte'
@@ -74,6 +75,7 @@
           </button>{/each}
       </div>
     {/if}
+    <CompareCurves {runs} ids={keys} {view} />
     {#if !active || active === '画面分布'}
       {#each maps as config (config.key)}
         <CompareMaps {runs} {config} {view} />
