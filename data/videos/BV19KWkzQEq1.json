@@ -160,6 +160,34 @@
             "readout": 9
           },
           "kind": "subtitle"
+        },
+        {
+          "label": "NRAW · 高光",
+          "conditions": {
+            "基准 ISO": "800",
+            "测光": "反射式"
+          },
+          "at": 163,
+          "values": {
+            "pullplus": 5
+          },
+          "kind": "subtitle",
+          "noteAt": 163,
+          "note": "作者指出，N-RAW 可以实现 +5 EV 的高光拉回。"
+        },
+        {
+          "label": "NRAW · 高光",
+          "conditions": {
+            "基准 ISO": "800",
+            "测光": "反射式"
+          },
+          "at": 170,
+          "values": {
+            "pullloss": 6
+          },
+          "kind": "subtitle",
+          "noteAt": 173,
+          "note": "作者表示，皮肤仍能分辨一点纹理，但亮度信息有损失。"
         }
       ],
       "notes": [

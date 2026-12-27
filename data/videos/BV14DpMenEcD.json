@@ -255,9 +255,9 @@
             "ISO": "800",
             "曲线": "C-Log2"
           },
-          "note": "以脸颊测光为零点，作者认为 +5 EV 可安全拉回。",
+          "note": "作者认为，在脸颊反射式测光基准点处可以安全拉回 +5 EV。",
           "kind": "subtitle",
-          "noteAt": 739
+          "noteAt": 744
         },
         {
           "at": 759,
@@ -265,9 +265,9 @@
           "values": {
             "highlight": 6
           },
-          "note": "作者认为接近 +6 EV，+6 EV 下仍有轻微细节损失。",
+          "note": "作者认为，高光保护性能接近 +6 EV。",
           "kind": "subtitle",
-          "noteAt": 747
+          "noteAt": 758
         },
         {
           "at": 445,
@@ -404,6 +404,21 @@
             null
           ],
           "roiUnit": "图示值"
+        },
+        {
+          "label": "8K RAW · 人像高光拉回",
+          "conditions": {
+            "基准": "脸颊反射式测光",
+            "ISO": "800",
+            "曲线": "C-Log2"
+          },
+          "at": 746,
+          "values": {
+            "pullloss": 6
+          },
+          "kind": "subtitle",
+          "noteAt": 748,
+          "note": "作者表示，可以用非常微弱的细节损失，换取大部分安全的拉回水平。"
         }
       ],
       "notes": [
