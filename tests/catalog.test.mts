@@ -1316,3 +1316,33 @@ test('Find X7 Ultra and 14 Ultra keep the same author note with the correct 10 l
     assert.match(note.text, /约 F11.*约 F12.*不考虑工艺损耗与转换效率/)
   }
 })
+test('named comparator ARRI M40 keeps the two chart positions without borrowing an angle or CRI numbers', () => {
+  const m40 = items.find((i) => i.id === 'arri-m40')!
+  const lux = byMetric(m40, 'reflector')[0],
+    ssi = byMetric(m40, 'ssi')[0]
+  assert.equal(lux.values.reflector, 101000)
+  assert.equal(ssi.values.ssi, 86)
+  assert.equal(lux.label, '5600 K')
+  assert.deepEqual(lux.conditions, { 距离: '3 m' })
+  assert.equal(readingURL(lux), 'https://www.bilibili.com/video/BV1Pvba66E5G/?t=209')
+  assert.equal(readingURL(ssi), 'https://www.bilibili.com/video/BV1Pvba66E5G/?t=454')
+  assert.deepEqual(byMetric(m40, 'r12'), [])
+  const lamp = items.find((i) => i.id === 'aputure-storm-cs32')!
+  assert.ok(!byMetric(lamp, 'r12').some((t) => t.label === 'LED 98 °C'))
+})
+test('Fujifilm 4-point reports scope both measured values and visible zeros to the tested region', () => {
+  const run = selectRun(
+    items.find((i) => i.id === 'fuji-gfx-100-ii')!,
+    'BV1cj411x7hK-1',
+  )
+  const reports = byMetric(run, 'caarea')
+  assert.deepEqual(
+    reports.map((t) => t.at).sort((a, b) => a - b),
+    [633, 640, 770, 773],
+  )
+  for (const r of reports) {
+    assert.equal(r.conditions?.['测试区域'], '中心四点')
+    assert.equal(r.values.caarea, 0)
+    assert.equal(r.roi?.filter((n) => n !== null).length, 4)
+  }
+})

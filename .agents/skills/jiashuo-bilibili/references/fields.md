@@ -22,6 +22,7 @@
 ## 灯光 · light
 
 - 分栏核实每盏灯、光源模式、距离、设定色温、亮度、单灯或组合、附件、供电和环境。裸灯 `bare`、标准罩 `reflector`、一般照度 `lux`、调光 `dimlux` 按图分开，均为 lx。不能由距离推算另一点。
+- 横评里单独标明型号的参照灯也要建档。以 [照度对照图](https://www.bilibili.com/video/BV1Pvba66E5G/?t=209) 和 [SSI 图](https://www.bilibili.com/video/BV1Pvba66E5G/?t=454) 为例，ARRI M40 有自己的一列，不能沿用另外两盏灯的附件角度。仅写 Tungsten 的一列没有具体型号，不能当成某一台钨丝灯。辨不清柱内数字时查相邻帧，不能按柱长或同类灯具估数。
 - 设定值属于条件。实测色温 `cct`、偏移量 `cctoffset`、`duv`、`ra`、`r1` 至 `r15`、`tlci`、`ssi`、`tm30rf`、`tm30rg` 各自抄录。核实 SSI 参照光源。色相和饱和度区分目标与读数。供电、功耗、声压、续航以作者实测为限。
 - [STORM CS32 与 MG4KR · 03:16](https://www.bilibili.com/video/BV1Pvba66E5G/?t=196) 在 1800 K、3 m 裸灯条件下分别为 8120 和 2260 lx。两个设备独立建行，不能颠倒图例。对应 `data/videos/BV1Pvba66E5G.json`。
 - 对照铭牌、作者介绍和图例，区分新灯与同灯的附件。例见 [NOVA 9° 2×1 的铭牌](https://www.bilibili.com/video/BV15EvpBGEVK/?t=789) 和 [14:06 照度表](https://www.bilibili.com/video/BV15EvpBGEVK/?t=846)。NOVA 9° 2×1 是独立灯具，9° 不应填到 NOVA II 的附件栏。

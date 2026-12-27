@@ -164,7 +164,9 @@
           "conditions": {
             "距离": "3 m",
             "附件": "30° 标准罩"
-          }
+          },
+          "note": "作者表示，加装标准罩后比 ARRI M40 镝灯高约 9000 lx。",
+          "noteAt": 198
         },
         {
           "at": 209,
@@ -600,6 +602,46 @@
         "神牛",
         "MG4KR"
       ],
+      "category": "light"
+    },
+    {
+      "id": "arri-m40",
+      "brand": "ARRI",
+      "model": "M40",
+      "type": "镝灯",
+      "measurements": [
+        {
+          "at": 209,
+          "label": "5600 K",
+          "values": {
+            "reflector": 101000
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        },
+        {
+          "at": 454,
+          "label": "5600 K",
+          "values": {
+            "ssi": 86
+          },
+          "conditions": {
+            "距离": "3 m"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "at": 200,
+          "text": "作者以 ARRI M40 镝灯作亮度对照。"
+        }
+      ],
+      "aliases": [
+        "阿莱",
+        "M40 镝灯"
+      ],
+      "batchName": "STORM CS32 同图对照",
       "category": "light"
     }
   ]

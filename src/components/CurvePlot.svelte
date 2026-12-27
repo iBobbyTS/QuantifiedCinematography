@@ -167,7 +167,7 @@
                 cx={x(p.n)}
                 cy={y(value(p))}
                 r={emphasized && p.n === point ? 6 : 4}
-                class:cursor-point={emphasized && p.n === selection}
+                class={{ 'cursor-point': emphasized && p.n === selection }}
                 fill="var(--surface)"
                 stroke-width={2.5}
               />

@@ -20,6 +20,8 @@
 
 ### 爱图仕 CS32 评测：当 LED 灯具越来越准，下一步，往哪走？ · BV1Pvba66E5G
 
+- [03:29](https://www.bilibili.com/video/BV1Pvba66E5G/?t=209)、[07:34](https://www.bilibili.com/video/BV1Pvba66E5G/?t=454)　ARRI M40　3 m 照度图标题为标准罩亮度，M40 图例没有注明角度。按该图的分类保留照度，不补其他灯具的角度。SSI 图的纵轴写 Lux，按 SSI 标题单独收录。
+- [05:56](https://www.bilibili.com/video/BV1Pvba66E5G/?t=356)　Aputure STORM CS32　LED 温度为 98 °C 时，蓝色柱内的 R12 标签不清晰，留空。
 - [07:34](https://www.bilibili.com/video/BV1Pvba66E5G/?t=454)　Aputure STORM CS32 · 3200 K、Aputure STORM CS32 · 5600 K 等 4 项　原图标题标为 SSI，纵轴误标为 Lux。按无量纲的 SSI 记录。
 
 ### SONY FX 5 评测：下一个五年的开始 · BV1F4g66VERt
@@ -284,6 +286,7 @@
 ### 世界首款全域快门全画幅微单相机，真的够强吗？索尼A93首发评测 · BV1Lb4y1N7Lt
 
 - [09:18](https://www.bilibili.com/video/BV1Lb4y1N7Lt/?t=558)、[09:22](https://www.bilibili.com/video/BV1Lb4y1N7Lt/?t=562)　Sony α9 III　原图只测中心四点。加权摘要为 1564 LW/PH，后面的中心柱状图另列 1578，不能当作同一指标。
+- [09:18](https://www.bilibili.com/video/BV1Lb4y1N7Lt/?t=558)　Sony α9 III　Imatest 报告只标中心四个测点，加权色差栏显示为 0.0000。按图记录，非画面角落的实测点。
 
 ### 贵就一定好？佳能RF24-105F2.8L全网最深度评测 | 技术测试 照片 视频体验 · BV1Ri4y16722
 
@@ -341,6 +344,10 @@
 - [08:51](https://www.bilibili.com/video/BV1cj411x7hK/?t=531)　FUJIFILM GFX100 II　8K GF、作者勘误字幕为 31.92 ms，数据表采用该值。
 - [09:23](https://www.bilibili.com/video/BV1cj411x7hK/?t=563)　FUJIFILM GFX100 II　4K GF，F-Log2 动态范围优先关、作者勘误字幕为 14.93 ms，数据表采用该值。
 - [09:36](https://www.bilibili.com/video/BV1cj411x7hK/?t=576)　FUJIFILM GFX100 II　4K GF，F-Log2 动态范围优先开、作者勘误字幕为 26.47 ms，数据表采用该值。
+- [10:33](https://www.bilibili.com/video/BV1cj411x7hK/?t=633)　FUJIFILM GFX100 II　报告只标中心四个测点，加权色差栏显示为 0.0000。按图记录，非画面角落的实测点。
+- [10:40](https://www.bilibili.com/video/BV1cj411x7hK/?t=640)　FUJIFILM GFX100 II　报告只标中心四个测点，加权色差栏显示为 0.0000。按图记录，非画面角落的实测点。
+- [12:50](https://www.bilibili.com/video/BV1cj411x7hK/?t=770)　FUJIFILM GFX100 II　报告只标中心四个测点，加权色差栏显示为 0.0000。按图记录，非画面角落的实测点。
+- [12:53](https://www.bilibili.com/video/BV1cj411x7hK/?t=773)　FUJIFILM GFX100 II　报告只标中心四个测点，加权色差栏显示为 0.0000。按图记录，非画面角落的实测点。
 - [16:27](https://www.bilibili.com/video/BV1cj411x7hK/?t=987)　FUJIFILM GFX100 II　作者说可以接受的感光度为 3200 左右或者 6400。保留两端和原话。
 
 ### 紧凑版威尼斯2？SONY CineAltaB首发评测 · BV1p34y1K78x
@@ -436,7 +443,7 @@
 - [07:50](https://www.bilibili.com/video/BV1dK411671P/?t=470)、[09:34](https://www.bilibili.com/video/BV1dK411671P/?t=574)　PROLYCHT Orion 675 FS　相邻分段图在同一设定下给出不同读数。按各图测量区间保留，详见原片。
 - [07:58](https://www.bilibili.com/video/BV1dK411671P/?t=478)、[09:34](https://www.bilibili.com/video/BV1dK411671P/?t=574)　Aputure 600c Pro　相邻分段图在同一设定下给出不同读数。按各图测量区间保留，详见原片。
 - [08:02](https://www.bilibili.com/video/BV1dK411671P/?t=482)、[09:34](https://www.bilibili.com/video/BV1dK411671P/?t=574)　ARRI Orbiter　相邻分段图在同一设定下给出不同读数。按各图测量区间保留，详见原片。
-- [12:02](https://www.bilibili.com/video/BV1dK411671P/?t=722)　ARRI Orbiter　2800 K 和 3200 K 档的 R12 标签难以辨清，两项留空。
+- [12:02](https://www.bilibili.com/video/BV1dK411671P/?t=722)　ARRI Orbiter　High CRI 模式下，2800 K、3200 K、5600 K 的 R12 标签在相邻帧均难以辨清。三项留空，不用柱长估算。
 - [16:50](https://www.bilibili.com/video/BV1dK411671P/?t=1010)　ARRI Orbiter　20000 K 档的 TM-30 显示 Over，未录为数字。
 - [18:50](https://www.bilibili.com/video/BV1dK411671P/?t=1130)　Aputure 600c Pro　本机 SSI 图题写的是 Wide Beam，其余表格大多为 Hyper Reflector，按图分别标记。
 
