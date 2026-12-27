@@ -98,16 +98,22 @@
           "measuredOn": "2023-06-16"
         },
         {
-          "at": 585,
+          "at": 581,
           "label": "8K NRAW 品质对比",
           "values": {
             "snr2": 10.4,
-            "snr1": 12.9
+            "snr1": 12.9,
+            "slope": 14.4,
+            "drhigh": 3.83,
+            "drmedhigh": 8.12
           },
           "conditions": {
             "视频品质": "标准品质",
+            "基准 ISO": "800",
+            "帧率": "25p",
             "标板": "DSC Labs Xyla 21"
-          }
+          },
+          "measuredOn": "2023-06-16"
         },
         {
           "at": 250,

@@ -298,6 +298,34 @@
           "values": {
             "mass": 19.74
           }
+        },
+        {
+          "at": 550,
+          "label": "钨丝灯 · Tungsten xy",
+          "values": {
+            "cct": 2983,
+            "duv": -0.0016,
+            "ciex": 0.4359,
+            "ciey": 0.3998,
+            "ssi": 94
+          },
+          "conditions": {
+            "SSI 参照": "T"
+          }
+        },
+        {
+          "at": 550,
+          "label": "CCT 3200 K",
+          "values": {
+            "cct": 3180,
+            "duv": -0.0011,
+            "ciex": 0.4232,
+            "ciey": 0.3962,
+            "ssi": 92
+          },
+          "conditions": {
+            "SSI 参照": "T"
+          }
         }
       ],
       "notes": [

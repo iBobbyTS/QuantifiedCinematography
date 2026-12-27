@@ -135,6 +135,87 @@ test('eSFR footer readings preserve signs, separate samples, and share the corre
   )
   assert.equal(select('atlas-mercury-36', 'asymx').length, 0)
 })
+test('STORM CS32 optical simulations keep the metered CCT and the target separate', () => {
+  const cs = selectRun(
+    items.find((d) => d.id === 'aputure-storm-cs32')!,
+    'BV1Pvba66E5G-1',
+  )
+  const results = byMetric(cs, 'ciex')
+  assert.equal(results.length, 2)
+  for (const r of results) {
+    assert.equal(r.at, 550)
+    assert.equal(r.conditions?.['SSI 参照'], 'T')
+  }
+  assert.deepEqual(results.find((t) => t.label.includes('xy'))?.values, {
+    cct: 2983,
+    duv: -0.0016,
+    ciex: 0.4359,
+    ciey: 0.3998,
+    ssi: 94,
+  })
+  assert.deepEqual(results.find((t) => t.label.includes('3200'))?.values, {
+    cct: 3180,
+    duv: -0.0011,
+    ciex: 0.4232,
+    ciey: 0.3962,
+    ssi: 92,
+  })
+})
+test('crop mode, repeat ISO trials and alternate NRAW quality remain distinct', () => {
+  const get = (id: string, bvid: string) =>
+    selectRun(
+      items.find((d) => d.id === id)!,
+      bvid + '-1',
+    )
+  const sony = byMetric(get('sony-a7-v', 'BV1o8qpBDEro'), 'readout')
+  for (const [at, format, v] of [
+    [64, '全画幅', 14.51],
+    [704, 'S35', 13.95],
+  ] as const) {
+    const t = sony.find((t) => t.at === at && t.conditions?.画幅 === format)!
+    assert.equal(t.conditions?.帧率, '25p')
+    assert.equal(t.values.readout, v)
+  }
+  const canon = byMetric(get('canon-r6-iii', 'BV1ceUdBEEre'), 'snr2')
+  for (const [sec, s1, s2] of [
+    [74, 11.6, 10.3],
+    [885, 11.7, 10.4],
+  ]) {
+    const t = canon.find((t) => t.at === sec && t.conditions?.ISO === '800')!
+    assert.equal(t.values.snr1, s1)
+    assert.equal(t.values.snr2, s2)
+  }
+  const nikon = byMetric(get('nikon-z8', 'BV1Pj411Q7Q4'), 'slope').find(
+    (t) => t.conditions?.视频品质 === '标准品质',
+  )!
+  assert.equal(nikon.at, 581)
+  assert.deepEqual(nikon.values, { snr1: 12.9, snr2: 10.4, slope: 14.4, drhigh: 3.83, drmedhigh: 8.12 })
+})
+test('α9 III four-ROI means remain separate from the chosen central point at each ISO', () => {
+  const sony = selectRun(
+    items.find((d) => d.id === 'sony-a9-iii')!,
+    'BV1Lb4y1N7Lt-1',
+  )
+  for (const [at, iso, m50, m20, region, chart] of [
+    [548, '2000', 1581, 2125, [1591, 1582, 1587, 1565], 1591],
+    [552, '5000', 1564, 2120, [1554, 1571, 1575, 1557], 1575],
+    [558, '6400', 1564, 2097, [1554, 1566, 1558, 1578], 1578],
+  ] as const) {
+    const t = byMetric(sony, 'mtf50').find((t) => t.at === at)!
+    assert.equal(t.conditions?.ISO ?? t.conditions?.['基准 ISO'], iso)
+    assert.deepEqual(t.values, { mtf50: m50, mtf20res: m20, caarea: 0 })
+    assert.deepEqual(
+      t.roi?.filter((v) => v != null),
+      region,
+    )
+    assert.deepEqual(t.roi?.slice(28, 32), region)
+    const point = byMetric(sony, 'esfrcenterraw').find(
+      (t) => (t.conditions?.ISO ?? t.conditions?.['基准 ISO']) === iso,
+    )!
+    assert.equal(point.at, 562)
+    assert.equal(point.values.esfrcenterraw, chart)
+  }
+})
 test('short inserts retain lens distortion, resolution maps and the unexpanded EI reading', () => {
   function read(id: string, key: string, second: number) {
     return selectRun(

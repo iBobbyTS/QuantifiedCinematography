@@ -99,6 +99,17 @@
           }
         },
         {
+          "at": 704,
+          "label": "4K",
+          "values": {
+            "readout": 13.95
+          },
+          "conditions": {
+            "画幅": "S35",
+            "帧率": "25p"
+          }
+        },
+        {
           "at": 64,
           "label": "4K",
           "values": {
